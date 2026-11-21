@@ -306,6 +306,10 @@ vi.mock('./AwakenerDetailSidebar', () => ({
 
 vi.mock('./AwakenerDetailLore', () => ({AwakenerDetailLore: () => <div>Lore Tab</div>}))
 
+vi.mock('@/features/database/sprite/AwakenerDetailSprite', () => ({
+  AwakenerDetailSprite: () => <div>Sprite Tab</div>,
+}))
+
 vi.mock('./AwakenerDetailOverview', () => ({
   AwakenerDetailOverview: ({stats}: {stats: {CON: string; CritRate: string} | null}) => (
     <div>
@@ -378,15 +382,17 @@ function makeAwakener(id: number, name: string): Awakener {
 }
 
 interface TestAwakenerDetailModalOptions {
-  activeTab?: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore'
+  activeTab?: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore' | 'sprite'
   awakeners?: Awakener[]
   key?: string
   onClose?: () => void
   onSelectAwakener?: (
     awakener: Awakener,
-    tab: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore',
+    tab: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore' | 'sprite',
   ) => void
-  onTabChange?: (tab: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore') => void
+  onTabChange?: (
+    tab: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore' | 'sprite',
+  ) => void
 }
 
 function getTestFullData(id: string | number): AwakenerFullRecord {
@@ -551,17 +557,17 @@ describe('AwakenerDetailModal', () => {
     )
 
     fireEvent.keyDown(screen.getByRole('tab', {name: 'Skills'}), {key: 'End'})
-    expect(screen.getByRole('tab', {name: 'Lore'})).toHaveFocus()
-    expect(screen.getByRole('tab', {name: 'Lore'})).toHaveAttribute('aria-selected', 'true')
-    expect(await screen.findByText('Lore Tab')).toBeInTheDocument()
+    expect(screen.getByRole('tab', {name: 'Sprite'})).toHaveFocus()
+    expect(screen.getByRole('tab', {name: 'Sprite'})).toHaveAttribute('aria-selected', 'true')
+    expect(await screen.findByText('Sprite Tab')).toBeInTheDocument()
 
-    fireEvent.keyDown(screen.getByRole('tab', {name: 'Lore'}), {key: 'Home'})
+    fireEvent.keyDown(screen.getByRole('tab', {name: 'Sprite'}), {key: 'Home'})
     expect(screen.getByRole('tab', {name: 'Upgrades'})).toHaveFocus()
     expect(screen.getByRole('tab', {name: 'Upgrades'})).toHaveAttribute('aria-selected', 'true')
 
     fireEvent.keyDown(screen.getByRole('tab', {name: 'Upgrades'}), {key: 'ArrowLeft'})
-    expect(screen.getByRole('tab', {name: 'Lore'})).toHaveFocus()
-    expect(screen.getByRole('tab', {name: 'Lore'})).toHaveAttribute('aria-selected', 'true')
+    expect(screen.getByRole('tab', {name: 'Sprite'})).toHaveFocus()
+    expect(screen.getByRole('tab', {name: 'Sprite'})).toHaveAttribute('aria-selected', 'true')
   })
 
   it('uses the profile sidebar on the lore tab', async () => {

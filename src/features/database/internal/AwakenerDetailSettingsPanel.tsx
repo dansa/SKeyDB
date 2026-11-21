@@ -4,21 +4,18 @@ import type {
   AwakenerDatabaseControls,
   AwakenerDatabaseSelection,
 } from '@/domain/awakener-database-state'
-import type {
-  DatabaseAwakenerDetailPreferences,
-  DatabaseDetailSharedPreferences,
-} from '@/domain/database-detail-preferences'
 import {
-  DATABASE_AWAKENER_VISIBLE_TABS,
-  DEFAULT_DATABASE_AWAKENER_TAB,
-  type DatabaseAwakenerVisibleTab,
-} from '@/domain/database-paths'
+  DATABASE_AWAKENER_DEFAULT_TAB_CHOICES,
+  type DatabaseAwakenerDetailPreferences,
+  type DatabaseDetailSharedPreferences,
+} from '@/domain/database-detail-preferences'
+import {DEFAULT_DATABASE_AWAKENER_TAB} from '@/domain/database-paths'
 import {clampAccountLevel} from '@/domain/gameplay-math-metadata'
 import {DetailSettingsPanel} from '@/ui/modal/DetailSettingsPanel'
 
 import {AwakenerDetailStateControls} from './AwakenerDetailStateControls'
 
-const DEFAULT_TAB_LABELS: Record<DatabaseAwakenerVisibleTab, string> = {
+const DEFAULT_TAB_LABELS: Record<(typeof DATABASE_AWAKENER_DEFAULT_TAB_CHOICES)[number], string> = {
   upgrades: 'Upgrades',
   skills: 'Skills',
   builds: 'Builds',
@@ -73,13 +70,17 @@ export function AwakenerDetailSettingsPanel({
                 const nextTab =
                   event.target.value === ''
                     ? null
-                    : (event.target.value as DatabaseAwakenerVisibleTab)
+                    : (event.target.value as DatabaseAwakenerDetailPreferences['defaultTab'])
                 onUpdateAwakenerPreferences({defaultTab: nextTab})
               }}
-              value={preferences.defaultTab ?? ''}
+              value={
+                preferences.defaultTab === DEFAULT_DATABASE_AWAKENER_TAB
+                  ? ''
+                  : (preferences.defaultTab ?? '')
+              }
             >
               <option value=''>Upgrades (standard)</option>
-              {DATABASE_AWAKENER_VISIBLE_TABS.flatMap((tab) =>
+              {DATABASE_AWAKENER_DEFAULT_TAB_CHOICES.flatMap((tab) =>
                 tab === DEFAULT_DATABASE_AWAKENER_TAB
                   ? []
                   : [

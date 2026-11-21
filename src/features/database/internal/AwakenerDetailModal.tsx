@@ -63,6 +63,7 @@ const DATABASE_AWAKENER_TAB_LABELS: Record<DatabaseAwakenerVisibleTab, string> =
   skills: 'Skills',
   builds: 'Builds',
   lore: 'Lore',
+  sprite: 'Sprite',
 }
 
 const TAB_CONTENT_LOADING_FALLBACK = <div className='py-3 text-sm text-slate-300'>Loading tab…</div>
@@ -70,6 +71,14 @@ const TAB_CONTENT_LOADING_FALLBACK = <div className='py-3 text-sm text-slate-300
 const AwakenerDetailCards = lazy(() =>
   import('./AwakenerDetailCards').then((module) => ({default: module.AwakenerDetailCards})),
 )
+const AwakenerDetailSprite =
+  import.meta.env.DEV || import.meta.env.VITE_SPRITE_ASSET_BASE_URL
+    ? lazy(() =>
+        import('@/features/database/sprite/AwakenerDetailSprite').then((module) => ({
+          default: module.AwakenerDetailSprite,
+        })),
+      )
+    : null
 const AwakenerBuildsTab = lazy(() =>
   import('./AwakenerBuildsTab').then((module) => ({default: module.AwakenerBuildsTab})),
 )
@@ -439,6 +448,17 @@ function AwakenerDetailTabPanelContent({
         <AwakenerDetailLore awakener={awakener} fullData={fullData} navigation={loreNavigation} />
       )
 
+    case 'sprite':
+      return AwakenerDetailSprite ? (
+        <Suspense fallback={TAB_CONTENT_LOADING_FALLBACK}>
+          <AwakenerDetailSprite awakener={awakener} />
+        </Suspense>
+      ) : (
+        <div className='grid h-full place-items-center p-5 text-center text-sm text-slate-300'>
+          No sprite is available for {formatAwakenerNameForUi(awakener.name)} yet.
+        </div>
+      )
+
     case 'teams':
       return null
   }
@@ -469,11 +489,13 @@ interface AwakenerDetailBodyProps {
 }
 
 function getDetailBodyLayout(activeTab: DatabaseAwakenerTab) {
-  const usesProfileSidebar = activeTab === 'overview' || activeTab === 'lore'
+  const usesProfileSidebar =
+    activeTab === 'overview' || activeTab === 'lore' || activeTab === 'sprite'
   const usesIndexedReader =
     activeTab === 'lore' || activeTab === 'skills' || activeTab === 'upgrades'
+  const ownsPanelScroll = usesIndexedReader || activeTab === 'sprite'
   let overflowClass = 'overflow-y-auto p-5 pr-8 lg:pr-16'
-  if (usesIndexedReader) overflowClass = 'overflow-hidden'
+  if (ownsPanelScroll) overflowClass = 'overflow-hidden'
   else if (activeTab === 'overview')
     overflowClass = 'overflow-y-auto px-5 pt-0 pb-5 md:overflow-hidden md:p-5 md:pr-5 lg:pr-5'
   return {
@@ -481,7 +503,7 @@ function getDetailBodyLayout(activeTab: DatabaseAwakenerTab) {
     usesIndexedReader,
     contentClassName: `database-scrollbar min-h-0 flex-1 ${overflowClass}`,
     panelClassName:
-      usesIndexedReader || activeTab === 'overview' ? 'h-full min-h-0 max-w-none' : 'max-w-2xl',
+      ownsPanelScroll || activeTab === 'overview' ? 'h-full min-h-0 max-w-none' : 'max-w-2xl',
   }
 }
 

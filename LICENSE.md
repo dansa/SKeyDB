@@ -12,6 +12,10 @@ SPDX-License-Identifier: MIT
 
 See [LICENSES/MIT.txt](LICENSES/MIT.txt).
 
+### Optional Spine integration
+
+The Sprite viewer uses Esoteric Software’s Spine Runtimes. The runtime is governed by its own [Spine Runtimes License Agreement](https://esotericsoftware.com/spine-runtimes-license) and is excluded from SKeyDB’s MIT grant. The exact package notice for the pinned runtime is in [public/licenses/spine-runtimes-4.1.23.txt](public/licenses/spine-runtimes-4.1.23.txt) and accompanies the website build.
+
 ## SKeyDB Original Data And Written Content
 
 Unless otherwise stated, SKeyDB-original database compilations, normalized datasets, derived tables, calculations, annotations, documentation, guide text, notes, and other original written content are licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.

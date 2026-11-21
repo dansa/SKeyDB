@@ -120,8 +120,15 @@ describe('database paths', () => {
       'builds',
       'teams',
       'lore',
+      'sprite',
     ])
-    expect(DATABASE_AWAKENER_VISIBLE_TABS).toEqual(['upgrades', 'skills', 'builds', 'lore'])
+    expect(DATABASE_AWAKENER_VISIBLE_TABS).toEqual([
+      'upgrades',
+      'skills',
+      'builds',
+      'lore',
+      'sprite',
+    ])
   })
 
   it('uses upgrades as the visible fallback for hidden awakener tabs', () => {
