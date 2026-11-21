@@ -144,6 +144,27 @@ describe('AwakenerDetailSprite', () => {
     expect(trigger).toHaveFocus()
   })
 
+  it('pans the live viewport with directional buttons and arrow keys', async () => {
+    render(<AwakenerDetailSprite awakener={awakener} />)
+
+    const trigger = await screen.findByLabelText('Pan sprite')
+    fireEvent.click(trigger)
+    const right = screen.getByRole('button', {name: 'Pan right'})
+    fireEvent.click(right)
+    expect(configure).toHaveBeenLastCalledWith(
+      expect.objectContaining({view: {zoom: 1, x: 40, y: 0}}),
+    )
+
+    right.focus()
+    fireEvent.keyDown(right, {key: 'ArrowUp'})
+    expect(configure).toHaveBeenLastCalledWith(
+      expect.objectContaining({view: {zoom: 1, x: 40, y: -40}}),
+    )
+    fireEvent.keyDown(right, {key: 'Escape'})
+    expect(trigger).toHaveFocus()
+    expect(trigger.closest('details')).not.toHaveAttribute('open')
+  })
+
   it('keeps scene choices when opening a different awakener', async () => {
     vi.mocked(loadSpriteModel).mockResolvedValue(spriteSource)
     const {rerender} = render(<AwakenerDetailSprite awakener={awakener} />)

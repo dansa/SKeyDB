@@ -24,7 +24,7 @@ interface TouchGesture extends Point {
 }
 
 function isStageSurface(target: EventTarget | null, stage: HTMLElement): boolean {
-  return target instanceof Element && stage.contains(target) && !target.closest('button, summary')
+  return target instanceof Element && stage.contains(target) && !target.closest('button, details')
 }
 
 function touchGesture(event: TouchEvent, stage: HTMLElement): TouchGesture | undefined {
@@ -72,6 +72,10 @@ export function useSpriteViewport(ready: boolean) {
     setView(FITTED_VIEW)
   }
 
+  function panBy(x: number, y: number) {
+    setView((previous) => ({...previous, x: previous.x + x, y: previous.y + y}))
+  }
+
   function fitOnDoubleClick(event: MouseEvent<HTMLDivElement>) {
     if (ready && isStageSurface(event.target, event.currentTarget)) fit()
   }
@@ -95,7 +99,7 @@ export function useSpriteViewport(ready: boolean) {
     if (previous?.pointerId !== event.pointerId) return
     const next = {pointerId: event.pointerId, x: event.clientX, y: event.clientY}
     mouseDrag.current = next
-    setView((view) => transformView(view, 1, previous, next))
+    panBy(next.x - previous.x, next.y - previous.y)
   }
 
   function endPan(event: PointerEvent<HTMLDivElement>) {
@@ -174,6 +178,7 @@ export function useSpriteViewport(ready: boolean) {
     fit,
     fitOnDoubleClick,
     pan,
+    panBy,
     setZoom,
     stageRef,
     startPan,

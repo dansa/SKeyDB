@@ -163,7 +163,7 @@
   background: oklch(6% 0.02 252 / 0.72);
 }
 
-.sprite-stage:has(.sprite-fit[open]) {
+.sprite-stage:has(.sprite-fit[open], .sprite-pan[open]) {
   z-index: 2;
 }
 
@@ -171,14 +171,16 @@
   position: relative;
 }
 
-.sprite-fit > summary {
+.sprite-fit > summary,
+.sprite-pan > summary {
   gap: 5px;
   padding-inline: 6px;
   list-style: none;
   white-space: nowrap;
 }
 
-.sprite-fit > summary::-webkit-details-marker {
+.sprite-fit > summary::-webkit-details-marker,
+.sprite-pan > summary::-webkit-details-marker {
   display: none;
 }
 
@@ -186,17 +188,39 @@
   transform: rotate(180deg);
 }
 
-.sprite-fit-options {
+.sprite-pan[open] > summary {
+  color: var(--ui-accent-gold-soft);
+}
+
+.sprite-fit-options,
+.sprite-pan-options {
   position: absolute;
-  inset-block-start: 100%;
   inset-inline-end: 0;
   display: grid;
-  min-width: 8rem;
   gap: 4px;
   border: 1px solid var(--ui-control-border);
   border-radius: var(--ui-radius-xs);
   background: var(--ui-shell-night);
   padding: 4px;
+}
+
+.sprite-fit-options {
+  inset-block-start: 100%;
+  min-width: 8rem;
+}
+
+.sprite-pan {
+  position: absolute;
+  inset-inline-end: 6px;
+  inset-block-end: 6px;
+  z-index: 2;
+  border-radius: var(--ui-radius-xs);
+  background: var(--ui-shell-night);
+}
+
+.sprite-pan-options {
+  inset-block-end: 100%;
+  grid-template-columns: repeat(4, auto);
 }
 
 .sprite-stage-button {
@@ -696,6 +720,11 @@
 }
 
 @container (width < 700px) {
+  .sprite-fit-options button,
+  .sprite-slot-actions button {
+    min-height: 2.5rem;
+  }
+
   .sprite-viewer-layout:has(.sprite-rail[data-expanded]) .sprite-main:not(:fullscreen) {
     padding-bottom: 8px;
   }
@@ -705,6 +734,13 @@
     .sprite-stage-figure {
     inset-block: 36px 4px;
     height: calc(100% - 40px);
+  }
+}
+
+@container (310px < width < 700px) {
+  .sprite-pan-options {
+    inset-block-end: 0;
+    inset-inline-end: calc(100% + 4px);
   }
 }
 
@@ -792,7 +828,7 @@
 
   .sprite-clip-options {
     position: absolute;
-    right: 8px;
+    right: 4.5rem;
     bottom: 8px;
     left: 8px;
     display: flex;
@@ -852,6 +888,33 @@
   .sprite-tools .sprite-select,
   .sprite-filter {
     min-height: 2rem;
+  }
+}
+
+@media (any-pointer: coarse) {
+  .sprite-stage-button,
+  .sprite-play,
+  .sprite-swatch {
+    min-width: 2.5rem;
+  }
+
+  .sprite-stage-button,
+  .sprite-fit-options button,
+  .sprite-play,
+  .sprite-scrubber,
+  .sprite-speed .sprite-select,
+  .sprite-main:fullscreen .sprite-clip-picker .sprite-select,
+  .sprite-option,
+  .sprite-rail-switch button,
+  .sprite-clip-entry,
+  .sprite-tools-sections button,
+  .sprite-swatch,
+  .sprite-check,
+  .sprite-slot-actions button,
+  .sprite-tools .sprite-select,
+  .sprite-filter,
+  .sprite-export-actions .ui-compact-control {
+    min-height: 2.5rem;
   }
 }
 

@@ -1,22 +1,14 @@
 import {
   useEffect,
-  useEffectEvent,
   useId,
   useRef,
   useState,
+  useSyncExternalStore,
   type ComponentProps,
   type CSSProperties,
 } from 'react'
 
-import {
-  FaChevronDown,
-  FaCompress,
-  FaExpand,
-  FaMinus,
-  FaPause,
-  FaPlay,
-  FaPlus,
-} from 'react-icons/fa6'
+import {FaChevronDown, FaPause, FaPlay} from 'react-icons/fa6'
 
 import type {Awakener} from '@/domain/awakeners'
 import {formatAwakenerNameForUi} from '@/domain/name-format'
@@ -30,16 +22,16 @@ import {
   type SpriteClipOptions,
   type SpriteRig,
   type SpriteRenderer,
-  type SpritePlayback,
-  type SpriteEffectsStatus,
   type SpriteFraming,
 } from './sprite-rig'
 
 import '@/features/database/detail/DetailIndexedReader.css'
 import './AwakenerDetailSprite.css'
 import {readSpriteSceneOptions, writeSpriteSceneOptions} from './sprite-scene-preferences'
+import {SpritePanControl, SpriteStageToolbar} from './SpriteStageControls'
 import {useSpriteExport} from './useSpriteExport'
-import {MAX_SPRITE_ZOOM, MIN_SPRITE_ZOOM, useSpriteViewport} from './useSpriteViewport'
+import {useSpriteRenderer, type SpritePlaybackSource, type SpriteSession} from './useSpriteRenderer'
+import {useSpriteViewport} from './useSpriteViewport'
 
 const SPEEDS = [0.25, 0.5, 1, 1.5, 2] as const
 const BACKGROUNDS = [
@@ -58,10 +50,6 @@ const PRESSED_CONTROL_CLASS = 'ui-compact-control ui-compact-control--pressed'
 type RailMode = 'animations' | 'tools'
 type ClipOptionKey = keyof SpriteClipOptions
 
-const FRAMING_OPTIONS = [
-  {value: 'character', label: 'Character'},
-  {value: 'scene', label: 'Full scene'},
-] as const
 const TOOL_SECTIONS = [
   {value: 'scene', label: 'Scene'},
   {value: 'parts', label: 'Body parts'},
@@ -144,11 +132,6 @@ function SpriteLoader({awakener}: {awakener: Awakener}) {
       source={state.source}
     />
   )
-}
-
-interface SpriteSession {
-  renderer: SpriteRenderer
-  rig: SpriteRig
 }
 
 interface SpriteViewerProps {
@@ -322,74 +305,17 @@ function SpritePlayer({
   toolsId,
 }: SpritePlayerProps) {
   const mainRef = useRef<HTMLDivElement>(null)
-  const [isFullscreen, setIsFullscreen] = useState(false)
   const [framing, setFraming] = useState<SpriteFraming>('character')
   const renderer = session?.renderer
-  const {canvasRef, endPan, fit, fitOnDoubleClick, pan, setZoom, stageRef, startPan, view} =
+  const {canvasRef, endPan, fit, fitOnDoubleClick, pan, panBy, setZoom, stageRef, startPan, view} =
     useSpriteViewport(Boolean(renderer))
-  const [clock, setClock] = useState<SpritePlayback>({
-    time: 0,
-    duration: 0,
-    isPlaying: false,
-    speed: 1,
-  })
-  const [effectsStatus, setEffectsStatus] = useState<SpriteEffectsStatus>('idle')
-  const reportError = useEffectEvent(onError)
+  const {playback, effectsStatus} = useSpriteRenderer(canvasRef, source, onReady, onError)
   const clipSelectId = useId()
-  const speedSelectId = useId()
-  const duration = clock.duration
-
-  useEffect(() => {
-    const canvas = canvasRef.current
-    if (!canvas) return undefined
-    let active = true
-    let runtime: SpriteRenderer | undefined
-    function failLoad() {
-      if (active) reportError()
-    }
-    void import('./runtime/create-sprite-renderer')
-      .then(({createSpriteRenderer}) => {
-        if (!active) return
-        runtime = createSpriteRenderer(canvas, source, {
-          onPlayback: setClock,
-          onEffectsStatus: setEffectsStatus,
-          onError: failLoad,
-        })
-        return runtime.ready
-      })
-      .then((rig) => {
-        if (active && rig && runtime) onReady({rig, renderer: runtime})
-      })
-      .catch(failLoad)
-    return () => {
-      active = false
-      runtime?.dispose()
-    }
-  }, [canvasRef, onReady, source])
 
   useEffect(() => {
     if (renderer && clip)
       renderer.configure({clip, options, battleSlot, hiddenSlots, view, framing})
   }, [battleSlot, clip, framing, hiddenSlots, options, renderer, view])
-  const canFullscreen = document.fullscreenEnabled
-  useEffect(() => {
-    function syncFullscreen() {
-      setIsFullscreen(document.fullscreenElement === mainRef.current)
-    }
-    document.addEventListener('fullscreenchange', syncFullscreen)
-    return () => {
-      document.removeEventListener('fullscreenchange', syncFullscreen)
-    }
-  }, [])
-
-  function toggleFullscreen() {
-    const action = document.fullscreenElement
-      ? document.exitFullscreen()
-      : mainRef.current?.requestFullscreen()
-    void action?.catch(() => {
-      setIsFullscreen(document.fullscreenElement === mainRef.current)
-    })
-  }
 
   const stageStyle = {
     '--sprite-realm': realmAccent,
@@ -425,50 +351,18 @@ function SpritePlayer({
               Loading sprite…
             </p>
           )}
-          <div className='sprite-stage-tools'>
-            <button
-              aria-label='Zoom out'
-              className='sprite-stage-button'
-              disabled={!renderer || view.zoom <= MIN_SPRITE_ZOOM}
-              onClick={() => {
-                setZoom(1 / 1.25)
-              }}
-              type='button'
-            >
-              <FaMinus aria-hidden='true' />
-            </button>
-            <output className='sprite-stage-zoom'>{Math.round(view.zoom * 100)}%</output>
-            <button
-              aria-label='Zoom in'
-              className='sprite-stage-button'
-              disabled={!renderer || view.zoom >= MAX_SPRITE_ZOOM}
-              onClick={() => {
-                setZoom(1.25)
-              }}
-              type='button'
-            >
-              <FaPlus aria-hidden='true' />
-            </button>
-            {renderer ? (
-              <SpriteFramingControl
-                framing={framing}
-                onChange={(nextFraming) => {
-                  setFraming(nextFraming)
-                  fit()
-                }}
-              />
-            ) : null}
-            {canFullscreen ? (
-              <button
-                aria-label={isFullscreen ? 'Exit fullscreen' : 'Enter fullscreen'}
-                className='sprite-stage-button'
-                onClick={toggleFullscreen}
-                type='button'
-              >
-                {isFullscreen ? <FaCompress aria-hidden='true' /> : <FaExpand aria-hidden='true' />}
-              </button>
-            ) : null}
-          </div>
+          <SpriteStageToolbar
+            framing={framing}
+            fullscreenTarget={mainRef}
+            onFramingChange={(nextFraming) => {
+              setFraming(nextFraming)
+              fit()
+            }}
+            onZoom={setZoom}
+            ready={Boolean(renderer)}
+            zoom={view.zoom}
+          />
+          {renderer ? <SpritePanControl onPan={panBy} /> : null}
           {effectsStatus === 'loading' || effectsStatus === 'error' ? (
             <p className='sprite-stage-notice' role='status'>
               {effectsStatus === 'loading'
@@ -477,91 +371,12 @@ function SpritePlayer({
             </p>
           ) : null}
         </div>
-        {clip && getClipExtras(clip).length > 0 ? (
-          <div
-            aria-label={`${clip.name} scene options`}
-            className='sprite-clip-options'
-            role='group'
-          >
-            {clip.hasEffects ? (
-              <ClipOptionToggle
-                label='Skill effects'
-                onToggle={onToggleOption}
-                optionKey='effects'
-                options={options}
-              />
-            ) : null}
-            {clip.sequence ? (
-              <ClipOptionToggle
-                label='Full sequence'
-                onToggle={onToggleOption}
-                optionKey='sequence'
-                options={options}
-              />
-            ) : null}
-            {clip.hasCamera ? (
-              <ClipOptionToggle
-                label='Battle camera'
-                onToggle={onToggleOption}
-                optionKey='camera'
-                options={options}
-              />
-            ) : null}
-          </div>
+        {clip ? (
+          <SpriteClipOptionGroup clip={clip} options={options} onToggle={onToggleOption} />
         ) : null}
       </div>
 
-      <div className='sprite-transport'>
-        <button
-          aria-label={clock.isPlaying ? 'Pause animation' : 'Play animation'}
-          className={`${PRESSED_CONTROL_CLASS} sprite-play`}
-          disabled={!renderer || !duration}
-          onClick={renderer?.togglePlaying}
-          type='button'
-        >
-          {clock.isPlaying ? <FaPause aria-hidden='true' /> : <FaPlay aria-hidden='true' />}
-        </button>
-        <input
-          aria-label='Animation time'
-          aria-valuetext={`${formatSpriteSeconds(clock.time)} of ${formatSpriteSeconds(duration)} seconds`}
-          className='sprite-scrubber'
-          disabled={!renderer || !duration}
-          max={duration || 1}
-          min={0}
-          onChange={(event) => {
-            renderer?.seek(Number(event.target.value))
-          }}
-          step={0.01}
-          style={
-            {
-              '--sprite-progress': `${String(duration ? (clock.time / duration) * 100 : 0)}%`,
-            } as CSSProperties
-          }
-          type='range'
-          value={clock.time}
-        />
-        <span className='sprite-clock'>
-          {formatSpriteSeconds(clock.time)} / {formatSpriteSeconds(duration)} s
-        </span>
-        <label className='sr-only' htmlFor={speedSelectId}>
-          Playback speed
-        </label>
-        <SpriteSelect
-          disabled={!renderer}
-          id={speedSelectId}
-          onChange={(event) => {
-            renderer?.setSpeed(Number(event.target.value))
-          }}
-          value={clock.speed}
-          wrapperClassName='sprite-speed'
-        >
-          {SPEEDS.map((speed) => (
-            <option key={speed} value={speed}>
-              {speed}×
-            </option>
-          ))}
-        </SpriteSelect>
-      </div>
+      <SpriteTransport playback={playback} renderer={renderer} />
 
       <div className='sprite-clip-picker'>
         <label className='sr-only' htmlFor={clipSelectId}>
@@ -600,61 +415,69 @@ function SpritePlayer({
   )
 }
 
-function SpriteFramingControl({
-  framing,
-  onChange,
+function SpriteTransport({
+  playback,
+  renderer,
 }: {
-  framing: SpriteFraming
-  onChange: (framing: SpriteFraming) => void
+  playback: SpritePlaybackSource
+  renderer: SpriteRenderer | undefined
 }) {
-  const detailsRef = useRef<HTMLDetailsElement>(null)
-  const triggerRef = useRef<HTMLElement>(null)
-  const label = (framing === 'character' ? FRAMING_OPTIONS[0] : FRAMING_OPTIONS[1]).label
-
-  function close() {
-    triggerRef.current?.focus()
-    if (detailsRef.current) detailsRef.current.open = false
-  }
+  const clock = useSyncExternalStore(playback.subscribe, playback.read)
+  const duration = clock.duration
+  const speedSelectId = useId()
 
   return (
-    <details
-      className='sprite-fit'
-      onBlur={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget)) event.currentTarget.open = false
-      }}
-      onKeyDown={(event) => {
-        if (event.key !== 'Escape' || !event.currentTarget.open) return
-        event.preventDefault()
-        event.stopPropagation()
-        close()
-      }}
-      ref={detailsRef}
-    >
-      <summary
-        aria-label={`Fit view (${label})`}
-        className='sprite-stage-button'
-        ref={triggerRef}
-        title='Fit view'
+    <div className='sprite-transport'>
+      <button
+        aria-label={clock.isPlaying ? 'Pause animation' : 'Play animation'}
+        className={`${PRESSED_CONTROL_CLASS} sprite-play`}
+        disabled={!renderer || !duration}
+        onClick={renderer?.togglePlaying}
+        type='button'
       >
-        {label} <FaChevronDown aria-hidden='true' className='sprite-chevron' />
-      </summary>
-      <div aria-label='Framing' className='sprite-fit-options' role='group'>
-        {FRAMING_OPTIONS.map((option) => (
-          <button
-            aria-pressed={framing === option.value}
-            className={PRESSED_CONTROL_CLASS}
-            key={option.value}
-            onClick={() => {
-              onChange(option.value)
-              close()
-            }}
-            type='button'
-          >
-            {option.label}
-          </button>
+        {clock.isPlaying ? <FaPause aria-hidden='true' /> : <FaPlay aria-hidden='true' />}
+      </button>
+      <input
+        aria-label='Animation time'
+        aria-valuetext={`${formatSpriteSeconds(clock.time)} of ${formatSpriteSeconds(duration)} seconds`}
+        className='sprite-scrubber'
+        disabled={!renderer || !duration}
+        max={duration || 1}
+        min={0}
+        onChange={(event) => {
+          renderer?.seek(Number(event.target.value))
+        }}
+        step={0.01}
+        style={
+          {
+            '--sprite-progress': `${String(duration ? (clock.time / duration) * 100 : 0)}%`,
+          } as CSSProperties
+        }
+        type='range'
+        value={clock.time}
+      />
+      <span className='sprite-clock'>
+        {formatSpriteSeconds(clock.time)} / {formatSpriteSeconds(duration)} s
+      </span>
+      <label className='sr-only' htmlFor={speedSelectId}>
+        Playback speed
+      </label>
+      <SpriteSelect
+        disabled={!renderer}
+        id={speedSelectId}
+        onChange={(event) => {
+          renderer?.setSpeed(Number(event.target.value))
+        }}
+        value={clock.speed}
+        wrapperClassName='sprite-speed'
+      >
+        {SPEEDS.map((speed) => (
+          <option key={speed} value={speed}>
+            {speed}×
+          </option>
         ))}
-      </div>
-    </details>
+      </SpriteSelect>
+    </div>
   )
 }
 
@@ -669,6 +492,46 @@ function SpriteSelect({
       <select {...props} className='ui-compact-control ui-compact-control--field sprite-select' />
       <FaChevronDown aria-hidden='true' className='sprite-chevron' />
     </span>
+  )
+}
+
+function SpriteClipOptionGroup({
+  clip,
+  options,
+  onToggle,
+}: {
+  clip: SpriteClip
+  options: SpriteClipOptions
+  onToggle: (key: ClipOptionKey) => void
+}) {
+  if (getClipExtras(clip).length === 0) return null
+  return (
+    <div aria-label={`${clip.name} scene options`} className='sprite-clip-options' role='group'>
+      {clip.hasEffects ? (
+        <ClipOptionToggle
+          label='Skill effects'
+          onToggle={onToggle}
+          optionKey='effects'
+          options={options}
+        />
+      ) : null}
+      {clip.sequence ? (
+        <ClipOptionToggle
+          label='Full sequence'
+          onToggle={onToggle}
+          optionKey='sequence'
+          options={options}
+        />
+      ) : null}
+      {clip.hasCamera ? (
+        <ClipOptionToggle
+          label='Battle camera'
+          onToggle={onToggle}
+          optionKey='camera'
+          options={options}
+        />
+      ) : null}
+    </div>
   )
 }
 

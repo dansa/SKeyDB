@@ -58,6 +58,9 @@ the stage to fit the sprite, or pinch to zoom on a touchscreen. At Fit, a
 one-finger swipe scrolls the tab. Scene toggle choices are saved in the browser
 and apply when the selected clip supports them.
 
+Open Pan to move the artwork with directional buttons. Arrow keys also pan
+while focus is on those buttons, and Escape closes the controls.
+
 Character framing keeps the body centered and follows preview travel when Battle
 camera is off. Full scene fits the enabled skill effects and travel into view.
 Both framing modes give Battle camera extra room to pan from a fixed scene

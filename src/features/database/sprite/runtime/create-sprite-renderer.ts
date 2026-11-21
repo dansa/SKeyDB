@@ -99,13 +99,21 @@ export function createSpriteRenderer(
       composition,
       extras,
       battleSlot,
+      battleCamera: scene.options.camera && recipe?.cameraTranslation !== undefined,
       travel: Boolean(sequence?.travelSupported && scene.options.travel),
     }
   }
 
-  function pose(scene: SpriteScene, skeleton: Skeleton, at: number, forBounds: boolean) {
-    const data = getSceneData(scene)
-    poseBody(skeleton, data.animation, at, data.sequence, data.travel, forBounds)
+  function pose(
+    data: ReturnType<typeof getSceneData>,
+    skeleton: Skeleton,
+    at: number,
+    forBounds: boolean,
+  ) {
+    poseBody(skeleton, data.animation, at, data.sequence, {
+      travel: data.travel,
+      includePosition: !forBounds || !data.battleCamera,
+    })
     const effectTime = data.sequence
       ? at - sequenceMainClip(data.sequence).start
       : (at - (data.composition?.bodyClipIn ?? 0)) / (data.composition?.bodyClipSpeed ?? 1)
@@ -130,7 +138,7 @@ export function createSpriteRenderer(
         poseBody(fitBody, data.animation, sampleTime, data.sequence)
         includeVisibleBounds(bounds, fitBody, vertices, fitBody.x, fitBody.y)
       } else {
-        const {visibleExtras} = pose(scene, fitBody, sampleTime, true)
+        const {visibleExtras} = pose(data, fitBody, sampleTime, true)
         includeVisibleBounds(bounds, fitBody, vertices)
         for (const layer of visibleExtras) includeVisibleBounds(bounds, layer.skeleton, vertices)
       }
@@ -162,6 +170,7 @@ export function createSpriteRenderer(
             !!data.extras.length,
             data.battleSlot,
             data.travel,
+            data.battleCamera,
           ],
     )
     fit = boundsCache.get(key) ?? measure(scene)
@@ -171,20 +180,24 @@ export function createSpriteRenderer(
   function draw(at: number) {
     if (!body || !scene || !fit || !canvas.clientWidth || !canvas.clientHeight) return
     renderer.resize(ResizeMode.Expand)
-    const {recipe, sequence, visibleExtras} = pose(scene, body, at, false)
+    const {recipe, sequence, battleCamera, visibleExtras} = pose(
+      getSceneData(scene),
+      body,
+      at,
+      false,
+    )
     const view = scene.view
     const bounds = fit
     const camera = renderer.camera
     const width = Math.max(1, bounds.maxX - bounds.minX)
     const height = Math.max(1, bounds.maxY - bounds.minY)
     const character = scene.framing === 'character'
-    const battleCamera = scene.options.camera && recipe?.cameraTranslation !== undefined
     // The authored camera is relative to a fixed scene origin, independent of body travel.
     const followBody = character && !battleCamera
     const padding = battleCamera || (!character && sequence?.cameraTranslation) ? 1.5 : 1.12
     camera.zoom = (Math.max(width / canvas.width, height / canvas.height) * padding) / view.zoom
     let offset = {x: 0, y: 0}
-    if (battleCamera) {
+    if (battleCamera && recipe) {
       const main = sequenceMainClip(recipe)
       offset = getCameraOffset(recipe, sequence ? at : (at - main.clipIn) / main.speed + main.start)
     }
@@ -327,6 +340,7 @@ export function createSpriteRenderer(
         changedSequence ||
         changedEffects ||
         previous.framing !== next.framing ||
+        previous.options.camera !== next.options.camera ||
         previous.options.travel !== next.options.travel ||
         previous.battleSlot !== next.battleSlot
       const sequence = model.sequences[name]
@@ -373,11 +387,16 @@ export function createSpriteRenderer(
     },
     async record(options, signal) {
       if (!mime || !scene || capture) throw new Error('WebM export is unavailable')
+      signal.throwIfAborted()
       const output = initialiseExport(options)
       const {width, height} = canvas
       const duration = getSpriteClipDuration(scene.clip, scene.options)
       const recording = new AbortController()
+      const cancelRecording = () => {
+        recording.abort()
+      }
       capture = recording
+      signal.addEventListener('abort', cancelRecording, {once: true})
       try {
         return await recordWebm(
           output.canvas,
@@ -391,9 +410,10 @@ export function createSpriteRenderer(
             output.copy()
             draw(time)
           },
-          AbortSignal.any([signal, recording.signal]),
+          recording.signal,
         )
       } finally {
+        signal.removeEventListener('abort', cancelRecording)
         capture = undefined
         schedule()
       }

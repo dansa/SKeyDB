@@ -206,8 +206,7 @@ export function poseBody(
   animation: spine.Animation,
   time: number,
   recipe?: SpriteSequence,
-  travel = false,
-  forBounds = false,
+  {travel = false, includePosition = true} = {},
 ) {
   skeleton.setToSetupPose()
   skeleton.x = 0
@@ -227,7 +226,7 @@ export function poseBody(
   if (travel && clip.animation === 'Back') skeleton.x = (-1800 * clipTime) / clip.duration
 
   const track = recipe.positionTrack
-  if (track && !(forBounds && recipe.cameraTranslation)) {
+  if (includePosition && track) {
     const [x, y] = samplePosition(track, time)
     skeleton.x += x / track.bodyUnitScale
     skeleton.y = y / track.bodyUnitScale
