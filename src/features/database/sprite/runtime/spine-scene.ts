@@ -317,7 +317,13 @@ export function poseExtra(
   return true
 }
 
-export function includeVisibleBounds(bounds: Bounds, skeleton: spine.Skeleton, vertices: number[]) {
+export function includeVisibleBounds(
+  bounds: Bounds,
+  skeleton: spine.Skeleton,
+  vertices: number[],
+  originX = 0,
+  originY = 0,
+) {
   for (const slot of skeleton.drawOrder) {
     const attachment = slot.attachment
     if (!slot.bone.active || slot.color.a <= 0) continue
@@ -332,10 +338,12 @@ export function includeVisibleBounds(bounds: Bounds, skeleton: spine.Skeleton, v
       continue
     }
     for (let i = 0; i < count; i += 2) {
-      bounds.minX = Math.min(bounds.minX, vertices[i])
-      bounds.maxX = Math.max(bounds.maxX, vertices[i])
-      bounds.minY = Math.min(bounds.minY, vertices[i + 1])
-      bounds.maxY = Math.max(bounds.maxY, vertices[i + 1])
+      const x = vertices[i] - originX
+      const y = vertices[i + 1] - originY
+      bounds.minX = Math.min(bounds.minX, x)
+      bounds.maxX = Math.max(bounds.maxX, x)
+      bounds.minY = Math.min(bounds.minY, y)
+      bounds.maxY = Math.max(bounds.maxY, y)
     }
   }
 }

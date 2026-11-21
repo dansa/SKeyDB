@@ -6,7 +6,8 @@ import {makeTestAwakener} from '@/features/database/internal/database-test-fixtu
 import {AwakenerDetailSprite} from './AwakenerDetailSprite'
 import {createSpriteRenderer} from './runtime/create-sprite-renderer'
 import {loadSpriteModel, type SpriteModelSource} from './sprite-assets'
-import {getSpriteClipDuration, type SpriteRig} from './sprite-rig'
+import {DEFAULT_SPRITE_CLIP_OPTIONS, getSpriteClipDuration, type SpriteRig} from './sprite-rig'
+import {writeSpriteSceneOptions} from './sprite-scene-preferences'
 
 vi.mock('./sprite-assets', () => ({loadSpriteModel: vi.fn()}))
 vi.mock('./runtime/create-sprite-renderer', () => ({createSpriteRenderer: vi.fn()}))
@@ -43,6 +44,7 @@ const dispose = vi.fn()
 
 beforeEach(() => {
   vi.clearAllMocks()
+  writeSpriteSceneOptions(DEFAULT_SPRITE_CLIP_OPTIONS)
   vi.mocked(loadSpriteModel).mockImplementation(async (id) => (id === 'B01' ? spriteSource : null))
   vi.mocked(createSpriteRenderer).mockImplementation((_canvas, _source, events) => ({
     ready: Promise.resolve(rig),
@@ -74,6 +76,9 @@ describe('AwakenerDetailSprite', () => {
       'true',
     )
     expect(screen.getByRole('button', {name: /^PVPDefence/})).toBeInTheDocument()
+    expect(screen.getByRole('button', {name: /ExSkill.*Effects · Sequence · Camera/})).toBeVisible()
+    expect(screen.getByRole('option', {name: 'ExSkill · Effects +'})).toHaveValue('ExSkill')
+    expect(screen.getByRole('option', {name: 'Exalt · Camera'})).toHaveValue('Exalt')
     expect(screen.queryByRole('button', {name: 'Full sequence'})).toBeNull()
     expect(loadSpriteModel).toHaveBeenCalledWith('B01', expect.any(AbortSignal))
     unmount()
@@ -105,7 +110,8 @@ describe('AwakenerDetailSprite', () => {
   it('filters slots and sends their visibility to the renderer', async () => {
     render(<AwakenerDetailSprite awakener={awakener} />)
 
-    fireEvent.change(await screen.findByRole('searchbox', {name: 'Filter slot names'}), {
+    fireEvent.click(await screen.findByRole('button', {name: 'Body parts'}))
+    fireEvent.change(screen.getByRole('searchbox', {name: 'Filter slot names'}), {
       target: {value: 'hair'},
     })
     const slots = within(screen.getByRole('region', {name: 'Body parts'}))
@@ -117,6 +123,45 @@ describe('AwakenerDetailSprite', () => {
       expect.objectContaining({
         hiddenSlots: new Set(['hair_h']),
       }),
+    )
+  })
+
+  it('resets the viewport when choosing a framing mode', async () => {
+    render(<AwakenerDetailSprite awakener={awakener} />)
+
+    const trigger = await screen.findByLabelText('Fit view (Character)')
+    fireEvent.click(screen.getByRole('button', {name: 'Zoom in'}))
+    expect(configure).toHaveBeenLastCalledWith(
+      expect.objectContaining({framing: 'character', view: expect.objectContaining({zoom: 1.25})}),
+    )
+
+    fireEvent.click(trigger)
+    fireEvent.click(screen.getByRole('button', {name: 'Full scene'}))
+    expect(configure).toHaveBeenLastCalledWith(
+      expect.objectContaining({framing: 'scene', view: {zoom: 1, x: 0, y: 0}}),
+    )
+    expect(trigger).toHaveAccessibleName('Fit view (Full scene)')
+    expect(trigger).toHaveFocus()
+  })
+
+  it('keeps scene choices when opening a different awakener', async () => {
+    vi.mocked(loadSpriteModel).mockResolvedValue(spriteSource)
+    const {rerender} = render(<AwakenerDetailSprite awakener={awakener} />)
+    fireEvent.click(await screen.findByRole('button', {name: /^ExSkill/}))
+    fireEvent.click(screen.getByRole('button', {name: 'Skill effects'}))
+    fireEvent.click(screen.getByRole('button', {name: 'Battle camera'}))
+
+    rerender(
+      <AwakenerDetailSprite awakener={makeTestAwakener({id: 2, ingameId: 'D03', name: 'tinct'})} />,
+    )
+    fireEvent.click(await screen.findByRole('button', {name: /^ExSkill/}))
+    expect(screen.getByRole('button', {name: 'Skill effects'})).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    )
+    expect(screen.getByRole('button', {name: 'Battle camera'})).toHaveAttribute(
+      'aria-pressed',
+      'true',
     )
   })
 

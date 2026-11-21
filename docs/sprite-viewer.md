@@ -53,6 +53,18 @@ and contains no editor activation key.
 
 ## Playback scope
 
+Fullscreen keeps animation selection beside the playback controls. Double-click
+the stage to fit the sprite, or pinch to zoom on a touchscreen. At Fit, a
+one-finger swipe scrolls the tab. Scene toggle choices are saved in the browser
+and apply when the selected clip supports them.
+
+Character framing keeps the body centered and follows preview travel when Battle
+camera is off. Full scene fits the enabled skill effects and travel into view.
+Both framing modes give Battle camera extra room to pan from a fixed scene
+origin. Selecting either framing resets zoom and pan. The animation list labels
+clips with effects, a sequence, or a camera track. Tools has separate Scene,
+Body parts, and Export sections that stay beside or below the live preview.
+
 Full sequence switches timelines while preserving the main clip time and the
 play/pause state. Battle camera applies recovered XY tracks. Preview travel is
 illustrative. Skill effects use the reviewed flat extra-rig compositions and

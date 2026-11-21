@@ -33,8 +33,11 @@ export interface SpriteView {
   y: number
 }
 
+export type SpriteFraming = 'character' | 'scene'
+
 export interface SpriteScene {
   clip: SpriteClip
+  framing: SpriteFraming
   options: SpriteClipOptions
   battleSlot: string | undefined
   hiddenSlots: ReadonlySet<string>

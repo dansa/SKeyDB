@@ -120,16 +120,26 @@ export function createSpriteRenderer(
     const bounds = {minX: Infinity, minY: Infinity, maxX: -Infinity, maxY: -Infinity}
     const vertices: number[] = []
     const duration = getSpriteClipDuration(scene.clip, scene.options)
+    const step = Math.max(1 / 60, duration / 1200)
     const samples = Math.max(1, Math.min(1200, Math.ceil(duration * 60)))
+    const character = scene.framing === 'character'
+    const data = getSceneData(scene)
     for (let i = 0; i <= samples; i++) {
-      const sampleTime = Math.min(Math.max(0, duration - 0.000001), (duration * i) / samples)
-      const {visibleExtras} = pose(scene, fitBody, sampleTime, true)
-      includeVisibleBounds(bounds, fitBody, vertices)
-      for (const layer of visibleExtras) includeVisibleBounds(bounds, layer.skeleton, vertices)
+      const sampleTime = Math.min(Math.max(0, duration - 0.000001), i * step)
+      if (character) {
+        poseBody(fitBody, data.animation, sampleTime, data.sequence)
+        includeVisibleBounds(bounds, fitBody, vertices, fitBody.x, fitBody.y)
+      } else {
+        const {visibleExtras} = pose(scene, fitBody, sampleTime, true)
+        includeVisibleBounds(bounds, fitBody, vertices)
+        for (const layer of visibleExtras) includeVisibleBounds(bounds, layer.skeleton, vertices)
+      }
     }
 
     if (!Object.values(bounds).every(Number.isFinite)) {
       fitBody.setToSetupPose()
+      fitBody.x = 0
+      fitBody.y = 0
       fitBody.updateWorldTransform()
       includeVisibleBounds(bounds, fitBody, vertices)
     }
@@ -142,13 +152,18 @@ export function createSpriteRenderer(
   function fitScene() {
     if (!scene) return
     const data = getSceneData(scene)
-    const key = JSON.stringify([
-      scene.clip.name,
-      !!data.sequence,
-      !!data.extras.length,
-      data.battleSlot,
-      data.travel,
-    ])
+    const key = JSON.stringify(
+      scene.framing === 'character'
+        ? [scene.clip.name, scene.framing, !!data.sequence]
+        : [
+            scene.clip.name,
+            scene.framing,
+            !!data.sequence,
+            !!data.extras.length,
+            data.battleSlot,
+            data.travel,
+          ],
+    )
     fit = boundsCache.get(key) ?? measure(scene)
     boundsCache.set(key, fit)
   }
@@ -156,28 +171,31 @@ export function createSpriteRenderer(
   function draw(at: number) {
     if (!body || !scene || !fit || !canvas.clientWidth || !canvas.clientHeight) return
     renderer.resize(ResizeMode.Expand)
-    const {recipe, sequence, extras, visibleExtras} = pose(scene, body, at, false)
+    const {recipe, sequence, visibleExtras} = pose(scene, body, at, false)
     const view = scene.view
     const bounds = fit
     const camera = renderer.camera
     const width = Math.max(1, bounds.maxX - bounds.minX)
     const height = Math.max(1, bounds.maxY - bounds.minY)
-    const padding =
-      (sequence || (extras.length && scene.options.camera)) && recipe?.cameraTranslation
-        ? 1.5
-        : 1.12
+    const character = scene.framing === 'character'
+    const battleCamera = scene.options.camera && recipe?.cameraTranslation !== undefined
+    // The authored camera is relative to a fixed scene origin, independent of body travel.
+    const followBody = character && !battleCamera
+    const padding = battleCamera || (!character && sequence?.cameraTranslation) ? 1.5 : 1.12
     camera.zoom = (Math.max(width / canvas.width, height / canvas.height) * padding) / view.zoom
     let offset = {x: 0, y: 0}
-    if (scene.options.camera && recipe) {
+    if (battleCamera) {
       const main = sequenceMainClip(recipe)
       offset = getCameraOffset(recipe, sequence ? at : (at - main.clipIn) / main.speed + main.start)
     }
     camera.position.x =
       (bounds.minX + bounds.maxX) / 2 +
+      (followBody ? body.x : 0) +
       offset.x -
       view.x * (canvas.width / canvas.clientWidth) * camera.zoom
     camera.position.y =
       (bounds.minY + bounds.maxY) / 2 +
+      (followBody ? body.y : 0) +
       offset.y +
       view.y * (canvas.height / canvas.clientHeight) * camera.zoom
 
@@ -308,6 +326,7 @@ export function createSpriteRenderer(
         changedClip ||
         changedSequence ||
         changedEffects ||
+        previous.framing !== next.framing ||
         previous.options.travel !== next.options.travel ||
         previous.battleSlot !== next.battleSlot
       const sequence = model.sequences[name]

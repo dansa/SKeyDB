@@ -552,7 +552,7 @@ function AwakenerDetailBody({
     ) : null
 
   return (
-    <div className='flex min-h-0 flex-1'>
+    <div className='flex min-h-0 min-w-0 flex-1'>
       {!isMobileHeader ? (
         <aside className='database-scrollbar w-56 shrink-0 overflow-y-auto border-r border-slate-700/40 p-4 lg:w-64'>
           <AwakenerDetailSidebar
