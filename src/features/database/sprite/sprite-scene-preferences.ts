@@ -8,7 +8,6 @@ const storageKey = 'sprite-viewer-scene-options'
 const sceneOptions = z.object({
   effects: z.boolean().catch(false),
   sequence: z.boolean().catch(false),
-  camera: z.boolean().catch(false),
   travel: z.boolean().catch(false),
 })
 

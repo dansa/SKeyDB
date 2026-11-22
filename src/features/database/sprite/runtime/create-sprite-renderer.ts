@@ -15,7 +15,6 @@ import {
   type SpriteScene,
 } from '../sprite-rig'
 import {
-  getCameraOffset,
   includeVisibleBounds,
   loadExtraRigs,
   poseBody,
@@ -37,7 +36,7 @@ const noExtras: readonly ExtraRig[] = []
 
 export function createSpriteRenderer(
   canvas: HTMLCanvasElement,
-  {base, model}: SpriteModelSource,
+  {base, model, ingameId}: SpriteModelSource,
   events: SpriteRendererEvents,
 ): SpriteRenderer {
   const canvasContext =
@@ -51,6 +50,8 @@ export function createSpriteRenderer(
   const settledExtras = new Map<string, Awaited<ReturnType<typeof loadExtraRigs>>>()
   const boundsCache = new Map<string, ReturnType<typeof measure>>()
   const mime = getWebmMime()
+  // A parked mouth attachment sits far outside Doll: Inferno’s body.
+  const ignoredFitSlot = ingameId === 'C02EX' ? 'Bu_zui_a2' : undefined
   let capture: AbortController | undefined
   let disposed = false
   let failed = false
@@ -94,25 +95,17 @@ export function createSpriteRenderer(
     const battleSlot = scene.battleSlot ?? composition?.defaultBattleSlot ?? '1'
     return {
       animation,
-      recipe,
       sequence,
       composition,
       extras,
       battleSlot,
-      battleCamera: scene.options.camera && recipe?.cameraTranslation !== undefined,
       travel: Boolean(sequence?.travelSupported && scene.options.travel),
     }
   }
 
-  function pose(
-    data: ReturnType<typeof getSceneData>,
-    skeleton: Skeleton,
-    at: number,
-    forBounds: boolean,
-  ) {
+  function pose(data: ReturnType<typeof getSceneData>, skeleton: Skeleton, at: number) {
     poseBody(skeleton, data.animation, at, data.sequence, {
       travel: data.travel,
-      includePosition: !forBounds || !data.battleCamera,
     })
     const effectTime = data.sequence
       ? at - sequenceMainClip(data.sequence).start
@@ -136,10 +129,10 @@ export function createSpriteRenderer(
       const sampleTime = Math.min(Math.max(0, duration - 0.000001), i * step)
       if (character) {
         poseBody(fitBody, data.animation, sampleTime, data.sequence)
-        includeVisibleBounds(bounds, fitBody, vertices, fitBody.x, fitBody.y)
+        includeVisibleBounds(bounds, fitBody, vertices, fitBody.x, fitBody.y, ignoredFitSlot)
       } else {
-        const {visibleExtras} = pose(data, fitBody, sampleTime, true)
-        includeVisibleBounds(bounds, fitBody, vertices)
+        const {visibleExtras} = pose(data, fitBody, sampleTime)
+        includeVisibleBounds(bounds, fitBody, vertices, 0, 0, ignoredFitSlot)
         for (const layer of visibleExtras) includeVisibleBounds(bounds, layer.skeleton, vertices)
       }
     }
@@ -149,7 +142,7 @@ export function createSpriteRenderer(
       fitBody.x = 0
       fitBody.y = 0
       fitBody.updateWorldTransform()
-      includeVisibleBounds(bounds, fitBody, vertices)
+      includeVisibleBounds(bounds, fitBody, vertices, 0, 0, ignoredFitSlot)
     }
     if (!Object.values(bounds).every(Number.isFinite)) {
       return {minX: -1000, minY: -1000, maxX: 1000, maxY: 1000}
@@ -170,7 +163,6 @@ export function createSpriteRenderer(
             !!data.extras.length,
             data.battleSlot,
             data.travel,
-            data.battleCamera,
           ],
     )
     fit = boundsCache.get(key) ?? measure(scene)
@@ -180,36 +172,21 @@ export function createSpriteRenderer(
   function draw(at: number) {
     if (!body || !scene || !fit || !canvas.clientWidth || !canvas.clientHeight) return
     renderer.resize(ResizeMode.Expand)
-    const {recipe, sequence, battleCamera, visibleExtras} = pose(
-      getSceneData(scene),
-      body,
-      at,
-      false,
-    )
+    const {visibleExtras} = pose(getSceneData(scene), body, at)
     const view = scene.view
     const bounds = fit
     const camera = renderer.camera
     const width = Math.max(1, bounds.maxX - bounds.minX)
     const height = Math.max(1, bounds.maxY - bounds.minY)
     const character = scene.framing === 'character'
-    // The authored camera is relative to a fixed scene origin, independent of body travel.
-    const followBody = character && !battleCamera
-    const padding = battleCamera || (!character && sequence?.cameraTranslation) ? 1.5 : 1.12
-    camera.zoom = (Math.max(width / canvas.width, height / canvas.height) * padding) / view.zoom
-    let offset = {x: 0, y: 0}
-    if (battleCamera && recipe) {
-      const main = sequenceMainClip(recipe)
-      offset = getCameraOffset(recipe, sequence ? at : (at - main.clipIn) / main.speed + main.start)
-    }
+    camera.zoom = (Math.max(width / canvas.width, height / canvas.height) * 1.12) / view.zoom
     camera.position.x =
       (bounds.minX + bounds.maxX) / 2 +
-      (followBody ? body.x : 0) +
-      offset.x -
+      (character ? body.x : 0) -
       view.x * (canvas.width / canvas.clientWidth) * camera.zoom
     camera.position.y =
       (bounds.minY + bounds.maxY) / 2 +
-      (followBody ? body.y : 0) +
-      offset.y +
+      (character ? body.y : 0) +
       view.y * (canvas.height / canvas.clientHeight) * camera.zoom
 
     for (const slot of body.slots) {
@@ -291,23 +268,28 @@ export function createSpriteRenderer(
     const data = readSkeleton(assets, base, model)
     body = new Skeleton(data)
     fitBody = new Skeleton(data)
-    const clips = data.animations.map((animation) => {
-      const recipe = model.sequences[animation.name]
-      const composition = model.effects[animation.name]
-      return {
-        name: animation.name,
-        duration: animation.duration,
-        hasEffects: Boolean(composition),
-        hasCamera: Boolean(recipe?.cameraTranslation),
-        sequence:
-          recipe && (recipe.clips.length > 1 || recipe.positionTrack)
-            ? {duration: recipe.duration, travelSupported: recipe.travelSupported}
+    const clips = data.animations
+      .filter(({name}) => !name.toLowerCase().startsWith('beifen/'))
+      .map((animation) => {
+        const recipe = model.sequences[animation.name]
+        const composition = model.effects[animation.name]
+        return {
+          name: animation.name,
+          duration: animation.duration,
+          hasEffects: Boolean(composition),
+          sequence:
+            recipe && (recipe.clips.length > 1 || recipe.positionTrack)
+              ? {
+                  duration: recipe.duration,
+                  travelSupported: recipe.travelSupported,
+                  hasPositionTrack: Boolean(recipe.positionTrack),
+                }
+              : undefined,
+          battleSlots: composition?.battleSlots
+            ? Object.entries(composition.battleSlots).map(([id, slot]) => ({id, label: slot.label}))
             : undefined,
-        battleSlots: composition?.battleSlots
-          ? Object.entries(composition.battleSlots).map(([id, slot]) => ({id, label: slot.label}))
-          : undefined,
-      }
-    })
+        }
+      })
     const preferred = model.initialAnimation
       ? clips.find(({name}) => name === model.initialAnimation)
       : undefined
@@ -340,7 +322,6 @@ export function createSpriteRenderer(
         changedSequence ||
         changedEffects ||
         previous.framing !== next.framing ||
-        previous.options.camera !== next.options.camera ||
         previous.options.travel !== next.options.travel ||
         previous.battleSlot !== next.battleSlot
       const sequence = model.sequences[name]

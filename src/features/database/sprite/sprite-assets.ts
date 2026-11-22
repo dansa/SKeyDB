@@ -13,10 +13,6 @@ const positionTrack = z.object({
   bodyUnitScale: z.number().positive(),
   points: z.array(z.object({time: z.number(), position: vector})).min(1),
 })
-const cameraTrack = positionTrack.extend({
-  referencePosition: vector,
-  activeWindows: z.array(window).optional(),
-})
 const clip = window.extend({
   animation: z.string().min(1),
   clipIn: z.number(),
@@ -30,7 +26,6 @@ const sequence = z
     clips: z.array(clip).min(1),
     travelSupported: z.boolean(),
     positionTrack: positionTrack.optional(),
-    cameraTranslation: cameraTrack.optional(),
   })
   .refine((recipe) => recipe.clips.some((entry) => entry.animation === recipe.animation))
 
@@ -90,12 +85,24 @@ export const spriteModelSchema = assetPair.extend({
   sequences: z.partialRecord(z.string(), sequence),
   effects: z.partialRecord(z.string(), composition),
 })
+const awakenerId = z.string().regex(/^[A-Z][0-9]{2}(?:EX)?$/)
+const spriteSkinSchema = z.object({
+  label: z.string().trim().min(1),
+  manifest: relativePath,
+})
 const spriteIndexSchema = z.object({
   schemaVersion: z.literal(1),
-  models: z.record(z.string().regex(/^[A-Z][0-9]{2}(?:EX)?$/), relativePath),
+  models: z.record(awakenerId, relativePath),
+  skins: z
+    .record(
+      awakenerId,
+      z.record(z.string().regex(/^[A-Z][0-9]{2}(?:EX)?S[0-9]{2}$/), spriteSkinSchema),
+    )
+    .optional(),
 })
 
 export type SpriteModel = z.infer<typeof spriteModelSchema>
+export type SpriteSkin = z.infer<typeof spriteSkinSchema>
 export type SpriteSequence = z.infer<typeof sequence>
 export type SpriteComposition = z.infer<typeof composition>
 export type SpriteAssetPair = z.infer<typeof assetPair>
@@ -105,6 +112,8 @@ export type SpritePositionTrack = z.infer<typeof positionTrack>
 export interface SpriteModelSource {
   base: URL
   model: SpriteModel
+  skins?: Record<string, SpriteSkin>
+  ingameId: string
 }
 
 async function fetchJson(url: URL, signal: AbortSignal): Promise<unknown> {
@@ -113,13 +122,22 @@ async function fetchJson(url: URL, signal: AbortSignal): Promise<unknown> {
   return response.json()
 }
 
+export async function loadSpriteSkin(
+  {base, ingameId}: Pick<SpriteModelSource, 'base' | 'ingameId'>,
+  skin: SpriteSkin,
+  signal: AbortSignal,
+): Promise<SpriteModelSource> {
+  const model = spriteModelSchema.parse(await fetchJson(new URL(skin.manifest, base), signal))
+  return {base, model, ingameId}
+}
+
 export async function loadSpriteModel(
   ingameId: string,
   signal: AbortSignal,
 ): Promise<SpriteModelSource | null> {
-  const assetBase =
-    import.meta.env.VITE_SPRITE_ASSET_BASE_URL?.trim() ??
-    (import.meta.env.DEV ? `${import.meta.env.BASE_URL}untracked/sprite-assets/` : '')
+  const assetBase = import.meta.env.DEV
+    ? `${import.meta.env.BASE_URL}__sprite-assets/`
+    : import.meta.env.VITE_SPRITE_ASSET_BASE_URL?.trim()
   if (!assetBase) return null
 
   const base = new URL(assetBase, document.baseURI)
@@ -137,5 +155,5 @@ export async function loadSpriteModel(
   const path = index.models[ingameId]
   if (!path) return null
   const model = spriteModelSchema.parse(await fetchJson(new URL(path, base), signal))
-  return {base, model}
+  return {base, model, ingameId, skins: index.skins?.[ingameId]}
 }

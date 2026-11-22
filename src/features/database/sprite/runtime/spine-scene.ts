@@ -173,24 +173,6 @@ function samplePosition(track: SpritePositionTrack, time: number) {
   return left.position.map((value, axis) => value + (right.position[axis] - value) * eased)
 }
 
-export function getCameraOffset(recipe: SpriteSequence, time: number) {
-  const track = recipe.cameraTranslation
-  if (
-    !track ||
-    (track.activeWindows &&
-      !track.activeWindows.some(
-        (entry) => time >= entry.start && time < entry.start + entry.duration,
-      ))
-  ) {
-    return {x: 0, y: 0}
-  }
-  const [x, y] = samplePosition(track, time)
-  return {
-    x: (x - track.referencePosition[0]) / track.bodyUnitScale,
-    y: (y - track.referencePosition[1]) / track.bodyUnitScale,
-  }
-}
-
 function applyPose(
   skeleton: spine.Skeleton,
   animation: spine.Animation,
@@ -206,7 +188,7 @@ export function poseBody(
   animation: spine.Animation,
   time: number,
   recipe?: SpriteSequence,
-  {travel = false, includePosition = true} = {},
+  {travel = false} = {},
 ) {
   skeleton.setToSetupPose()
   skeleton.x = 0
@@ -226,7 +208,7 @@ export function poseBody(
   if (travel && clip.animation === 'Back') skeleton.x = (-1800 * clipTime) / clip.duration
 
   const track = recipe.positionTrack
-  if (includePosition && track) {
+  if (track) {
     const [x, y] = samplePosition(track, time)
     skeleton.x += x / track.bodyUnitScale
     skeleton.y = y / track.bodyUnitScale
@@ -322,10 +304,11 @@ export function includeVisibleBounds(
   vertices: number[],
   originX = 0,
   originY = 0,
+  ignoredSlot?: string,
 ) {
   for (const slot of skeleton.drawOrder) {
     const attachment = slot.attachment
-    if (!slot.bone.active || slot.color.a <= 0) continue
+    if (!slot.bone.active || slot.color.a <= 0 || slot.data.name === ignoredSlot) continue
     let count
     if (attachment instanceof spine.RegionAttachment && attachment.color.a > 0) {
       count = 8

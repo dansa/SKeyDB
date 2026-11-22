@@ -2,8 +2,7 @@ export interface SpriteClip {
   name: string
   duration: number
   hasEffects: boolean
-  hasCamera: boolean
-  sequence?: {duration: number; travelSupported: boolean}
+  sequence?: {duration: number; travelSupported: boolean; hasPositionTrack?: boolean}
   battleSlots?: readonly {id: string; label: string}[]
 }
 
@@ -16,14 +15,12 @@ export interface SpriteRig {
 export interface SpriteClipOptions {
   effects: boolean
   sequence: boolean
-  camera: boolean
   travel: boolean
 }
 
 export const DEFAULT_SPRITE_CLIP_OPTIONS: SpriteClipOptions = {
   effects: false,
   sequence: false,
-  camera: false,
   travel: false,
 }
 
@@ -69,6 +66,15 @@ export interface SpriteRenderer {
 }
 
 export type SpriteEffectsStatus = 'idle' | 'loading' | 'ready' | 'error'
+
+export function supportsSpriteSceneFit(clip: SpriteClip | undefined, options: SpriteClipOptions) {
+  const sequence = options.sequence ? clip?.sequence : undefined
+  return (
+    (clip?.hasEffects === true && options.effects) ||
+    sequence?.hasPositionTrack === true ||
+    (sequence?.travelSupported === true && options.travel)
+  )
+}
 
 export function getSpriteClipDuration(clip: SpriteClip, options: SpriteClipOptions): number {
   return options.sequence && clip.sequence ? clip.sequence.duration : clip.duration

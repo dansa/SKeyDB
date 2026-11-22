@@ -1,25 +1,21 @@
-import {useEffect, useRef, useState, type ReactNode, type Ref, type RefObject} from 'react'
+import {useEffect, useRef, useState, type ReactNode, type RefObject} from 'react'
 
 import {
   FaArrowDown,
   FaArrowLeft,
   FaArrowRight,
   FaArrowsUpDownLeftRight,
-  FaArrowUp,
   FaChevronDown,
+  FaArrowUp,
   FaCompress,
   FaExpand,
   FaMinus,
   FaPlus,
 } from 'react-icons/fa6'
 
-import type {SpriteFraming} from './sprite-rig'
+import type {SpriteSkin} from './sprite-assets'
 import {MAX_SPRITE_ZOOM, MIN_SPRITE_ZOOM} from './useSpriteViewport'
 
-const FRAMING_OPTIONS = [
-  {value: 'character', label: 'Character'},
-  {value: 'scene', label: 'Full scene'},
-] as const
 const PAN_DIRECTIONS = [
   {label: 'Left', key: 'ArrowLeft', icon: FaArrowLeft, x: -40, y: 0},
   {label: 'Up', key: 'ArrowUp', icon: FaArrowUp, x: 0, y: -40},
@@ -42,7 +38,7 @@ function StageDisclosure({
 }: {
   children: ReactNode
   className: string
-  detailsRef?: Ref<HTMLDetailsElement>
+  detailsRef?: RefObject<HTMLDetailsElement | null>
   label: string
   title: string
   trigger: ReactNode
@@ -71,41 +67,47 @@ function StageDisclosure({
   )
 }
 
-function SpriteFramingControl({
-  framing,
-  onChange,
-}: {
-  framing: SpriteFraming
-  onChange: (framing: SpriteFraming) => void
-}) {
+export interface SpriteSkinControlProps {
+  options: Record<string, SpriteSkin>
+  value: string
+  onChange: (id: string) => void
+}
+
+export function SpriteSkinControl({options, value, onChange}: SpriteSkinControlProps) {
   const detailsRef = useRef<HTMLDetailsElement>(null)
-  const label = (framing === 'character' ? FRAMING_OPTIONS[0] : FRAMING_OPTIONS[1]).label
+  const defaultLabel = 'Default skin'
+  const choices = [
+    ['', defaultLabel],
+    ...Object.entries(options).map(([id, skin]) => [id, skin.label]),
+  ]
+  const label = choices.find(([id]) => id === value)?.[1] ?? defaultLabel
 
   return (
     <StageDisclosure
-      className='sprite-fit'
+      className='sprite-skin-control'
       detailsRef={detailsRef}
-      label={`Fit view (${label})`}
-      title='Fit view'
+      label={`Skin (${label})`}
+      title='Change skin'
       trigger={
         <>
-          {label} <FaChevronDown aria-hidden='true' className='sprite-chevron' />
+          <span className='sprite-skin-label'>{label}</span>
+          <FaChevronDown aria-hidden='true' className='sprite-chevron' />
         </>
       }
     >
-      <div aria-label='Framing' className='sprite-fit-options' role='group'>
-        {FRAMING_OPTIONS.map((option) => (
+      <div aria-label='Skins' className='sprite-skin-options' role='group'>
+        {choices.map(([id, name]) => (
           <button
-            aria-pressed={framing === option.value}
+            aria-pressed={id === value}
             className='ui-compact-control ui-compact-control--pressed'
-            key={option.value}
+            key={id}
             onClick={() => {
-              onChange(option.value)
               closeStageDisclosure(detailsRef.current)
+              if (id !== value) onChange(id)
             }}
             type='button'
           >
-            {option.label}
+            {name}
           </button>
         ))}
       </div>
@@ -151,16 +153,16 @@ function SpriteFullscreenControl({target}: {target: RefObject<HTMLDivElement | n
 }
 
 export function SpriteStageToolbar({
-  framing,
+  children,
   fullscreenTarget,
-  onFramingChange,
+  onReset,
   onZoom,
   ready,
   zoom,
 }: {
-  framing: SpriteFraming
+  children?: ReactNode
   fullscreenTarget: RefObject<HTMLDivElement | null>
-  onFramingChange: (framing: SpriteFraming) => void
+  onReset: () => void
   onZoom: (multiplier: number) => void
   ready: boolean
   zoom: number
@@ -178,7 +180,16 @@ export function SpriteStageToolbar({
       >
         <FaMinus aria-hidden='true' />
       </button>
-      <output className='sprite-stage-zoom'>{Math.round(zoom * 100)}%</output>
+      <button
+        aria-label='Reset view to 100%'
+        className='sprite-stage-button sprite-stage-zoom'
+        disabled={!ready}
+        onClick={onReset}
+        title='Reset zoom and pan'
+        type='button'
+      >
+        {Math.round(zoom * 100)}%
+      </button>
       <button
         aria-label='Zoom in'
         className='sprite-stage-button'
@@ -190,7 +201,7 @@ export function SpriteStageToolbar({
       >
         <FaPlus aria-hidden='true' />
       </button>
-      {ready ? <SpriteFramingControl framing={framing} onChange={onFramingChange} /> : null}
+      {children}
       <SpriteFullscreenControl target={fullscreenTarget} />
     </div>
   )

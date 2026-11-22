@@ -30,7 +30,7 @@ export type SpritePlaybackSource = ReturnType<typeof createPlaybackSource>
 
 export function useSpriteRenderer(
   canvasRef: RefObject<HTMLCanvasElement | null>,
-  source: SpriteModelSource,
+  source: SpriteModelSource | undefined,
   onReady: (session: SpriteSession) => void,
   onError: () => void,
 ) {
@@ -40,7 +40,7 @@ export function useSpriteRenderer(
 
   useEffect(() => {
     const canvas = canvasRef.current
-    if (!canvas) return
+    if (!canvas || !source) return
     const controller = new AbortController()
     let renderer: SpriteRenderer | undefined
 
