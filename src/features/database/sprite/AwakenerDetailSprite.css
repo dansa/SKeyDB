@@ -435,10 +435,6 @@
   color: var(--ui-accent-gold-soft);
 }
 
-.sprite-tools-disclosure[aria-expanded='true'] svg {
-  transform: rotate(180deg);
-}
-
 .sprite-clip-options {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -460,22 +456,13 @@
 /* Rail */
 
 .sprite-rail {
-  display: none;
+  display: contents;
   min-width: 0;
-  min-height: 8rem;
-  flex: 0 0 clamp(8rem, 35%, 11rem);
   flex-direction: column;
-  border-top: 1px solid var(--ui-border-subtle);
-  margin-inline: 16px;
-  padding: 8px 0 12px;
-}
-
-.sprite-rail[data-expanded] {
-  display: flex;
 }
 
 .sprite-rail-switch,
-.sprite-rail-panel[data-panel='animations'] {
+.sprite-rail-panel {
   display: none;
 }
 
@@ -514,10 +501,94 @@
 
 /* Tools */
 
-.sprite-rail-panel[data-panel='tools'] {
+.sprite-tools-inline {
+  display: none;
   min-height: 0;
   flex: 1;
   overflow: hidden;
+}
+
+.sprite-tools-host {
+  display: contents;
+}
+
+.sprite-tools-drawer {
+  position: fixed;
+  inset: auto 0 0;
+  display: none;
+  width: min(100%, 38rem);
+  max-width: none;
+  height: min(82dvh, 38rem);
+  max-height: none;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--ui-border-muted);
+  border-bottom: 0;
+  border-radius: var(--ui-radius-sm) var(--ui-radius-sm) 0 0;
+  margin: 0 auto;
+  background: var(--ui-shell-night);
+  padding: 0 1rem max(0.75rem, env(safe-area-inset-bottom));
+  color: var(--ui-text-main);
+}
+
+.sprite-tools-drawer[open] {
+  display: flex;
+}
+
+.sprite-tools-drawer::backdrop {
+  background: var(--database-detail-backdrop);
+}
+
+.sprite-tools-drawer-header {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-block: 0.5rem;
+}
+
+.sprite-tools-drawer-header h2 {
+  font-size: var(--ui-text-body);
+  font-weight: 700;
+}
+
+.sprite-tools-drawer-body {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+}
+
+.sprite-tools-drawer .sprite-tools {
+  height: auto;
+  min-width: 0;
+  flex: 1;
+  font-size: var(--ui-text-body);
+}
+
+.sprite-tools-drawer-close {
+  display: grid;
+  min-width: 2.75rem;
+  font-size: var(--ui-text-meta);
+  place-items: center;
+}
+
+.sprite-tools-drawer-close,
+.sprite-tools-drawer
+  :is(
+    .sprite-tools-sections button,
+    .sprite-select,
+    .sprite-check,
+    .sprite-filter,
+    .sprite-slot-actions button,
+    .sprite-export-actions .ui-compact-control
+  ) {
+  min-height: 2.75rem;
+}
+
+.sprite-tools-drawer .sprite-swatch {
+  width: 2.75rem;
+  height: 2.75rem;
 }
 
 .sprite-tools {
@@ -675,10 +746,28 @@
   padding: 2px 8px;
 }
 
+.sprite-export-settings,
+.sprite-export-size {
+  display: grid;
+  min-width: 0;
+  gap: 8px;
+}
+
+.sprite-tools-drawer .sprite-export-settings[data-loop] {
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: start;
+}
+
 .sprite-export-actions {
   display: flex;
   flex-direction: column;
   gap: 6px;
+}
+
+.sprite-export-progress {
+  width: 100%;
+  height: 0.5rem;
+  accent-color: var(--ui-accent-gold);
 }
 
 .sprite-tools button:disabled {
@@ -730,39 +819,6 @@
   .sprite-stage-tools {
     right: 3px;
     gap: 0;
-  }
-
-  .sprite-viewer-layout:has(.sprite-rail[data-expanded]) .sprite-main:not(:fullscreen) {
-    gap: 6px;
-    padding-top: 8px;
-  }
-
-  .sprite-viewer-layout:has(.sprite-rail[data-expanded])
-    .sprite-main:not(:fullscreen)
-    .sprite-stage {
-    min-height: var(--sprite-stage-min-height, 6.5rem);
-  }
-
-  .sprite-rail[data-expanded] {
-    flex-basis: 8rem;
-    padding-block: 6px;
-  }
-}
-
-@container (width < 700px) {
-  .sprite-slot-actions button {
-    min-height: 2.5rem;
-  }
-
-  .sprite-viewer-layout:has(.sprite-rail[data-expanded]) .sprite-main:not(:fullscreen) {
-    padding-bottom: 8px;
-  }
-
-  .sprite-viewer-layout:has(.sprite-rail[data-expanded])
-    .sprite-main:not(:fullscreen)
-    .sprite-stage-figure {
-    inset-block: var(--sprite-stage-art-top, 36px) 4px;
-    height: calc(100% - var(--sprite-stage-art-top, 36px) - 4px);
   }
 }
 
@@ -898,6 +954,10 @@
   }
 
   .sprite-rail-panel[data-active] {
+    display: block;
+  }
+
+  .sprite-tools-inline[data-active] {
     display: block;
   }
 

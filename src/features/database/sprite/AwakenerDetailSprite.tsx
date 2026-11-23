@@ -1,14 +1,6 @@
-import {
-  useEffect,
-  useId,
-  useRef,
-  useState,
-  useSyncExternalStore,
-  type ComponentProps,
-  type CSSProperties,
-} from 'react'
+import {useEffect, useId, useRef, useState, useSyncExternalStore, type CSSProperties} from 'react'
 
-import {FaChevronDown, FaPause, FaPlay} from 'react-icons/fa6'
+import {FaPause, FaPlay, FaSliders} from 'react-icons/fa6'
 
 import type {Awakener} from '@/domain/awakeners'
 import {formatAwakenerNameForUi} from '@/domain/name-format'
@@ -31,13 +23,15 @@ import {
 import '@/features/database/detail/DetailIndexedReader.css'
 import './AwakenerDetailSprite.css'
 import {readSpriteSceneOptions, writeSpriteSceneOptions} from './sprite-scene-preferences'
+import {SpriteExportPanel} from './SpriteExportPanel'
+import {SpriteSelect} from './SpriteSelect'
 import {
   SpritePanControl,
   SpriteSkinControl,
   SpriteStageToolbar,
   type SpriteSkinControlProps,
 } from './SpriteStageControls'
-import {useSpriteExport} from './useSpriteExport'
+import {SpriteToolsSurface} from './SpriteToolsSurface'
 import {useSpriteRenderer, type SpritePlaybackSource, type SpriteSession} from './useSpriteRenderer'
 import {useSpriteViewport} from './useSpriteViewport'
 
@@ -47,11 +41,6 @@ const BACKGROUNDS = [
   {label: 'Slate', value: '#30343b'},
   {label: 'Black', value: '#000000'},
   {label: 'Green', value: '#00b140'},
-] as const
-const EXPORT_SIZES = [
-  {label: 'Current canvas', value: '0'},
-  {label: '512px long edge', value: '512'},
-  {label: '1024px long edge', value: '1024'},
 ] as const
 const PRESSED_CONTROL_CLASS = 'ui-compact-control ui-compact-control--pressed'
 
@@ -211,7 +200,8 @@ function SpriteViewer({
   const [background, setBackground] = useState<string | null>(null)
   const [hiddenSlots, setHiddenSlots] = useState<ReadonlySet<string>>(() => new Set())
   const [railMode, setRailMode] = useState<RailMode>('animations')
-  const [areToolsExpanded, setAreToolsExpanded] = useState(false)
+  const [isToolsDrawerOpen, setToolsDrawerOpen] = useState(false)
+  const viewerRef = useRef<HTMLDivElement>(null)
   const toolsId = useId()
   const rig = session?.rig
   const clip = rig?.clips.find((candidate) => candidate.name === (clipName ?? rig.initialAnimation))
@@ -236,10 +226,10 @@ function SpriteViewer({
   }
 
   return (
-    <div className='sprite-viewer' data-detail-result-navigation-boundary=''>
+    <div className='sprite-viewer' data-detail-result-navigation-boundary='' ref={viewerRef}>
       <div className='sprite-viewer-layout ui-scrollbar'>
         <SpritePlayer
-          areToolsExpanded={areToolsExpanded}
+          isToolsDrawerOpen={isToolsDrawerOpen}
           background={background}
           battleSlot={battleSlot}
           clip={clip}
@@ -247,13 +237,15 @@ function SpriteViewer({
           hiddenSlots={hiddenSlots}
           onError={() => {
             setSession(undefined)
+            setToolsDrawerOpen(false)
             appearance.fail()
           }}
           onRetry={appearance.failed ? retrySkin : undefined}
           onReady={setSession}
           onSelectClip={setClipName}
-          onToggleTools={() => {
-            setAreToolsExpanded((previous) => !previous)
+          onOpenTools={() => {
+            setRailMode('tools')
+            setToolsDrawerOpen(true)
           }}
           onToggleOption={toggleOption}
           options={options}
@@ -268,11 +260,7 @@ function SpriteViewer({
           toolsId={toolsId}
         />
         {source && rig && clip ? (
-          <aside
-            aria-label='Sprite options'
-            className='sprite-rail'
-            data-expanded={areToolsExpanded || undefined}
-          >
+          <aside aria-label='Sprite options' className='sprite-rail'>
             <div aria-label='Options view' className='sprite-rail-switch' role='group'>
               {(['animations', 'tools'] as const).map((mode) => (
                 <button
@@ -291,7 +279,6 @@ function SpriteViewer({
             <div
               className='sprite-rail-panel ui-scrollbar'
               data-active={railMode === 'animations' || undefined}
-              data-panel='animations'
             >
               <p className='sprite-label sprite-rail-heading'>{rig.clips.length} animations</p>
               <ul>
@@ -320,11 +307,14 @@ function SpriteViewer({
                 })}
               </ul>
             </div>
-            <div
-              className='sprite-rail-panel ui-scrollbar'
-              data-active={railMode === 'tools' || undefined}
-              data-panel='tools'
+            <SpriteToolsSurface
+              active={railMode === 'tools'}
+              drawerOpen={isToolsDrawerOpen}
               id={toolsId}
+              onDismiss={() => {
+                setToolsDrawerOpen(false)
+              }}
+              viewerRef={viewerRef}
             >
               <SpriteTools
                 background={background}
@@ -342,7 +332,7 @@ function SpriteViewer({
                 renderer={session.renderer}
                 rig={rig}
               />
-            </div>
+            </SpriteToolsSurface>
           </aside>
         ) : null}
       </div>
@@ -351,7 +341,7 @@ function SpriteViewer({
 }
 
 interface SpritePlayerProps {
-  areToolsExpanded: boolean
+  isToolsDrawerOpen: boolean
   background: string | null
   battleSlot: string | undefined
   clip: SpriteClip | undefined
@@ -362,7 +352,7 @@ interface SpritePlayerProps {
   onRetry: (() => void) | undefined
   onSelectClip: (name: string) => void
   onToggleOption: (key: ClipOptionKey) => void
-  onToggleTools: () => void
+  onOpenTools: () => void
   options: SpriteClipOptions
   realmAccent: string
   session: SpriteSession | undefined
@@ -372,7 +362,7 @@ interface SpritePlayerProps {
 }
 
 function SpritePlayer({
-  areToolsExpanded,
+  isToolsDrawerOpen,
   background,
   battleSlot,
   clip,
@@ -383,7 +373,7 @@ function SpritePlayer({
   onRetry,
   onSelectClip,
   onToggleOption,
-  onToggleTools,
+  onOpenTools,
   options,
   realmAccent,
   session,
@@ -503,13 +493,17 @@ function SpritePlayer({
         </SpriteSelect>
         <button
           aria-controls={toolsId}
-          aria-expanded={areToolsExpanded}
+          aria-expanded={isToolsDrawerOpen}
+          aria-haspopup='dialog'
           className={`${PRESSED_CONTROL_CLASS} sprite-tools-disclosure`}
           disabled={!renderer}
-          onClick={onToggleTools}
+          onClick={(event) => {
+            event.currentTarget.focus({preventScroll: true})
+            onOpenTools()
+          }}
           type='button'
         >
-          Tools <FaChevronDown aria-hidden='true' className='sprite-chevron' />
+          <FaSliders aria-hidden='true' /> Tools
         </button>
       </div>
     </div>
@@ -622,20 +616,6 @@ function SpriteTransport({
   )
 }
 
-function SpriteSelect({
-  wrapperClassName,
-  ...props
-}: ComponentProps<'select'> & {wrapperClassName?: string}) {
-  return (
-    <span
-      className={wrapperClassName ? `sprite-select-wrap ${wrapperClassName}` : 'sprite-select-wrap'}
-    >
-      <select {...props} className='ui-compact-control ui-compact-control--field sprite-select' />
-      <FaChevronDown aria-hidden='true' className='sprite-chevron' />
-    </span>
-  )
-}
-
 function SpriteClipOptionGroup({
   clip,
   options,
@@ -738,20 +718,7 @@ function SpriteTools({
     useState<(typeof TOOL_SECTIONS)[number]['value']>('scene')
   const contentRef = useRef<HTMLDivElement>(null)
   const [slotFilter, setSlotFilter] = useState('')
-  const [exportSize, setExportSize] = useState<string>(EXPORT_SIZES[0].value)
-  const [isExportTransparent, setIsExportTransparent] = useState(false)
-  const exports = useSpriteExport(renderer, `${displayName}-${clip.name}`)
   const idPrefix = useId()
-
-  function exportSprite(format: 'png' | 'webm') {
-    const stageBackground =
-      background ??
-      getComputedStyle(document.documentElement).getPropertyValue('--ui-art-well').trim()
-    void exports.run(format, {
-      longEdge: Number(exportSize),
-      background: format === 'png' && isExportTransparent ? null : stageBackground || '#0a0a10',
-    })
-  }
   const normalizedFilter = slotFilter.trim().toLowerCase()
   const visibleSlots = normalizedFilter
     ? rig.slots.filter((slot) => slot.toLowerCase().includes(normalizedFilter))
@@ -905,87 +872,13 @@ function SpriteTools({
         </section>
 
         <section aria-label='Export' hidden={activeSection !== 'export'} id={`${idPrefix}-export`}>
-          <label className='sprite-field'>
-            <span>Output size</span>
-            <SpriteSelect
-              onChange={(event) => {
-                setExportSize(event.target.value)
-              }}
-              value={exportSize}
-            >
-              {EXPORT_SIZES.map((size) => (
-                <option key={size.value} value={size.value}>
-                  {size.label}
-                </option>
-              ))}
-            </SpriteSelect>
-          </label>
-          <label className='sprite-check'>
-            <input
-              checked={isExportTransparent}
-              onChange={(event) => {
-                setIsExportTransparent(event.target.checked)
-              }}
-              type='checkbox'
-            />
-            <span>Transparent PNG</span>
-          </label>
-          <div className='sprite-export-actions'>
-            <button
-              className={PRESSED_CONTROL_CLASS}
-              disabled={exports.isExporting}
-              onClick={() => {
-                exportSprite('png')
-              }}
-              type='button'
-            >
-              Snapshot PNG
-            </button>
-            <button
-              className={PRESSED_CONTROL_CLASS}
-              disabled={
-                !renderer.canRecord ||
-                exports.isExporting ||
-                getSpriteClipDuration(clip, options) <= 0
-              }
-              onClick={() => {
-                exportSprite('webm')
-              }}
-              type='button'
-            >
-              Export loop · WebM
-            </button>
-            {exports.isExporting ? (
-              <button className={PRESSED_CONTROL_CLASS} onClick={exports.cancel} type='button'>
-                Cancel export
-              </button>
-            ) : null}
-            {exports.result ? (
-              <a
-                className={PRESSED_CONTROL_CLASS}
-                download={exports.result.filename}
-                href={exports.result.url}
-              >
-                Download {exports.result.filename.endsWith('.png') ? 'PNG' : 'WebM'}
-              </a>
-            ) : null}
-          </div>
-          <p className='sprite-muted sprite-hint'>
-            {renderer.canRecord
-              ? 'Video records one loop at 1× speed with the background.'
-              : 'This browser supports PNG snapshots here.'}
-          </p>
-          {exports.status ? (
-            <p className='sprite-muted sprite-hint' role='status'>
-              {exports.status}
-            </p>
-          ) : null}
-          <a
-            className='sprite-muted sprite-hint underline'
-            href={`${import.meta.env.BASE_URL}licenses/spine-runtimes-4.1.23.txt`}
-          >
-            Spine Runtimes license
-          </a>
+          <SpriteExportPanel
+            active={activeSection === 'export'}
+            background={background}
+            duration={getSpriteClipDuration(clip, options)}
+            filename={`${displayName}-${clip.name}`}
+            renderer={renderer}
+          />
         </section>
       </div>
     </div>

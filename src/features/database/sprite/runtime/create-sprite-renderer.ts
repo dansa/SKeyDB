@@ -9,10 +9,13 @@ import {
 import type {SpriteModelSource} from '../sprite-assets'
 import {
   getSpriteClipDuration,
+  getSpriteExportDimensions,
   type SpriteEffectsStatus,
+  type SpriteExportSize,
   type SpritePlayback,
   type SpriteRenderer,
   type SpriteScene,
+  type SpriteView,
 } from '../sprite-rig'
 import {
   includeVisibleBounds,
@@ -24,7 +27,8 @@ import {
   sequenceMainClip,
   type ExtraRig,
 } from './spine-scene'
-import {createOutput, getWebmMime, recordWebm, snapshotPng} from './sprite-export'
+import {createSpriteDensityEstimator} from './sprite-density'
+import {createOutput, encodeCanvas, getWebmMime, recordWebm} from './sprite-export'
 
 interface SpriteRendererEvents {
   onPlayback: (state: SpritePlayback) => void
@@ -33,6 +37,8 @@ interface SpriteRendererEvents {
 }
 
 const noExtras: readonly ExtraRig[] = []
+const FIT_PADDING = 1.12
+const exportView: SpriteView = {x: 0, y: 0, zoom: 1}
 
 export function createSpriteRenderer(
   canvas: HTMLCanvasElement,
@@ -49,6 +55,7 @@ export function createSpriteRenderer(
   const extraAssets = new Map<string, ReturnType<typeof loadExtraRigs>>()
   const settledExtras = new Map<string, Awaited<ReturnType<typeof loadExtraRigs>>>()
   const boundsCache = new Map<string, ReturnType<typeof measure>>()
+  const exportSizeListeners = new Set<() => void>()
   const mime = getWebmMime()
   // A parked mouth attachment sits far outside Doll: Inferno’s body.
   const ignoredFitSlot = ingameId === 'C02EX' ? 'Bu_zui_a2' : undefined
@@ -59,6 +66,7 @@ export function createSpriteRenderer(
   let fitBody: Skeleton | undefined
   let scene: SpriteScene | undefined
   let fit: ReturnType<typeof measure> | undefined
+  let exportSize: SpriteExportSize | undefined
   let frame = 0
   let lastFrameTime: number | undefined
   let lastReported = 0
@@ -170,24 +178,30 @@ export function createSpriteRenderer(
   }
 
   function draw(at: number) {
-    if (!body || !scene || !fit || !canvas.clientWidth || !canvas.clientHeight) return
+    if (!scene || !canvas.clientWidth || !canvas.clientHeight) return
     renderer.resize(ResizeMode.Expand)
+    drawPose(at, canvas.width, canvas.height, {
+      zoom: scene.view.zoom,
+      x: scene.view.x * (canvas.width / canvas.clientWidth),
+      y: scene.view.y * (canvas.height / canvas.clientHeight),
+    })
+  }
+
+  function drawPose(at: number, viewportWidth: number, viewportHeight: number, view: SpriteView) {
+    if (!body || !scene || !fit) return
     const {visibleExtras} = pose(getSceneData(scene), body, at)
-    const view = scene.view
     const bounds = fit
     const camera = renderer.camera
     const width = Math.max(1, bounds.maxX - bounds.minX)
     const height = Math.max(1, bounds.maxY - bounds.minY)
     const character = scene.framing === 'character'
-    camera.zoom = (Math.max(width / canvas.width, height / canvas.height) * 1.12) / view.zoom
+    camera.setViewport(viewportWidth, viewportHeight)
+    camera.zoom =
+      (Math.max(width / viewportWidth, height / viewportHeight) * FIT_PADDING) / view.zoom
     camera.position.x =
-      (bounds.minX + bounds.maxX) / 2 +
-      (character ? body.x : 0) -
-      view.x * (canvas.width / canvas.clientWidth) * camera.zoom
+      (bounds.minX + bounds.maxX) / 2 + (character ? body.x : 0) - view.x * camera.zoom
     camera.position.y =
-      (bounds.minY + bounds.maxY) / 2 +
-      (character ? body.y : 0) +
-      view.y * (canvas.height / canvas.clientHeight) * camera.zoom
+      (bounds.minY + bounds.maxY) / 2 + (character ? body.y : 0) + view.y * camera.zoom
 
     for (const slot of body.slots) {
       if (scene.hiddenSlots.has(slot.data.name)) slot.color.a = 0
@@ -247,6 +261,7 @@ export function createSpriteRenderer(
         settledExtras.set(name, result)
         if (scene?.clip.name === name && scene.options.effects) {
           fitScene()
+          invalidateExportSize()
           events.onEffectsStatus('ready')
           schedule()
         }
@@ -298,13 +313,44 @@ export function createSpriteRenderer(
     return {clips, slots: data.slots.map(({name}) => name), initialAnimation: defaultClip.name}
   })
 
-  function initialiseExport(options: Parameters<SpriteRenderer['snapshot']>[0]) {
-    if (disposed || failed || !scene || !fit) throw new Error('The sprite is unavailable')
+  function measureExportSize() {
+    if (disposed || failed || !scene || !fit || !fitBody) return
     if (scene.options.effects && scene.clip.hasEffects && !settledExtras.has(scene.clip.name)) {
-      throw new Error('Skill effects are unavailable for export')
+      return
     }
-    draw(time)
-    return createOutput(canvas, options)
+    const {animation, sequence} = getSceneData(scene)
+    const duration = getSpriteClipDuration(scene.clip, scene.options)
+    const samples = Math.max(1, Math.min(24, Math.ceil(duration * 12)))
+    const density = createSpriteDensityEstimator()
+    for (let i = 0; i < samples; i++) {
+      poseBody(fitBody, animation, (duration * i) / samples, sequence)
+      density.sample(fitBody, scene.hiddenSlots, ignoredFitSlot)
+    }
+    const scale = density.read() * FIT_PADDING
+    return getSpriteExportDimensions({
+      width: Math.max(1, Math.floor((fit.maxX - fit.minX) * scale)),
+      height: Math.max(1, Math.floor((fit.maxY - fit.minY) * scale)),
+    })
+  }
+
+  function invalidateExportSize() {
+    exportSize = exportSizeListeners.size ? measureExportSize() : undefined
+    for (const listener of exportSizeListeners) listener()
+  }
+
+  function initialiseExport(options: Parameters<SpriteRenderer['snapshot']>[0]) {
+    const size = exportSize ?? measureExportSize()
+    if (!size || disposed || failed) throw new Error('The sprite is unavailable for export')
+    const {width, height} = getSpriteExportDimensions(size, options.longEdge)
+    const output = createOutput(gl, {width, height}, options.background)
+    return {
+      ...output,
+      paint: (at: number) => {
+        output.paint(() => {
+          drawPose(at, width, height, exportView)
+        })
+      },
+    }
   }
 
   return {
@@ -334,10 +380,12 @@ export function createSpriteRenderer(
           : (time - main.start) * main.speed + main.clipIn
         time = Math.max(0, Math.min(time, getSpriteClipDuration(next.clip, next.options)))
       }
-      if (capture) capture.abort()
+      const changedExport = changedBounds || previous.hiddenSlots !== next.hiddenSlots
+      if (changedExport) capture?.abort()
       try {
         if (changedBounds) fitScene()
         if (changedEffects) refreshEffects(next.options.effects ? name : undefined)
+        if (changedExport) invalidateExportSize()
         report()
         schedule()
       } catch {
@@ -361,16 +409,27 @@ export function createSpriteRenderer(
       speed = next
       report()
     },
+    readExportSize: () => exportSize,
+    subscribeExportSize(listener) {
+      exportSizeListeners.add(listener)
+      exportSize ??= measureExportSize()
+      return () => {
+        exportSizeListeners.delete(listener)
+      }
+    },
     async snapshot(options) {
       const output = initialiseExport(options)
-      output.copy()
-      return snapshotPng(output.canvas)
+      try {
+        output.paint(time)
+      } finally {
+        output.dispose()
+      }
+      return encodeCanvas(output.canvas, 'image/png')
     },
     async record(options, signal) {
-      if (!mime || !scene || capture) throw new Error('WebM export is unavailable')
+      if (!scene || capture) throw new Error('Sprite export is unavailable')
       signal.throwIfAborted()
       const output = initialiseExport(options)
-      const {width, height} = canvas
       const duration = getSpriteClipDuration(scene.clip, scene.options)
       const recording = new AbortController()
       const cancelRecording = () => {
@@ -379,27 +438,37 @@ export function createSpriteRenderer(
       capture = recording
       signal.addEventListener('abort', cancelRecording, {once: true})
       try {
-        return await recordWebm(
+        const {format, frameRate, onProgress} = options
+        if (format === 'webm') {
+          if (!mime) throw new Error('WebM export is unavailable')
+          return await recordWebm(
+            output.canvas,
+            mime,
+            duration,
+            frameRate,
+            output.paint,
+            recording.signal,
+            onProgress,
+          )
+        }
+        const {exportAnimatedImage} = await import('./animated-image-export')
+        return await exportAnimatedImage(
           output.canvas,
-          mime,
+          format,
           duration,
-          (at) => {
-            draw(at)
-            if (canvas.width !== width || canvas.height !== height) {
-              throw new DOMException('The viewport changed', 'AbortError')
-            }
-            output.copy()
-            draw(time)
-          },
+          frameRate,
+          output.paint,
           recording.signal,
+          onProgress,
         )
       } finally {
         signal.removeEventListener('abort', cancelRecording)
         capture = undefined
+        output.dispose()
         schedule()
       }
     },
-    canRecord: Boolean(mime),
+    canRecordWebm: Boolean(mime),
     dispose() {
       if (disposed) return
       disposed = true

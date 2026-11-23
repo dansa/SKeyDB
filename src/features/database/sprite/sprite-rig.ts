@@ -53,15 +53,47 @@ export interface SpriteExportOptions {
   background: string | null
 }
 
+export interface SpriteExportSize {
+  width: number
+  height: number
+}
+
+export const MAX_SPRITE_EXPORT_LONG_EDGE = 2048
+
+export function getSpriteExportDimensions({width, height}: SpriteExportSize, longEdge = 0) {
+  const sourceLongEdge = Math.max(width, height)
+  const targetLongEdge = Math.min(
+    longEdge > 0 ? longEdge : sourceLongEdge,
+    MAX_SPRITE_EXPORT_LONG_EDGE,
+  )
+  const scale = targetLongEdge / sourceLongEdge
+  return {
+    width: Math.max(1, Math.round(width * scale)),
+    height: Math.max(1, Math.round(height * scale)),
+  }
+}
+
+export type SpriteExportFormat = 'png' | 'apng' | 'webp' | 'webm'
+export type SpriteFrameRate = 12 | 24 | 30
+export const MAX_SPRITE_LOOP_SECONDS = 30
+
+export interface SpriteLoopExportOptions extends SpriteExportOptions {
+  format: Exclude<SpriteExportFormat, 'png'>
+  frameRate: SpriteFrameRate
+  onProgress: (progress: number) => void
+}
+
 export interface SpriteRenderer {
   ready: Promise<SpriteRig>
   configure: (scene: SpriteScene) => void
   togglePlaying: () => void
   seek: (time: number) => void
   setSpeed: (speed: number) => void
+  readExportSize: () => SpriteExportSize | undefined
+  subscribeExportSize: (listener: () => void) => () => void
   snapshot: (options: SpriteExportOptions) => Promise<Blob>
-  record: (options: SpriteExportOptions, signal: AbortSignal) => Promise<Blob>
-  canRecord: boolean
+  record: (options: SpriteLoopExportOptions, signal: AbortSignal) => Promise<Blob>
+  canRecordWebm: boolean
   dispose: () => void
 }
 

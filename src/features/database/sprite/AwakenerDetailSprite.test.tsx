@@ -1,5 +1,5 @@
 import {fireEvent, render, screen, waitFor, within} from '@testing-library/react'
-import {beforeEach, describe, expect, it, vi} from 'vitest'
+import {afterEach, beforeEach, describe, expect, it, vi} from 'vitest'
 
 import {makeTestAwakener} from '@/features/database/internal/database-test-fixtures'
 
@@ -11,6 +11,7 @@ import {writeSpriteSceneOptions} from './sprite-scene-preferences'
 
 vi.mock('./sprite-assets', () => ({loadSpriteModel: vi.fn(), loadSpriteSkin: vi.fn()}))
 vi.mock('./runtime/create-sprite-renderer', () => ({createSpriteRenderer: vi.fn()}))
+vi.mock('./runtime/sprite-export', () => ({checkWebpEncoding: async () => false}))
 
 const awakener = makeTestAwakener({id: 1, ingameId: 'B01', name: 'thais'})
 const spriteSource: SpriteModelSource = {
@@ -41,6 +42,7 @@ const rig: SpriteRig = {
 }
 const configure = vi.fn()
 const dispose = vi.fn()
+const exportSize = {width: 720, height: 480}
 
 beforeEach(() => {
   vi.clearAllMocks()
@@ -61,14 +63,68 @@ beforeEach(() => {
     togglePlaying: vi.fn(),
     seek: vi.fn(),
     setSpeed: vi.fn(),
+    readExportSize: () => exportSize,
+    subscribeExportSize: () => () => undefined,
     snapshot: vi.fn(),
     record: vi.fn(),
-    canRecord: true,
+    canRecordWebm: true,
     dispose,
   }))
 })
 
+afterEach(() => {
+  vi.unstubAllGlobals()
+})
+
 describe('AwakenerDetailSprite', () => {
+  it('keeps drawer Escape inside the sprite viewer and restores focus on dismissal', async () => {
+    vi.stubGlobal(
+      'ResizeObserver',
+      class {
+        observe = vi.fn()
+        disconnect = vi.fn()
+      },
+    )
+    render(<AwakenerDetailSprite awakener={awakener} />)
+    await screen.findByRole('button', {name: /^Idle_1/})
+
+    const tools = screen.getByRole('button', {name: /^Tools$/, expanded: false})
+    fireEvent.click(tools)
+    const drawer = screen.getByRole('dialog', {name: 'Sprite tools'})
+    const close = within(drawer).getByRole('button', {name: 'Close sprite tools'})
+    expect(close).toHaveFocus()
+
+    const outsideKeydown = vi.fn()
+    window.addEventListener('keydown', outsideKeydown)
+    try {
+      fireEvent.keyDown(close, {key: 'Escape'})
+      expect(outsideKeydown).not.toHaveBeenCalled()
+      fireEvent(drawer, new Event('cancel', {cancelable: true}))
+      expect(screen.queryByRole('dialog', {name: 'Sprite tools'})).toBeNull()
+      expect(tools).toHaveFocus()
+    } finally {
+      window.removeEventListener('keydown', outsideKeydown)
+    }
+  })
+
+  it('shows actual output dimensions for presets below and above the recommendation', async () => {
+    render(<AwakenerDetailSprite awakener={awakener} />)
+    const rail = within(await screen.findByRole('complementary', {name: 'Sprite options'}))
+    fireEvent.click(rail.getByRole('button', {name: /^Tools$/}))
+    fireEvent.click(rail.getByRole('button', {name: /^Export$/}))
+
+    const size = rail.getByRole('combobox', {name: 'Long edge'})
+    expect(size).toHaveValue('0')
+    expect(size).toHaveAccessibleDescription('720 × 480 px')
+    fireEvent.change(size, {target: {value: '256'}})
+    expect(size).toHaveAccessibleDescription('256 × 171 px')
+    fireEvent.change(size, {target: {value: '1024'}})
+    expect(size).toHaveValue('1024')
+    expect(size).toHaveAccessibleDescription('1024 × 683 px')
+    fireEvent.change(size, {target: {value: '0'}})
+    expect(size).toHaveAccessibleDescription('720 × 480 px')
+  })
+
   it('lists clips discovered by the renderer and starts on its preferred idle', async () => {
     const {unmount} = render(<AwakenerDetailSprite awakener={awakener} />)
 

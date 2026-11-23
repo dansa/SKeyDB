@@ -1,4 +1,4 @@
-import type {SpriteExportOptions} from '../sprite-rig'
+import {MAX_SPRITE_LOOP_SECONDS, type SpriteExportSize, type SpriteFrameRate} from '../sprite-rig'
 
 export function getWebmMime() {
   if (typeof MediaRecorder === 'undefined' || !('captureStream' in HTMLCanvasElement.prototype)) {
@@ -10,35 +10,119 @@ export function getWebmMime() {
 }
 
 export function createOutput(
-  source: HTMLCanvasElement,
-  {longEdge, background}: SpriteExportOptions,
+  gl: WebGLRenderingContext | WebGL2RenderingContext,
+  {width, height}: SpriteExportSize,
+  background: string | null,
 ) {
   const canvas = document.createElement('canvas')
-  const scale = longEdge ? longEdge / Math.max(source.width, source.height) : 1
-  canvas.width = Math.max(1, Math.round(source.width * scale))
-  canvas.height = Math.max(1, Math.round(source.height * scale))
-  const context = canvas.getContext('2d')
+  canvas.width = width
+  canvas.height = height
+  const context = canvas.getContext('2d', {alpha: background === null})
   if (!context) throw new Error('The browser could not create an export canvas')
+  const image = context.createImageData(width, height)
+  const pixels = new Uint8Array(image.data.length)
+  const sprite = background ? document.createElement('canvas').getContext('2d') : context
+  if (!sprite) throw new Error('The browser could not create a sprite canvas')
+  if (background) {
+    sprite.canvas.width = width
+    sprite.canvas.height = height
+  }
+
+  const framebuffer = gl.createFramebuffer() as WebGLFramebuffer | null
+  const texture = gl.createTexture() as WebGLTexture | null
+  function dispose() {
+    gl.deleteFramebuffer(framebuffer)
+    gl.deleteTexture(texture)
+  }
+  if (!framebuffer || !texture) {
+    dispose()
+    throw new Error('The browser could not allocate a sprite export target')
+  }
+  gl.bindTexture(gl.TEXTURE_2D, texture)
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST)
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST)
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE)
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE)
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, width, height, 0, gl.RGBA, gl.UNSIGNED_BYTE, null)
+  gl.bindTexture(gl.TEXTURE_2D, null)
+  gl.bindFramebuffer(gl.FRAMEBUFFER, framebuffer)
+  gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, texture, 0)
+  const complete = gl.checkFramebufferStatus(gl.FRAMEBUFFER) === gl.FRAMEBUFFER_COMPLETE
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null)
+  if (!complete) {
+    dispose()
+    throw new Error('The browser could not create a sprite export target')
+  }
+
   return {
     canvas,
-    copy() {
-      context.clearRect(0, 0, canvas.width, canvas.height)
-      if (background) {
-        context.fillStyle = background
-        context.fillRect(0, 0, canvas.width, canvas.height)
+    dispose,
+    paint(draw: () => void) {
+      gl.bindFramebuffer(gl.FRAMEBUFFER, framebuffer)
+      try {
+        gl.viewport(0, 0, width, height)
+        draw()
+        gl.readPixels(0, 0, width, height, gl.RGBA, gl.UNSIGNED_BYTE, pixels)
+      } finally {
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null)
       }
-      context.drawImage(source, 0, 0, canvas.width, canvas.height)
+      // WebGL reads from the bottom and stores blended RGB premultiplied by alpha.
+      const stride = width * 4
+      for (let y = 0; y < height; y++) {
+        const row = y * stride
+        const sourceRow = (height - 1 - y) * stride
+        for (let x = 0; x < stride; x += 4) {
+          const from = sourceRow + x
+          const to = row + x
+          const alpha = pixels[from + 3]
+          const scale = alpha ? 255 / alpha : 0
+          image.data[to] = pixels[from] * scale
+          image.data[to + 1] = pixels[from + 1] * scale
+          image.data[to + 2] = pixels[from + 2] * scale
+          image.data[to + 3] = alpha
+        }
+      }
+      sprite.putImageData(image, 0, 0)
+      if (background) {
+        // Custom and theme backgrounds can be translucent. Start every frame with the same matte.
+        context.clearRect(0, 0, width, height)
+        context.fillStyle = background
+        context.fillRect(0, 0, width, height)
+        context.drawImage(sprite.canvas, 0, 0)
+      }
     },
   }
 }
 
-export function snapshotPng(canvas: HTMLCanvasElement): Promise<Blob> {
+export function encodeCanvas(
+  canvas: HTMLCanvasElement,
+  type: 'image/png' | 'image/webp',
+): Promise<Blob> {
   return new Promise((resolve, reject) => {
-    canvas.toBlob((blob) => {
-      if (blob) resolve(blob)
-      else reject(new Error('PNG export failed'))
-    }, 'image/png')
+    canvas.toBlob(
+      (blob) => {
+        if (blob?.type === type) resolve(blob)
+        else reject(new Error(`The browser could not encode ${type}`))
+      },
+      type,
+      0.9,
+    )
   })
+}
+
+let webpSupport: Promise<boolean> | undefined
+
+export function checkWebpEncoding() {
+  if (!webpSupport) {
+    const canvas = document.createElement('canvas')
+    canvas.width = 1
+    canvas.height = 1
+    webpSupport = encodeCanvas(canvas, 'image/webp').then(
+      () => true,
+      () => false,
+    )
+  }
+  return webpSupport
 }
 
 /** Record a deterministic pose from the same scene at 1×, independent of playback controls. */
@@ -46,15 +130,17 @@ export function recordWebm(
   canvas: HTMLCanvasElement,
   mime: string,
   duration: number,
+  frameRate: SpriteFrameRate,
   paint: (time: number) => void,
   signal: AbortSignal,
+  onProgress: (progress: number) => void,
 ): Promise<Blob> {
   return new Promise((resolve, reject) => {
     signal.throwIfAborted()
-    if (!(duration > 0 && duration <= 30))
+    if (!(duration > 0 && duration <= MAX_SPRITE_LOOP_SECONDS))
       throw new Error('Video exports support clips up to 30 seconds')
     paint(0)
-    const stream = canvas.captureStream(30)
+    const stream = canvas.captureStream(frameRate)
     let recorder: MediaRecorder
     try {
       recorder = new MediaRecorder(stream, {mimeType: mime, videoBitsPerSecond: 5_000_000})
@@ -114,10 +200,11 @@ export function recordWebm(
         return
       }
       try {
-        const sample = Math.floor(time * 30)
+        const sample = Math.floor(time * frameRate)
         if (sample !== lastFrame) {
           lastFrame = sample
-          paint(sample / 30)
+          paint(sample / frameRate)
+          onProgress(time / duration)
         }
         frame = requestAnimationFrame(tick)
       } catch (error) {
