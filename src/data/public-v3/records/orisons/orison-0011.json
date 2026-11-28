@@ -15,7 +15,7 @@
   "defaultVariantId": "orison-variant-0021",
   "realm": "AEQUOR",
   "aliases": [],
-  "descriptionTemplate": "When played, trigger [Arg1] Tentacle {plural:[Arg1]|attack|attacks}.",
+  "descriptionTemplate": "When played, trigger [Arg1] {plural:[Arg1]|Tentacle attack|Tentacle attacks}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -27,7 +27,7 @@
       "id": "orison-variant-0021",
       "name": "Dominion",
       "tier": "Common",
-      "descriptionTemplate": "When played, trigger [Arg1] Tentacle {plural:[Arg1]|attack|attacks}.",
+      "descriptionTemplate": "When played, trigger [Arg1] {plural:[Arg1]|Tentacle attack|Tentacle attacks}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -44,7 +44,7 @@
       "id": "orison-variant-0022",
       "name": "Adv. Dominion",
       "tier": "Advanced",
-      "descriptionTemplate": "When played, trigger [Arg1] Tentacle {plural:[Arg1]|attack|attacks}.",
+      "descriptionTemplate": "When played, trigger [Arg1] {plural:[Arg1]|Tentacle attack|Tentacle attacks}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

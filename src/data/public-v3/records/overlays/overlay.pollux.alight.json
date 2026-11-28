@@ -10,7 +10,7 @@
   "overlayType": "mechanic",
   "ownerAwakenerId": "awakener-0041",
   "aliases": [],
-  "descriptionTemplate": "In this turn, the next [Layer] Command Cards' Final DMG and Shield Generation +[StateArg1]%.",
+  "descriptionTemplate": "In this turn, the next [Layer] {plural:[Layer]|Command Card|Command Cards}' Final DMG and Shield Generation +[StateArg1]%.",
   "descriptionArgs": {
     "Layer": {
       "kind": "fixed",

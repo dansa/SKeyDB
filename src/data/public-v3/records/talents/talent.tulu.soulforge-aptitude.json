@@ -10,7 +10,7 @@
   "ownerAwakenerId": "awakener-0050",
   "family": "soulforge_aptitude",
   "maxLevel": 10,
-  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nEach Tentacle's attack increases Temporary {Tentacle DMG} by [Arg3]% of Tulu's ATK, up to [Arg4] times per turn.\nWhen there are 1/2/3 other {Lemurian} Awakeners in the team, all enemies receive 10%/25%/50% more {Tentacle DMG}.",
+  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nEach Tentacle's attack increases Temporary {Tentacle DMG} by [Arg3]% of Tulu's ATK, up to [Arg4] {plural:[Arg4]|time|times} per turn.\nWhen there are 1/2/3 other {Lemurian} Awakeners in the team, all enemies receive 10%/25%/50% more {Tentacle DMG}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "linear",

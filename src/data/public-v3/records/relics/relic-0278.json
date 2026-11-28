@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0489",
   "rarity": "N",
   "aliases": ["Stellar Brew+"],
-  "descriptionTemplate": "After every 5 uses of \"Exalt,\" the next [Arg1] Non-Derived Command Card takes effect 1 more time.",
+  "descriptionTemplate": "After every 5 uses of \"Exalt,\" the next [Arg1] {plural:[Arg1]|Non-Derived Command Card|Non-Derived Command Cards} takes effect 1 more time.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,7 +33,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "After every 5 uses of \"Exalt,\" the next [Arg1] Non-Derived Command Card takes effect 1 more time.",
+      "descriptionTemplate": "After every 5 uses of \"Exalt,\" the next [Arg1] {plural:[Arg1]|Non-Derived Command Card|Non-Derived Command Cards} takes effect 1 more time.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -55,7 +55,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "After every 5 uses of \"Exalt,\" the next [Arg1] Non-Derived Command Card takes effect 1 more time.",
+      "descriptionTemplate": "After every 5 uses of \"Exalt,\" the next [Arg1] {plural:[Arg1]|Non-Derived Command Card|Non-Derived Command Cards} takes effect 1 more time.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

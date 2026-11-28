@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG to all enemies [Arg5] times. Draw [Arg4] ~ [Arg3] cards at random; gain [Power:Arg2] {STR} for each card drawn.\n{overlay:Winner Takes All}",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG to all enemies [Arg5] {plural:[Arg5]|time|times}. Draw [Arg4] ~ [Arg3] {plural:[Arg3]|card|cards} at random; gain [Power:Arg2] {STR} for each card drawn.\n{overlay:Winner Takes All}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -51,7 +51,7 @@
       "ownerAwakenerId": "awakener-0043",
       "ownerAwakenerName": "Ryker",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG to all enemies [Arg5] times. Draw [Arg4] ~ [Arg3] cards at random; gain [Power:Arg2] {STR} for each card drawn.\n{overlay:Winner Takes All}\n{overlay:Certain Gain}"
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG to all enemies [Arg5] {plural:[Arg5]|time|times}. Draw [Arg4] ~ [Arg3] {plural:[Arg3]|card|cards} at random; gain [Power:Arg2] {STR} for each card drawn.\n{overlay:Winner Takes All}\n{overlay:Certain Gain}"
       }
     }
   ],

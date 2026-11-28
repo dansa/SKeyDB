@@ -14,7 +14,7 @@
   "variantCount": 1,
   "defaultVariantId": "orison-variant-0046",
   "aliases": [],
-  "descriptionTemplate": "When played, will take effect [Arg1] additional {plural:[Arg1]|time|times}, then {Exhaust}. {Aftershock}: Draw 2 cards.",
+  "descriptionTemplate": "When played, will take effect [Arg1] {plural:[Arg1]|additional time|additional times}, then {Exhaust}. {Aftershock}: Draw 2 cards.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -26,7 +26,7 @@
       "id": "orison-variant-0046",
       "name": "Abyss Echo",
       "tier": "Unique",
-      "descriptionTemplate": "When played, will take effect [Arg1] additional {plural:[Arg1]|time|times}, then {Exhaust}. {Aftershock}: Draw 2 cards.",
+      "descriptionTemplate": "When played, will take effect [Arg1] {plural:[Arg1]|additional time|additional times}, then {Exhaust}. {Aftershock}: Draw 2 cards.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

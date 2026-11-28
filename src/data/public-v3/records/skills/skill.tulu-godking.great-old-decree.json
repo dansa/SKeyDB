@@ -11,8 +11,12 @@
   "slot": "Skill2",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Command each Tentacle to attack all enemies once at [Arg6]% DMG. Other Awakeners gain [Energy:Arg8] Aliemus.\n{Resonance 3}: Other Awakeners gain another [Energy:Arg3] Aliemus.",
+  "descriptionTemplate": "Command all Tentacles to attack all enemies [Arg1] {plural:[Arg1]|time|times}, dealing [Arg6]% DMG. Other Awakeners gain [Energy:Arg8] Aliemus.\n{Resonance 3}: Other Awakeners gain [Energy:Arg3] Aliemus.",
   "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "1"
+    },
     "Arg3": {
       "kind": "fixed",
       "value": "5"
@@ -52,7 +56,7 @@
       "ownerAwakenerId": "awakener-0063",
       "ownerAwakenerName": "Tulu: Godking",
       "patch": {
-        "descriptionTemplate": "Command each Tentacle to attack all enemies once at [Arg6]% DMG. Other Awakeners gain [Energy:Arg8] Aliemus.\n{Resonance 3}: Other Awakeners gain another [Energy:Arg3] Aliemus.\nEach time Tulu triggers {Resonance}, the next {Great Old Decree}'s Command multiplier increases by 15 percentage points, up to five stacks."
+        "descriptionTemplate": "Command all Tentacles to attack all enemies [Arg1] {plural:[Arg1]|time|times}, dealing [Arg6]% DMG. Other Awakeners gain [Energy:Arg8] Aliemus.\n{Resonance 3}: Other Awakeners gain [Energy:Arg3] Aliemus.\nEach time Tulu triggers {Resonance}, the next {Great Old Decree}'s Command multiplier increases by 15 percentage points, up to five stacks."
       }
     }
   ],

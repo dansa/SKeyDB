@@ -9,6 +9,7 @@ import {
   getAwakenerSkillsForAwakener,
 } from './awakener-skills'
 import {getDerivedSkills} from './derived-skills'
+import {resolveDescriptionTemplate} from './description-args'
 
 async function getDetailedAwakenerSkills() {
   const skills = getAwakenerSkills()
@@ -104,9 +105,12 @@ describe('awakener-skills', () => {
     expect(strike24?.descriptionTemplate).toContain(
       'Depressed Persona: Gain an additional [DescArg1] Aliemus.',
     )
-    expect(strike24?.descriptionTemplate).toContain(
-      'Manic Persona: Deal [DescArg2] additional instance of DMG',
-    )
+    expect(
+      resolveDescriptionTemplate(
+        strike24?.descriptionTemplate ?? '',
+        strike24?.descriptionArgs ?? {},
+      ),
+    ).toContain('Manic Persona: Deal 1 additional instance of DMG')
     expect(frenzy24?.descriptionTemplate).toContain('obtain Temporary {Retain}')
     expect(frenzy24?.descriptionTemplate).toContain('Manic Persona: DMG instances +[DescArg2]')
     expect(twistedCarrionRevel?.descriptionTemplate).toContain(

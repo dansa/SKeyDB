@@ -11,7 +11,7 @@
   "slot": "Skill1",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG and an equal amount of {Poison}, which enjoys a [Arg4]% {Tentacle DMG} bonus. Generate [Arg2] Temporary Tentacles. {Tentacle DMG} +[TentaclePower:Arg3].",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG and an equal amount of {Poison}, which enjoys a [Arg4]% {Tentacle DMG} bonus. Generate [Arg2] {plural:[Arg2]|Temporary Tentacle|Temporary Tentacles}. {Tentacle DMG} +[TentaclePower:Arg3].",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

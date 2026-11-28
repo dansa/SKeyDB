@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Gain [Arg1] {STR}. After being played, accumulate [Arg2] stacks of {Warlust} for each instance of DMG received this turn.",
+  "descriptionTemplate": "Gain [Arg1] {STR}. After being played, accumulate [Arg2] {plural:[Arg2]|stack|stacks} of {Warlust} for each instance of DMG received this turn.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",

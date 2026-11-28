@@ -10,7 +10,7 @@
   "overlayType": "mechanic",
   "aliases": [],
   "textColor": "misc",
-  "descriptionTemplate": "·Odd-numbered turns: Final DMG dealt, {Fixed DMG}, Shield, and HP Recovery are all increased by [DescArg1]%.\nEven-numbered turns: Aliemus dealt is increased by [DescArg2]%.\nUpon gaining {Transcendence}, removes the holder's {Abyss} and grants other Awakeners {Abyss}.",
+  "descriptionTemplate": "Odd-numbered turns: Final DMG, {Fixed DMG}, Shield, and HP Recovery are all increased by [DescArg1]%.\nEven-numbered turns: Aliemus dealt is increased by [DescArg2]%.\nUpon gaining {Transcendence}, removes the holder's {Abyss} and grants other Awakeners {Abyss}.",
   "descriptionArgs": {
     "DescArg1": {
       "kind": "fixed",

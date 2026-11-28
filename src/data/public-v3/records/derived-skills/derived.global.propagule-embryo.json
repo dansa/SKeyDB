@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "When a {Caro} Realm Awakener uses Exalt, this can be consumed to trigger 1 {Devour} effect. After being played, choose an Awakener to gain [Energy:Arg1] Aliemus. The first time an Awakener consumes {Embryo} or {Scion of Purity} each turn, they gain [Arg3] stacks of {Crimson Frenzy}.\n{Destroy}.",
+  "descriptionTemplate": "When a {Caro} Realm Awakener uses Exalt, this can be consumed to trigger 1 {Devour} effect. After being played, choose an Awakener to gain [Energy:Arg1] Aliemus. The first time an Awakener consumes {Embryo} or {Scion of Purity} each turn, they gain [Arg3] {plural:[Arg3]|stack|stacks} of {Crimson Frenzy}.\n{Destroy}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",

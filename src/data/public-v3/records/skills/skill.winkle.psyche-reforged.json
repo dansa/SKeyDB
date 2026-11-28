@@ -33,7 +33,7 @@
       "ownerAwakenerId": "awakener-0053",
       "ownerAwakenerName": "Winkle",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield, discard all hands, for each card discarded, the Shield Generation +50% and gain [Block:Arg2] points of Delayed Shield. {Leap}: No longer discard cards and draw 2 cards, the Shield Generation +100%.",
+        "descriptionTemplate": "Gain [Block:Arg1] Shield, discard all hands, for each card discarded, the Shield Generation +50% and gain [Block:Arg2] {plural:[Block:Arg2]|point|points} of Delayed Shield. {Leap}: No longer discard cards and draw 2 cards, the Shield Generation +100%.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

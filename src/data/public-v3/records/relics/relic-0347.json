@@ -15,7 +15,7 @@
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0617",
   "aliases": [],
-  "descriptionTemplate": "{Furnace Charge}: Randomly select [Arg1] Command Card from each Awakener's Command Cards in {overlay:Ultra Space} and gain a Basic Copy of it, but shuffle [Arg2] Symptom Cards into the Draw Pile. {Annihilation Charge}: Heal HP equal to [Arg3]% of {Crimson Furnace}, but shuffle [Arg4] Symptom Cards into the Discard Pile.",
+  "descriptionTemplate": "{Furnace Charge}: Randomly select [Arg1] {plural:[Arg1]|Command Card|Command Cards} from each Awakener's Command Cards in {overlay:Ultra Space} and gain a Basic Copy of it, but shuffle [Arg2] {plural:[Arg2]|Symptom Card|Symptom Cards} into the Draw Pile. {Annihilation Charge}: Heal HP equal to [Arg3]% of {Crimson Furnace}, but shuffle [Arg4] {plural:[Arg4]|Symptom Card|Symptom Cards} into the Discard Pile.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -44,7 +44,7 @@
       "variantType": "STANDARD",
       "tier": "Cursed",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "{Furnace Charge}: Randomly select [Arg1] Command Card from each Awakener's Command Cards in {overlay:Ultra Space} and gain a Basic Copy of it, but shuffle [Arg2] Symptom Cards into the Draw Pile. {Annihilation Charge}: Heal HP equal to [Arg3]% of {Crimson Furnace}, but shuffle [Arg4] Symptom Cards into the Discard Pile.",
+      "descriptionTemplate": "{Furnace Charge}: Randomly select [Arg1] {plural:[Arg1]|Command Card|Command Cards} from each Awakener's Command Cards in {overlay:Ultra Space} and gain a Basic Copy of it, but shuffle [Arg2] {plural:[Arg2]|Symptom Card|Symptom Cards} into the Draw Pile. {Annihilation Charge}: Heal HP equal to [Arg3]% of {Crimson Furnace}, but shuffle [Arg4] {plural:[Arg4]|Symptom Card|Symptom Cards} into the Discard Pile.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

@@ -11,7 +11,7 @@
   "slot": "Rouse",
   "cardFamily": "rouse",
   "cardTypes": ["rouse"],
-  "descriptionTemplate": "Caecus gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle. Whenever Caecus plays 1 card, restore [Heal:Arg2] HP and gain [Counterattack:Arg3] stacks of {Counter}.",
+  "descriptionTemplate": "Caecus gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle. Whenever Caecus plays 1 card, restore [Heal:Arg2] HP and gain [Counterattack:Arg3] {plural:[Counterattack:Arg3]|stack|stacks} of {Counter}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -51,7 +51,7 @@
       "ownerAwakenerId": "awakener-0006",
       "ownerAwakenerName": "Caecus",
       "patch": {
-        "descriptionTemplate": "Caecus gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle. Whenever Caecus plays a card, restore [Heal:Arg2] HP and gain [Counterattack:Arg3] stacks of {Counter}. Command 1 Tentacle to attack an enemy and gain {Counter} equal to [Arg4]% of the DMG dealt.",
+        "descriptionTemplate": "Caecus gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle. Whenever Caecus plays a card, restore [Heal:Arg2] HP and gain [Counterattack:Arg3] {plural:[Counterattack:Arg3]|stack|stacks} of {Counter}. Command 1 Tentacle to attack an enemy and gain {Counter} equal to [Arg4]% of the DMG dealt.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

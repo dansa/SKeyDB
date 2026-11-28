@@ -37,7 +37,7 @@
       "ownerAwakenerId": "awakener-0036",
       "ownerAwakenerName": "Nautila",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG. Nautila obtains [Energy:Arg2] Aliemus. Obtain [Counterattack:Arg3] stacks of {Counter}.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG. Nautila obtains [Energy:Arg2] Aliemus. Obtain [Counterattack:Arg3] {plural:[Counterattack:Arg3]|stack|stacks} of {Counter}.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

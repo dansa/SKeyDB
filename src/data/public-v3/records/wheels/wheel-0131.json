@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0035",
   "ownerAwakenerName": "Murphy: Fauxborn",
   "lineupToken": "yn",
-  "descriptionTemplate": "{Team Unique}: Hand Limit +2. <Italic:(Does not stack with other Wheels.)>\nThe wielder's Keyflare Regen and their Exalt's Final DMG & Shield Generation +[StateArg1]%.\n{Tranquil Sea Charge}: the wielder gains [StateArg2] Aliemus.\n{Raging Waves Charge}: inflict [StateArg3] stacks of {Birth Ritual} on all enemies.",
+  "descriptionTemplate": "{Team Unique}: Hand Limit +2. <Italic:(Does not stack with other Wheels.)>\nThe wielder's Keyflare Regen and their Exalt's Final DMG & Shield Generation +[StateArg1]%.\n{Tranquil Sea Charge}: the wielder gains [StateArg2] Aliemus.\n{Raging Waves Charge}: inflict [StateArg3] {plural:[StateArg3]|stack|stacks} of {Birth Ritual} on all enemies.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

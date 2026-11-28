@@ -11,7 +11,7 @@
   "slot": "Rouse",
   "cardFamily": "rouse",
   "cardTypes": ["rouse"],
-  "descriptionTemplate": "Vortice gains [Arg5]% Base Aliemus. {Rouse}: Draw 1 {Reload!}. After Vortice Unleashes a {Pursuit}, the next Vortice Exalt additionally gains [Arg2]% {Tentacle DMG} Bonus, stacking up to [Arg3] times.",
+  "descriptionTemplate": "Vortice gains [Arg5]% Base Aliemus. {Rouse}: Draw 1 {Reload!}. After Vortice Unleashes a {Pursuit}, the next Vortice Exalt additionally gains [Arg2]% {Tentacle DMG} Bonus, stacking up to [Arg3] {plural:[Arg3]|time|times}.",
   "descriptionArgs": {
     "Arg2": {
       "kind": "scaling",

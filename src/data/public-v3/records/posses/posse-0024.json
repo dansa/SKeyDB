@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Special Ops: Elworth's Returnee",
   "realm": "CARO",
   "lineupToken": "E",
-  "descriptionTemplate": "Choose an Awakener; draw 2 of their Command Cards. Helot and Helot: Catena: Grant [Arg1] stacks of {Temporary Enhance} to one {derived:Bloodthirsty Flail} and one {Shattering Strike} in hand.",
+  "descriptionTemplate": "Choose an Awakener; draw 2 of their Command Cards. Helot and Helot: Catena: Grant [Arg1] {plural:[Arg1]|stack|stacks} of {Temporary Enhance} to one {derived:Bloodthirsty Flail} and one {Shattering Strike} in hand.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",

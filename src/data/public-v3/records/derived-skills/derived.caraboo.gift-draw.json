@@ -12,7 +12,7 @@
   "rootSkillId": "skill.caraboo.miracle-blessing",
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Draw [Arg1] cards.",
+  "descriptionTemplate": "Draw [Arg1] {plural:[Arg1]|card|cards}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",

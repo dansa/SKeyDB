@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Operation: Faded Legacy - Ch. 7 - Desire's Flow",
   "realm": "CARO",
   "lineupToken": "G",
-  "descriptionTemplate": "Choose a non-Derived Command Card in hand and create a Basic Copy of it. The copy has {Exhaust}. Grant its Awakener [Arg1] Aliemus. Thais: Gain [Arg2] stacks of {Crimson Frenzy}.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Choose a non-Derived Command Card in hand and create a Basic Copy of it. The copy has {Exhaust}. Grant its Awakener [Arg1] Aliemus. Thais: Gain [Arg2] {plural:[Arg2]|stack|stacks} of {Crimson Frenzy}.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",

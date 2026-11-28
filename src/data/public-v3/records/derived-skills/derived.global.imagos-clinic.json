@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "[Arg2] gains {Diagnosis}: This turn, each time the wielder takes Active or {Tentacle DMG}, they gain 1 stack of {Diagnostic Records} at the start of next turn: Each stack makes their \"Command Cards\" count as having [Arg3] {plural:[Arg3]|stack|stacks} of {Enhance}, stacking up to 5 times. Removed at turn end. Upon reaching 5/10/15/20/25 stacks, generate 1 {derived:Insect Taxidermy} and permanently place it in deck (currently [Arg4] stacks).",
+  "descriptionTemplate": "[Arg2] gains {Diagnosis}: This turn, each time the wielder takes Active or {Tentacle DMG}, they gain 1 stack of {Diagnostic Records} at the start of next turn: Each stack makes their \"Command Cards\" count as having [Arg3] {plural:[Arg3]|stack|stacks} of {Enhance}, stacking up to 5 times. Removed at turn end. Upon reaching 5/10/15/20/25 stacks, generate 1 {derived:Insect Taxidermy} and permanently place it in deck (currently [Arg4] {plural:[Arg4]|stack|stacks}).",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

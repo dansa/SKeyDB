@@ -10,7 +10,7 @@
   "ownerAwakenerId": "awakener-0038",
   "family": "gnostic_potential",
   "maxLevel": 5,
-  "descriptionTemplate": "This Awakener gains [Arg1] Levels of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+  "descriptionTemplate": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
   "descriptionArgs": {
     "Arg1": {
       "kind": "linear",

@@ -14,7 +14,7 @@
   "aliases": [],
   "iconId": "IconS_Buff_069",
   "textColor": "misc",
-  "descriptionTemplate": "After playing [DescArg1] Command Cards, enter the {Arithmetica Harmony} state.",
+  "descriptionTemplate": "After playing [DescArg1] {plural:[DescArg1]|Command Card|Command Cards}, enter the {Arithmetica Harmony} state.",
   "descriptionArgs": {
     "DescArg1": {
       "kind": "fixed",

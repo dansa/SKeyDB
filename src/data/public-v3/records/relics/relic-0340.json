@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0604",
   "rarity": "N",
   "aliases": ["Hyper Spectrum+"],
-  "descriptionTemplate": "After an {Aequor} Awakener deals Active DMG, {Ultra} Awakeners Final DMG +[Arg1]% this turn, stacking up to [Arg2] times.",
+  "descriptionTemplate": "After an {Aequor} Awakener deals Active DMG, {Ultra} Awakeners Final DMG +[Arg1]% this turn, stacking up to [Arg2] {plural:[Arg2]|time|times}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -38,7 +38,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "After an {Aequor} Awakener deals Active DMG, {Ultra} Awakeners Final DMG +[Arg1]% this turn, stacking up to [Arg2] times.",
+      "descriptionTemplate": "After an {Aequor} Awakener deals Active DMG, {Ultra} Awakeners Final DMG +[Arg1]% this turn, stacking up to [Arg2] {plural:[Arg2]|time|times}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -65,7 +65,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "After an {Aequor} Awakener deals Active DMG, {Ultra} Awakeners Final DMG +[Arg1]% this turn, stacking up to [Arg2] times.",
+      "descriptionTemplate": "After an {Aequor} Awakener deals Active DMG, {Ultra} Awakeners Final DMG +[Arg1]% this turn, stacking up to [Arg2] {plural:[Arg2]|time|times}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

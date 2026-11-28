@@ -8,6 +8,7 @@ import {
   getDerivedSkillsForAwakener,
   getDerivedSkillsForRootSkill,
 } from './derived-skills'
+import {resolveDescriptionTemplate} from './description-args'
 
 async function getDetailedDerivedSkills() {
   const derivedSkills = getDerivedSkills()
@@ -237,10 +238,10 @@ describe('derived-skills', () => {
       }),
     )
 
-    expect(getDerivedSkillById('derived.global.embryo', derivedSkills)).toEqual(
+    const embryo = getDerivedSkillById('derived.global.embryo', derivedSkills)
+    expect(embryo).toEqual(
       expect.objectContaining({
         displayName: 'Embryo',
-        descriptionTemplate: expect.stringContaining('[Arg4] stacks of {Crimson Frenzy}'),
         descriptionArgs: {
           Arg1: {kind: 'fixed', value: '30'},
           Arg2: {kind: 'fixed', value: '10', suffix: '%'},
@@ -250,6 +251,9 @@ describe('derived-skills', () => {
         cardKeywords: retainExhaustKeywords,
       }),
     )
+    expect(
+      resolveDescriptionTemplate(embryo?.descriptionTemplate ?? '', embryo?.descriptionArgs ?? {}),
+    ).toContain('10 stacks of {Crimson Frenzy}')
 
     expect(getDerivedSkillById('derived.global.silver-key-gleam', derivedSkills)).toEqual(
       expect.objectContaining({

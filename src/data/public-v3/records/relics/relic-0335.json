@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0594",
   "rarity": "N",
   "aliases": ["Interlocking Shears+"],
-  "descriptionTemplate": "After a Command Card enters {overlay:Ultra Space}, the Awakener that owns that Card gains [Arg1] stack(s) of {Crimson Frenzy}. Takes effect up to 2 times per turn.",
+  "descriptionTemplate": "After a Command Card enters {overlay:Ultra Space}, the Awakener that owns that Card gains [Arg1] {plural:[Arg1]|stack|stacks} of {Crimson Frenzy}. Takes effect up to 2 times per turn.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,7 +33,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "After a Command Card enters {overlay:Ultra Space}, the Awakener that owns that Card gains [Arg1] stack(s) of {Crimson Frenzy}. Takes effect up to 2 times per turn.",
+      "descriptionTemplate": "After a Command Card enters {overlay:Ultra Space}, the Awakener that owns that Card gains [Arg1] {plural:[Arg1]|stack|stacks} of {Crimson Frenzy}. Takes effect up to 2 times per turn.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -55,7 +55,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "After a Command Card enters {overlay:Ultra Space}, the Awakener that owns that Card gains [Arg1] stack(s) of {Crimson Frenzy}. Takes effect up to 2 times per turn.",
+      "descriptionTemplate": "After a Command Card enters {overlay:Ultra Space}, the Awakener that owns that Card gains [Arg1] {plural:[Arg1]|stack|stacks} of {Crimson Frenzy}. Takes effect up to 2 times per turn.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

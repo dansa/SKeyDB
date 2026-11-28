@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Psyche Deepdive: Sculpted Like a Song",
   "realm": "AEQUOR",
   "lineupToken": "n",
-  "descriptionTemplate": "Gain [Arg1] Arithmetica. At the start of your next turn, gain [Block:Arg2] Shield. If your current Realm is {Aequor} and you are in the {Surging Tides} stance, you no longer gain Shield; instead, generate [Arg3] Tentacles. \"Sanga\": Before the next time you play a Command Card for Sanga from your hand, it gains {Prepare} and {Retain}.",
+  "descriptionTemplate": "Gain [Arg1] Arithmetica. At the start of your next turn, gain [Block:Arg2] Shield. If your current Realm is {Aequor} and you are in the {Surging Tides} stance, you no longer gain Shield; instead, generate [Arg3] {plural:[Arg3]|Tentacle|Tentacles}. \"Sanga\": Before the next time you play a Command Card for Sanga from your hand, it gains {Prepare} and {Retain}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",

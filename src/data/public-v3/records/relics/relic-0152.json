@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0217",
   "rarity": "N",
   "aliases": ["Doctor's Case+"],
-  "descriptionTemplate": "At turn start, if HP is below 50%, Temporary DMG Amplification +[Arg1]%. If HP is below 25%, draw [Arg2] additional cards and gain [Arg2] Arithmetica.",
+  "descriptionTemplate": "At turn start, if HP is below 50%, Temporary DMG Amplification +[Arg1]%. If HP is below 25%, draw [Arg2] {plural:[Arg2]|additional card|additional cards} and gain [Arg2] Arithmetica.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -38,7 +38,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "At turn start, if HP is below 50%, Temporary DMG Amplification +[Arg1]%. If HP is below 25%, draw [Arg2] additional cards and gain [Arg2] Arithmetica.",
+      "descriptionTemplate": "At turn start, if HP is below 50%, Temporary DMG Amplification +[Arg1]%. If HP is below 25%, draw [Arg2] {plural:[Arg2]|additional card|additional cards} and gain [Arg2] Arithmetica.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -65,7 +65,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "At turn start, if HP is below 50%, Temporary DMG Amplification +[Arg1]%. If HP is below 25%, draw [Arg2] additional cards and gain [Arg2] Arithmetica.",
+      "descriptionTemplate": "At turn start, if HP is below 50%, Temporary DMG Amplification +[Arg1]%. If HP is below 25%, draw [Arg2] {plural:[Arg2]|additional card|additional cards} and gain [Arg2] Arithmetica.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

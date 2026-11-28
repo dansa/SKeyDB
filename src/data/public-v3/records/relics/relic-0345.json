@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0613",
   "rarity": "N",
   "aliases": ["Sound of Triumph+"],
-  "descriptionTemplate": "When {overlay:Dimension Shuttle} is triggered, gain [Arg1] stack(s) of {Tentacle Gathering}, and for Cards placed into {overlay:Ultra Space}, add the effect \"gain [Arg1] stack(s) of {Tentacle Gathering}\".",
+  "descriptionTemplate": "When {overlay:Dimension Shuttle} is triggered, gain [Arg1] {plural:[Arg1]|stack|stacks} of {Tentacle Gathering}, and for Cards placed into {overlay:Ultra Space}, add the effect \"gain [Arg1] {plural:[Arg1]|stack|stacks} of {Tentacle Gathering}\".",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,7 +33,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "When {overlay:Dimension Shuttle} is triggered, gain [Arg1] stack(s) of {Tentacle Gathering}, and for Cards placed into {overlay:Ultra Space}, add the effect \"gain [Arg1] stack(s) of {Tentacle Gathering}\".",
+      "descriptionTemplate": "When {overlay:Dimension Shuttle} is triggered, gain [Arg1] {plural:[Arg1]|stack|stacks} of {Tentacle Gathering}, and for Cards placed into {overlay:Ultra Space}, add the effect \"gain [Arg1] {plural:[Arg1]|stack|stacks} of {Tentacle Gathering}\".",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -55,7 +55,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "When {overlay:Dimension Shuttle} is triggered, gain [Arg1] stack(s) of {Tentacle Gathering}, and for Cards placed into {overlay:Ultra Space}, add the effect \"gain [Arg1] stack(s) of {Tentacle Gathering}\".",
+      "descriptionTemplate": "When {overlay:Dimension Shuttle} is triggered, gain [Arg1] {plural:[Arg1]|stack|stacks} of {Tentacle Gathering}, and for Cards placed into {overlay:Ultra Space}, add the effect \"gain [Arg1] {plural:[Arg1]|stack|stacks} of {Tentacle Gathering}\".",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

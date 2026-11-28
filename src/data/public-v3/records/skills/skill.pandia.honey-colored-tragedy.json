@@ -43,7 +43,7 @@
       "ownerAwakenerId": "awakener-0039",
       "ownerAwakenerName": "Pandia",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG to all enemies 2 times. Each stack of {Counter} increases DMG by [Arg2]. Obtain [Power:Arg3] {STR}. Obtain [Counterattack:Arg4] stacks of {Counter}.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG to all enemies 2 times. Each stack of {Counter} increases DMG by [Arg2]. Obtain [Power:Arg3] {STR}. Obtain [Counterattack:Arg4] {plural:[Counterattack:Arg4]|stack|stacks} of {Counter}.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

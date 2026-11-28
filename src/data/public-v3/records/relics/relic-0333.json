@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0590",
   "rarity": "N",
   "aliases": ["Effective Vision+"],
-  "descriptionTemplate": "Whenever 1 Tentacle attacks, accumulate 1 stack of {Vision}, up to 60 stacks. At the start of an {Ultra} Turn, consume all {Vision}; for every [Arg1] stack(s) consumed, Command Cards placed into your hand from {Ultra Space} gain [Arg2] stack(s) of {Singularity Beacon}.",
+  "descriptionTemplate": "Whenever 1 Tentacle attacks, accumulate 1 stack of {Vision}, up to 60 stacks. At the start of an {Ultra} Turn, consume all {Vision}; for every [Arg1] {plural:[Arg1]|stack|stacks} consumed, Command Cards placed into your hand from {Ultra Space} gain [Arg2] {plural:[Arg2]|stack|stacks} of {Singularity Beacon}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -37,7 +37,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "Whenever 1 Tentacle attacks, accumulate 1 stack of {Vision}, up to 60 stacks. At the start of an {Ultra} Turn, consume all {Vision}; for every [Arg1] stack(s) consumed, Command Cards placed into your hand from {Ultra Space} gain [Arg2] stack(s) of {Singularity Beacon}.",
+      "descriptionTemplate": "Whenever 1 Tentacle attacks, accumulate 1 stack of {Vision}, up to 60 stacks. At the start of an {Ultra} Turn, consume all {Vision}; for every [Arg1] {plural:[Arg1]|stack|stacks} consumed, Command Cards placed into your hand from {Ultra Space} gain [Arg2] {plural:[Arg2]|stack|stacks} of {Singularity Beacon}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -63,7 +63,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "Whenever 1 Tentacle attacks, accumulate 1 stack of {Vision}, up to 60 stacks. At the start of an {Ultra} Turn, consume all {Vision}; for every [Arg1] stack(s) consumed, Command Cards placed into your hand from {Ultra Space} gain [Arg2] stack(s) of {Singularity Beacon}.",
+      "descriptionTemplate": "Whenever 1 Tentacle attacks, accumulate 1 stack of {Vision}, up to 60 stacks. At the start of an {Ultra} Turn, consume all {Vision}; for every [Arg1] {plural:[Arg1]|stack|stacks} consumed, Command Cards placed into your hand from {Ultra Space} gain [Arg2] {plural:[Arg2]|stack|stacks} of {Singularity Beacon}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

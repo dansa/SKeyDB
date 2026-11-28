@@ -11,7 +11,7 @@
   "slot": "Strike",
   "cardFamily": "command",
   "cardTypes": ["strike"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG. \"24\" obtains [Energy:Arg2] Aliemus.\nDepressed Persona: Gain an additional [DescArg1] Aliemus. Manic Persona: Deal [DescArg2] additional instance of DMG",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG. \"24\" obtains [Energy:Arg2] Aliemus.\nDepressed Persona: Gain an additional [DescArg1] Aliemus. Manic Persona: Deal [DescArg2] {plural:[DescArg2]|additional instance|additional instances} of DMG",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

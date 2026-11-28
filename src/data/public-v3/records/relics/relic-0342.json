@@ -15,7 +15,7 @@
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0608",
   "aliases": [],
-  "descriptionTemplate": "Max HP +[Arg1]%, Tentacle Limit +[Arg2]. At turn start, gain {Crimson Furnace} equal to [Arg3]% of lost HP, and generate [Arg4] Tentacles. Arithmetica Limit -[Arg5], Draw count at turn start -[Arg6].",
+  "descriptionTemplate": "Max HP +[Arg1]%, Tentacle Limit +[Arg2]. At turn start, gain {Crimson Furnace} equal to [Arg3]% of lost HP, and generate [Arg4] {plural:[Arg4]|Tentacle|Tentacles}. Arithmetica Limit -[Arg5], Draw count at turn start -[Arg6].",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -53,7 +53,7 @@
       "variantType": "STANDARD",
       "tier": "Cursed",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "Max HP +[Arg1]%, Tentacle Limit +[Arg2]. At turn start, gain {Crimson Furnace} equal to [Arg3]% of lost HP, and generate [Arg4] Tentacles. Arithmetica Limit -[Arg5], Draw count at turn start -[Arg6].",
+      "descriptionTemplate": "Max HP +[Arg1]%, Tentacle Limit +[Arg2]. At turn start, gain {Crimson Furnace} equal to [Arg3]% of lost HP, and generate [Arg4] {plural:[Arg4]|Tentacle|Tentacles}. Arithmetica Limit -[Arg5], Draw count at turn start -[Arg6].",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

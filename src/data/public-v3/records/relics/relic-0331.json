@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0586",
   "rarity": "N",
   "aliases": ["Sunken Device+"],
-  "descriptionTemplate": "At turn start, for each Permanent Tentacle, all Awakeners gain [Arg1] stack(s) of {Crimson Frenzy}, up to [Arg2] stacks.",
+  "descriptionTemplate": "At turn start, for each Permanent Tentacle, all Awakeners gain [Arg1] {plural:[Arg1]|stack|stacks} of {Crimson Frenzy}, up to [Arg2] {plural:[Arg2]|stack|stacks}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -37,7 +37,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "At turn start, for each Permanent Tentacle, all Awakeners gain [Arg1] stack(s) of {Crimson Frenzy}, up to [Arg2] stacks.",
+      "descriptionTemplate": "At turn start, for each Permanent Tentacle, all Awakeners gain [Arg1] {plural:[Arg1]|stack|stacks} of {Crimson Frenzy}, up to [Arg2] {plural:[Arg2]|stack|stacks}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -63,7 +63,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "At turn start, for each Permanent Tentacle, all Awakeners gain [Arg1] stack(s) of {Crimson Frenzy}, up to [Arg2] stacks.",
+      "descriptionTemplate": "At turn start, for each Permanent Tentacle, all Awakeners gain [Arg1] {plural:[Arg1]|stack|stacks} of {Crimson Frenzy}, up to [Arg2] {plural:[Arg2]|stack|stacks}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

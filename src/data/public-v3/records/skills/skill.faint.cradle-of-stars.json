@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "[{Devour}: Place 1 {Sprouting Bud} with 0 Arithmetica Cost into Hand and add {Exhaust}. {Weakness} all enemies for 2 turns.] Gain [Counterattack:Arg1] stacks of {Counter}. If {Death Resistance} is below [Arg2]%, +[Arg3]%, with an additional +1% for each stack of {Crimson Frenzy}. Dispel your own {Fragile}.",
+  "descriptionTemplate": "[{Devour}: Place 1 {Sprouting Bud} with 0 Arithmetica Cost into Hand and add {Exhaust}. {Weakness} all enemies for 2 turns.] Gain [Counterattack:Arg1] {plural:[Counterattack:Arg1]|stack|stacks} of {Counter}. If {Death Resistance} is below [Arg2]%, +[Arg3]%, with an additional +1% for each stack of {Crimson Frenzy}. Dispel your own {Fragile}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

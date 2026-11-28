@@ -15,7 +15,7 @@
   "aliases": [],
   "iconId": "IconS_Buff_093",
   "textColor": "damage",
-  "descriptionTemplate": "Each stack increases the Final DMG of Ogier: Oathbound's Command Cards by 33% and reduces turn-start draw by 1. Max [DescArg1] stacks. {Undertow} persists between battles.",
+  "descriptionTemplate": "Each stack increases the Final DMG of Ogier: Oathbound's Command Cards by 33% and reduces turn-start draw by 1. Max [DescArg1] {plural:[DescArg1]|stack|stacks}. {Undertow} persists between battles.",
   "descriptionArgs": {
     "DescArg1": {
       "kind": "fixed",

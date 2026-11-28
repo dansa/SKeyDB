@@ -18,7 +18,7 @@
   "mainstatKey": "REALM_MASTERY",
   "lineupToken": "zk",
   "searchTags": ["Draw", "Sigil Gain"],
-  "descriptionTemplate": "{Team Unique}: After an exploration begins, gain [StateArg1] Black Sigils and generate 1 {derived:Next Time It Rains} to add to your deck.",
+  "descriptionTemplate": "{Team Unique}: After an exploration begins, gain [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils} and generate 1 {derived:Next Time It Rains} to add to your deck.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

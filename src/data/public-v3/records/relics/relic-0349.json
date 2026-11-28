@@ -15,7 +15,7 @@
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0620",
   "aliases": [],
-  "descriptionTemplate": "Tentacle Limit -[Arg1], {overlay:Ultra Space} limit +[Arg2]. At turn start, gain [Arg3] stack(s) of Temporary {Singularity Prism}, and {Tentacle DMG} +[Arg4]. After entering an {Ultra} Turn, trigger the above start-of-turn effect 1 additional time.",
+  "descriptionTemplate": "Tentacle Limit -[Arg1], {overlay:Ultra Space} limit +[Arg2]. At turn start, gain [Arg3] {plural:[Arg3]|stack|stacks} of Temporary {Singularity Prism}, and {Tentacle DMG} +[Arg4]. After entering an {Ultra} Turn, trigger the above start-of-turn effect 1 additional time.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -46,7 +46,7 @@
       "variantType": "STANDARD",
       "tier": "Cursed",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "Tentacle Limit -[Arg1], {overlay:Ultra Space} limit +[Arg2]. At turn start, gain [Arg3] stack(s) of Temporary {Singularity Prism}, and {Tentacle DMG} +[Arg4]. After entering an {Ultra} Turn, trigger the above start-of-turn effect 1 additional time.",
+      "descriptionTemplate": "Tentacle Limit -[Arg1], {overlay:Ultra Space} limit +[Arg2]. At turn start, gain [Arg3] {plural:[Arg3]|stack|stacks} of Temporary {Singularity Prism}, and {Tentacle DMG} +[Arg4]. After entering an {Ultra} Turn, trigger the above start-of-turn effect 1 additional time.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

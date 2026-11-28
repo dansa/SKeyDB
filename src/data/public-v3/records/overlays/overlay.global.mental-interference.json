@@ -10,6 +10,6 @@
   "overlayType": "mechanic",
   "aliases": [],
   "textColor": "misc",
-  "descriptionTemplate": "Unable to act. Remove 1 stack of {Mental Interference} at turn end. After all stacks are removed, the next time this Awakener releases an Exalt, it is treated as an Over-Exaltation. If it is already an Over-Exaltation when released, instead restore 100% Base Aliemus.",
+  "descriptionTemplate": "Unable to act. Remove 1 stack of {Mental Interference} at turn end. After all stacks are removed, the next time this Awakener releases an Exalt, it is treated as an {Over-Exalt}. If it is already an {Over-Exalt} when released, instead restore 100% Base Aliemus.",
   "descriptionArgs": {}
 }

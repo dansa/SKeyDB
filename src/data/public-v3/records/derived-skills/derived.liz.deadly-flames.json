@@ -12,7 +12,7 @@
   "rootSkillId": "skill.liz.omens-descent",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Deal [Damage:Arg2] {Pierce DMG} to a random enemy [Arg1] times. Inflict {Poison} equal to [Arg3]% of the damage. May be played with insufficient Arithmetica. In that case, gain [Energy:Arg4] Aliemus and {Exhaust} this card instead.",
+  "descriptionTemplate": "Deal [Damage:Arg2] {Pierce DMG} to a random enemy [Arg1] {plural:[Arg1]|time|times}. Inflict {Poison} equal to [Arg3]% of the damage. May be played with insufficient Arithmetica. In that case, gain [Energy:Arg4] Aliemus and {Exhaust} this card instead.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",

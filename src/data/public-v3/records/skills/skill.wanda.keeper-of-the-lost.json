@@ -11,7 +11,7 @@
   "slot": "Skill1",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Gain [Counterattack:Arg1] stacks of {Counter}. Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg2]. {Leap}: Consume 5 stacks of {Dreamlure}. If successful, gain [Arg3] additional stacks of {Counter}; otherwise, gain 2 stacks of {Dreamlure}.",
+  "descriptionTemplate": "Gain [Counterattack:Arg1] {plural:[Counterattack:Arg1]|stack|stacks} of {Counter}. Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg2]. {Leap}: Consume 5 stacks of {Dreamlure}. If successful, gain [Arg3] {plural:[Arg3]|additional stack|additional stacks} of {Counter}; otherwise, gain 2 stacks of {Dreamlure}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -34,7 +34,7 @@
   },
   "cardKeywords": [],
   "cost": "4",
-  "lore": "She planted decay in the center of the lake, luring lost travelers to their doom.\nThe bard said:\nJust like opening a corner of a gift box, rare treasures gleam with brilliance.\nJust like unveiling a corner of a curtain, lingering songs are sung with passion.",
+  "lore": "She planted decay in the center of the lake, luring lost travelers to their doom.\nThe bard said:\nJust like opening a corner of a gift box, rare treasures gleam with brilliance.\nJust like unveiling a corner of a curtain, lingering songs are sung with passion",
   "upgrades": [
     {
       "id": "upgrade.enlighten.wanda.the-revelation.skill.wanda.keeper-of-the-lost",

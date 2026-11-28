@@ -11,7 +11,7 @@
   "slot": "Strike",
   "cardFamily": "command",
   "cardTypes": ["strike"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG [Arg3] times. Lotan: Cetarchon gains [Energy:Arg2] Aliemus.",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG [Arg3] {plural:[Arg3]|time|times}. Lotan: Cetarchon gains [Energy:Arg2] Aliemus.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -41,7 +41,7 @@
       "ownerAwakenerId": "awakener-0059",
       "ownerAwakenerName": "Lotan: Cetarchon",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG [Arg3] times. Lotan: Cetarchon gains [Energy:Arg2] Aliemus. Draw 1 {Short Blade: Devour} the first time this card is played each turn."
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG [Arg3] {plural:[Arg3]|time|times}. Lotan: Cetarchon gains [Energy:Arg2] Aliemus. Draw 1 {Short Blade: Devour} the first time this card is played each turn."
       }
     }
   ],

@@ -11,7 +11,7 @@
   "slot": "Skill2",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Deal [Damage:Arg2] {Pierce DMG} [Arg1] times. Inflict {Poison} equal to [Arg3]% of the damage. At turn end, if in hand or {overlay:Ultra Space}, upgrade to {derived:Corrupted Flames}. May be played with insufficient Arithmetica. In that case, gain [Energy:Arg4] Aliemus and {Exhaust} this card instead.",
+  "descriptionTemplate": "Deal [Damage:Arg2] {Pierce DMG} [Arg1] {plural:[Arg1]|time|times}. Inflict {Poison} equal to [Arg3]% of the damage. At turn end, if in hand or {overlay:Ultra Space}, upgrade to {derived:Corrupted Flames}. May be played with insufficient Arithmetica. In that case, gain [Energy:Arg4] Aliemus and {Exhaust} this card instead.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
