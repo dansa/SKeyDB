@@ -304,6 +304,19 @@ describe('parseRichDescription', () => {
     },
   )
 
+  it('preserves the visible label and target ID of an explicit base skill', () => {
+    expect(
+      parseRichDescription('{skill:skill.arachne.eternal-weave|Eternal Weave}', EMPTY_CARDS),
+    ).toEqual([
+      {
+        type: 'skill',
+        name: 'Eternal Weave',
+        referenceKind: 'skill',
+        referenceId: 'skill.arachne.eternal-weave',
+      },
+    ])
+  })
+
   it('parses typed Orison and Relic tokens as explicit family references', () => {
     const result = parseRichDescription(
       '{orison:Insight} and {relic:Malignant Child}.',
