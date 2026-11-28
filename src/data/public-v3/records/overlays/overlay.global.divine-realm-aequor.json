@@ -9,6 +9,6 @@
   },
   "overlayType": "realm",
   "aliases": ["Divine Realm: Aequor"],
-  "descriptionTemplate": "When certain Awakeners are in the team, the {Aequor} Realm ascends to {Benthos: Aequor}. {Tentacle DMG} is changed to 5% of the team's Max HP. Team DMG Amplification +50% after exploration begins; this effect is doubled if the team is entirely {Aequor} and {Chaos} Awakeners, though no additional starting Tentacles are obtained. Tentacle Gathering is removed, {Benthos: Tentacle Stance} replaces the standard Tentacle Stance, and Realm Mastery is counted as {Benthos: Aequor Mastery}.",
+  "descriptionTemplate": "When certain Awakeners are in the team, the {Aequor} Realm ascends to {Benthos: Aequor}. {Tentacle DMG} is changed to 5% of the team's Max HP. Team DMG Amplification +50% after exploration begins. If the team consists only of {Aequor} and/or classic {Chaos} Awakeners, gain 250 Realm Mastery at battle start and double this DMG Amplification and the mastery effect. No additional starting Tentacles are obtained. {Tentacle Gathering} is removed, {Benthos: Tentacle Stance} replaces the standard Tentacle Stance, and Realm Mastery is counted as {Benthos: Aequor Mastery}.",
   "descriptionArgs": {}
 }

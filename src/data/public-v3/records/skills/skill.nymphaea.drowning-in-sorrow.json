@@ -30,6 +30,10 @@
   "cardKeywords": [
     {
       "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.prepare",
+      "value": 1
     }
   ],
   "cost": "1",

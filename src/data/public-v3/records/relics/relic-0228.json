@@ -14,7 +14,7 @@
   "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0380",
-  "rarity": "SSR",
+  "rarity": "SR",
   "aliases": [],
   "descriptionTemplate": "At battle start, shuffle a {Forbidden Truth} into the deck. Draw +[Arg1] each turn. After playing a Command Card, randomly grant {Perception Warp} to [Arg2] Command Cards each in the hand, Draw Pile, and Discard Pile that do not already have {Perception Warp}.",
   "descriptionArgs": {
@@ -36,7 +36,7 @@
       "variantType": "EVENT",
       "tier": "Special",
       "category": "EVENT",
-      "rarity": "SSR",
+      "rarity": "SR",
       "descriptionTemplate": "At battle start, shuffle a {Forbidden Truth} into the deck. Draw +[Arg1] each turn. After playing a Command Card, randomly grant {Perception Warp} to [Arg2] Command Cards each in the hand, Draw Pile, and Discard Pile that do not already have {Perception Warp}.",
       "descriptionArgs": {
         "Arg1": {

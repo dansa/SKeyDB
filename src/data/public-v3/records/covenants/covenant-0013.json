@@ -25,7 +25,7 @@
     },
     {
       "set": 6,
-      "descriptionTemplate": "{Team Unique}: at turn end, gain Keyflare equal to 200% of the wielder's Keyflare Regen. If the current Realm is {Caro}, the effect changes to: for every 5 points of Keyflare Regen, {Embryo Fusion} +1.",
+      "descriptionTemplate": "{Team Unique}: at turn end, gain Keyflare equal to 200% of the wielder's Keyflare Regen. If the current Realm is {Caro}, the effect changes to: for every 5 points of Keyflare Regen, {Embryo Fusion} +1. {Embryo Fusion} gained increases as HP falls, up to a 100% increase.",
       "descriptionArgs": {}
     }
   ],

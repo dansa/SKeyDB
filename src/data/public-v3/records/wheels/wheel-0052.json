@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0017",
   "ownerAwakenerName": "Faros",
   "lineupToken": "v",
-  "descriptionTemplate": "{Team Unique}: The wielder's \"Strike\" s have a [StateArg1]% chance to generate 1 Arithmetica and trigger 10% of each enemy's {Poison}. This effect triggers only once each turn.\nIf the Realm includes {Aequor}, this effect also triggers 1 Tentacle attack.",
+  "descriptionTemplate": "{Team Unique}: The wielder's \"Strike\" s have a [StateArg1]% chance to generate 1 Arithmetica and trigger 10% of each enemy's {Poison}. If the current Realm is {Aequor} command 1 Tentacle to attack an enemy when this Effect triggers. This Effect can only trigger once per turn.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

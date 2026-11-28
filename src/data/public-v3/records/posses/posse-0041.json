@@ -21,7 +21,7 @@
       "kind": "computed",
       "formulaKey": "primordiaPosseScaled",
       "baseFormula": "fixed",
-      "baseValue": 20.0,
+      "baseValue": 50.0,
       "rounding": "ceil",
       "inputs": ["realmMasteryFinal", "primordiaAllChaosTeam"],
       "suffix": "%",

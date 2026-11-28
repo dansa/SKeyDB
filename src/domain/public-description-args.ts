@@ -1,4 +1,4 @@
-import {resolveAccountLevelCurveEntry} from './gameplay-math-metadata'
+import {archiveMarkCurve, resolveAccountLevelCurveEntry} from './gameplay-math-metadata'
 import type {
   PublicComputedDescriptionArg,
   PublicPrimordiaPosseScaledComputedDescriptionArg,
@@ -38,6 +38,7 @@ export interface PublicScaledFormulaBreakdown {
   baseLabelPlacement: 'before' | 'after'
   baseValue: number
   ownedPosseCount: number | null
+  archiveMarkBonusPercent: number | null
   ownedPosseMultiplier: number | null
   multiplier: number | null
 }
@@ -105,8 +106,18 @@ export function getPublicScaledFormulaBreakdown(
 ): PublicScaledFormulaBreakdown {
   const resolvedContext = {...buildPublicFormulaContext(), ...context}
   const curve = resolveAccountLevelCurveEntry(resolvedContext.accountLevel)
-  const ownedPosseCount = Math.min(resolvedContext.ownedPosseCount ?? 0, 50)
-  const ownedPosseMultiplier = 1 + ownedPosseCount * 0.01
+  const count = resolvedContext.ownedPosseCount ?? 0
+  const ownedPosseCount = Number.isFinite(count) ? Math.max(0, Math.floor(count)) : 0
+  const archiveMarkBonusPercent = archiveMarkCurve
+    ? Math.min(
+        archiveMarkCurve.maxPercent,
+        Math.min(ownedPosseCount, archiveMarkCurve.firstTierCount) *
+          archiveMarkCurve.firstTierPercent +
+          Math.max(ownedPosseCount - archiveMarkCurve.firstTierCount, 0) *
+            archiveMarkCurve.additionalPercent,
+      )
+    : Math.min(ownedPosseCount, 50)
+  const ownedPosseMultiplier = 1 + archiveMarkBonusPercent / 100
   const multiplier =
     typeof arg.multiplier === 'number' && Number.isFinite(arg.multiplier) ? arg.multiplier : null
 
@@ -119,6 +130,7 @@ export function getPublicScaledFormulaBreakdown(
         baseLabelPlacement: 'after',
         baseValue: curve.stageGrow,
         ownedPosseCount: null,
+        archiveMarkBonusPercent: null,
         ownedPosseMultiplier: null,
         multiplier,
       }
@@ -130,6 +142,7 @@ export function getPublicScaledFormulaBreakdown(
         baseLabelPlacement: 'before',
         baseValue: curve.hpMultiplier,
         ownedPosseCount: null,
+        archiveMarkBonusPercent: null,
         ownedPosseMultiplier: null,
         multiplier,
       }
@@ -141,6 +154,7 @@ export function getPublicScaledFormulaBreakdown(
         baseLabelPlacement: 'before',
         baseValue: curve.stageGrow,
         ownedPosseCount,
+        archiveMarkBonusPercent,
         ownedPosseMultiplier,
         multiplier,
       }
@@ -152,6 +166,7 @@ export function getPublicScaledFormulaBreakdown(
         baseLabelPlacement: 'before',
         baseValue: curve.stageGrow * (curve.accountDamagePower / 100),
         ownedPosseCount,
+        archiveMarkBonusPercent,
         ownedPosseMultiplier,
         multiplier,
       }
@@ -163,6 +178,7 @@ export function getPublicScaledFormulaBreakdown(
         baseLabelPlacement: 'before',
         baseValue: curve.accountDamagePower / 100,
         ownedPosseCount,
+        archiveMarkBonusPercent,
         ownedPosseMultiplier,
         multiplier,
       }

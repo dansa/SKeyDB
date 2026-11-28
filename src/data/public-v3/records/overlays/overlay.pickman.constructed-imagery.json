@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.pickman.constructed-imagery",
+  "name": "Constructed Imagery",
+  "route": {
+    "slug": "constructed-imagery",
+    "canonicalPath": "/database/awakeners/pickman/overlays/constructed-imagery"
+  },
+  "overlayType": "mechanic",
+  "ownerAwakenerId": "awakener-0040",
+  "aliases": [],
+  "textColor": "misc",
+  "descriptionTemplate": "Contains the following \"Imagery\": Sun, Stars, Spring, Verse, Butterfly, Cloud, Bouquet, Cat.",
+  "descriptionArgs": {},
+  "ownerAwakenerName": "Pickman"
+}

@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0001",
   "ownerAwakenerName": "24",
   "lineupToken": "xP",
-  "descriptionTemplate": "{Team Unique}: The wielder switches to the Silver Cod Persona after exploration begins. They will switch between the Silver Cod and Cat Personas after using Exalt.\nSilver Cod: Gain [StateArg1] Keyflare after dealing Active DMG. Cat: Gain a Temporary Crit. DMG increase of +[StateArg2]% after dealing Active DMG. These effects share a maximum of 5 triggers per turn.",
+  "descriptionTemplate": "{Team Unique}: The wielder switches to the Silver Cod Persona after exploration begins. They will switch between the Silver Cod and Cat Personas after using Exalt.\nSilver Cod: Gain [StateArg1] Keyflare after dealing Active DMG. Cat: Gain a Temporary Crit. DMG increase of +[StateArg2]% after dealing Active DMG. These effects share a maximum of 5 triggers per turn. If equipped by 24, Affinity gained from investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Manifold Healing\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
@@ -28,6 +28,11 @@
     "StateArg2": {
       "kind": "scaling",
       "values": ["1", "2", "3", "4"],
+      "suffix": "%"
+    },
+    "StateArg3": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

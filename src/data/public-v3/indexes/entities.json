@@ -2271,7 +2271,7 @@
     "derived.daffodil.thousand-mirage-counter": {
       "kind": "derivedSkill",
       "id": "derived.daffodil.thousand-mirage-counter",
-      "name": "Thousand Mirage",
+      "name": "Thousand Mirage – Mirror",
       "route": {
         "slug": "thousand-mirage-counter",
         "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-counter"
@@ -2282,7 +2282,7 @@
     "derived.daffodil.thousand-mirage-damage": {
       "kind": "derivedSkill",
       "id": "derived.daffodil.thousand-mirage-damage",
-      "name": "Thousand Mirage",
+      "name": "Thousand Mirage – Scythe",
       "route": {
         "slug": "thousand-mirage-damage",
         "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-damage"
@@ -2613,7 +2613,7 @@
     "derived.daffodil.thousand-mirage-poison": {
       "kind": "derivedSkill",
       "id": "derived.daffodil.thousand-mirage-poison",
-      "name": "Thousand Mirage",
+      "name": "Thousand Mirage – Miasma",
       "route": {
         "slug": "thousand-mirage-poison",
         "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-poison"
@@ -3203,6 +3203,15 @@
         "canonicalPath": "/database/derived-skills/remembrance-utopian-veil"
       }
     },
+    "derived.global.memory-resonance": {
+      "kind": "derivedSkill",
+      "id": "derived.global.memory-resonance",
+      "name": "Memory Resonance",
+      "route": {
+        "slug": "memory-resonance",
+        "canonicalPath": "/database/derived-skills/memory-resonance"
+      }
+    },
     "derived.global.mortal-sojourn": {
       "kind": "derivedSkill",
       "id": "derived.global.mortal-sojourn",
@@ -3354,6 +3363,15 @@
       "route": {
         "slug": "solidify",
         "canonicalPath": "/database/derived-skills/solidify"
+      }
+    },
+    "derived.global.soul-devour": {
+      "kind": "derivedSkill",
+      "id": "derived.global.soul-devour",
+      "name": "Soul Devour",
+      "route": {
+        "slug": "soul-devour",
+        "canonicalPath": "/database/derived-skills/soul-devour"
       }
     },
     "derived.global.soul-synchronization": {
@@ -5717,7 +5735,7 @@
     "enlighten.horla.blossoms-and-verses-reunited": {
       "kind": "enlighten",
       "id": "enlighten.horla.blossoms-and-verses-reunited",
-      "name": "Blossoms and Verses Reunited",
+      "name": "Blossoms and Verses",
       "route": {
         "slug": "blossoms-and-verses-reunited",
         "canonicalPath": "/database/awakeners/horla/enlightens/blossoms-and-verses-reunited"
@@ -7913,7 +7931,7 @@
     "enlighten.wanda.salvations-hand": {
       "kind": "enlighten",
       "id": "enlighten.wanda.salvations-hand",
-      "name": "Salvation's Hand",
+      "name": "Venus and Fur",
       "route": {
         "slug": "salvations-hand",
         "canonicalPath": "/database/awakeners/wanda/enlightens/salvations-hand"
@@ -8369,6 +8387,30 @@
       },
       "orisonType": "SPECIAL"
     },
+    "overlay.24.depressed-persona": {
+      "kind": "overlay",
+      "id": "overlay.24.depressed-persona",
+      "name": "Depressed Persona",
+      "route": {
+        "slug": "depressed-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/depressed-persona"
+      },
+      "ownerAwakenerId": "awakener-0001",
+      "ownerAwakenerName": "24",
+      "overlayType": "mechanic"
+    },
+    "overlay.24.manic-persona": {
+      "kind": "overlay",
+      "id": "overlay.24.manic-persona",
+      "name": "Manic Persona",
+      "route": {
+        "slug": "manic-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/manic-persona"
+      },
+      "ownerAwakenerId": "awakener-0001",
+      "ownerAwakenerName": "24",
+      "overlayType": "mechanic"
+    },
     "overlay.24.realm-and-persona": {
       "kind": "overlay",
       "id": "overlay.24.realm-and-persona",
@@ -8634,6 +8676,16 @@
       "route": {
         "slug": "abyss",
         "canonicalPath": "/database/overlays/abyss"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.abyssal-energy": {
+      "kind": "overlay",
+      "id": "overlay.global.abyssal-energy",
+      "name": "Abyssal Energy",
+      "route": {
+        "slug": "abyssal-energy",
+        "canonicalPath": "/database/overlays/abyssal-energy"
       },
       "overlayType": "mechanic"
     },
@@ -9095,6 +9147,16 @@
       },
       "overlayType": "mechanic"
     },
+    "overlay.global.fateful-cage": {
+      "kind": "overlay",
+      "id": "overlay.global.fateful-cage",
+      "name": "Fateful Cage",
+      "route": {
+        "slug": "fateful-cage",
+        "canonicalPath": "/database/overlays/fateful-cage"
+      },
+      "overlayType": "mechanic"
+    },
     "overlay.global.final-rule": {
       "kind": "overlay",
       "id": "overlay.global.final-rule",
@@ -9158,6 +9220,36 @@
       },
       "assets": {
         "icon": "asset-overlay.global.fragile-icon"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.fullness": {
+      "kind": "overlay",
+      "id": "overlay.global.fullness",
+      "name": "Fullness",
+      "route": {
+        "slug": "fullness",
+        "canonicalPath": "/database/overlays/fullness"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.gauntward-escort": {
+      "kind": "overlay",
+      "id": "overlay.global.gauntward-escort",
+      "name": "Escort",
+      "route": {
+        "slug": "escort",
+        "canonicalPath": "/database/overlays/escort"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.gauntward-hunt": {
+      "kind": "overlay",
+      "id": "overlay.global.gauntward-hunt",
+      "name": "Hunt",
+      "route": {
+        "slug": "hunt",
+        "canonicalPath": "/database/overlays/hunt"
       },
       "overlayType": "mechanic"
     },
@@ -9347,16 +9439,13 @@
       },
       "overlayType": "realm"
     },
-    "overlay.global.propagation-frenzy": {
+    "overlay.global.pure-aequor": {
       "kind": "overlay",
-      "id": "overlay.global.propagation-frenzy",
-      "name": "Propagation Fiesta",
+      "id": "overlay.global.pure-aequor",
+      "name": "Pure Aequor",
       "route": {
-        "slug": "propagation-frenzy",
-        "canonicalPath": "/database/overlays/propagation-frenzy"
-      },
-      "assets": {
-        "icon": "asset-overlay.global.propagation-frenzy-icon"
+        "slug": "pure-aequor",
+        "canonicalPath": "/database/overlays/pure-aequor"
       },
       "overlayType": "mechanic"
     },
@@ -9766,6 +9855,16 @@
       },
       "overlayType": "mechanic"
     },
+    "overlay.global.unyielding-heart": {
+      "kind": "overlay",
+      "id": "overlay.global.unyielding-heart",
+      "name": "Unyielding Heart",
+      "route": {
+        "slug": "unyielding-heart",
+        "canonicalPath": "/database/overlays/unyielding-heart"
+      },
+      "overlayType": "mechanic"
+    },
     "overlay.global.usable-x-times": {
       "kind": "overlay",
       "id": "overlay.global.usable-x-times",
@@ -9773,6 +9872,16 @@
       "route": {
         "slug": "usable-x-times",
         "canonicalPath": "/database/overlays/usable-x-times"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.vision": {
+      "kind": "overlay",
+      "id": "overlay.global.vision",
+      "name": "Vision",
+      "route": {
+        "slug": "vision",
+        "canonicalPath": "/database/overlays/vision"
       },
       "overlayType": "mechanic"
     },
@@ -9799,6 +9908,16 @@
       },
       "assets": {
         "icon": "asset-overlay.global.vulnerable-icon"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.warlust": {
+      "kind": "overlay",
+      "id": "overlay.global.warlust",
+      "name": "Warlust",
+      "route": {
+        "slug": "warlust",
+        "canonicalPath": "/database/overlays/warlust"
       },
       "overlayType": "mechanic"
     },
@@ -10099,6 +10218,18 @@
       "route": {
         "slug": "collaboration",
         "canonicalPath": "/database/awakeners/pickman/overlays/collaboration"
+      },
+      "ownerAwakenerId": "awakener-0040",
+      "ownerAwakenerName": "Pickman",
+      "overlayType": "mechanic"
+    },
+    "overlay.pickman.constructed-imagery": {
+      "kind": "overlay",
+      "id": "overlay.pickman.constructed-imagery",
+      "name": "Constructed Imagery",
+      "route": {
+        "slug": "constructed-imagery",
+        "canonicalPath": "/database/awakeners/pickman/overlays/constructed-imagery"
       },
       "ownerAwakenerId": "awakener-0040",
       "ownerAwakenerName": "Pickman",
@@ -10612,7 +10743,9 @@
         "crystal": "asset-posse-0008-crystal",
         "badge": "asset-posse-0008-badge"
       },
-      "realm": "FADED_LEGACY"
+      "realm": "FADED_LEGACY",
+      "ownerAwakenerId": "awakener-0034",
+      "ownerAwakenerName": "Murphy"
     },
     "posse-0009": {
       "kind": "posse",
@@ -10865,7 +10998,9 @@
         "crystal": "asset-posse-0023-crystal",
         "badge": "asset-posse-0023-badge"
       },
-      "realm": "CARO"
+      "realm": "CARO",
+      "ownerAwakenerId": "awakener-0048",
+      "ownerAwakenerName": "Thais"
     },
     "posse-0024": {
       "kind": "posse",
@@ -10948,7 +11083,9 @@
         "crystal": "asset-posse-0028-crystal",
         "badge": "asset-posse-0028-badge"
       },
-      "realm": "CHAOS"
+      "realm": "CHAOS",
+      "ownerAwakenerId": "awakener-0022",
+      "ownerAwakenerName": "Hameln"
     },
     "posse-0029": {
       "kind": "posse",
@@ -10963,7 +11100,9 @@
         "crystal": "asset-posse-0029-crystal",
         "badge": "asset-posse-0029-badge"
       },
-      "realm": "CHAOS"
+      "realm": "CHAOS",
+      "ownerAwakenerId": "awakener-0047",
+      "ownerAwakenerName": "Tawil"
     },
     "posse-0030": {
       "kind": "posse",
@@ -12625,7 +12764,7 @@
       "assets": {
         "icon": "asset-relic-0080-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0081": {
       "kind": "relic",
@@ -12651,7 +12790,7 @@
       "assets": {
         "icon": "asset-relic-0082-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0083": {
       "kind": "relic",
@@ -13326,7 +13465,7 @@
       "assets": {
         "icon": "asset-relic-0134-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0135": {
       "kind": "relic",
@@ -13339,7 +13478,7 @@
       "assets": {
         "icon": "asset-relic-0135-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0136": {
       "kind": "relic",
@@ -13416,7 +13555,7 @@
       "assets": {
         "icon": "asset-relic-0141-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0142": {
       "kind": "relic",
@@ -13611,7 +13750,7 @@
       "assets": {
         "icon": "asset-relic-0156-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0157": {
       "kind": "relic",
@@ -13713,7 +13852,7 @@
       "assets": {
         "icon": "asset-relic-0165-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0166": {
       "kind": "relic",
@@ -13869,7 +14008,7 @@
       "assets": {
         "icon": "asset-relic-0177-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0178": {
       "kind": "relic",
@@ -14088,7 +14227,7 @@
       "assets": {
         "icon": "asset-relic-0194-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0195": {
       "kind": "relic",
@@ -14268,7 +14407,7 @@
       "assets": {
         "icon": "asset-relic-0214-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0215": {
       "kind": "relic",
@@ -14448,7 +14587,7 @@
       "assets": {
         "icon": "asset-relic-0228-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0229": {
       "kind": "relic",
@@ -14512,7 +14651,7 @@
       "assets": {
         "icon": "asset-relic-0233-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0234": {
       "kind": "relic",
@@ -14860,7 +14999,7 @@
       "assets": {
         "icon": "asset-relic-0266-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0267": {
       "kind": "relic",
@@ -15067,7 +15206,7 @@
       "assets": {
         "icon": "asset-relic-0282-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0283": {
       "kind": "relic",
@@ -15196,7 +15335,7 @@
       "assets": {
         "icon": "asset-relic-0292-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0293": {
       "kind": "relic",
@@ -15469,7 +15608,7 @@
       "assets": {
         "icon": "asset-relic-0313-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0314": {
       "kind": "relic",
@@ -15510,7 +15649,7 @@
       "assets": {
         "icon": "asset-relic-0316-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0317": {
       "kind": "relic",
@@ -15613,7 +15752,7 @@
       "assets": {
         "icon": "asset-relic-0324-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0325": {
       "kind": "relic",
@@ -15626,7 +15765,7 @@
       "assets": {
         "icon": "asset-relic-0325-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0326": {
       "kind": "relic",
@@ -15669,7 +15808,7 @@
       "assets": {
         "icon": "asset-relic-0328-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0329": {
       "kind": "relic",
@@ -15682,7 +15821,7 @@
       "assets": {
         "icon": "asset-relic-0329-icon"
       },
-      "rarity": "SSR"
+      "rarity": "SR"
     },
     "relic-0330": {
       "kind": "relic",
@@ -26280,7 +26419,7 @@
       "realm": "NEUTRAL",
       "rarity": "SR",
       "availabilityType": "EVENT",
-      "hasShopSource": false,
+      "hasShopSource": true,
       "mainstatKey": "ALIEMUS_REGEN",
       "ownerAwakenerId": "awakener-0018",
       "ownerAwakenerName": "Doll: Inferno"
@@ -26318,7 +26457,7 @@
       "realm": "NEUTRAL",
       "rarity": "SR",
       "availabilityType": "EVENT",
-      "hasShopSource": false,
+      "hasShopSource": true,
       "mainstatKey": "CRIT_DMG",
       "ownerAwakenerId": "awakener-0014",
       "ownerAwakenerName": "Doresain"
@@ -26375,7 +26514,7 @@
       "realm": "NEUTRAL",
       "rarity": "SR",
       "availabilityType": "EVENT",
-      "hasShopSource": false,
+      "hasShopSource": true,
       "mainstatKey": "DMG_AMP",
       "ownerAwakenerId": "awakener-0008",
       "ownerAwakenerName": "Castor"
@@ -26394,7 +26533,7 @@
       "realm": "NEUTRAL",
       "rarity": "SR",
       "availabilityType": "EVENT",
-      "hasShopSource": false,
+      "hasShopSource": true,
       "mainstatKey": "CRIT_RATE",
       "ownerAwakenerId": "awakener-0041",
       "ownerAwakenerName": "Pollux"
@@ -26413,7 +26552,7 @@
       "realm": "NEUTRAL",
       "rarity": "SR",
       "availabilityType": "EVENT",
-      "hasShopSource": false,
+      "hasShopSource": true,
       "mainstatKey": "DEATH_RESISTANCE",
       "ownerAwakenerId": "awakener-0011",
       "ownerAwakenerName": "Corposant"
@@ -26432,7 +26571,7 @@
       "realm": "NEUTRAL",
       "rarity": "SR",
       "availabilityType": "EVENT",
-      "hasShopSource": false,
+      "hasShopSource": true,
       "mainstatKey": "ALIEMUS_REGEN",
       "ownerAwakenerId": "awakener-0040",
       "ownerAwakenerName": "Pickman"
@@ -26451,7 +26590,7 @@
       "realm": "NEUTRAL",
       "rarity": "SR",
       "availabilityType": "EVENT",
-      "hasShopSource": false,
+      "hasShopSource": true,
       "mainstatKey": "CRIT_DMG",
       "ownerAwakenerId": "awakener-0027",
       "ownerAwakenerName": "Kathigu-Ra"
@@ -26737,7 +26876,7 @@
       "realm": "NEUTRAL",
       "rarity": "SR",
       "availabilityType": "EVENT",
-      "hasShopSource": false,
+      "hasShopSource": true,
       "mainstatKey": "KEYFLARE_REGEN",
       "ownerAwakenerId": "awakener-0010",
       "ownerAwakenerName": "Clementine"
@@ -26773,7 +26912,7 @@
       "realm": "NEUTRAL",
       "rarity": "SSR",
       "availabilityType": "EVENT",
-      "hasShopSource": false,
+      "hasShopSource": true,
       "mainstatKey": "SIGIL_YIELD"
     },
     "wheel-0167": {
@@ -27431,6 +27570,7 @@
       "derived.global.memories-seed-of-abundance",
       "derived.global.memories-unfinished-wax-sculpture",
       "derived.global.memories-utopian-veil",
+      "derived.global.memory-resonance",
       "derived.global.mortal-sojourn",
       "derived.global.next-time-it-rains",
       "derived.global.one-way",
@@ -27448,6 +27588,7 @@
       "derived.global.silver-key-resonance",
       "derived.global.slumber",
       "derived.global.solidify",
+      "derived.global.soul-devour",
       "derived.global.soul-synchronization",
       "derived.global.spiral",
       "derived.global.spiritual-evolution",
@@ -27879,6 +28020,8 @@
       "orison-0024"
     ],
     "overlays": [
+      "overlay.24.depressed-persona",
+      "overlay.24.manic-persona",
       "overlay.24.realm-and-persona",
       "overlay.aigis.petrify",
       "overlay.arachne.final-verdict",
@@ -27898,6 +28041,7 @@
       "overlay.doresain.devoured-memories",
       "overlay.faros.dimmed-candle",
       "overlay.global.abyss",
+      "overlay.global.abyssal-energy",
       "overlay.global.aequor",
       "overlay.global.aftershock",
       "overlay.global.alert",
@@ -27939,12 +28083,16 @@
       "overlay.global.enhance",
       "overlay.global.exhaust",
       "overlay.global.fainted",
+      "overlay.global.fateful-cage",
       "overlay.global.final-rule",
       "overlay.global.fixed-dmg",
       "overlay.global.fleeting",
       "overlay.global.forbidden-lore",
       "overlay.global.fortress",
       "overlay.global.fragile",
+      "overlay.global.fullness",
+      "overlay.global.gauntward-escort",
+      "overlay.global.gauntward-hunt",
       "overlay.global.gnosis-rouse",
       "overlay.global.infinite-devour",
       "overlay.global.innate",
@@ -27963,7 +28111,7 @@
       "overlay.global.primordia-chaos",
       "overlay.global.primordia-mastery-scaling",
       "overlay.global.propagation-caro",
-      "overlay.global.propagation-frenzy",
+      "overlay.global.pure-aequor",
       "overlay.global.pure-dmg",
       "overlay.global.pure-ultra",
       "overlay.global.pursuit",
@@ -28001,9 +28149,12 @@
       "overlay.global.ultra-mastery",
       "overlay.global.ultra-round",
       "overlay.global.ultra-space",
+      "overlay.global.unyielding-heart",
       "overlay.global.usable-x-times",
+      "overlay.global.vision",
       "overlay.global.void",
       "overlay.global.vulnerable",
+      "overlay.global.warlust",
       "overlay.global.weakness",
       "overlay.hameln.crescendo",
       "overlay.hameln.marvelous-debuff",
@@ -28027,6 +28178,7 @@
       "overlay.ogier-oathbound.guilt",
       "overlay.ogier-oathbound.undertow",
       "overlay.pickman.collaboration",
+      "overlay.pickman.constructed-imagery",
       "overlay.pickman.creativity",
       "overlay.pickman.fantasia",
       "overlay.pickman.painted-orisons",

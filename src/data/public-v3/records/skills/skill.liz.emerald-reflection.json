@@ -11,7 +11,7 @@
   "slot": "Rouse",
   "cardFamily": "rouse",
   "cardTypes": ["rouse"],
-  "descriptionTemplate": "Liz gains [Energy:Arg1] Aliemus. {Rouse}: For every [Arg2] {plural:[Arg2]|instance|instances} of DMG dealt by Liz, put a {Green Flames} with {Exhaust} into hand, up to 3 times per turn.",
+  "descriptionTemplate": "Liz gains [Energy:Arg1] Aliemus. {Rouse}: Every [Arg2] times Liz deals damage, put 1 {Green Flames} with {Exhaust} into your Hand.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -25,6 +25,10 @@
   "cardKeywords": [
     {
       "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.prepare",
+      "value": 1
     }
   ],
   "cost": "1",
@@ -39,7 +43,7 @@
       "ownerAwakenerId": "awakener-0030",
       "ownerAwakenerName": "Liz",
       "patch": {
-        "descriptionTemplate": "Liz gains [Energy:Arg1] Aliemus. {Rouse}: For every [Arg2] {plural:[Arg2]|instance|instances} of DMG Liz deals, put 1 {Green Flames} with {Exhaust} into hand, up to 3 times per turn. Liz's DMG dealt in this battle +[Arg3] for her every 3 instances of DMG.",
+        "descriptionTemplate": "Liz gains [Energy:Arg1] Aliemus. {Rouse}: Every [Arg2] times Liz deals damage, put 1 {Green Flames} with {Exhaust} into your Hand. Also, every 3 times Liz deals damage, increase the damage Liz deals this battle by [Arg3].",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

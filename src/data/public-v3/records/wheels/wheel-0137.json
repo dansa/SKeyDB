@@ -11,19 +11,24 @@
     "icon": "asset-wheel-0137-icon"
   },
   "availabilityType": "EVENT",
-  "hasShopSource": false,
-  "acquisitionSource": "Event reward Wheel.",
+  "hasShopSource": true,
+  "acquisitionSource": "Event reward Wheel. Also available from the Lightless exchange shop.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "KEYFLARE_REGEN",
   "ownerAwakenerId": "awakener-0010",
   "ownerAwakenerName": "Clementine",
   "lineupToken": "x9",
-  "descriptionTemplate": "{Team Unique}: Increases the wielder's Keyflare Regen by [StateArg1]%. At the start of the first battle, inflict 1 stack of {Weakness} and {Vulnerable} on all enemies.",
+  "descriptionTemplate": "{Team Unique}: Increases the wielder's Keyflare Regen by [StateArg1]%. At the start of the first battle, inflict 1 stack of {Weakness} and {Vulnerable} on all enemies. If equipped by Clementine, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Buried in Memory\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["4", "6", "8", "10"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

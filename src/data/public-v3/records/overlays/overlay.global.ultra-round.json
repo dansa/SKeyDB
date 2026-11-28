@@ -9,6 +9,6 @@
   },
   "overlayType": "mechanic",
   "aliases": ["Ultra Rounds"],
-  "descriptionTemplate": "Upon entering an {Ultra Round}, place all cards in {Ultra Space} into hand instead of drawing. DMG, Shield, HP Recovery, Keyflare, Aliemus, {STR} changes, {Poison}, {Counter}, and {Bleed} caused during {Ultra Rounds} -25%.",
+  "descriptionTemplate": "Upon entering an {Ultra Round}, place all cards in {Ultra Space} into hand instead of drawing.",
   "descriptionArgs": {}
 }

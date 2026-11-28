@@ -148,16 +148,10 @@ describe('awakener-talents', () => {
   })
 
   it('stores multiline descriptions as real newlines instead of escaped literals', async () => {
-    const murphyFauxbornTalent = await loadPublicRecord(
-      'talents',
-      'talent.murphy-fauxborn.lightless-bottom',
-    )
+    const propagation = await loadPublicRecord('overlays', 'overlay.global.propagation-caro')
 
-    expect(murphyFauxbornTalent?.descriptionTemplate).toContain('\n')
-    expect(murphyFauxbornTalent?.descriptionTemplate).not.toContain('\\n')
-    expect(murphyFauxbornTalent?.descriptionTemplate).toContain(
-      'Realm Mastery is counted as {Benthos: Aequor Mastery}.',
-    )
+    expect(propagation?.descriptionTemplate).toContain('\n')
+    expect(propagation?.descriptionTemplate).not.toContain('\\n')
   })
 
   it('loads talent records without synthesized target-side upgrade patch fields', () => {

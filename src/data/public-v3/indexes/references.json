@@ -175,6 +175,12 @@
         "id": "skill.goliath.abyssal-depths-power"
       }
     ],
+    "abyssal energy": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.abyssal-energy"
+      }
+    ],
     "abyssal engulfment": [
       {
         "kind": "enlighten",
@@ -1069,6 +1075,12 @@
         "id": "relic-0330"
       }
     ],
+    "blossoms and verses": [
+      {
+        "kind": "enlighten",
+        "id": "enlighten.horla.blossoms-and-verses-reunited"
+      }
+    ],
     "blossoms and verses reunited": [
       {
         "kind": "enlighten",
@@ -1186,7 +1198,7 @@
     "breeding frenzy": [
       {
         "kind": "overlay",
-        "id": "overlay.global.propagation-frenzy"
+        "id": "overlay.global.crimson-frenzy"
       }
     ],
     "brilliance of humanity": [
@@ -1921,6 +1933,12 @@
         "id": "enlighten.faros.congealed-ambergris"
       }
     ],
+    "constructed imagery": [
+      {
+        "kind": "overlay",
+        "id": "overlay.pickman.constructed-imagery"
+      }
+    ],
     "conversion phobic fixation": [
       {
         "kind": "derivedSkill",
@@ -2321,6 +2339,12 @@
       {
         "kind": "skill",
         "id": "skill.murphy.delusions-heir"
+      }
+    ],
+    "depressed persona": [
+      {
+        "kind": "overlay",
+        "id": "overlay.24.depressed-persona"
       }
     ],
     "derision of destiny": [
@@ -2882,6 +2906,12 @@
       }
     ],
     "discovered": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.discover"
+      }
+    ],
+    "discovers": [
       {
         "kind": "overlay",
         "id": "overlay.global.discover"
@@ -3451,6 +3481,12 @@
         "id": "relic-0311"
       }
     ],
+    "escort": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.gauntward-escort"
+      }
+    ],
     "esoteric research": [
       {
         "kind": "overlay",
@@ -3665,6 +3701,18 @@
       {
         "kind": "wheel",
         "id": "wheel-0103"
+      }
+    ],
+    "fateful cage": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.fateful-cage"
+      }
+    ],
+    "fateful cages": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.fateful-cage"
       }
     ],
     "fates descent": [
@@ -4031,6 +4079,12 @@
       {
         "kind": "enlighten",
         "id": "enlighten.nymphaea.frostbloom-tide"
+      }
+    ],
+    "fullness": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.fullness"
       }
     ],
     "function overload": [
@@ -4765,6 +4819,12 @@
         "id": "derived.daffodil.thousand-mirage-effect-hpr-weakness"
       }
     ],
+    "hunt": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.gauntward-hunt"
+      }
+    ],
     "hymn of blood and sand": [
       {
         "kind": "skill",
@@ -5075,6 +5135,12 @@
       {
         "kind": "relic",
         "id": "relic-0191"
+      }
+    ],
+    "k 0617 charge": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.realm-charge"
       }
     ],
     "kaleidoscope": [
@@ -5431,6 +5497,12 @@
         "id": "awakener-build-0029"
       }
     ],
+    "little n s 4 camera": [
+      {
+        "kind": "relic",
+        "id": "relic-0200"
+      }
+    ],
     "little ns camera": [
       {
         "kind": "relic",
@@ -5647,6 +5719,12 @@
         "id": "wheel-0095"
       }
     ],
+    "manic persona": [
+      {
+        "kind": "overlay",
+        "id": "overlay.24.manic-persona"
+      }
+    ],
     "manifesto of loving discipline": [
       {
         "kind": "enlighten",
@@ -5777,6 +5855,12 @@
       {
         "kind": "relic",
         "id": "relic-0214"
+      }
+    ],
+    "memory resonance": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.memory-resonance"
       }
     ],
     "memory rondo": [
@@ -6619,6 +6703,12 @@
         "id": "relic-0207"
       }
     ],
+    "painted orison": [
+      {
+        "kind": "overlay",
+        "id": "overlay.pickman.painted-orisons"
+      }
+    ],
     "painted orisons": [
       {
         "kind": "overlay",
@@ -7228,13 +7318,13 @@
     "propagation fiesta": [
       {
         "kind": "overlay",
-        "id": "overlay.global.propagation-frenzy"
+        "id": "overlay.global.crimson-frenzy"
       }
     ],
     "propagation frenzy": [
       {
         "kind": "overlay",
-        "id": "overlay.global.propagation-frenzy"
+        "id": "overlay.global.crimson-frenzy"
       }
     ],
     "propagule embryo": [
@@ -7307,6 +7397,12 @@
       {
         "kind": "skill",
         "id": "skill.arachne.puppet-stage-unveiled"
+      }
+    ],
+    "pure aequor": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.pure-aequor"
       }
     ],
     "pure dmg": [
@@ -8641,6 +8737,12 @@
         "id": "relic-0274"
       }
     ],
+    "soul devour": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.soul-devour"
+      }
+    ],
     "soul healing journey": [
       {
         "kind": "enlighten",
@@ -9391,6 +9493,12 @@
         "id": "relic-0332"
       }
     ],
+    "thousand mirage": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.daffodil.thousand-mirage"
+      }
+    ],
     "thousand mirage base cards": [
       {
         "kind": "derivedSkill",
@@ -9415,10 +9523,28 @@
         "id": "derived.daffodil.thousand-mirage-extra-effects"
       }
     ],
+    "thousand mirage miasma": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.daffodil.thousand-mirage-poison"
+      }
+    ],
+    "thousand mirage mirror": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.daffodil.thousand-mirage-counter"
+      }
+    ],
     "thousand mirage poison": [
       {
         "kind": "derivedSkill",
         "id": "derived.daffodil.thousand-mirage-poison"
+      }
+    ],
+    "thousand mirage scythe": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.daffodil.thousand-mirage-damage"
       }
     ],
     "threefold vow": [
@@ -9563,6 +9689,12 @@
       {
         "kind": "overlay",
         "id": "overlay.global.tranquil-sea"
+      }
+    ],
+    "tranquil sea charge": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.realm-charge"
       }
     ],
     "transcendence": [
@@ -9907,6 +10039,12 @@
         "id": "enlighten.alva.unyielding-bastion"
       }
     ],
+    "unyielding heart": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.unyielding-heart"
+      }
+    ],
     "unyielding will beta": [
       {
         "kind": "derivedSkill",
@@ -10117,6 +10255,12 @@
         "id": "skill.helot.vengeance-upon-thee"
       }
     ],
+    "venus and fur": [
+      {
+        "kind": "enlighten",
+        "id": "enlighten.wanda.salvations-hand"
+      }
+    ],
     "verdant spark": [
       {
         "kind": "enlighten",
@@ -10163,6 +10307,12 @@
       {
         "kind": "enlighten",
         "id": "enlighten.lily.viscous-devour"
+      }
+    ],
+    "vision": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.vision"
       }
     ],
     "vision corrector": [
@@ -10295,6 +10445,12 @@
       {
         "kind": "posse",
         "id": "posse-0003"
+      }
+    ],
+    "warlust": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.warlust"
       }
     ],
     "warp": [
@@ -12937,24 +13093,6 @@
       {
         "kind": "overlay",
         "id": "overlay.tulu.the-stars-are-right"
-      }
-    ],
-    "thousand mirage": [
-      {
-        "kind": "derivedSkill",
-        "id": "derived.daffodil.thousand-mirage"
-      },
-      {
-        "kind": "derivedSkill",
-        "id": "derived.daffodil.thousand-mirage-counter"
-      },
-      {
-        "kind": "derivedSkill",
-        "id": "derived.daffodil.thousand-mirage-damage"
-      },
-      {
-        "kind": "derivedSkill",
-        "id": "derived.daffodil.thousand-mirage-poison"
       }
     ],
     "tornado of annihilation": [

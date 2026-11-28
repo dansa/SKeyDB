@@ -14,7 +14,7 @@
   "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0276",
-  "rarity": "SSR",
+  "rarity": "SR",
   "aliases": [],
   "descriptionTemplate": "Hand Limit +1. At turn start, if \"Navigator's Choice\" is not in hand, place it there.\nEach time the Leader loses 10% of their initial Max HP, gain 1 stack of \"Set Sail,\" up to 10 stacks. \"Set Sail\" enhances the effects of \"Archor Off\".\nEach time you lose 10% of your initial Max HP, gain 1 stack of \"Moored Off,\" up to 10 stacks. \"Moored Off\" enhances the effects of \"Harbored Rest\".",
   "descriptionArgs": {},
@@ -27,7 +27,7 @@
       "variantType": "EVENT",
       "tier": "Special",
       "category": "EVENT",
-      "rarity": "SSR",
+      "rarity": "SR",
       "descriptionTemplate": "Hand Limit +1. At turn start, if \"Navigator's Choice\" is not in hand, place it there.\nEach time the Leader loses 10% of their initial Max HP, gain 1 stack of \"Set Sail,\" up to 10 stacks. \"Set Sail\" enhances the effects of \"Archor Off\".\nEach time you lose 10% of your initial Max HP, gain 1 stack of \"Moored Off,\" up to 10 stacks. \"Moored Off\" enhances the effects of \"Harbored Rest\".",
       "descriptionArgs": {},
       "lore": "The flickering lightning will guide the direction forward."

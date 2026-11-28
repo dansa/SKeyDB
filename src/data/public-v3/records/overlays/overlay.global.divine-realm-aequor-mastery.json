@@ -9,6 +9,6 @@
   },
   "overlayType": "mechanic",
   "aliases": ["Divine Realm: Aequor Mastery"],
-  "descriptionTemplate": "Each point of Realm Mastery increases {Benthos: Tranquil Sea} Shield Generation by 0.025% Max HP and increases {Benthos: Raging Waves} {Tentacle DMG} by 0.025%. This effect is doubled if the team is entirely {Aequor} and {Chaos} Awakeners.",
+  "descriptionTemplate": "Each point of Realm Mastery increases {Benthos: Tranquil Sea} Shield Generation by 0.025% Max HP and increases {Benthos: Raging Waves} {Tentacle DMG} by 0.025%. This effect is doubled on teams made up of {Aequor} and/or classic {Chaos} Awakeners.",
   "descriptionArgs": {}
 }

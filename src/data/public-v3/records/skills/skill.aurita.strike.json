@@ -27,5 +27,31 @@
   "cardKeywords": [],
   "cost": "1",
   "lore": "\"Baah! Haha! Did I scare you?\"",
+  "upgrades": [
+    {
+      "id": "upgrade.enlighten.aurita.slick-slide-adventure.skill.aurita.strike",
+      "operation": "mixed",
+      "upgraderId": "enlighten.aurita.slick-slide-adventure",
+      "upgraderType": "enlighten",
+      "upgraderSlot": "E2",
+      "ownerAwakenerId": "awakener-0005",
+      "ownerAwakenerName": "Aurita",
+      "patch": {
+        "descriptionTemplate": "Deal [Damage:Arg1] {Pierce DMG}. Aurita gains [Energy:Arg2] Aliemus.",
+        "descriptionArgs": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": ["20", "24", "28", "32", "36", "40"],
+            "stat": "ATK",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": ["5", "6", "7", "8", "9", "10"]
+          }
+        }
+      }
+    }
+  ],
   "ownerAwakenerName": "Aurita"
 }

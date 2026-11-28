@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.gauntward-hunt",
+  "name": "Hunt",
+  "route": {
+    "slug": "hunt",
+    "canonicalPath": "/database/overlays/hunt"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "Gain 50% Temporary Final DMG, plus 5 percentage points for each Basic Defense played since the last use of {derived:Gauntward}. Apply {Corrosion} to all enemies equal to 10% of their Max HP.",
+  "descriptionArgs": {
+    "DescArg1": {
+      "kind": "fixed",
+      "value": "50",
+      "suffix": "%"
+    },
+    "DescArg2": {
+      "kind": "fixed",
+      "value": "10",
+      "suffix": "%"
+    }
+  }
+}

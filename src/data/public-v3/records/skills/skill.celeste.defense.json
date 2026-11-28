@@ -11,7 +11,7 @@
   "slot": "Defense",
   "cardFamily": "command",
   "cardTypes": ["defense"],
-  "descriptionTemplate": "Gain [Block:Arg1] Shield. Celeste gains [Energy:Arg2] Aliemus. Activate 1 Tentacle to attack the enemy, dealing [Arg3]% {Tentacle DMG}.",
+  "descriptionTemplate": "Gain [Block:Arg1] Shield. Celeste gains [Energy:Arg2] Aliemus. Command 1 Tentacle to attack the enemy, dealing [Arg3]% {Tentacle DMG}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

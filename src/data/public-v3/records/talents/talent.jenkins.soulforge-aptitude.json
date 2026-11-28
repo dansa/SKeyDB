@@ -10,7 +10,7 @@
   "ownerAwakenerId": "awakener-0025",
   "family": "soulforge_aptitude",
   "maxLevel": 10,
-  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nThe first 10 {Get 'em! Brown!} cards played each turn will not add {Arithmetica Harmony}.\nJenkin's DMG +[Arg3]% of her ATK.",
+  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\n{Get 'em! Brown!} increases the Base DMG multiplier of the next {derived:Swarm Impact} by [Arg4]%, stacking up to 5 times. The first 10 {Get 'em! Brown!} cards played each turn will not add {Arithmetica Harmony}.\nJenkin's DMG +[Arg3]% of her ATK.\nEach time {derived:Swarm Impact} deals DMG to a \"Humanoid\" enemy, gain 2 Black Sigils, up to 25 times per battle.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "linear",
@@ -25,6 +25,10 @@
     "Arg3": {
       "kind": "scaling",
       "values": ["30", "36", "42", "48", "54", "60", "66", "72", "78", "90"]
+    },
+    "Arg4": {
+      "kind": "scaling",
+      "values": ["20", "22", "24", "26", "28", "30", "32", "34", "36", "40"]
     }
   },
   "ownerAwakenerName": "Jenkin"

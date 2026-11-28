@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Special Ops: The Magic of Stories",
   "realm": "CHAOS",
   "lineupToken": "w",
-  "descriptionTemplate": "Draw 1 card; if the drawn card is a Command or {Rouse} card, reduce its Arithmetica Cost to 0 and grant its Awakener [Arg1] Aliemus. Otherwise, discard that card and repeat this process.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Draw 1 card; if the drawn card is a Command or {Rouse} card, reduce its Arithmetica Cost to 0 and grant its Awakener [Arg1] Aliemus. Otherwise, discard that card and repeat this process. Lily: Gain {Endure} equal to 20% of Max HP.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",

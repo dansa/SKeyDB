@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Operation: Astral Reign - Ch. 1 - Return to the Big Smoke",
   "realm": "CHAOS",
   "lineupToken": "J",
-  "descriptionTemplate": "Grant a chosen Awakener [Arg1] Aliemus, and inflict [Arg2] {Poison} on each enemy. For each 1% of HP each enemy is missing, trigger 1% of their {Poison}, up to 50%.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Grant a chosen Awakener [Energy:Arg1] Aliemus, and inflict [Arg2] {Poison} on each enemy. For each 1% of HP each enemy is missing, trigger 1% of their {Poison}, up to 50%. Doll: Inferno: The next {Terminal of Truth and Abyss} grants +[Arg3] Temporary DMG Amplification, stacking up to 3 times.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
@@ -36,6 +36,16 @@
       "multiplier": 0.045,
       "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
       "scalingBucket": "offensive"
+    },
+    "Arg3": {
+      "kind": "computed",
+      "formulaKey": "primordiaPosseScaled",
+      "baseFormula": "fixed",
+      "baseValue": 50.0,
+      "rounding": "ceil",
+      "inputs": ["realmMasteryFinal", "primordiaAllChaosTeam"],
+      "suffix": "%",
+      "scalingBucket": "utility"
     }
   },
   "lore": "The Void is a plague brought by the Hidden Truth, erasing all colors and painting everything gray.\nDo not look directly into those mad Eyes; be careful, she may have already infected you."

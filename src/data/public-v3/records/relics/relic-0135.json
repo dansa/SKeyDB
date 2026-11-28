@@ -14,7 +14,7 @@
   "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0189",
-  "rarity": "SSR",
+  "rarity": "SR",
   "aliases": [],
   "descriptionTemplate": "All Awakeners gain [Arg1] Aliemus the first time they play a Command Card each turn. After playing 4 Command Cards belonging to different Awakeners in one turn, inflict [Arg2]% of team's Max HP as {Poison} on all enemies.",
   "descriptionArgs": {
@@ -36,7 +36,7 @@
       "variantType": "EVENT",
       "tier": "Special",
       "category": "EVENT",
-      "rarity": "SSR",
+      "rarity": "SR",
       "descriptionTemplate": "All Awakeners gain [Arg1] Aliemus the first time they play a Command Card each turn. After playing 4 Command Cards belonging to different Awakeners in one turn, inflict [Arg2]% of team's Max HP as {Poison} on all enemies.",
       "descriptionArgs": {
         "Arg1": {

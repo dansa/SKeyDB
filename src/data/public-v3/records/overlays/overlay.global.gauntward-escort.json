@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.gauntward-escort",
+  "name": "Escort",
+  "route": {
+    "slug": "escort",
+    "canonicalPath": "/database/overlays/escort"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "Reduce all enemies' damage dealt this turn by 50%. Gain {STR} equal to 10.8% of {Esoteric Research} Depth (rounded up), increased by 5% for each Basic Defense played since the last use of {derived:Gauntward}.",
+  "descriptionArgs": {
+    "DescArg1": {
+      "kind": "fixed",
+      "value": "50",
+      "suffix": "%"
+    },
+    "DescArg2": {
+      "kind": "fixed",
+      "value": "X"
+    }
+  }
+}

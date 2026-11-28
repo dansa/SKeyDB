@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Grant all Awakeners [Arg1] Aliemus. Consume all {Stellar Protection}. For each stack consumed, gain 1 Arithmetica; if the Realm includes {Aequor}, also spawn that many Temporary Tentacles.",
+  "descriptionTemplate": "All Awakeners gain [Arg1] Aliemus. Consume all stacks of {Stellar Protection} and gain an equal amount of Arithmetica. If the current Realm is {Aequor} additionally generate an equal number of Temporary Tentacles. \"Tulu\": For each stack of {Stellar Protection} consumed, the next {Abyss Order} played this turn increases Tentacle multiplier by +50%, stacking up to +250%.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",

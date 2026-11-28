@@ -11,7 +11,7 @@
   "slot": "Rouse",
   "cardFamily": "rouse",
   "cardTypes": ["rouse"],
-  "descriptionTemplate": "Lily gains [Energy:Arg1] Aliemus. {Rouse}: At turn start, gain 10% Max HP:{Endure}. When Lily generates Shield, inflict [{Poison}:Arg2] {plural:[{Poison}:Arg2]|stack|stacks} of {Poison} on the enemy with the highest HP.",
+  "descriptionTemplate": "Lily gains [Energy:Arg1] Aliemus. {Rouse}: At turn start, gain {Endure} equal to 15% of Max HP. When Lily grants Shield, inflict [{Poison}:Arg2] stacks of {Poison} on all enemies.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -27,6 +27,10 @@
   "cardKeywords": [
     {
       "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.prepare",
+      "value": 1
     }
   ],
   "cost": "2",
@@ -41,7 +45,7 @@
       "ownerAwakenerId": "awakener-0029",
       "ownerAwakenerName": "Lily",
       "patch": {
-        "descriptionTemplate": "Lily gains [Energy:Arg1] Aliemus. {Rouse}: At turn start, gain {Endure} equal to 10% of Max HP. When Lily generates Shield, inflict [{Poison}:Arg2] stacks of {Poison} on the enemy with the highest HP. Exalt makes each hit received this turn increases the {Endure} consumption effect of the next {Strike to Protect} by 40%, stacking up to 5 times."
+        "descriptionTemplate": "Lily gains [Energy:Arg1] Aliemus. {Rouse}: At turn start, gain {Endure} equal to 15% of Max HP. When Lily grants Shield, inflict [{Poison}:Arg2] stacks of {Poison} on all enemies. The Shield multiplier of {Undying Flower Upon Slime} increases by 50%. After using it, each time Lily is attacked this turn, the next {Strike to Protect} increases the effect of its {Endure} cost by 40%, stacking up to 5 times."
       }
     }
   ],

@@ -77,6 +77,16 @@ export const gameplayMathMetadata = gameplayMathMetadataSchema.parse(
   getPublicGameplayMathMetadata(),
 )
 
+export const archiveMarkCurve = z
+  .strictObject({
+    firstTierCount: z.number().int().positive(),
+    firstTierPercent: z.number().int().positive(),
+    additionalPercent: z.number().int().positive(),
+    maxPercent: z.number().int().positive(),
+  })
+  .optional()
+  .parse(gameplayMathMetadata.formulas.archiveMark)
+
 export type GameplayMathMetadata = typeof gameplayMathMetadata
 export type WheelMainstatScalingMetadata = GameplayMathMetadata['wheelMainstatScaling']
 export type WheelMainstatScalingSeriesMetadata = WheelMainstatScalingMetadata['series'][number]

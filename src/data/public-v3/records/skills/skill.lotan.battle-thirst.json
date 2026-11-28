@@ -25,6 +25,10 @@
   "cardKeywords": [
     {
       "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.prepare",
+      "value": 1
     }
   ],
   "cost": "3",
@@ -39,7 +43,7 @@
       "ownerAwakenerId": "awakener-0031",
       "ownerAwakenerName": "Lotan",
       "patch": {
-        "descriptionTemplate": "Lotan gains [Energy:Arg1] Aliemus. {Rouse}: Lotan's hit count +[Arg2] {plural:[Arg2]|time|times}. Lotan's \"Defense\" makes the next {Blade of Defiance} this turn take effect 2 times."
+        "descriptionTemplate": "Lotan gains [Energy:Arg1] Aliemus. {Rouse}: Increase Lotan's number of hits by [Arg2]. Lotan's \"Defense\" makes the next {Tides of Hubris} and {Blade of Defiance} each take effect 1 additional time."
       }
     }
   ],

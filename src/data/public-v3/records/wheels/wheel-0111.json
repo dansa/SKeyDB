@@ -19,11 +19,16 @@
   "ownerAwakenerId": "awakener-0035",
   "ownerAwakenerName": "Murphy: Fauxborn",
   "lineupToken": "yK",
-  "descriptionTemplate": "{Team Unique}: The wielder's Keyflare Regen, Exalt Final DMG & Shield +[StateArg1]%.",
+  "descriptionTemplate": "{Team Unique}: The wielder's Keyflare Regen, Exalt Final DMG & Shield +[StateArg1]%. If equipped by Murphy: Fauxborn, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Rites of Divine Birth\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["5", "6", "7", "8"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

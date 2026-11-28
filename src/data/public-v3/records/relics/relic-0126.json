@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0168",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "For every 5 instances of Active or {Tentacle DMG} dealt, restore [Arg1] HP. For each instance of HP loss, {Tentacle DMG} +[Arg2]. If more than 10% Max HP is lost, command all Tentacles to attack once.",
+  "descriptionTemplate": "For every 5 instances of Active or {Tentacle DMG} dealt, restore [Arg1] HP. For each instance of HP loss, {Tentacle DMG} +[Arg2]. If HP loss exceeds 10% of Max HP, command all Tentacles to attack once.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
@@ -42,7 +42,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "For every 5 instances of Active or {Tentacle DMG} dealt, restore [Arg1] HP. For each instance of HP loss, {Tentacle DMG} +[Arg2]. If more than 10% Max HP is lost, command all Tentacles to attack once.",
+      "descriptionTemplate": "For every 5 instances of Active or {Tentacle DMG} dealt, restore [Arg1] HP. For each instance of HP loss, {Tentacle DMG} +[Arg2]. If HP loss exceeds 10% of Max HP, command all Tentacles to attack once.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",

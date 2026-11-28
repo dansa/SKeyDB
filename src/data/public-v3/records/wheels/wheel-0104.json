@@ -19,11 +19,16 @@
   "ownerAwakenerId": "awakener-0047",
   "ownerAwakenerName": "Tawil",
   "lineupToken": "x5",
-  "descriptionTemplate": "{Team Unique}: After the battle begins, gain Keyflare equal to [StateArg1]% of the wielder's Keyflare Regen. After the first time you release a Posse in each battle, this effect triggers again.",
+  "descriptionTemplate": "{Team Unique}: After the battle begins, gain Keyflare equal to [StateArg1]% of the wielder's Keyflare Regen. After the first time you release a Posse in each battle, this effect triggers again. If equipped by Tawil, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during {Gateway of All Realms}.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["200", "300", "400", "500"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

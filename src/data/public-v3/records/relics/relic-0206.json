@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0335",
   "rarity": "N",
   "aliases": ["Luminous Hourglass+"],
-  "descriptionTemplate": "After entering the {Ultra Round}, the first Non-Derived Command Card played activates an additional [Arg1] {plural:[Arg1]|time|times}.",
+  "descriptionTemplate": "After entering the {Ultra Round}, the first two Non-Derived Command Cards played each activate an additional [Arg1] {plural:[Arg1]|time|times}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,7 +33,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "After entering the {Ultra Round}, the first Non-Derived Command Card played activates an additional [Arg1] {plural:[Arg1]|time|times}.",
+      "descriptionTemplate": "After entering the {Ultra Round}, the first two Non-Derived Command Cards played each activate an additional [Arg1] {plural:[Arg1]|time|times}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -55,7 +55,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "After entering the {Ultra Round}, the first Non-Derived Command Card played activates an additional [Arg1] {plural:[Arg1]|time|times}.",
+      "descriptionTemplate": "After entering the {Ultra Round}, the first two Non-Derived Command Cards played each activate an additional [Arg1] {plural:[Arg1]|time|times}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

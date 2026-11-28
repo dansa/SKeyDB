@@ -14,7 +14,7 @@
   "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0522",
-  "rarity": "SSR",
+  "rarity": "SR",
   "aliases": [],
   "descriptionTemplate": "Hand Limit +1. Gain {Palette} at the start of the battle.\nAt turn start, gain 1 \"{Color}\" and randomly apply {Paintover} to 2 Command Cards. Playing a {Paintover}-marked card grants 1 \"{Color}\" in sequence.\n\"{Color}\" used will be recorded on the {Palette}. If there are 2 different \"{Color}\" recorded on the {Palette}, it provides continuous buffs.\nIf there are 3 different \"{Color}\" recorded on the {Palette}, immediately deal 5% Max HP damage to all enemies and clear the {Palette}.",
   "descriptionArgs": {},
@@ -27,7 +27,7 @@
       "variantType": "EVENT",
       "tier": "Special",
       "category": "EVENT",
-      "rarity": "SSR",
+      "rarity": "SR",
       "descriptionTemplate": "Hand Limit +1. Gain {Palette} at the start of the battle.\nAt turn start, gain 1 \"{Color}\" and randomly apply {Paintover} to 2 Command Cards. Playing a {Paintover}-marked card grants 1 \"{Color}\" in sequence.\n\"{Color}\" used will be recorded on the {Palette}. If there are 2 different \"{Color}\" recorded on the {Palette}, it provides continuous buffs.\nIf there are 3 different \"{Color}\" recorded on the {Palette}, immediately deal 5% Max HP damage to all enemies and clear the {Palette}.",
       "descriptionArgs": {},
       "lore": "In the Vision, we will witness the birth of \"art\"."

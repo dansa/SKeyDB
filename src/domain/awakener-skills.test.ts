@@ -279,9 +279,11 @@ describe('awakener-skills', () => {
     })
     expect(getAwakenerSkillById('skill.agrippa.path-of-the-lost', skills)?.cardKeywords).toEqual([
       {id: 'mechanic.retain'},
+      {id: 'mechanic.prepare', value: 1},
     ])
     expect(getAwakenerSkillById('skill.aurita.self-proliferation', skills)?.cardKeywords).toEqual([
       {id: 'mechanic.retain'},
+      {id: 'mechanic.prepare', value: 1},
     ])
     expect(
       getAwakenerSkillById('skill.caecus.metamorphosed-body', skills)?.descriptionArgs.Arg2,
@@ -483,6 +485,7 @@ describe('awakener-skills', () => {
     })
     expect(getAwakenerSkillById('skill.faint.boundless-starlight', skills)?.cardKeywords).toEqual([
       {id: 'mechanic.retain'},
+      {id: 'mechanic.prepare', value: 1},
     ])
     expect(getAwakenerSkillById('skill.faint.cradle-of-stars', skills)?.cardKeywords).toEqual([])
     expect(
@@ -594,7 +597,7 @@ describe('awakener-skills', () => {
     })
     expect(
       getAwakenerSkillById('skill.ramona-timeworn.entropy-undone', skills)?.cardKeywords,
-    ).toEqual([{id: 'mechanic.retain'}])
+    ).toEqual([{id: 'mechanic.retain'}, {id: 'mechanic.prepare', value: 1}])
     expect(
       getAwakenerSkillById('skill.ramona-timeworn.sight-unbound', skills)?.cardKeywords,
     ).toEqual([])
@@ -633,12 +636,14 @@ describe('awakener-skills', () => {
     })
     expect(getAwakenerSkillById('skill.tawil.the-silver-key-gate', skills)?.cardKeywords).toEqual([
       {id: 'mechanic.retain'},
+      {id: 'mechanic.prepare', value: 1},
     ])
     expect(getAwakenerSkillById('skill.tawil.omnifex-convergence', skills)?.cardKeywords).toEqual(
       [],
     )
     expect(getAwakenerSkillById('skill.thais.ad-matrem-vocatus', skills)?.cardKeywords).toEqual([
       {id: 'mechanic.retain'},
+      {id: 'mechanic.prepare', value: 1},
     ])
     expect(
       getAwakenerSkillById('skill.thais.ancient-caress', skills)?.descriptionArgs.Arg1,
@@ -734,7 +739,7 @@ describe('awakener-skills', () => {
       stat: 'ATK',
       substatBonus: {
         substat: 'DamageAmplification',
-        multiplier: '0.75',
+        multiplier: '1.25',
         mode: 'scale_base',
       },
     })
@@ -748,6 +753,7 @@ describe('awakener-skills', () => {
     )
     expect(getAwakenerSkillById('skill.xu.lady-of-dreamless-land', skills)?.cardKeywords).toEqual([
       {id: 'mechanic.retain'},
+      {id: 'mechanic.prepare', value: 1},
     ])
     expect(
       getAwakenerSkillById('skill.ramona.assault-thesis', skills)?.descriptionArgs.Arg1,
@@ -810,11 +816,11 @@ describe('awakener-skills', () => {
     ).toEqual(
       expect.objectContaining({
         kind: 'fixed',
-        value: '0',
+        value: '15',
         suffix: '%',
         substatBonus: {
           substat: 'DamageAmplification',
-          multiplier: '0.3',
+          multiplier: '0.6',
           mode: 'additive',
         },
       }),
@@ -825,6 +831,7 @@ describe('awakener-skills', () => {
     expect(getAwakenerSkillById('skill.horla.snarl-psalm', skills)?.cardKeywords).toEqual([])
     expect(getAwakenerSkillById('skill.jenkins.spatial-fold', skills)?.cardKeywords).toEqual([
       {id: 'mechanic.retain'},
+      {id: 'mechanic.prepare', value: 1},
     ])
     expect(getAwakenerSkillById('skill.24.frenzied-slash', skills)?.cardKeywords).toEqual([])
     expect(getAwakenerSkillById('skill.aigis.decomposition', skills)?.cardKeywords).toEqual([])
@@ -834,6 +841,7 @@ describe('awakener-skills', () => {
     expect(getAwakenerSkillById('skill.erica.function-overload', skills)?.cardKeywords).toEqual([])
     expect(getAwakenerSkillById('skill.tulu.immortal-majesty', skills)?.cardKeywords).toEqual([
       {id: 'mechanic.retain'},
+      {id: 'mechanic.prepare', value: 1},
     ])
     expect(
       getAwakenerSkillById('skill.kathigu-ra.world-ending-inferno', skills)?.descriptionArgs.Arg2,

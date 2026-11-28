@@ -19,11 +19,16 @@
   "ownerAwakenerId": "awakener-0050",
   "ownerAwakenerName": "Tulu",
   "lineupToken": "x7",
-  "descriptionTemplate": "{Team Unique}: At battle start, grant the \"Immortal Dominion\" effect to all Command Cards in the Draw Pile with Arithmetica consumption greater than or equal to 3. This card has the {Retain} effect. After being played, all Awakeners temporarily increase their Crit. Rate by [StateArg1]% and remove \"Immortal Dominion.\" If the current Realm is {Aequor}, gain 1 Arithmetica after \"Immortal Dominion\" is removed.",
+  "descriptionTemplate": "{Team Unique}: At battle start, grant the \"Undying Reign\" effect to all Command Cards in the Draw Pile with Arithmetica consumption greater than or equal to 3. This card has the {Retain} effect. After being played, all Awakeners temporarily increase their Crit. Rate by [StateArg1]% and remove \"Undying Reign.\" If the current Realm is {Aequor}, gain 1 Arithmetica after \"Undying Reign\" is removed. If equipped by Tulu, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"The Sovereign's Return\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["4", "6", "8", "10"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

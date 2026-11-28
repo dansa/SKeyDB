@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0504",
   "rarity": "N",
   "aliases": ["Time Scarab+"],
-  "descriptionTemplate": "{Annihilation} grants [Arg1] Aliemus to the Awakener with the lowest Aliemus, 3-turn cooldown.",
+  "descriptionTemplate": "{Annihilation Charge}: Grant [Arg1] Aliemus to the Awakener with the lowest Aliemus.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,7 +33,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "{Annihilation} grants [Arg1] Aliemus to the Awakener with the lowest Aliemus, 3-turn cooldown.",
+      "descriptionTemplate": "{Annihilation Charge}: Grant [Arg1] Aliemus to the Awakener with the lowest Aliemus.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -55,7 +55,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "{Annihilation} grants [Arg1] Aliemus to the Awakener with the lowest Aliemus, 3-turn cooldown.",
+      "descriptionTemplate": "{Annihilation Charge}: Grant [Arg1] Aliemus to the Awakener with the lowest Aliemus.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

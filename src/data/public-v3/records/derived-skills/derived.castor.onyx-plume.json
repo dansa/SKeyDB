@@ -12,7 +12,7 @@
   "rootSkillId": "skill.castor.skybound-oath",
   "cardFamily": "command",
   "cardTypes": ["derived"],
-  "descriptionTemplate": "Deal [Damage:Arg2] DMG and draw [Arg1] {plural:[Arg1]|card|cards}. {Retain}: Gain [Block:Arg3] Shield. {Exhaust}.",
+  "descriptionTemplate": "Deal [Damage:Arg2] DMG and draw [Arg1] cards. {Retain}: Gain [Block:Arg3] Shield.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -54,7 +54,7 @@
       "ownerAwakenerId": "awakener-0008",
       "ownerAwakenerName": "Castor",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg2] DMG and draw [Arg1] {plural:[Arg1]|card|cards}. For every 3 {derived:Onyx Plume} played, obtain 1 Arithmetica and increase Castor's Final DMG by 10% in this battle. {Retain}: Gain [Block:Arg3] Shield. {Exhaust}."
+        "descriptionTemplate": "Deal [Damage:Arg2] DMG and draw [Arg1] cards. Every 3 cards played, gain 1 Arithmetica and Castor's Final DMG is increased by 10%. {Retain}: Gain [Block:Arg3] Shield."
       }
     }
   ],

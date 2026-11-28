@@ -20,7 +20,7 @@
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
-      "value": "10"
+      "value": "15"
     },
     "Arg2": {
       "kind": "computed",
@@ -44,7 +44,7 @@
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
-          "value": "10"
+          "value": "15"
         },
         "Arg2": {
           "kind": "computed",
@@ -73,7 +73,7 @@
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
-          "value": "20"
+          "value": "30"
         },
         "Arg2": {
           "kind": "computed",

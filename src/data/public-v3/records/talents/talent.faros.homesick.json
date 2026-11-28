@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0017",
   "family": "passive",
-  "descriptionTemplate": "Faros gains 0.4% additional Shield from {Lost City of Lemuria} for every 1% DMG Amplification attribute.",
+  "descriptionTemplate": "·For each 1% DMG Amplification Faros has, the Shield granted by {Lost City of Lemuria} increases by 0.6%.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Faros"
 }

@@ -23,7 +23,7 @@
     },
     "Arg2": {
       "kind": "fixed",
-      "value": "1"
+      "value": "2"
     }
   },
   "lore": "This imprint endures for millennia without decay.",
@@ -43,7 +43,7 @@
         },
         "Arg2": {
           "kind": "fixed",
-          "value": "1"
+          "value": "2"
         }
       },
       "lore": "This imprint endures for millennia without decay.",

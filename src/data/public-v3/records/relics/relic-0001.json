@@ -18,7 +18,7 @@
   "ownerAwakenerName": "24",
   "rarity": "SSR",
   "aliases": [],
-  "descriptionTemplate": "At turn start, \"24\" gains [Arg1] Aliemus. At turn start, if \"24\" is in the \"Depressed Persona\" state at turn start, she gains an additional [Arg2] Aliemus; if in the \"Manic Persona\" state, her Temporary Crit. Rate and Temporary Crit. DMG +[Arg2]%.",
+  "descriptionTemplate": "At turn start, \"24\" gains [Arg1] Aliemus. At turn start, if \"24\" is in the {Depressed Persona} state at turn start, she gains an additional [Arg2] Aliemus; if in the {Manic Persona} state, her Temporary Crit. Rate and Temporary Crit. DMG +[Arg2]%.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -41,7 +41,7 @@
       "ownerAwakenerId": "awakener-0001",
       "ownerAwakenerName": "24",
       "rarity": "SSR",
-      "descriptionTemplate": "At turn start, \"24\" gains [Arg1] Aliemus. At turn start, if \"24\" is in the \"Depressed Persona\" state at turn start, she gains an additional [Arg2] Aliemus; if in the \"Manic Persona\" state, her Temporary Crit. Rate and Temporary Crit. DMG +[Arg2]%.",
+      "descriptionTemplate": "At turn start, \"24\" gains [Arg1] Aliemus. At turn start, if \"24\" is in the {Depressed Persona} state at turn start, she gains an additional [Arg2] Aliemus; if in the {Manic Persona} state, her Temporary Crit. Rate and Temporary Crit. DMG +[Arg2]%.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

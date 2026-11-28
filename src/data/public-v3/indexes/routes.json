@@ -7432,6 +7432,12 @@
         "canonicalSlug": "memories-unfinished-wax-sculpture",
         "canonicalPath": "/database/derived-skills/memories-unfinished-wax-sculpture"
       },
+      "memory-resonance": {
+        "kind": "derivedSkill",
+        "id": "derived.global.memory-resonance",
+        "canonicalSlug": "memory-resonance",
+        "canonicalPath": "/database/derived-skills/memory-resonance"
+      },
       "miryam/call-of-the-divine-realm": {
         "kind": "derivedSkill",
         "id": "derived.miryam.call-of-the-divine-realm",
@@ -7707,6 +7713,12 @@
         "id": "derived.global.solidify",
         "canonicalSlug": "solidify",
         "canonicalPath": "/database/derived-skills/solidify"
+      },
+      "soul-devour": {
+        "kind": "derivedSkill",
+        "id": "derived.global.soul-devour",
+        "canonicalSlug": "soul-devour",
+        "canonicalPath": "/database/derived-skills/soul-devour"
       },
       "soul-synchronization": {
         "kind": "derivedSkill",
@@ -11278,6 +11290,18 @@
       }
     },
     "overlays": {
+      "24/depressed-persona": {
+        "kind": "overlay",
+        "id": "overlay.24.depressed-persona",
+        "canonicalSlug": "depressed-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/depressed-persona"
+      },
+      "24/manic-persona": {
+        "kind": "overlay",
+        "id": "overlay.24.manic-persona",
+        "canonicalSlug": "manic-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/manic-persona"
+      },
       "24/realm-and-persona": {
         "kind": "overlay",
         "id": "overlay.24.realm-and-persona",
@@ -11289,6 +11313,12 @@
         "id": "overlay.global.abyss",
         "canonicalSlug": "abyss",
         "canonicalPath": "/database/overlays/abyss"
+      },
+      "abyssal-energy": {
+        "kind": "overlay",
+        "id": "overlay.global.abyssal-energy",
+        "canonicalSlug": "abyssal-energy",
+        "canonicalPath": "/database/overlays/abyssal-energy"
       },
       "aequor": {
         "kind": "overlay",
@@ -11620,6 +11650,12 @@
         "canonicalSlug": "enhance",
         "canonicalPath": "/database/overlays/enhance"
       },
+      "escort": {
+        "kind": "overlay",
+        "id": "overlay.global.gauntward-escort",
+        "canonicalSlug": "escort",
+        "canonicalPath": "/database/overlays/escort"
+      },
       "exhaust": {
         "kind": "overlay",
         "id": "overlay.global.exhaust",
@@ -11637,6 +11673,12 @@
         "id": "overlay.faros.dimmed-candle",
         "canonicalSlug": "dimmed-candle",
         "canonicalPath": "/database/awakeners/faros/overlays/dimmed-candle"
+      },
+      "fateful-cage": {
+        "kind": "overlay",
+        "id": "overlay.global.fateful-cage",
+        "canonicalSlug": "fateful-cage",
+        "canonicalPath": "/database/overlays/fateful-cage"
       },
       "final-rule": {
         "kind": "overlay",
@@ -11673,6 +11715,12 @@
         "id": "overlay.global.fragile",
         "canonicalSlug": "fragile",
         "canonicalPath": "/database/overlays/fragile"
+      },
+      "fullness": {
+        "kind": "overlay",
+        "id": "overlay.global.fullness",
+        "canonicalSlug": "fullness",
+        "canonicalPath": "/database/overlays/fullness"
       },
       "gnosis-rouse": {
         "kind": "overlay",
@@ -11745,6 +11793,12 @@
         "id": "overlay.horla.poetry-page",
         "canonicalSlug": "poetry-page",
         "canonicalPath": "/database/awakeners/horla/overlays/poetry-page"
+      },
+      "hunt": {
+        "kind": "overlay",
+        "id": "overlay.global.gauntward-hunt",
+        "canonicalSlug": "hunt",
+        "canonicalPath": "/database/overlays/hunt"
       },
       "infinite-devour": {
         "kind": "overlay",
@@ -11872,6 +11926,12 @@
         "canonicalSlug": "collaboration",
         "canonicalPath": "/database/awakeners/pickman/overlays/collaboration"
       },
+      "pickman/constructed-imagery": {
+        "kind": "overlay",
+        "id": "overlay.pickman.constructed-imagery",
+        "canonicalSlug": "constructed-imagery",
+        "canonicalPath": "/database/awakeners/pickman/overlays/constructed-imagery"
+      },
       "pickman/creativity": {
         "kind": "overlay",
         "id": "overlay.pickman.creativity",
@@ -11962,11 +12022,11 @@
         "canonicalSlug": "propagation-caro",
         "canonicalPath": "/database/overlays/propagation-caro"
       },
-      "propagation-frenzy": {
+      "pure-aequor": {
         "kind": "overlay",
-        "id": "overlay.global.propagation-frenzy",
-        "canonicalSlug": "propagation-frenzy",
-        "canonicalPath": "/database/overlays/propagation-frenzy"
+        "id": "overlay.global.pure-aequor",
+        "canonicalSlug": "pure-aequor",
+        "canonicalPath": "/database/overlays/pure-aequor"
       },
       "pure-dmg": {
         "kind": "overlay",
@@ -12244,11 +12304,23 @@
         "canonicalSlug": "ultra-space",
         "canonicalPath": "/database/overlays/ultra-space"
       },
+      "unyielding-heart": {
+        "kind": "overlay",
+        "id": "overlay.global.unyielding-heart",
+        "canonicalSlug": "unyielding-heart",
+        "canonicalPath": "/database/overlays/unyielding-heart"
+      },
       "usable-x-times": {
         "kind": "overlay",
         "id": "overlay.global.usable-x-times",
         "canonicalSlug": "usable-x-times",
         "canonicalPath": "/database/overlays/usable-x-times"
+      },
+      "vision": {
+        "kind": "overlay",
+        "id": "overlay.global.vision",
+        "canonicalSlug": "vision",
+        "canonicalPath": "/database/overlays/vision"
       },
       "vivian/boiling-anger": {
         "kind": "overlay",
@@ -12309,6 +12381,12 @@
         "id": "overlay.wanda.murmurs",
         "canonicalSlug": "murmurs",
         "canonicalPath": "/database/awakeners/wanda/overlays/murmurs"
+      },
+      "warlust": {
+        "kind": "overlay",
+        "id": "overlay.global.warlust",
+        "canonicalSlug": "warlust",
+        "canonicalPath": "/database/overlays/warlust"
       },
       "weakness": {
         "kind": "overlay",
@@ -12826,25 +12904,25 @@
     },
     "orisons": {},
     "covenants": {
-      "chrysalis-of-the-maiden": {
-        "kind": "covenant",
-        "id": "covenant-0021",
-        "canonicalSlug": "cocoon-of-the-maiden",
-        "canonicalPath": "/database/covenants/cocoon-of-the-maiden"
-      },
       "photosynthesis-rite": {
         "kind": "covenant",
         "id": "covenant-0010",
         "canonicalSlug": "photosynthesis-ritual",
         "canonicalPath": "/database/covenants/photosynthesis-ritual"
+      },
+      "chrysalis-of-the-maiden": {
+        "kind": "covenant",
+        "id": "covenant-0021",
+        "canonicalSlug": "cocoon-of-the-maiden",
+        "canonicalPath": "/database/covenants/cocoon-of-the-maiden"
       }
     },
     "posses": {
-      "primordial-memorybastion": {
+      "primordial-memorydrain": {
         "kind": "posse",
-        "id": "posse-0060",
-        "canonicalSlug": "primordial-memory-bastion",
-        "canonicalPath": "/database/posses/primordial-memory-bastion"
+        "id": "posse-0054",
+        "canonicalSlug": "primordial-memory-drain",
+        "canonicalPath": "/database/posses/primordial-memory-drain"
       },
       "primordial-memorycatalyst": {
         "kind": "posse",
@@ -12852,29 +12930,17 @@
         "canonicalSlug": "primordial-memory-catalysis",
         "canonicalPath": "/database/posses/primordial-memory-catalysis"
       },
-      "primordial-memorydrain": {
-        "kind": "posse",
-        "id": "posse-0054",
-        "canonicalSlug": "primordial-memory-drain",
-        "canonicalPath": "/database/posses/primordial-memory-drain"
-      },
-      "primordial-memoryfury": {
-        "kind": "posse",
-        "id": "posse-0061",
-        "canonicalSlug": "primordial-memory-fury",
-        "canonicalPath": "/database/posses/primordial-memory-fury"
-      },
       "primordial-memoryhealing": {
         "kind": "posse",
         "id": "posse-0056",
         "canonicalSlug": "primordial-memory-healing",
         "canonicalPath": "/database/posses/primordial-memory-healing"
       },
-      "primordial-memorymight": {
+      "primordial-memorytoxin": {
         "kind": "posse",
-        "id": "posse-0059",
-        "canonicalSlug": "primordial-memory-might",
-        "canonicalPath": "/database/posses/primordial-memory-might"
+        "id": "posse-0057",
+        "canonicalSlug": "primordial-memory-toxin",
+        "canonicalPath": "/database/posses/primordial-memory-toxin"
       },
       "primordial-memoryspike": {
         "kind": "posse",
@@ -12882,11 +12948,23 @@
         "canonicalSlug": "primordial-memory-spike",
         "canonicalPath": "/database/posses/primordial-memory-spike"
       },
-      "primordial-memorytoxin": {
+      "primordial-memorymight": {
         "kind": "posse",
-        "id": "posse-0057",
-        "canonicalSlug": "primordial-memory-toxin",
-        "canonicalPath": "/database/posses/primordial-memory-toxin"
+        "id": "posse-0059",
+        "canonicalSlug": "primordial-memory-might",
+        "canonicalPath": "/database/posses/primordial-memory-might"
+      },
+      "primordial-memorybastion": {
+        "kind": "posse",
+        "id": "posse-0060",
+        "canonicalSlug": "primordial-memory-bastion",
+        "canonicalPath": "/database/posses/primordial-memory-bastion"
+      },
+      "primordial-memoryfury": {
+        "kind": "posse",
+        "id": "posse-0061",
+        "canonicalSlug": "primordial-memory-fury",
+        "canonicalPath": "/database/posses/primordial-memory-fury"
       }
     },
     "skills": {
@@ -12905,6 +12983,12 @@
         "id": "enlighten.faros.faint-candlelight",
         "canonicalSlug": "faint-candlelight",
         "canonicalPath": "/database/awakeners/faros/enlightens/faint-candlelight"
+      },
+      "horla/blossoms-and-verses": {
+        "kind": "enlighten",
+        "id": "enlighten.horla.blossoms-and-verses-reunited",
+        "canonicalSlug": "blossoms-and-verses-reunited",
+        "canonicalPath": "/database/awakeners/horla/enlightens/blossoms-and-verses-reunited"
       },
       "murphy/oath-of-liberation": {
         "kind": "enlighten",
@@ -12931,7 +13015,26 @@
         "canonicalPath": "/database/awakeners/wanda/enlightens/salvations-hand"
       }
     },
-    "overlays": {},
+    "overlays": {
+      "propagation-frenzy": {
+        "kind": "overlay",
+        "id": "overlay.global.crimson-frenzy",
+        "canonicalSlug": "crimson-frenzy",
+        "canonicalPath": "/database/overlays/crimson-frenzy"
+      },
+      "propagation-fiesta": {
+        "kind": "overlay",
+        "id": "overlay.global.crimson-frenzy",
+        "canonicalSlug": "crimson-frenzy",
+        "canonicalPath": "/database/overlays/crimson-frenzy"
+      },
+      "breeding-frenzy": {
+        "kind": "overlay",
+        "id": "overlay.global.crimson-frenzy",
+        "canonicalSlug": "crimson-frenzy",
+        "canonicalPath": "/database/overlays/crimson-frenzy"
+      }
+    },
     "awakener-builds": {}
   }
 }

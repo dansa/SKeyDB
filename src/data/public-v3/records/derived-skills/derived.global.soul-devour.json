@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.soul-devour",
+  "name": "Soul Devour",
+  "route": {
+    "slug": "soul-devour",
+    "canonicalPath": "/database/derived-skills/soul-devour"
+  },
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "Select a teammate, remove all their Command Cards in hand. For each card discarded, gain 1 stack of {Fullness} and grant all other Awakeners 5 Aliemus.\nRemoved When Discarded",
+  "descriptionArgs": {},
+  "cardKeywords": [
+    {
+      "id": "mechanic.exhaust"
+    },
+    {
+      "id": "mechanic.retain"
+    }
+  ],
+  "cost": "0"
+}

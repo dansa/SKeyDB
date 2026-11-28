@@ -14,7 +14,7 @@
   "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0103",
-  "rarity": "SSR",
+  "rarity": "SR",
   "aliases": [],
   "descriptionTemplate": "Hand Limit +1.\nAt the start of turn, if not all rituals are completed, suffer {Sacrifice} equal to 10% Max HP. Place 1 {Divine Dedication} into hand, max hold 1.",
   "descriptionArgs": {},
@@ -27,7 +27,7 @@
       "variantType": "EVENT",
       "tier": "Special",
       "category": "EVENT",
-      "rarity": "SSR",
+      "rarity": "SR",
       "descriptionTemplate": "Hand Limit +1.\nAt the start of turn, if not all rituals are completed, suffer {Sacrifice} equal to 10% Max HP. Place 1 {Divine Dedication} into hand, max hold 1.",
       "descriptionArgs": {},
       "lore": "\"This incense burner is made imitating the craftsmanship of Lemuria, may it help you sleep peacefully every night.\nYours, Miryam.\""

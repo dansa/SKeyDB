@@ -420,6 +420,22 @@
           ]
         },
         {
+          "id": "traphase-159497",
+          "title": "Chat: About Tulu: Godking",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Another choice, Godking.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0047",
+              "lineId": "traphase-159497"
+            },
+            {
+              "awakenerId": "awakener-0063",
+              "lineId": "traphase-159484"
+            }
+          ]
+        },
+        {
           "id": "traphase-99981",
           "title": "Thinking",
           "unlockCondition": "Unlock after triggering this dialogue in Traphase",

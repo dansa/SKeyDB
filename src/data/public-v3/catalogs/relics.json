@@ -2055,7 +2055,7 @@
       "assets": {
         "icon": "asset-relic-0080-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -2115,7 +2115,7 @@
       "assets": {
         "icon": "asset-relic-0082-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -3458,7 +3458,7 @@
       "assets": {
         "icon": "asset-relic-0134-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -3483,7 +3483,7 @@
       "assets": {
         "icon": "asset-relic-0135-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -3666,7 +3666,7 @@
       "assets": {
         "icon": "asset-relic-0141-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -4075,7 +4075,7 @@
       "assets": {
         "icon": "asset-relic-0156-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -4308,7 +4308,7 @@
       "assets": {
         "icon": "asset-relic-0165-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -4700,7 +4700,7 @@
       "assets": {
         "icon": "asset-relic-0177-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -5218,7 +5218,7 @@
       "assets": {
         "icon": "asset-relic-0194-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -5399,7 +5399,7 @@
       "categories": ["EVENT"],
       "variantCount": 4,
       "defaultVariantId": "relic-variant-0326",
-      "aliases": ["Little N's Chaotic Camera", "Little N's Pristine Camera", "Little N's Worn Camera"],
+      "aliases": ["Little \"N\"'s @4 Camera", "Little N's Chaotic Camera", "Little N's Pristine Camera", "Little N's Worn Camera"],
       "variantTiers": ["Gold"],
       "variantCategoryTiers": [
         {
@@ -5636,7 +5636,7 @@
       "assets": {
         "icon": "asset-relic-0214-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -6068,7 +6068,7 @@
       "assets": {
         "icon": "asset-relic-0228-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -6225,7 +6225,7 @@
       "assets": {
         "icon": "asset-relic-0233-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -7104,7 +7104,7 @@
       "assets": {
         "icon": "asset-relic-0266-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -7588,7 +7588,7 @@
       "assets": {
         "icon": "asset-relic-0282-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -7902,7 +7902,7 @@
       "assets": {
         "icon": "asset-relic-0292-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -8503,7 +8503,7 @@
       "assets": {
         "icon": "asset-relic-0313-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -8580,7 +8580,7 @@
       "assets": {
         "icon": "asset-relic-0316-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -8779,7 +8779,7 @@
       "assets": {
         "icon": "asset-relic-0324-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -8804,7 +8804,7 @@
       "assets": {
         "icon": "asset-relic-0325-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -8883,7 +8883,7 @@
       "assets": {
         "icon": "asset-relic-0328-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,
@@ -8908,7 +8908,7 @@
       "assets": {
         "icon": "asset-relic-0329-icon"
       },
-      "rarity": "SSR",
+      "rarity": "SR",
       "relicType": "Event",
       "categories": ["EVENT"],
       "variantCount": 1,

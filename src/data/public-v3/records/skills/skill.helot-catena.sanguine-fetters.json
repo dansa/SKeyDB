@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "[{Devour}: Draw 1 Helot: Catena's Command Card, reducing the Arithmetica Cost of her cards in hand by 1.] This turn, when Helot: Catena deals Active DMG, add [Arg2]% {Bleed}. Deal [Damage:Arg1] DMG.",
+  "descriptionTemplate": "[{Devour}: Draw 1 of Helot: Catena's Command Cards, reducing the Arithmetica Cost of Helot: Catena's Command Cards in Hand by 1.] This turn, when Helot: Catena deals Active DMG, apply [Arg2]% {Bleed}; each stack of {Crimson Frenzy} additionally increases {Bleed} % by [Float:Arg3]%. Deal [Damage:Arg1] DMG.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -22,6 +22,11 @@
     "Arg2": {
       "kind": "scaling",
       "values": ["75", "80", "85", "90", "95", "100"],
+      "suffix": "%"
+    },
+    "Arg3": {
+      "kind": "fixed",
+      "value": "0.25",
       "suffix": "%"
     }
   },
@@ -38,7 +43,7 @@
       "ownerAwakenerId": "awakener-0019",
       "ownerAwakenerName": "Helot: Catena",
       "patch": {
-        "descriptionTemplate": "[{Devour}: Draw 1 Helot: Catena's Command Card, reducing the Arithmetica Cost of her cards in hand by 1.] This turn, when Helot: Catena deals Active DMG, add [Arg2]% {Bleed}. Remove the target's Shield, deal [Damage:Arg1] DMG, and prevent the target from gaining Shield for 1 turn."
+        "descriptionTemplate": "[{Devour}: Draw 1 of Helot: Catena's Command Cards, reducing the Arithmetica Cost of Helot: Catena's Command Cards in Hand by 1.] This turn, when Helot: Catena deals Active DMG, apply [Arg2]% {Bleed}; each stack of {Crimson Frenzy} additionally increases {Bleed} % by [Float:Arg3]%. Remove the target's Shield, deal [Damage:Arg1] DMG, and prevent the target from gaining Shield for 1 turn."
       }
     }
   ],

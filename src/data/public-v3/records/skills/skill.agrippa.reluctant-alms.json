@@ -11,13 +11,17 @@
   "slot": "Skill1",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Gain [Block:Arg1] Shield. Current {Embryo Fusion} is doubled.\n{overlay:Embryo Fusion Double}",
+  "descriptionTemplate": "Gain [Block:Arg1] Shield [Arg3] times. Double current {Embryo Fusion}.\n{overlay:Embryo Fusion Double}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
       "values": ["12.5", "15", "17.5", "20", "22.5", "25"],
       "stat": "DEF",
       "suffix": "%"
+    },
+    "Arg3": {
+      "kind": "fixed",
+      "value": "1"
     }
   },
   "cardKeywords": [],
@@ -33,7 +37,7 @@
       "ownerAwakenerId": "awakener-0002",
       "ownerAwakenerName": "Agrippa",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. Current {Embryo Fusion} is doubled. The card with the highest Arithmetica Cost in your hand has its Arithmetica Cost -1 this turn."
+        "descriptionTemplate": "Gain [Block:Arg1] Shield [Arg3] times. Double current {Embryo Fusion}. Reduce the Arithmetica Cost of the 1 card with the highest Arithmetica Cost in your Hand by 1 this turn."
       }
     }
   ],

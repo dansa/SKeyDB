@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Psyche Deepdive: A Knight's Wish",
   "realm": "CHAOS",
   "lineupToken": "l",
-  "descriptionTemplate": "Gain +[Arg1] Temporary Crit. Rate and [Arg2] Temporary {STR}. If in a Boss Battle and no cards have been played this turn, attempt to trigger {Death Resistance} [Arg3] {plural:[Arg3]|time|times}. If successful, gain [Block:Arg4] Shield. This effect can only trigger [Arg5] {plural:[Arg5]|time|times} per battle.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Gain +[Arg1] Temporary Crit. Rate and [Arg2] Temporary {STR}. If in a Boss Battle and no cards have been played this turn, attempt to trigger {Death Resistance} [Arg3] {plural:[Arg3]|time|times}. If successful, gain [Block:Arg4] Shield. This effect can only trigger [Arg5] {plural:[Arg5]|time|times} per battle. Ogier: His Command Cards generate [Arg6]% more Shield this turn.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
@@ -34,7 +34,7 @@
       "formulaKey": "primordiaPosseScaled",
       "baseFormula": "esotericResearchDepth",
       "rounding": "ceil",
-      "multiplier": 0.02,
+      "multiplier": 0.06,
       "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
       "scalingBucket": "offensive"
     },
@@ -46,12 +46,17 @@
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "esotericResearchDepth",
-      "multiplier": 0.4,
+      "multiplier": 0.8,
       "inputs": ["accountLevel", "ownedPosseCount"]
     },
     "Arg5": {
       "kind": "fixed",
       "value": "1"
+    },
+    "Arg6": {
+      "kind": "fixed",
+      "value": "50",
+      "suffix": "%"
     }
   },
   "lore": "The knight had sworn to guard those dear to him with this lance. Now it pierces his chest, yet only to keep danger at bay—his final vow fulfilled."

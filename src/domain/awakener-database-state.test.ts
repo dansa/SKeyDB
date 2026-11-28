@@ -288,7 +288,7 @@ describe('awakener-database-state', () => {
     ])
   })
 
-  it('links Saya Propagule Embryo talent mentions to the global derived card', async () => {
+  it('links Saya to the shared realm rules and resolves the realm card', async () => {
     const saya = await loadPublicAwakenerDetailById('awakener-0057')
     expect(saya).toBeDefined()
     if (!saya) {
@@ -318,9 +318,9 @@ describe('awakener-database-state', () => {
       referenceLayer: resolved.referenceLayer,
     })
 
-    expect(
-      segments.filter((segment) => segment.type === 'skill' && segment.name === 'Propagule Embryo'),
-    ).toHaveLength(3)
+    expect(segments).toEqual(
+      expect.arrayContaining([expect.objectContaining({name: 'Propagation: Caro'})]),
+    )
   })
 
   it('applies Saya Realm Mastery to global Propagule Embryo references', async () => {
@@ -349,7 +349,7 @@ describe('awakener-database-state', () => {
     expect(realmMasteryFinal).toBeGreaterThan(0)
     expect(resolved.shellView.formulaContext?.realmMasteryFinal).toBe(realmMasteryFinal)
     expect(hydratedPropaguleInfo.description).toContain(
-      `gain ${expectedStacks.toString()} stacks of {Propagation Fiesta}`,
+      `gain ${expectedStacks.toString()} stacks of {Crimson Frenzy}`,
     )
   })
 

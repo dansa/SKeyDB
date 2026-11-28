@@ -8,7 +8,7 @@
     "canonicalPath": "/database/overlays/discover"
   },
   "overlayType": "mechanic",
-  "aliases": ["Discovered"],
+  "aliases": ["Discovered", "Discovers"],
   "textColor": "misc",
   "descriptionTemplate": "Generates random options to choose from.",
   "descriptionArgs": {}

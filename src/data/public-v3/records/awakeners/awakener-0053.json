@@ -377,6 +377,22 @@
           ]
         },
         {
+          "id": "traphase-159491",
+          "title": "Chat: About Ogier: Oathbound",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Aaaah—! Why, why is there so much black—",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0053",
+              "lineId": "traphase-159491"
+            },
+            {
+              "awakenerId": "awakener-0061",
+              "lineId": "traphase-152604"
+            }
+          ]
+        },
+        {
           "id": "traphase-100079",
           "title": "Thinking",
           "unlockCondition": "Unlock after triggering this dialogue in Traphase",

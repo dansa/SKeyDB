@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.unyielding-heart",
+  "name": "Unyielding Heart",
+  "route": {
+    "slug": "unyielding-heart",
+    "canonicalPath": "/database/overlays/unyielding-heart"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "All Awakeners generate 100% more Aliemus and can unleash Exalt 2 times per turn.",
+  "descriptionArgs": {}
+}

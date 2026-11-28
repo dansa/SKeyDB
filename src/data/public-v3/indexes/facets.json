@@ -1527,6 +1527,11 @@
         "order": 20
       },
       {
+        "value": "awakener-0022",
+        "label": "Hameln",
+        "order": 21
+      },
+      {
         "value": "awakener-0024",
         "label": "Horla",
         "order": 23
@@ -1555,6 +1560,11 @@
         "value": "awakener-0033",
         "label": "Mouchette",
         "order": 32
+      },
+      {
+        "value": "awakener-0034",
+        "label": "Murphy",
+        "order": 33
       },
       {
         "value": "awakener-0035",
@@ -1600,6 +1610,16 @@
         "value": "awakener-0046",
         "label": "Sorel",
         "order": 45
+      },
+      {
+        "value": "awakener-0047",
+        "label": "Tawil",
+        "order": 46
+      },
+      {
+        "value": "awakener-0048",
+        "label": "Thais",
+        "order": 47
       },
       {
         "value": "awakener-0050",

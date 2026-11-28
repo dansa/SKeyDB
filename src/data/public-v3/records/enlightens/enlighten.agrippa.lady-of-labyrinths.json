@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0002",
   "slot": "OverExalt",
-  "descriptionTemplate": "Draw 2 Command Cards from Agrippa that are not Strike or Defense. Reduce the Arithmetica Cost of 2 such cards by 1 this turn.",
+  "descriptionTemplate": "Draw 2 Command Cards from Agrippa that are not Strike or Defense. Reduce the Arithmetica Cost of 2 such cards by 1 this turn. Agrippa deals 1 additional instance of DMG this turn.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Agrippa"
 }

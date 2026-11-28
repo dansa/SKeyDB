@@ -11,7 +11,7 @@
   "slot": "Strike",
   "cardFamily": "command",
   "cardTypes": ["strike"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG. Celeste obtains [Energy:Arg2] Aliemus. Trigger 1 Tentacle to attack the enemy, dealing [Arg3]% {Tentacle DMG}.",
+  "descriptionTemplate": "Deals [Damage:Arg1] DMG. Celeste gains [Energy:Arg2] Aliemus. Command 1 Tentacle to attack the enemy, dealing [Arg3]% {Tentacle DMG}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

@@ -319,10 +319,12 @@ function hasAstralReignResearchBonus(
   breakdown: ReturnType<typeof getPublicScaledFormulaBreakdown>,
 ): breakdown is ReturnType<typeof getPublicScaledFormulaBreakdown> & {
   ownedPosseCount: number
+  archiveMarkBonusPercent: number
   ownedPosseMultiplier: number
 } {
   return (
     breakdown.ownedPosseCount !== null &&
+    breakdown.archiveMarkBonusPercent !== null &&
     breakdown.ownedPosseMultiplier !== null &&
     breakdown.ownedPosseCount > 0 &&
     breakdown.ownedPosseMultiplier > 1
@@ -364,7 +366,7 @@ function buildScaledComputedFormulaHover(
       [
         breakdown.title,
         `Base (Account Lv ${String(breakdown.accountLevel)}): ${baseFormulaText} = ${formatScaledFormulaResultText(baseResultValue, resolved.suffix, arg.channel)}`,
-        `Astral Reign: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.ownedPosseCount)}% to Research → ${formatScaledFormulaResultText(astralResultValue, resolved.suffix, arg.channel)}`,
+        `Archive Mark: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.archiveMarkBonusPercent)}% to Research → ${formatScaledFormulaResultText(astralResultValue, resolved.suffix, arg.channel)}`,
       ].join('\n'),
     )
   }
@@ -417,7 +419,7 @@ function buildScaledCeilThenMultiplyFormulaHover(
       [
         breakdown.title,
         `Base (Account Lv ${String(breakdown.accountLevel)}): ${formatExpression(breakdown.baseValue)} = ${formatHoverComputedValue(baseResultValue, resolved.suffix)}`,
-        `Astral Reign: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.ownedPosseCount)}% to Research → ${formatHoverComputedValue(astralResultValue, resolved.suffix)}`,
+        `Archive Mark: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.archiveMarkBonusPercent)}% to Research → ${formatHoverComputedValue(astralResultValue, resolved.suffix)}`,
       ].join('\n'),
     )
   }
@@ -559,11 +561,11 @@ function buildPrimordiaPosseFormulaHover(
       const astralBase = resolvePublicScaledFormulaValue(baseArg, astralResearchValue) ?? 0
       const astralFinal = resolvePrimordiaPosseScaledValue(arg, astralBase, context)
       rows.push(
-        `Astral Reign: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.ownedPosseCount)}% to Research → ${formatScaledFormulaResultText(astralBase, resolved.suffix)}`,
+        `Archive Mark: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.archiveMarkBonusPercent)}% to Research → ${formatScaledFormulaResultText(astralBase, resolved.suffix)}`,
         '',
         `${bucketLabel} Primordia: +${formatHoverFormulaFactor(perPointPercent)}% per Realm Mastery (+${formatHoverFormulaFactor(allChaosPerPointPercent)}% with an all-Chaos lineup)`,
         `Current Primordia bonus: +${formatHoverFormulaFactor(currentBonusPercent)}%`,
-        `Final effect: ${formatHoverComputedValue(normalFinal, resolved.suffix)} (Astral Reign ${formatHoverComputedValue(astralFinal, resolved.suffix)})`,
+        `Final effect: ${formatHoverComputedValue(normalFinal, resolved.suffix)} (with Archive Mark: ${formatHoverComputedValue(astralFinal, resolved.suffix)})`,
       )
     } else {
       rows.push(

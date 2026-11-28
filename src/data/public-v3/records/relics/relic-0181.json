@@ -22,7 +22,7 @@
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "esotericResearchDepth",
-      "multiplier": 0.11,
+      "multiplier": 0.15,
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
@@ -42,7 +42,7 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.11,
+          "multiplier": 0.15,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
@@ -67,7 +67,7 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.22,
+          "multiplier": 0.3,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },

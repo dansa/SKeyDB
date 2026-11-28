@@ -11,19 +11,24 @@
     "icon": "asset-wheel-0106-icon"
   },
   "availabilityType": "EVENT",
-  "hasShopSource": false,
-  "acquisitionSource": "Event reward Wheel.",
+  "hasShopSource": true,
+  "acquisitionSource": "Event reward Wheel. Also available from the Lightless exchange shop.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "ALIEMUS_REGEN",
   "ownerAwakenerId": "awakener-0018",
   "ownerAwakenerName": "Doll: Inferno",
   "lineupToken": "x1",
-  "descriptionTemplate": "{Team Unique}: At battle start, the wielder gains Aliemus equal to [StateArg1]% of the wielder's Aliemus Regen. After the wielder releases Exalt for the first time in each battle, this effect repeats once.",
+  "descriptionTemplate": "{Team Unique}: At battle start, the wielder gains Aliemus equal to [StateArg1]% of the wielder's Aliemus Regen. After the wielder releases Exalt for the first time in each battle, this effect repeats once. If equipped by Doll: Inferno, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Half Step Away\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["70", "80", "90", "100"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

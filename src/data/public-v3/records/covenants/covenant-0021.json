@@ -10,7 +10,7 @@
   "assets": {
     "icon": "asset-covenant-0021-icon"
   },
-  "acquisitionSource": "Purchase from Mythag Shop - Investigation Exchange",
+  "acquisitionSource": "Purchase from Mythag Shop - Investigation Exchange. Clear Astral Reign Ch. 2 to unlock.",
   "lineupToken": "C",
   "setEffects": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "set": 6,
-      "descriptionTemplate": "{Team Unique}. The wielder gains 8% Temporary Crit. DMG for each Tentacle after consuming an {Embryo} for the first time each turn, up to 80%.",
+      "descriptionTemplate": "{Team Unique}. The wielder gains 10% Temporary Crit. DMG for each Tentacle after consuming an {Embryo} for the first time each turn, up to 100%.",
       "descriptionArgs": {}
     }
   ],

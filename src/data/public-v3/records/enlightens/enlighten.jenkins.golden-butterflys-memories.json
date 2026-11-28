@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0025",
   "slot": "E2",
-  "descriptionTemplate": "\"Basic Defense\" draws 2 cards; if they are not Jenkin's, discard them.",
+  "descriptionTemplate": "\"Base DEF\" draws 2 cards. Discard any Symptom Cards or State Cards drawn this way.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Jenkin"
 }

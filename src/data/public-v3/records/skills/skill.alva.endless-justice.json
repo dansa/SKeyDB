@@ -38,14 +38,22 @@
     },
     {
       "id": "upgrade.enlighten.alva.all-for-justice.skill.alva.endless-justice",
-      "operation": "replace_description",
+      "operation": "mixed",
       "upgraderId": "enlighten.alva.all-for-justice",
       "upgraderType": "enlighten",
       "upgraderSlot": "E3",
       "ownerAwakenerId": "awakener-0004",
       "ownerAwakenerName": "Alva",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. Discard all Symptom Cards and State Cards from hand, and draw a number of cards equal to the number discarded +1. {Vulnerable} all enemies for 1 turn. Alva gains 50% Temporary Crit. Rate and Crit. DMG."
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. Discard all State Cards and Symptom Cards in your Hand. For each Card discarded, Shield multiplier increases by 20%, then draw cards equal to the number discarded +1. Inflict {Vulnerable} on all enemies for 1 turn. Alva gains 50% Temporary Crit. Rate and Crit. DMG.",
+        "descriptionArgs": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": ["50", "60", "70", "80", "90", "100"],
+            "stat": "DEF",
+            "suffix": "%"
+          }
+        }
       }
     }
   ],

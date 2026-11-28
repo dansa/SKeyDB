@@ -287,11 +287,11 @@ describe('getPortraitRelicByAwakenerId', () => {
   it('keeps key relic references in canonical tagged form for the database UI', async () => {
     const agrippaRelic = await loadPublicRecord('relics', 'relic-0002')
     const tawilRelic = await loadPublicRecord('relics', 'relic-0047')
-    const murphyRelic = await loadPublicRecord('relics', 'relic-0033')
+    const mouchetteRelic = await loadPublicRecord('relics', 'relic-0033')
 
     expect(renderPublicRecordDescription(agrippaRelic)).toContain('{Reluctant Alms}')
     expect(renderPublicRecordDescription(tawilRelic)).toContain('{derived:Silver Key Dawn}')
-    expect(renderPublicRecordDescription(murphyRelic)).toContain('Temporary Strike')
+    expect(renderPublicRecordDescription(mouchetteRelic)).toContain('Temporary {Mortal Blast}')
     expect(getPortraitRelicByAwakenerId('awakener-0002')?.description).toBe('')
     expect(getPortraitRelicByAwakenerId('awakener-0047')?.description).toBe('')
     expect(getPortraitRelicByAwakenerId('awakener-0033')?.description).toBe('')

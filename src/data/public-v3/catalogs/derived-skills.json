@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "derived-skills",
   "kind": "derivedSkill",
-  "recordCount": 219,
+  "recordCount": 221,
   "records": [
     {
       "kind": "derivedSkill",
@@ -329,7 +329,7 @@
     {
       "kind": "derivedSkill",
       "id": "derived.daffodil.thousand-mirage-counter",
-      "name": "Thousand Mirage",
+      "name": "Thousand Mirage – Mirror",
       "route": {
         "slug": "thousand-mirage-counter",
         "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-counter"
@@ -344,7 +344,7 @@
     {
       "kind": "derivedSkill",
       "id": "derived.daffodil.thousand-mirage-damage",
-      "name": "Thousand Mirage",
+      "name": "Thousand Mirage – Scythe",
       "route": {
         "slug": "thousand-mirage-damage",
         "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-damage"
@@ -823,7 +823,7 @@
     {
       "kind": "derivedSkill",
       "id": "derived.daffodil.thousand-mirage-poison",
-      "name": "Thousand Mirage",
+      "name": "Thousand Mirage – Miasma",
       "route": {
         "slug": "thousand-mirage-poison",
         "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-poison"
@@ -1586,6 +1586,17 @@
     },
     {
       "kind": "derivedSkill",
+      "id": "derived.global.memory-resonance",
+      "name": "Memory Resonance",
+      "route": {
+        "slug": "memory-resonance",
+        "canonicalPath": "/database/derived-skills/memory-resonance"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
       "id": "derived.global.mortal-sojourn",
       "name": "Mortal Sojourn",
       "route": {
@@ -1774,6 +1785,17 @@
       "cardFamily": "buff",
       "cardTypes": ["buff"],
       "derivedFromId": "derived.global.prion-virus"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.soul-devour",
+      "name": "Soul Devour",
+      "route": {
+        "slug": "soul-devour",
+        "canonicalPath": "/database/derived-skills/soul-devour"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
     },
     {
       "kind": "derivedSkill",

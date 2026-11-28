@@ -12,10 +12,12 @@
     "crystal": "asset-posse-0023-crystal",
     "badge": "asset-posse-0023-badge"
   },
+  "ownerAwakenerId": "awakener-0048",
+  "ownerAwakenerName": "Thais",
   "acquisitionSource": "Clear Operation: Faded Legacy - Ch. 7 - Desire's Flow",
   "realm": "CARO",
   "lineupToken": "G",
-  "descriptionTemplate": "Choose a non-Derived Command Card in hand and create a Basic Copy of it. The copy has {Exhaust}. Grant its Awakener [Arg1] Aliemus.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Choose a non-Derived Command Card in hand and create a Basic Copy of it. The copy has {Exhaust}. Grant its Awakener [Arg1] Aliemus. Thais: Gain [Arg2] stacks of {Crimson Frenzy}.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
@@ -25,6 +27,10 @@
       "rounding": "ceil",
       "inputs": ["realmMasteryFinal", "primordiaAllChaosTeam"],
       "scalingBucket": "utility"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "30"
     }
   },
   "lore": "She will pass the Lone Seed to your tongue.\nThe strength of blood, the faith of inheritance, the courage to transcend, and deep affection... she entrusts everything to you."

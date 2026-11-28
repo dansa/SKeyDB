@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0004",
   "slot": "E3",
-  "descriptionTemplate": "{Endless Justice} grants Alva a 50% Temporary Crit. Rate and Crit. DMG.",
+  "descriptionTemplate": "{Endless Justice} grants Alva +50% Temporary Crit. Rate and Crit. DMG. Each card it discards increases its Shield multiplier by 20%.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Alva"
 }

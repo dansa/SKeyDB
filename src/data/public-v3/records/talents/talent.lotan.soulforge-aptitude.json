@@ -10,7 +10,7 @@
   "ownerAwakenerId": "awakener-0031",
   "family": "soulforge_aptitude",
   "maxLevel": 10,
-  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nLotan's Command Card Base DMG +[Arg3]%. For each instance of DMG Lotan deals, Lotan's Final DMG +5% for the rest of this turn, up to [Arg4]%.",
+  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nLotan's Command Card Base DMG +[Arg3]%.\nEach time Lotan deals DMG, the Final DMG dealt this turn increases by 5%, up to [Arg4]%.\nThe DMG Boost effect of {Beast of Chaos} when playing \"Strike\" increases by [Arg5]%.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "linear",
@@ -29,6 +29,10 @@
     "Arg4": {
       "kind": "scaling",
       "values": ["20", "23", "26", "29", "32", "35", "38", "41", "44", "50"]
+    },
+    "Arg5": {
+      "kind": "scaling",
+      "values": ["100", "110", "120", "130", "140", "150", "160", "170", "180", "200"]
     }
   },
   "ownerAwakenerName": "Lotan"

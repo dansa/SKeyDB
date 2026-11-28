@@ -71,12 +71,12 @@
       "bonuses": [
         {
           "points": 3,
-          "descriptionTemplate": "The first 2 times {Devour} is triggered each turn, refund 15% of maximum {Embryo Fusion}.",
+          "descriptionTemplate": "The first 2 times {overlay:Devour} is triggered each turn, refund 15% of maximum {Embryo Fusion}.",
           "descriptionArgs": {}
         },
         {
           "points": 6,
-          "descriptionTemplate": "The first 2 times {Devour} is triggered each turn, refund 50% of maximum {Embryo Fusion}.",
+          "descriptionTemplate": "The first 2 times {overlay:Devour} is triggered each turn, refund 50% of maximum {Embryo Fusion}.",
           "descriptionArgs": {}
         }
       ]
@@ -153,7 +153,7 @@
       "bonuses": [
         {
           "points": 3,
-          "descriptionTemplate": "At turn start, gain [Arg1] STR.",
+          "descriptionTemplate": "At turn start, gain [Arg1] {STR}.",
           "descriptionArgs": {
             "Arg1": {
               "kind": "computed",
@@ -166,7 +166,7 @@
         },
         {
           "points": 6,
-          "descriptionTemplate": "At turn start, gain [Arg1] STR.",
+          "descriptionTemplate": "At turn start, gain [Arg1] {STR}.",
           "descriptionArgs": {
             "Arg1": {
               "kind": "computed",

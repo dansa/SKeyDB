@@ -11,8 +11,8 @@
     "icon": "asset-wheel-0166-icon"
   },
   "availabilityType": "EVENT",
-  "hasShopSource": false,
-  "acquisitionSource": "Event reward Wheel.",
+  "hasShopSource": true,
+  "acquisitionSource": "Event reward Wheel. Also available from the Sediment exchange shop.",
   "rarity": "SSR",
   "realm": "NEUTRAL",
   "mainstatKey": "SIGIL_YIELD",

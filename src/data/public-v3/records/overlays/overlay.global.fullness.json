@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.fullness",
+  "name": "Fullness",
+  "route": {
+    "slug": "fullness",
+    "canonicalPath": "/database/overlays/fullness"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "For each card removed, gain 1 stack of {Fullness}, up to 10 stacks.",
+  "descriptionArgs": {}
+}

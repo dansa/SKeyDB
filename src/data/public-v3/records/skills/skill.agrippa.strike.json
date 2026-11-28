@@ -11,7 +11,7 @@
   "slot": "Strike",
   "cardFamily": "command",
   "cardTypes": ["strike"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG. Agrippa obtains [Energy:Arg2] Aliemus.",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG [Arg4] times. Agrippa gains [Energy:Arg2] Aliemus.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -22,6 +22,10 @@
     "Arg2": {
       "kind": "scaling",
       "values": ["5", "6", "7", "8", "9", "10"]
+    },
+    "Arg4": {
+      "kind": "fixed",
+      "value": "1"
     }
   },
   "cardKeywords": [],
@@ -37,7 +41,7 @@
       "ownerAwakenerId": "awakener-0002",
       "ownerAwakenerName": "Agrippa",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG. Agrippa obtains [Energy:Arg2] Aliemus. Trigger [Arg3]% {Poison} on all enemies.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG [Arg4] times. Agrippa gains [Energy:Arg2] Aliemus. Trigger {Poison} on all enemies for [Arg3]%.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",
@@ -53,6 +57,10 @@
             "kind": "fixed",
             "value": "20",
             "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "1"
           }
         }
       }

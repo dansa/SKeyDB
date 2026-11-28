@@ -25,7 +25,7 @@
     },
     "Arg3": {
       "kind": "scaling",
-      "values": ["2", "2.4", "2.8", "3.2", "3.6", "4"],
+      "values": ["3", "3.6", "4.2", "4.8", "5.4", "6"],
       "stat": "ATK",
       "suffix": "%"
     }
@@ -33,6 +33,10 @@
   "cardKeywords": [
     {
       "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.prepare",
+      "value": 1
     }
   ],
   "cost": "2",
@@ -61,13 +65,13 @@
           },
           "Arg3": {
             "kind": "scaling",
-            "values": ["2", "2.4", "2.8", "3.2", "3.6", "4"],
+            "values": ["3", "3.6", "4.2", "4.8", "5.4", "6"],
             "stat": "ATK",
             "suffix": "%"
           },
           "Arg4": {
             "kind": "fixed",
-            "value": "15"
+            "value": "25"
           }
         }
       }

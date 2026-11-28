@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0484",
   "rarity": "N",
   "aliases": ["Spatial Deflector+"],
-  "descriptionTemplate": "At battle start, inflict [Arg1] {Weakness} and {Vulnerable} on all enemies. This effect is also triggered after {Annihilation}, but has a 3 turn cooldown.",
+  "descriptionTemplate": "At battle start, inflict [Arg1] stacks of {Weakness} and {Vulnerable} on all enemies. {Annihilation Charge}: Trigger this effect again.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,7 +33,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "At battle start, inflict [Arg1] {Weakness} and {Vulnerable} on all enemies. This effect is also triggered after {Annihilation}, but has a 3 turn cooldown.",
+      "descriptionTemplate": "At battle start, inflict [Arg1] stacks of {Weakness} and {Vulnerable} on all enemies. {Annihilation Charge}: Trigger this effect again.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -55,7 +55,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "At battle start, inflict [Arg1] {Weakness} and {Vulnerable} on all enemies. This effect is also triggered after {Annihilation}, but has a 3 turn cooldown.",
+      "descriptionTemplate": "At battle start, inflict [Arg1] stacks of {Weakness} and {Vulnerable} on all enemies. {Annihilation Charge}: Trigger this effect again.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

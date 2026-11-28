@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "[{Devour}: This \"Eye of Eternity\" inflicts 1 turn of {Petrify} on all enemies. If the target has Petrification Resistance, Final DMG +200%.] Deal [Damage:Arg1] DMG to all enemies and apply [Arg2] {plural:[Arg2]|turn|turns} of {Vulnerable}. Each release increases the Base DMG of {Eye of Eternity} by [Arg3]%.",
+  "descriptionTemplate": "[{Devour}: This {Eye of Eternity} applies 1 turn of {Petrify} to all enemies; if the target has Petrification Resistance, Final DMG is increased by 200%.] Deal [Damage:Arg1] DMG to all enemies and apply [Arg2] turns of {Vulnerable}. Each cast increases {Eye of Eternity} Base DMG by [Arg3]%. For each stack of {Crimson Frenzy} you have, all Awakeners' Final DMG this turn is increased by [Float:Arg5]%.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -26,6 +26,11 @@
     "Arg3": {
       "kind": "fixed",
       "value": "50",
+      "suffix": "%"
+    },
+    "Arg5": {
+      "kind": "fixed",
+      "value": "0.2",
       "suffix": "%"
     }
   },

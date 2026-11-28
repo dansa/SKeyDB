@@ -14,7 +14,7 @@
   "ownerAwakenerId": "awakener-0050",
   "aliases": [],
   "iconId": "IconS_Buff_045",
-  "descriptionTemplate": "At turn end, Tulu gains 5 Aliemus.",
+  "descriptionTemplate": "At turn end, Tulu gains 5 Aliemus. Gain 1 additional Aliemus per Tentacle.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Tulu"
 }

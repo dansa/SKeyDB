@@ -33,6 +33,10 @@
   "cardKeywords": [
     {
       "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.prepare",
+      "value": 1
     }
   ],
   "cost": "2",
@@ -47,7 +51,7 @@
       "ownerAwakenerId": "awakener-0006",
       "ownerAwakenerName": "Caecus",
       "patch": {
-        "descriptionTemplate": "Caecus gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle. For each card Caecus plays, restore [Heal:Arg2] HP and gain [Counterattack:Arg3] {plural:[Counterattack:Arg3]|stack|stacks} of {Counter}. 1 Tentacle performs an attack and gains {Counter} equal to [Arg4]% of DMG dealt.",
+        "descriptionTemplate": "Caecus gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle. Whenever Caecus plays a card, restore [Heal:Arg2] HP and gain [Counterattack:Arg3] stacks of {Counter}. Command 1 Tentacle to attack an enemy and gain {Counter} equal to [Arg4]% of the DMG dealt.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

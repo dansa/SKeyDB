@@ -37,7 +37,7 @@
       "ownerAwakenerId": "awakener-0017",
       "ownerAwakenerName": "Faros",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG. Faros obtains [Energy:Arg2] Aliemus. Make 1 Tentacle perform 2 attacks, but deal only 50% DMG."
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG. Faros gains [Energy:Arg2] Aliemus. Command 1 Tentacle to attack twice, but it deals only 50% DMG."
       }
     }
   ],

@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Psyche Deepdive: Ghastly Canvas",
   "realm": "CARO",
   "lineupToken": "U",
-  "descriptionTemplate": "Grant a chosen Awakener [Arg1] Aliemus, and shuffle 1 {derived:Insight} into the Draw Pile. If Pickman is in the team, he gains 1 stack of {Creativity}.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Grant a chosen Awakener [Energy:Arg1] Aliemus, and shuffle 1 {derived:Insight} into the Draw Pile. Pickman: {Discover} 1 {overlay:Constructed Imagery} and shuffle it into the Draw Pile.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",

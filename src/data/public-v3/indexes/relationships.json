@@ -22,7 +22,7 @@
         "enlighten.24.pavlovian-conditioning-study",
         "enlighten.24.restraint-bonds"
       ],
-      "ownedOverlays": ["overlay.24.realm-and-persona"],
+      "ownedOverlays": ["overlay.24.depressed-persona", "overlay.24.manic-persona", "overlay.24.realm-and-persona"],
       "awakenerBuilds": ["awakener-build-0001"]
     },
     "awakener-0002": {
@@ -575,6 +575,7 @@
     "awakener-0022": {
       "ownedWheels": ["wheel-0040", "wheel-0105"],
       "ownedRelics": ["relic-0022"],
+      "ownedPosses": ["posse-0028"],
       "ownedSkills": [
         "skill.hameln.defense",
         "skill.hameln.laudable-masterpiece",
@@ -887,6 +888,7 @@
     "awakener-0034": {
       "ownedWheels": ["wheel-0051", "wheel-0102"],
       "ownedRelics": ["relic-0034"],
+      "ownedPosses": ["posse-0008"],
       "ownedSkills": [
         "skill.murphy.defense",
         "skill.murphy.delusions-heir",
@@ -1053,6 +1055,7 @@
       ],
       "ownedOverlays": [
         "overlay.pickman.collaboration",
+        "overlay.pickman.constructed-imagery",
         "overlay.pickman.creativity",
         "overlay.pickman.fantasia",
         "overlay.pickman.painted-orisons",
@@ -1223,6 +1226,7 @@
     "awakener-0047": {
       "ownedWheels": ["wheel-0027", "wheel-0104"],
       "ownedRelics": ["relic-0047"],
+      "ownedPosses": ["posse-0029"],
       "ownedSkills": [
         "skill.tawil.defense",
         "skill.tawil.infinite-radiant-brilliance",
@@ -1259,6 +1263,7 @@
     "awakener-0048": {
       "ownedWheels": ["wheel-0001", "wheel-0099"],
       "ownedRelics": ["relic-0048"],
+      "ownedPosses": ["posse-0023"],
       "ownedSkills": [
         "skill.thais.ad-matrem-vocatus",
         "skill.thais.ancient-caress",
@@ -1678,9 +1683,9 @@
       "ownedTalents": [
         "talent.tulu-godking.lightless-bottom",
         "talent.tulu-godking.dei-gratia",
+        "talent.tulu-godking.madness-omen",
         "talent.tulu-godking.soulforge-aptitude",
-        "talent.tulu-godking.gnostic-potential",
-        "talent.tulu-godking.madness-omen"
+        "talent.tulu-godking.gnostic-potential"
       ],
       "ownedEnlightens": [
         "enlighten.tulu-godking.all-ye-stars-bow-down",
@@ -1887,6 +1892,7 @@
     "derived.global.memories-seed-of-abundance": {},
     "derived.global.memories-unfinished-wax-sculpture": {},
     "derived.global.memories-utopian-veil": {},
+    "derived.global.memory-resonance": {},
     "derived.global.mortal-sojourn": {},
     "derived.global.next-time-it-rains": {},
     "derived.global.one-way": {},
@@ -1904,6 +1910,7 @@
     "derived.global.silver-key-resonance": {},
     "derived.global.slumber": {},
     "derived.global.solidify": {},
+    "derived.global.soul-devour": {},
     "derived.global.soul-synchronization": {},
     "derived.global.spiral": {},
     "derived.global.spiritual-evolution": {},
@@ -2329,6 +2336,8 @@
     "orison-0022": {},
     "orison-0023": {},
     "orison-0024": {},
+    "overlay.24.depressed-persona": {},
+    "overlay.24.manic-persona": {},
     "overlay.24.realm-and-persona": {},
     "overlay.aigis.petrify": {},
     "overlay.arachne.final-verdict": {},
@@ -2348,6 +2357,7 @@
     "overlay.doresain.devoured-memories": {},
     "overlay.faros.dimmed-candle": {},
     "overlay.global.abyss": {},
+    "overlay.global.abyssal-energy": {},
     "overlay.global.aequor": {},
     "overlay.global.aftershock": {},
     "overlay.global.alert": {},
@@ -2389,12 +2399,16 @@
     "overlay.global.enhance": {},
     "overlay.global.exhaust": {},
     "overlay.global.fainted": {},
+    "overlay.global.fateful-cage": {},
     "overlay.global.final-rule": {},
     "overlay.global.fixed-dmg": {},
     "overlay.global.fleeting": {},
     "overlay.global.forbidden-lore": {},
     "overlay.global.fortress": {},
     "overlay.global.fragile": {},
+    "overlay.global.fullness": {},
+    "overlay.global.gauntward-escort": {},
+    "overlay.global.gauntward-hunt": {},
     "overlay.global.gnosis-rouse": {},
     "overlay.global.infinite-devour": {},
     "overlay.global.innate": {},
@@ -2413,7 +2427,7 @@
     "overlay.global.primordia-chaos": {},
     "overlay.global.primordia-mastery-scaling": {},
     "overlay.global.propagation-caro": {},
-    "overlay.global.propagation-frenzy": {},
+    "overlay.global.pure-aequor": {},
     "overlay.global.pure-dmg": {},
     "overlay.global.pure-ultra": {},
     "overlay.global.pursuit": {},
@@ -2451,9 +2465,12 @@
     "overlay.global.ultra-mastery": {},
     "overlay.global.ultra-round": {},
     "overlay.global.ultra-space": {},
+    "overlay.global.unyielding-heart": {},
     "overlay.global.usable-x-times": {},
+    "overlay.global.vision": {},
     "overlay.global.void": {},
     "overlay.global.vulnerable": {},
+    "overlay.global.warlust": {},
     "overlay.global.weakness": {},
     "overlay.hameln.crescendo": {},
     "overlay.hameln.marvelous-debuff": {},
@@ -2477,6 +2494,7 @@
     "overlay.ogier-oathbound.guilt": {},
     "overlay.ogier-oathbound.undertow": {},
     "overlay.pickman.collaboration": {},
+    "overlay.pickman.constructed-imagery": {},
     "overlay.pickman.creativity": {},
     "overlay.pickman.fantasia": {},
     "overlay.pickman.painted-orisons": {},
@@ -4233,6 +4251,7 @@
     "derived.global.memories-seed-of-abundance": {},
     "derived.global.memories-unfinished-wax-sculpture": {},
     "derived.global.memories-utopian-veil": {},
+    "derived.global.memory-resonance": {},
     "derived.global.mortal-sojourn": {},
     "derived.global.next-time-it-rains": {},
     "derived.global.one-way": {},
@@ -4250,6 +4269,7 @@
     "derived.global.silver-key-resonance": {},
     "derived.global.slumber": {},
     "derived.global.solidify": {},
+    "derived.global.soul-devour": {},
     "derived.global.soul-synchronization": {},
     "derived.global.spiral": {},
     "derived.global.spiritual-evolution": {},
@@ -5473,6 +5493,12 @@
     "orison-0022": {},
     "orison-0023": {},
     "orison-0024": {},
+    "overlay.24.depressed-persona": {
+      "ownerAwakenerId": "awakener-0001"
+    },
+    "overlay.24.manic-persona": {
+      "ownerAwakenerId": "awakener-0001"
+    },
     "overlay.24.realm-and-persona": {
       "ownerAwakenerId": "awakener-0001"
     },
@@ -5528,6 +5554,7 @@
       "ownerAwakenerId": "awakener-0017"
     },
     "overlay.global.abyss": {},
+    "overlay.global.abyssal-energy": {},
     "overlay.global.aequor": {},
     "overlay.global.aftershock": {},
     "overlay.global.alert": {},
@@ -5569,12 +5596,16 @@
     "overlay.global.enhance": {},
     "overlay.global.exhaust": {},
     "overlay.global.fainted": {},
+    "overlay.global.fateful-cage": {},
     "overlay.global.final-rule": {},
     "overlay.global.fixed-dmg": {},
     "overlay.global.fleeting": {},
     "overlay.global.forbidden-lore": {},
     "overlay.global.fortress": {},
     "overlay.global.fragile": {},
+    "overlay.global.fullness": {},
+    "overlay.global.gauntward-escort": {},
+    "overlay.global.gauntward-hunt": {},
     "overlay.global.gnosis-rouse": {},
     "overlay.global.infinite-devour": {},
     "overlay.global.innate": {},
@@ -5593,7 +5624,7 @@
     "overlay.global.primordia-chaos": {},
     "overlay.global.primordia-mastery-scaling": {},
     "overlay.global.propagation-caro": {},
-    "overlay.global.propagation-frenzy": {},
+    "overlay.global.pure-aequor": {},
     "overlay.global.pure-dmg": {},
     "overlay.global.pure-ultra": {},
     "overlay.global.pursuit": {},
@@ -5631,9 +5662,12 @@
     "overlay.global.ultra-mastery": {},
     "overlay.global.ultra-round": {},
     "overlay.global.ultra-space": {},
+    "overlay.global.unyielding-heart": {},
     "overlay.global.usable-x-times": {},
+    "overlay.global.vision": {},
     "overlay.global.void": {},
     "overlay.global.vulnerable": {},
+    "overlay.global.warlust": {},
     "overlay.global.weakness": {},
     "overlay.hameln.crescendo": {
       "ownerAwakenerId": "awakener-0022"
@@ -5699,6 +5733,9 @@
       "ownerAwakenerId": "awakener-0061"
     },
     "overlay.pickman.collaboration": {
+      "ownerAwakenerId": "awakener-0040"
+    },
+    "overlay.pickman.constructed-imagery": {
       "ownerAwakenerId": "awakener-0040"
     },
     "overlay.pickman.creativity": {
@@ -5792,7 +5829,9 @@
     "posse-0005": {},
     "posse-0006": {},
     "posse-0007": {},
-    "posse-0008": {},
+    "posse-0008": {
+      "ownerAwakenerId": "awakener-0034"
+    },
     "posse-0009": {
       "ownerAwakenerId": "awakener-0038"
     },
@@ -5835,7 +5874,9 @@
     "posse-0022": {
       "ownerAwakenerId": "awakener-0001"
     },
-    "posse-0023": {},
+    "posse-0023": {
+      "ownerAwakenerId": "awakener-0048"
+    },
     "posse-0024": {
       "ownerAwakenerId": "awakener-0019"
     },
@@ -5848,8 +5889,12 @@
     "posse-0027": {
       "ownerAwakenerId": "awakener-0043"
     },
-    "posse-0028": {},
-    "posse-0029": {},
+    "posse-0028": {
+      "ownerAwakenerId": "awakener-0022"
+    },
+    "posse-0029": {
+      "ownerAwakenerId": "awakener-0047"
+    },
     "posse-0030": {
       "ownerAwakenerId": "awakener-0018"
     },

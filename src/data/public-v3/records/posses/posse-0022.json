@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Special Ops: Serene Fission",
   "realm": "CHAOS",
   "lineupToken": "t",
-  "descriptionTemplate": "Increase Realm Mastery by [Arg1]. Grant a chosen Awakener [Energy:Arg2] Aliemus.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Increase Realm Mastery by [Arg1]. Grant a chosen Awakener [Energy:Arg2] Aliemus. 24: Draw 2 of 24's Command Cards.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",

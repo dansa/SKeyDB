@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0398",
   "rarity": "N",
   "aliases": ["Phantom Hand+"],
-  "descriptionTemplate": "At battle start, all enemies lose [Arg1] Temporary {STR▼}. Using {Crimson Furnace} will also trigger this effect, but has a 3-turn cooldown.",
+  "descriptionTemplate": "At battle start, all enemies lose [Arg1] Temporary {STR▼}. {Furnace Charge}: Trigger this effect again.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
@@ -36,7 +36,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "At battle start, all enemies lose [Arg1] Temporary {STR▼}. Using {Crimson Furnace} will also trigger this effect, but has a 3-turn cooldown.",
+      "descriptionTemplate": "At battle start, all enemies lose [Arg1] Temporary {STR▼}. {Furnace Charge}: Trigger this effect again.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",
@@ -61,7 +61,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "At battle start, all enemies lose [Arg1] Temporary {STR▼}. Using {Crimson Furnace} will also trigger this effect, but has a 3-turn cooldown.",
+      "descriptionTemplate": "At battle start, all enemies lose [Arg1] Temporary {STR▼}. {Furnace Charge}: Trigger this effect again.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",

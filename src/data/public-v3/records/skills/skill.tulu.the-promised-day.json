@@ -11,7 +11,7 @@
   "slot": "OverExalt",
   "cardFamily": "exalt",
   "cardTypes": ["over_exalt"],
-  "descriptionTemplate": "Command all Tentacles to attack twice at turn end.",
+  "descriptionTemplate": "Triple Temporary {Tentacle DMG} and Temporary {STR} gained. At turn end, command all Tentacles to attack all enemies twice.",
   "descriptionArgs": {},
   "cardKeywords": [],
   "ownerAwakenerName": "Tulu"

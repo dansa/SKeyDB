@@ -19,11 +19,16 @@
   "ownerAwakenerId": "awakener-0061",
   "ownerAwakenerName": "Ogier: Oathbound",
   "lineupToken": "zb",
-  "descriptionTemplate": "{Team Unique}: The wielder's \"Exalt\" generates +[StateArg1]% Base Shield and Fixed {STR}.",
+  "descriptionTemplate": "{Team Unique}: The wielder's \"Exalt\" generates +[StateArg1]% Base Shield and Fixed {STR}. If equipped by Ogier: Oathbound, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Should Glory Fade\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["9", "11", "13", "15"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

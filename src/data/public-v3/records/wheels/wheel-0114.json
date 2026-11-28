@@ -11,19 +11,24 @@
     "icon": "asset-wheel-0114-icon"
   },
   "availabilityType": "EVENT",
-  "hasShopSource": false,
-  "acquisitionSource": "Event reward Wheel.",
+  "hasShopSource": true,
+  "acquisitionSource": "Event reward Wheel. Also available from the Lightless exchange shop.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "DEATH_RESISTANCE",
   "ownerAwakenerId": "awakener-0011",
   "ownerAwakenerName": "Corposant",
   "lineupToken": "yt",
-  "descriptionTemplate": "{Team Unique}: At battle start, gain Shield equal to [StateArg1]% of the wielder's DEF. After triggering {Death Resistance}, trigger this effect again At next turn start.",
+  "descriptionTemplate": "{Team Unique}: At battle start, gain Shield equal to [StateArg1]% of the wielder's DEF. After triggering {Death Resistance}, trigger this effect again At next turn start. If equipped by Corposant, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Beneath the Tempest\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["15", "20", "25", "30"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

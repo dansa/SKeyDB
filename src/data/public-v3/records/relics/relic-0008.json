@@ -26,9 +26,10 @@
     },
     "Arg2": {
       "kind": "computed",
-      "formulaKey": "scaled",
+      "formulaKey": "scaledCeilThenMultiply",
       "baseFormula": "esotericResearchDepth",
       "multiplier": 0.075,
+      "postMultiplier": 1.5,
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
@@ -51,9 +52,10 @@
         },
         "Arg2": {
           "kind": "computed",
-          "formulaKey": "scaled",
+          "formulaKey": "scaledCeilThenMultiply",
           "baseFormula": "esotericResearchDepth",
           "multiplier": 0.075,
+          "postMultiplier": 1.5,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       }

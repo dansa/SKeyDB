@@ -10,7 +10,7 @@
   "ownerAwakenerId": "awakener-0029",
   "family": "soulforge_aptitude",
   "maxLevel": 10,
-  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nThe Final DMG of Lily's \"Strike\" +[Arg3]%, and the increase is doubled during Boss Battle. After being attacked by an {Ultra} enemy, gain Delayed HP Recovery equal to [Arg4]% of the HP lost from the attack. {Strike to Protect}'s DMG increase based on {Endure} stacks effect enjoys [Arg5]% DMG Amplification bonus.",
+  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nLily's Final DMG from \"Strike\" +[Arg3]%. After being attacked by an {Ultra} enemy, gain Delayed HP Recovery equal to [Arg4]% of the HP lost from the attack. {Strike to Protect}'s DMG increase based on {Endure} stacks effect enjoys [Arg5]% DMG Amplification bonus.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "linear",
@@ -24,11 +24,12 @@
     },
     "Arg3": {
       "kind": "scaling",
-      "values": ["15", "17", "19", "21", "23", "25", "27", "29", "31", "35"]
+      "values": ["50", "55", "60", "65", "70", "75", "80", "85", "90", "100"]
     },
     "Arg4": {
-      "kind": "scaling",
-      "values": ["10", "11", "12", "13", "14", "15", "16", "17", "18", "20"]
+      "kind": "linear",
+      "base": "12",
+      "gainPerLevel": "2"
     },
     "Arg5": {
       "kind": "scaling",

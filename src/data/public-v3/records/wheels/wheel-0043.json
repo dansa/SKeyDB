@@ -12,7 +12,7 @@
   },
   "availabilityType": "EVENT",
   "hasShopSource": true,
-  "acquisitionSource": "Event reward Wheel. Also available from the Purchase Silver exchange shop.",
+  "acquisitionSource": "Event reward Wheel. Also available from the Silver Purchase exchange shop.",
   "rarity": "SSR",
   "realm": "NEUTRAL",
   "mainstatKey": "CRIT_RATE",
@@ -21,7 +21,7 @@
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
-      "values": ["20", "25", "30", "35"],
+      "values": ["20", "30", "40", "50"],
       "suffix": "%"
     }
   },

@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0031",
   "slot": "E3",
-  "descriptionTemplate": "{Beast of Chaos} increases the number of DMG instances by 1, and additionally places 2 \"Basic Strike\" cards with added {Exhaust} and {Fleeting} into hand.",
+  "descriptionTemplate": "{Beast of Chaos} increases the number of DMG instances by 1, and additionally places 2 \"Basic Strike\" cards with an Arithmetica Cost of 0, {Exhaust}, and Illusion into hand.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Lotan"
 }
