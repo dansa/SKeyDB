@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0025",
   "slot": "E3",
-  "descriptionTemplate": "{Mistborn Street Urchin} grants 1 extra {Get 'em! Brown!}",
+  "descriptionTemplate": "{Mistborn Street Urchin} grants 1 extra \"{skill:skill.jenkins.get-em-brown|Get 'em, Brown!}\"",
   "descriptionArgs": {},
   "ownerAwakenerName": "Jenkin"
 }

@@ -2383,6 +2383,12 @@
         "id": "overlay.global.devour"
       }
     ],
+    "devoured memories": [
+      {
+        "kind": "overlay",
+        "id": "overlay.doresain.devoured-memories"
+      }
+    ],
     "devouring": [
       {
         "kind": "overlay",

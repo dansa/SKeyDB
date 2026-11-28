@@ -8600,6 +8600,18 @@
       "ownerAwakenerName": "Doresain",
       "overlayType": "mechanic"
     },
+    "overlay.doresain.devoured-memories": {
+      "kind": "overlay",
+      "id": "overlay.doresain.devoured-memories",
+      "name": "Devoured Memories",
+      "route": {
+        "slug": "devoured-memories",
+        "canonicalPath": "/database/awakeners/doresain/overlays/devoured-memories"
+      },
+      "ownerAwakenerId": "awakener-0014",
+      "ownerAwakenerName": "Doresain",
+      "overlayType": "mechanic"
+    },
     "overlay.faros.dimmed-candle": {
       "kind": "overlay",
       "id": "overlay.faros.dimmed-candle",
@@ -27883,6 +27895,7 @@
       "overlay.doll-inferno.finale-form",
       "overlay.doll-inferno.illusions-end",
       "overlay.doresain.corpse",
+      "overlay.doresain.devoured-memories",
       "overlay.faros.dimmed-candle",
       "overlay.global.abyss",
       "overlay.global.aequor",

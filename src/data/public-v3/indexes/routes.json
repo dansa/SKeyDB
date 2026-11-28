@@ -11590,6 +11590,12 @@
         "canonicalSlug": "corpse",
         "canonicalPath": "/database/awakeners/doresain/overlays/corpse"
       },
+      "doresain/devoured-memories": {
+        "kind": "overlay",
+        "id": "overlay.doresain.devoured-memories",
+        "canonicalSlug": "devoured-memories",
+        "canonicalPath": "/database/awakeners/doresain/overlays/devoured-memories"
+      },
       "echo": {
         "kind": "overlay",
         "id": "overlay.global.echo",

@@ -381,7 +381,7 @@
         "enlighten.doresain.pandemonium-glut",
         "enlighten.doresain.styx-uncrossed"
       ],
-      "ownedOverlays": ["overlay.doresain.corpse"],
+      "ownedOverlays": ["overlay.doresain.corpse", "overlay.doresain.devoured-memories"],
       "awakenerBuilds": ["awakener-build-0014"]
     },
     "awakener-0015": {
@@ -2345,6 +2345,7 @@
     "overlay.doll-inferno.finale-form": {},
     "overlay.doll-inferno.illusions-end": {},
     "overlay.doresain.corpse": {},
+    "overlay.doresain.devoured-memories": {},
     "overlay.faros.dimmed-candle": {},
     "overlay.global.abyss": {},
     "overlay.global.aequor": {},
@@ -5518,6 +5519,9 @@
       "ownerAwakenerId": "awakener-0018"
     },
     "overlay.doresain.corpse": {
+      "ownerAwakenerId": "awakener-0014"
+    },
+    "overlay.doresain.devoured-memories": {
       "ownerAwakenerId": "awakener-0014"
     },
     "overlay.faros.dimmed-candle": {

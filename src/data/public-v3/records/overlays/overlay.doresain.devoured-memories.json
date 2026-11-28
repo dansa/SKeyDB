@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.doresain.devoured-memories",
+  "name": "Devoured Memories",
+  "route": {
+    "slug": "devoured-memories",
+    "canonicalPath": "/database/awakeners/doresain/overlays/devoured-memories"
+  },
+  "overlayType": "mechanic",
+  "soulforgeMaxLevel": 10,
+  "ownerAwakenerId": "awakener-0014",
+  "aliases": [],
+  "descriptionTemplate": "Each copy of {derived:Evernight's Revel} can carry one bonus. For a {Corpse} taken from an enemy, the source's trait determines which bonus can be added.\nHumanoid: Gain temporary {STR} equal to [Arg1] of Doresain's ATK.\nAequor: Add [Arg2] of Doresain's Max HP to {Crimson Furnace}.\nBeast: Doresain gains [Arg3] fixed Aliemus.\nAwakener: Gain [Arg4] Keyflare.\nUnknown: Gain 1 Arithmetica.\nCaro: Gain [Arg5] {Embryo Fusion}.\nMutant: Apply {Corrosion} equal to the damage dealt.\nSculptors: Gain [Arg6] temporary DMG Amp.\nUltra: Draw 2 cards.\nLightbearer Followers: This card takes effect one additional time.\nSnowfield: Gain [Arg7] temporary Realm Mastery.\nDeparted: Gain [Arg8] percentage points of {Death Resistance}, before the usual reduction from previous triggers.\nPlant: Apply {Poison} equal to the damage dealt.\nMystia Committee: Temporarily apply {STR▼} to all enemies equal to [Arg9] of Doresain's DEF.\nKindreds of Rapture: Gain temporary {Counter} equal to the damage dealt.\nInsectoid: Each other Awakener gains 10 fixed Aliemus.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "linear",
+      "base": "33",
+      "gainPerLevel": "3",
+      "suffix": "%"
+    },
+    "Arg2": {
+      "kind": "linear",
+      "base": "22",
+      "gainPerLevel": "2",
+      "suffix": "%"
+    },
+    "Arg3": {
+      "kind": "linear",
+      "base": "16",
+      "gainPerLevel": "1"
+    },
+    "Arg4": {
+      "kind": "linear",
+      "base": "170",
+      "gainPerLevel": "20"
+    },
+    "Arg5": {
+      "kind": "linear",
+      "base": "23",
+      "gainPerLevel": "3"
+    },
+    "Arg6": {
+      "kind": "linear",
+      "base": "23",
+      "gainPerLevel": "3",
+      "suffix": "%"
+    },
+    "Arg7": {
+      "kind": "linear",
+      "base": "55",
+      "gainPerLevel": "5"
+    },
+    "Arg8": {
+      "kind": "linear",
+      "base": "17",
+      "gainPerLevel": "2"
+    },
+    "Arg9": {
+      "kind": "linear",
+      "base": "16",
+      "gainPerLevel": "1",
+      "suffix": "%"
+    }
+  },
+  "ownerAwakenerName": "Doresain"
+}

@@ -11,7 +11,7 @@
   "slot": "Skill2",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG to all enemies. In this battle, the DMG dealt by {Get 'em! Brown!} +[Arg2]. {Leap}: This skill additionally benefits from an additional 1× {STR} bonus.",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG to all enemies. During this battle, the DMG dealt by \"{skill:skill.jenkins.get-em-brown|Get 'em, Brown!}\" increases by [Arg2]. {Leap}: Deal DMG 1 additional time.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -44,7 +44,7 @@
       "ownerAwakenerId": "awakener-0025",
       "ownerAwakenerName": "Jenkin",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG. In this battle, the DMG of {Get 'em! Brown!} +[Arg2], and the DMG of {derived:Swarm Impact} +[Arg3]. {Leap}: Enjoys an additional 1× {STR} bonus.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG to all enemies. During this battle, the DMG dealt by \"{skill:skill.jenkins.get-em-brown|Get 'em, Brown!}\" increases by [Arg2], and the DMG dealt by {derived:Swarm Impact} increases by [Arg3]. {Leap}: Deal DMG 1 additional time.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

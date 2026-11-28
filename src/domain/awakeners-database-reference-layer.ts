@@ -232,6 +232,7 @@ function buildReferenceLookups(
         shellView.stats,
         shellView.overlayInfluenceBadgesById[overlay.id] ?? [],
         shellView.formulaContext,
+        shellView.selection.soulforgeLevel,
       ),
       overlay.aliases,
     )
