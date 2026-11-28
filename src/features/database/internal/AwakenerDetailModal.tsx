@@ -562,11 +562,11 @@ function AwakenerDetailTabPanelContent({
     case 'sprite':
       return AwakenerDetailSprite ? (
         <Suspense fallback={TAB_CONTENT_LOADING_FALLBACK}>
-          <AwakenerDetailSprite awakener={awakener} />
+          <AwakenerDetailSprite awakener={awakener} form={form} />
         </Suspense>
       ) : (
         <div className='grid h-full place-items-center p-5 text-center text-sm text-slate-300'>
-          No sprite is available for {formatAwakenerNameForUi(awakener.name)} yet.
+          No sprite is available for {formatAwakenerNameForUi(form?.name ?? awakener.name)} yet.
         </div>
       )
 
@@ -891,7 +891,11 @@ export function AwakenerDetailModal({
                   selectedKey={form?.key ?? null}
                   onSelect={(key) => {
                     setFormSelection({ownerId: awakener.id, key})
-                    if (activeTab !== 'skills' && activeTab !== 'upgrades') {
+                    if (
+                      activeTab !== 'skills' &&
+                      activeTab !== 'upgrades' &&
+                      activeTab !== 'sprite'
+                    ) {
                       setActiveTab('skills')
                     }
                   }}

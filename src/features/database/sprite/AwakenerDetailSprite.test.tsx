@@ -210,9 +210,47 @@ describe('AwakenerDetailSprite', () => {
     expect(screen.getByRole('option', {name: 'Exalt'})).toHaveValue('Exalt')
     expect(screen.queryByRole('button', {name: 'Full sequence'})).toBeNull()
     expect(screen.queryByLabelText(/^Skin \(/)).toBeNull()
-    expect(loadSpriteModel).toHaveBeenCalledWith('B01', expect.any(AbortSignal))
+    expect(loadSpriteModel).toHaveBeenCalledWith('B01', expect.any(AbortSignal), undefined)
     unmount()
     expect(dispose).toHaveBeenCalledOnce()
+  })
+
+  it('switches form rigs and remembers the clip for each form', async () => {
+    const godking = makeTestAwakener({id: 63, ingameId: 'O01EX01', name: 'Tulu: Godking'})
+    const form = {key: 'theophany', name: 'Tulu: Theophany'}
+    const base = {...spriteSource, ingameId: 'O01EX01'}
+    const alternate = {
+      ...base,
+      model: {...base.model, binary: 'rigs/alternate/body.skel'},
+    }
+    vi.mocked(loadSpriteModel).mockImplementation(async (_id, _signal, formKey) => {
+      if (formKey === form.key) return alternate
+      return formKey ? null : base
+    })
+
+    const {rerender} = render(<AwakenerDetailSprite awakener={godking} />)
+    fireEvent.click(await screen.findByRole('button', {name: /^ExSkill/}))
+    expect(screen.getByRole('img', {name: 'Tulu: Godking sprite, ExSkill'})).toBeVisible()
+
+    rerender(<AwakenerDetailSprite awakener={godking} form={form} />)
+    expect(screen.queryByRole('img', {name: /^Tulu: Godking sprite/})).toBeNull()
+    expect(await screen.findByRole('img', {name: 'Tulu: Theophany sprite, Idle_1'})).toBeVisible()
+    expect(loadSpriteModel).toHaveBeenLastCalledWith('O01EX01', expect.any(AbortSignal), form.key)
+    expect(createSpriteRenderer).toHaveBeenLastCalledWith(
+      expect.any(HTMLCanvasElement),
+      alternate,
+      expect.any(Object),
+    )
+    expect(dispose).toHaveBeenCalledOnce()
+
+    rerender(<AwakenerDetailSprite awakener={godking} />)
+    expect(await screen.findByRole('img', {name: 'Tulu: Godking sprite, ExSkill'})).toBeVisible()
+
+    rerender(
+      <AwakenerDetailSprite awakener={godking} form={{key: 'unmapped', name: 'Unmapped form'}} />,
+    )
+    expect(await screen.findByText('No sprite for Unmapped Form')).toBeVisible()
+    expect(screen.queryByRole('img', {name: /sprite/i})).toBeNull()
   })
 
   it('loads an alternate rig on selection and keeps the skin picker usable if loading fails', async () => {

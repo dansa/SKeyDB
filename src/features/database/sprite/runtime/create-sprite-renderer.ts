@@ -288,8 +288,12 @@ export function createSpriteRenderer(
     const data = readSkeleton(assets, base, model)
     body = new Skeleton(data)
     fitBody = new Skeleton(data)
+    const animations = model.animations ? new Set(model.animations) : undefined
     const clips = data.animations
-      .filter(({name}) => !name.toLowerCase().startsWith('beifen/'))
+      .filter(
+        ({name}) =>
+          !name.toLowerCase().startsWith('beifen/') && (!animations || animations.has(name)),
+      )
       .map((animation) => {
         const recipe = model.sequences[animation.name]
         const composition = model.effects[animation.name]

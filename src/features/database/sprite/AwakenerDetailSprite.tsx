@@ -12,6 +12,7 @@ import {
 
 import {FaPause, FaPlay, FaSliders} from 'react-icons/fa6'
 
+import type {AwakenerForm} from '@/domain/awakener-forms'
 import type {Awakener} from '@/domain/awakeners'
 import {formatAwakenerNameForUi} from '@/domain/name-format'
 import {getRealmAccent} from '@/domain/realms'
@@ -168,25 +169,49 @@ function findClip(rig: SpriteRig | undefined, name: string | undefined) {
   )
 }
 
-export function AwakenerDetailSprite({awakener}: {awakener: Awakener}) {
-  return <SpriteLoader awakener={awakener} key={awakener.id} />
+export function AwakenerDetailSprite({
+  awakener,
+  form,
+}: {
+  awakener: Awakener
+  form?: Pick<AwakenerForm, 'key' | 'name'>
+}) {
+  const memoryKey = form ? `${awakener.id}:${form.key}` : awakener.id
+  return (
+    <SpriteLoader
+      awakener={awakener}
+      displayName={formatAwakenerNameForUi(form?.name ?? awakener.name)}
+      formKey={form?.key}
+      key={memoryKey}
+      memoryKey={memoryKey}
+    />
+  )
 }
 
 type SpriteLoadState =
   | {status: 'loading' | 'missing' | 'error'}
   | {status: 'ready'; source: SpriteModelSource}
 
-function SpriteLoader({awakener}: {awakener: Awakener}) {
+function SpriteLoader({
+  awakener,
+  displayName,
+  formKey,
+  memoryKey,
+}: {
+  awakener: Awakener
+  displayName: string
+  formKey?: string
+  memoryKey: string
+}) {
   const [state, setState] = useState<SpriteLoadState>({status: 'loading'})
   const [attempt, setAttempt] = useState(0)
-  const displayName = formatAwakenerNameForUi(awakener.name)
   const realmAccent = getRealmAccent(awakener.realm)
   const {ingameId, unreleased} = awakener
 
   useEffect(() => {
     if (!ingameId || unreleased) return
     const controller = new AbortController()
-    void loadSpriteModel(ingameId, controller.signal)
+    void loadSpriteModel(ingameId, controller.signal, formKey)
       .then((source) => {
         if (controller.signal.aborted) return
         setState(source ? {status: 'ready', source} : {status: 'missing'})
@@ -197,7 +222,7 @@ function SpriteLoader({awakener}: {awakener: Awakener}) {
     return () => {
       controller.abort()
     }
-  }, [attempt, ingameId, unreleased])
+  }, [attempt, formKey, ingameId, unreleased])
 
   if (!ingameId || unreleased || state.status === 'missing') {
     return (
@@ -241,7 +266,7 @@ function SpriteLoader({awakener}: {awakener: Awakener}) {
   return (
     <SpriteViewer
       displayName={displayName}
-      memoryKey={awakener.id}
+      memoryKey={memoryKey}
       realmAccent={realmAccent}
       source={state.source}
     />

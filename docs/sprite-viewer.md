@@ -15,6 +15,17 @@ model manifests. An optional `skins` map lists reviewed alternatives for each
 in-game ID. Each entry pairs a display label with its own model manifest. Only
 the selected rig and its requested extra rigs are fetched.
 
+For an awakener with multiple forms, `models` points to the base form.
+The optional `forms` map contains alternate model manifests keyed by in-game ID
+and the database form key, such as `forms[ingameId].theophany`. Both forms use
+the same model manifest format and can point to the same rig files. A model
+manifest can list the exact animation names to show in `animations` and choose
+its starting clip with `initialAnimation`. Effects and sequences can differ by
+form.
+The Sprite tab uses the form switch in the database header. If a form is missing
+from the configured pack, the viewer displays a message for that form. Keep
+unreleased rigs in local preview packs until they are cleared for publication.
+
 Configure the asset origin to allow cross-origin GET requests from the website.
 For Cloudflare R2, use the production asset domain and its CORS policy. Publish
 complete, immutable versions and point each enabled website build at exactly one

@@ -307,7 +307,9 @@ vi.mock('./AwakenerDetailSidebar', () => ({
 vi.mock('./AwakenerDetailLore', () => ({AwakenerDetailLore: () => <div>Lore Tab</div>}))
 
 vi.mock('@/features/database/sprite/AwakenerDetailSprite', () => ({
-  AwakenerDetailSprite: () => <div>Sprite Tab</div>,
+  AwakenerDetailSprite: ({form}: {form?: {key: string}}) => (
+    <div data-form={form?.key}>Sprite Tab</div>
+  ),
 }))
 
 vi.mock('./AwakenerDetailOverview', () => ({
@@ -384,6 +386,7 @@ function makeAwakener(id: number, name: string): Awakener {
 interface TestAwakenerDetailModalOptions {
   activeTab?: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore' | 'sprite'
   awakeners?: Awakener[]
+  fullData?: AwakenerFullRecord
   key?: string
   onClose?: () => void
   onSelectAwakener?: (
@@ -409,6 +412,7 @@ function createAwakenerDetailModalElement(
   {
     activeTab = 'overview',
     awakeners = [makeAwakener(1, 'thais'), makeAwakener(2, 'beta')],
+    fullData = getTestFullData(awakener.id),
     key,
     onClose = vi.fn(),
     onSelectAwakener,
@@ -423,7 +427,7 @@ function createAwakenerDetailModalElement(
         activeTab={currentTab}
         awakener={awakener}
         awakeners={awakeners}
-        fullData={getTestFullData(awakener.id)}
+        fullData={fullData}
         key={key}
         onClose={onClose}
         onSelectAwakener={onSelectAwakener}
@@ -584,6 +588,37 @@ describe('AwakenerDetailModal', () => {
 
     expect(await screen.findByText('Lore Tab')).toBeInTheDocument()
     expect(screen.getByText('Sidebar variant profile')).toBeInTheDocument()
+  })
+
+  it('keeps the Sprite tab selected when switching awakener forms', async () => {
+    const awakener = makeAwakener(63, 'Tulu: Godking')
+    const form = {
+      key: 'theophany',
+      label: 'Theophany',
+      name: 'Tulu: Theophany',
+      assetKey: 'tulu-theophany',
+      skillGroups: [],
+      upgradeGroups: [],
+    }
+    const fullData = makeTestAwakenerFullRecord({
+      id: 63,
+      displayName: awakener.name,
+      forms: {baseLabel: 'Godking', alternatives: [form]},
+    })
+    const onTabChange = vi.fn()
+    renderAwakenerDetailModal(awakener, {activeTab: 'sprite', fullData, onTabChange})
+    const panel = await screen.findByText('Sprite Tab')
+    const formSwitch = within(screen.getByRole('group', {name: 'Awakener form'}))
+    const theophany = formSwitch.getByRole('button', {name: 'Theophany'})
+
+    fireEvent.click(theophany)
+    expect(theophany).toHaveAttribute('aria-pressed', 'true')
+    expect(panel).toHaveAttribute('data-form', 'theophany')
+    expect(screen.getByRole('tab', {name: 'Sprite'})).toHaveAttribute('aria-selected', 'true')
+
+    fireEvent.click(formSwitch.getByRole('button', {name: 'Godking'}))
+    expect(panel).not.toHaveAttribute('data-form')
+    expect(onTabChange).not.toHaveBeenCalled()
   })
 
   it('mounts only the sidebar for the active viewport layout', () => {

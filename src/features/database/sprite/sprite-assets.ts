@@ -82,10 +82,12 @@ const composition = z.object({
 })
 export const spriteModelSchema = assetPair.extend({
   initialAnimation: z.string().nullable(),
+  animations: z.array(z.string().min(1)).min(1).optional(),
   sequences: z.partialRecord(z.string(), sequence),
   effects: z.partialRecord(z.string(), composition),
 })
-const awakenerId = z.string().regex(/^[A-Z][0-9]{2}(?:EX)?$/)
+const awakenerId = z.string().regex(/^[A-Z][0-9]{2}(?:EX(?:[0-9]{2})?)?$/)
+const formKey = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
 const spriteSkinSchema = z.object({
   label: z.string().trim().min(1),
   manifest: relativePath,
@@ -93,6 +95,7 @@ const spriteSkinSchema = z.object({
 const spriteIndexSchema = z.object({
   schemaVersion: z.literal(1),
   models: z.record(awakenerId, relativePath),
+  forms: z.record(awakenerId, z.record(formKey, relativePath)).optional(),
   skins: z
     .record(
       awakenerId,
@@ -134,6 +137,7 @@ export async function loadSpriteSkin(
 export async function loadSpriteModel(
   ingameId: string,
   signal: AbortSignal,
+  selectedForm?: string,
 ): Promise<SpriteModelSource | null> {
   const assetBase = import.meta.env.DEV
     ? `${import.meta.env.BASE_URL}__sprite-assets/`
@@ -152,8 +156,14 @@ export async function loadSpriteModel(
   }
   if (!base.pathname.endsWith('/')) base.pathname += '/'
   const index = spriteIndexSchema.parse(await fetchJson(new URL('manifest.json', base), signal))
-  const path = index.models[ingameId]
-  if (!path) return null
-  const model = spriteModelSchema.parse(await fetchJson(new URL(path, base), signal))
-  return {base, model, ingameId, skins: index.skins?.[ingameId]}
+  const models = selectedForm === undefined ? index.models : index.forms?.[ingameId]
+  const key = selectedForm ?? ingameId
+  if (!models || !Object.hasOwn(models, key)) return null
+  const model = spriteModelSchema.parse(await fetchJson(new URL(models[key], base), signal))
+  return {
+    base,
+    model,
+    ingameId,
+    skins: selectedForm === undefined ? index.skins?.[ingameId] : undefined,
+  }
 }
