@@ -78,12 +78,22 @@ function ItemWell({icon, size}: {icon?: string; size: 'sm' | 'md'}) {
   )
 }
 
-function RewardLine({item, highlight = false}: {item: TimelineRewardItem; highlight?: boolean}) {
+function RewardLine({
+  item,
+  highlight = false,
+  chancePercent,
+}: {
+  item: TimelineRewardItem
+  highlight?: boolean
+  chancePercent?: number
+}) {
   const art = getRewardArt(item)
+  const chance = chancePercent === undefined ? undefined : `${String(chancePercent)}%`
   return (
     <RewardPreview
       item={item}
       {...preview(art)}
+      label={chance ? `${item.name} ${item.amount ?? ''}`.trim() + `, ${chance} chance` : undefined}
       className={`timeline-item flex w-full min-w-0 items-center text-left text-xs text-slate-200 hover:text-amber-100 focus-visible:outline-2 focus-visible:outline-amber-200 ${highlight ? 'min-h-14 gap-3 py-1.5' : 'min-h-10 gap-2.5 py-1 lg:min-h-9'}`}
     >
       <ItemWell icon={art?.icon} size={highlight ? 'md' : 'sm'} />
@@ -92,45 +102,80 @@ function RewardLine({item, highlight = false}: {item: TimelineRewardItem; highli
       </span>
       <span className='ml-auto shrink-0 pl-2 font-semibold text-slate-50 tabular-nums'>
         {highlight && item.amount === '×1' ? null : item.amount}
+        {chance ? <span className='ml-1.5 font-medium text-slate-300'>{chance}</span> : null}
       </span>
     </RewardPreview>
   )
 }
 
-function RewardItems({items}: {items: TimelineRewardItem[]}) {
-  const highlights = items.filter((item) => getRewardArt(item)?.highlight)
-  const materials = items.filter((item) => !getRewardArt(item)?.highlight)
+function RewardTiles({items, label}: {items: TimelineRewardItem[]; label?: string}) {
+  const threeAcross = label !== undefined && items.length !== 4
   return (
-    <div className='mt-2'>
+    <ul
+      aria-label={label}
+      className={`grid gap-x-2 gap-y-3 ${threeAcross ? 'max-w-76 grid-cols-3' : 'grid-cols-4'}`}
+    >
+      {withOccurrenceKeys(items, (item) => item.name).map(({item, key}) => {
+        const art = getRewardArt(item)
+        return (
+          <li className='min-w-0' key={key}>
+            <RewardPreview
+              item={item}
+              {...preview(art)}
+              className='timeline-item flex w-full min-w-0 flex-col items-stretch gap-1.5 text-left text-slate-200 hover:text-amber-100 focus-visible:outline-2 focus-visible:outline-amber-200'
+            >
+              <span className='timeline-item-well relative grid aspect-square w-full place-items-center p-1.5'>
+                {art?.icon ? (
+                  <img alt='' className='size-full object-contain' src={art.icon} />
+                ) : null}
+                {item.amount && item.amount !== '×1' ? (
+                  <span className='absolute right-1 bottom-1 rounded-[2px] bg-slate-950/90 px-1 py-px text-xs leading-none font-semibold text-slate-50 tabular-nums'>
+                    {item.amount}
+                  </span>
+                ) : null}
+              </span>
+              <span className={`text-xs leading-tight break-words ${label ? '' : 'line-clamp-2'}`}>
+                {item.name}
+              </span>
+            </RewardPreview>
+          </li>
+        )
+      })}
+    </ul>
+  )
+}
+
+function RewardItems({items}: {items: TimelineRewardItem[]}) {
+  const avatars: TimelineRewardItem[] = []
+  const emotes: TimelineRewardItem[] = []
+  const highlights: TimelineRewardItem[] = []
+  const materials: TimelineRewardItem[] = []
+  for (const item of items) {
+    if (item.cosmetic === 'avatar') avatars.push(item)
+    else if (item.cosmetic === 'emote') emotes.push(item)
+    else if (getRewardArt(item)?.highlight) highlights.push(item)
+    else materials.push(item)
+  }
+
+  return (
+    <div className='mt-2 space-y-3'>
+      {avatars.length || emotes.length ? (
+        <div className='space-y-3'>
+          {[
+            {label: 'Avatars', items: avatars},
+            {label: 'Emotes', items: emotes},
+          ].map(({label, items}) =>
+            items.length ? (
+              <div className='space-y-1.5' key={label}>
+                <p className='text-xs font-semibold text-slate-300'>{label}</p>
+                <RewardTiles items={items} label={label} />
+              </div>
+            ) : null,
+          )}
+        </div>
+      ) : null}
       {highlights.length >= 3 ? (
-        <ul className='grid grid-cols-4 gap-x-2 gap-y-3'>
-          {withOccurrenceKeys(highlights, (item) => item.name).map(({item, key}) => {
-            const art = getRewardArt(item)
-            return (
-              <li className='min-w-0' key={key}>
-                <RewardPreview
-                  item={item}
-                  {...preview(art)}
-                  className='timeline-item flex w-full min-w-0 flex-col items-stretch gap-1.5 text-left text-slate-200 hover:text-amber-100 focus-visible:outline-2 focus-visible:outline-amber-200'
-                >
-                  <span className='timeline-item-well relative grid aspect-square w-full place-items-center p-1.5'>
-                    {art?.icon ? (
-                      <img alt='' className='size-full object-contain' src={art.icon} />
-                    ) : null}
-                    {item.amount && item.amount !== '×1' ? (
-                      <span className='absolute right-1 bottom-1 rounded-[2px] bg-slate-950/90 px-1 py-px text-xs leading-none font-semibold text-slate-50 tabular-nums'>
-                        {item.amount}
-                      </span>
-                    ) : null}
-                  </span>
-                  <span className='line-clamp-2 text-xs leading-tight break-words'>
-                    {item.name}
-                  </span>
-                </RewardPreview>
-              </li>
-            )
-          })}
-        </ul>
+        <RewardTiles items={highlights} />
       ) : highlights.length ? (
         <div className='divide-y divide-slate-700/30'>
           {withOccurrenceKeys(highlights, (item) => item.name).map(({item, key}) => (
@@ -139,7 +184,7 @@ function RewardItems({items}: {items: TimelineRewardItem[]}) {
         </div>
       ) : null}
       {materials.length ? (
-        <div className={`${highlights.length ? 'mt-3 ' : ''}divide-y divide-slate-700/30`}>
+        <div className='divide-y divide-slate-700/30'>
           {withOccurrenceKeys(materials, (item) => item.name).map(({item, key}) => (
             <RewardLine item={item} key={key} />
           ))}
@@ -200,18 +245,38 @@ function LoginCalendar({items}: {items: TimelineRewardItem[]}) {
 function MissionRewards({
   missions,
   category,
+  priceMode,
   standalone,
 }: {
   missions: TimelineMissionReward[]
   category?: EventEntry['category']
+  priceMode: TimelinePriceDisplayMode
   standalone: boolean
 }) {
   const hasPremium = missions.some((mission) => mission.premium?.length)
+  const rows = missions.map((mission) => {
+    if ('label' in mission) return {mission, label: mission.label}
+    const {silverPrimeExtracted} = mission
+    return {
+      mission,
+      label: `${silverPrimeExtracted.toLocaleString('en-US')} Silver Prime extracted`,
+      estimate:
+        priceMode === 'usd-estimate'
+          ? formatTimelinePrice(`${String(silverPrimeExtracted)} Silver Prime`, priceMode, {
+              includeGifted: false,
+            })
+          : undefined,
+    }
+  })
+  const isRaidDropTable = category === 'raid' && missions.every(({dropRoll}) => dropRoll)
+  const tableLabel = isRaidDropTable
+    ? 'Boss Avatar drops'
+    : category === 'milestone'
+      ? 'Rewards by milestone'
+      : 'Rewards by mission'
   const table = (
     <table className='w-full table-fixed text-left'>
-      <caption className='sr-only'>
-        {category === 'milestone' ? 'Rewards by milestone' : 'Rewards by mission'}
-      </caption>
+      <caption className='sr-only'>{tableLabel}</caption>
       {hasPremium ? (
         <thead className='border-b border-slate-700/50 text-xs text-slate-300'>
           <tr>
@@ -224,15 +289,24 @@ function MissionRewards({
           </tr>
         </thead>
       ) : null}
-      {missions.map((mission) => (
-        <tbody className='border-b border-slate-700/40 last:border-b-0' key={mission.label}>
+      {rows.map(({mission, label, estimate}) => (
+        <tbody className='border-b border-slate-700/40 last:border-b-0' key={label}>
           <tr>
             <th
               className='pt-2.5 pb-1 text-xs font-semibold text-slate-200'
               colSpan={hasPremium ? 2 : undefined}
               scope='rowgroup'
             >
-              {mission.label}
+              {estimate ? (
+                <span className='flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1'>
+                  <span>{label}</span>{' '}
+                  <span className='whitespace-nowrap text-slate-300 tabular-nums'>
+                    {estimate} USD
+                  </span>
+                </span>
+              ) : (
+                label
+              )}
             </th>
           </tr>
           <tr className='align-top'>
@@ -240,6 +314,20 @@ function MissionRewards({
               {mission.standard.map((item) => (
                 <RewardLine item={item} key={item.name} />
               ))}
+              {mission.dropRoll ? (
+                <div
+                  aria-label='One random drop'
+                  className='mb-1 ml-2 border-l border-slate-700/60 pl-2.5'
+                  role='group'
+                >
+                  <p aria-hidden='true' className='pt-1 text-xs text-slate-300'>
+                    One random drop
+                  </p>
+                  {withOccurrenceKeys(mission.dropRoll, (item) => item.name).map(({item, key}) => (
+                    <RewardLine chancePercent={item.chancePercent} item={item} key={key} />
+                  ))}
+                </div>
+              ) : null}
             </td>
             {hasPremium ? (
               <td className='pb-2 pl-2'>
@@ -251,17 +339,30 @@ function MissionRewards({
       ))}
     </table>
   )
-  const label = `${category === 'milestone' ? 'By milestone' : 'By mission'} (${String(missions.length)})`
+  const label = isRaidDropTable
+    ? tableLabel
+    : `${category === 'milestone' ? 'By milestone' : 'By mission'} (${String(missions.length)})`
+  const contents = (
+    <>
+      {isRaidDropTable ? (
+        <p className='pb-1 text-xs leading-relaxed text-slate-400'>
+          Each victory gives the listed rewards plus one random drop. The drops are the same in both
+          fronts.
+        </p>
+      ) : null}
+      {table}
+    </>
+  )
   if (standalone)
     return (
       <div>
         <h4 className='text-xs font-bold text-slate-200'>{label}</h4>
-        {table}
+        {contents}
       </div>
     )
   return (
     <StageDisclosure className='border-t border-slate-700/40' label={label}>
-      {table}
+      {contents}
     </StageDisclosure>
   )
 }
@@ -340,7 +441,12 @@ export function StageRewards({
         </div>
       ) : null}
       {missions?.length ? (
-        <MissionRewards category={category} missions={missions} standalone={!groups.length} />
+        <MissionRewards
+          category={category}
+          missions={missions}
+          priceMode={priceMode}
+          standalone={!groups.length}
+        />
       ) : null}
     </section>
   )

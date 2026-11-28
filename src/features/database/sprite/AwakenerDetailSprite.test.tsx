@@ -432,7 +432,11 @@ describe('AwakenerDetailSprite', () => {
 
   it('toggles one-finger panning at fit and clears Move when resetting the view', async () => {
     render(<AwakenerDetailSprite awakener={awakener} />)
-    await screen.findByRole('button', {name: /^Idle_1/})
+    await waitFor(() => {
+      expect(configure).toHaveBeenLastCalledWith(
+        expect.objectContaining({view: {zoom: 1, x: 0, y: 0}}),
+      )
+    })
     const stage = screen.getByRole('group', {name: 'Sprite stage'})
     const move = screen.getByRole('button', {name: 'Move'})
     const reset = screen.getByRole('button', {name: 'Reset view to 100%'})
@@ -453,9 +457,11 @@ describe('AwakenerDetailSprite', () => {
     fireEvent.touchStart(stage, {touches: touches(50, 50)})
     expect(fireEvent.touchMove(stage, {touches: touches(70, 80)})).toBe(false)
     fireEvent.touchEnd(stage, {touches: []})
-    expect(configure).toHaveBeenLastCalledWith(
-      expect.objectContaining({view: {zoom: 1, x: 20, y: 30}}),
-    )
+    await waitFor(() => {
+      expect(configure).toHaveBeenLastCalledWith(
+        expect.objectContaining({view: {zoom: 1, x: 20, y: 30}}),
+      )
+    })
 
     fireEvent.click(move)
     expect(stage).not.toHaveAttribute('data-touch-pan')

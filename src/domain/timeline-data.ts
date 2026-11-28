@@ -35,12 +35,14 @@ interface BannerInput {
   tags?: BannerEntry['tags']
   description?: string
   dailySchedule?: DailyScheduleInput[]
+  dailyOffBannerPools?: Record<string, FeaturedInput[]>
   rulesProfile?: BannerEntry['rulesProfile']
   rateUpGroups?: BannerEntry['rateUpGroups']
   startDate: string
   endDate: string
   featured?: FeaturedInput[]
   poolSlots?: PoolSlotInput[]
+  realmPools?: {realmId: string; awakeners: string[]; wheels: string[]}[]
   derivedPool?: DerivedPoolInput
   customArt?: string
   customTags?: string[]
@@ -54,6 +56,7 @@ interface BannerInput {
 interface DailyScheduleInput {
   day: number
   offBanner?: FeaturedInput[]
+  offBannerPoolKeys?: string[]
   featured: FeaturedInput[]
 }
 
@@ -104,18 +107,30 @@ const dailyScheduleInputSchema: z.ZodType<DailyScheduleInput> = z.object({
   day: z.number().int().positive(),
   featured: z.array(featuredInputSchema).min(1),
   offBanner: z.array(featuredInputSchema).min(1).optional(),
+  offBannerPoolKeys: z.array(nonEmptyStringSchema).min(1).optional(),
 })
 
 const rewardItemSchema = z.object({
   name: nonEmptyStringSchema,
   amount: nonEmptyStringSchema.optional(),
   itemId: z.number().int().positive().optional(),
+  cosmetic: z.enum(['avatar', 'emote']).optional(),
 })
-const missionRewardSchema = z.object({
-  label: nonEmptyStringSchema,
+const missionTracksSchema = z.object({
   standard: z.array(rewardItemSchema).min(1),
   premium: z.array(rewardItemSchema).min(1).optional(),
+  dropRoll: z
+    .array(rewardItemSchema.extend({chancePercent: z.number().int().positive().max(100)}))
+    .min(2)
+    .refine((items) => items.reduce((total, {chancePercent}) => total + chancePercent, 0) === 100, {
+      message: 'A drop roll must total 100%.',
+    })
+    .optional(),
 })
+const missionRewardSchema = z.union([
+  missionTracksSchema.extend({label: nonEmptyStringSchema}).strict(),
+  missionTracksSchema.extend({silverPrimeExtracted: z.number().int().positive()}).strict(),
+])
 
 const rewardGroupSchema = z.object({
   title: nonEmptyStringSchema.optional(),
@@ -170,6 +185,9 @@ const bannerInputSchema: z.ZodType<BannerInput> = z
     tags: z.array(z.enum(BANNER_TAGS)).optional(),
     description: z.string().optional(),
     dailySchedule: z.array(dailyScheduleInputSchema).optional(),
+    dailyOffBannerPools: z
+      .record(nonEmptyStringSchema, z.array(featuredInputSchema).min(1))
+      .optional(),
     rulesProfile: z.enum(BANNER_RULE_PROFILES).optional(),
     rateUpGroups: z
       .array(
@@ -193,6 +211,20 @@ const bannerInputSchema: z.ZodType<BannerInput> = z
     endDate: gameDateSchema,
     featured: z.array(featuredInputSchema).optional(),
     poolSlots: z.array(poolSlotInputSchema).optional(),
+    realmPools: z
+      .array(
+        z.object({
+          realmId: z.enum(['CHAOS', 'AEQUOR', 'CARO', 'ULTRA']),
+          awakeners: z.array(nonEmptyStringSchema).min(1),
+          wheels: z.array(nonEmptyStringSchema).min(1),
+        }),
+      )
+      .min(1)
+      .refine(
+        (pools) => new Set(pools.map(({realmId}) => realmId)).size === pools.length,
+        'Each realm can only appear once.',
+      )
+      .optional(),
     derivedPool: derivedPoolInputSchema.optional(),
     customArt: nonEmptyStringSchema.optional(),
     customTags: z.array(nonEmptyStringSchema).optional(),
@@ -203,11 +235,14 @@ const bannerInputSchema: z.ZodType<BannerInput> = z
     related: z.array(nonEmptyStringSchema).optional(),
   })
   .superRefine((banner, ctx) => {
-    if (banner.poolSlots && banner.derivedPool) {
+    const poolFields = (['poolSlots', 'derivedPool', 'realmPools'] as const).filter(
+      (field) => banner[field] !== undefined,
+    )
+    if (poolFields.length > 1) {
       ctx.addIssue({
         code: 'custom',
-        path: ['derivedPool'],
-        message: 'Use either poolSlots or derivedPool, not both.',
+        path: [poolFields[1]],
+        message: 'Use only one of poolSlots, derivedPool, or realmPools.',
       })
     }
     if (
@@ -234,6 +269,16 @@ const bannerInputSchema: z.ZodType<BannerInput> = z
         code: 'custom',
         path: ['dailySchedule'],
         message: 'dailySchedule is only supported on daily banners.',
+      })
+    }
+    if (
+      (banner.dailyOffBannerPools || banner.rulesProfile === 'split-daily') &&
+      !banner.dailySchedule
+    ) {
+      ctx.addIssue({
+        code: 'custom',
+        path: ['dailySchedule'],
+        message: 'Shared daily pools and split daily rules require a daily schedule.',
       })
     }
     if (banner.dailySchedule) {
@@ -265,9 +310,59 @@ const bannerInputSchema: z.ZodType<BannerInput> = z
             message: `Daily schedule day must be ${expectedDay.toString()}.`,
           })
         }
+        validateDailyOffBannerPools(scheduleEntry, banner, index, ctx)
       })
     }
   })
+
+function validateDailyOffBannerPools(
+  day: DailyScheduleInput,
+  banner: BannerInput,
+  index: number,
+  ctx: z.RefinementCtx,
+) {
+  const path = ['dailySchedule', index, 'offBannerPoolKeys']
+  if (day.offBanner && day.offBannerPoolKeys) {
+    ctx.addIssue({
+      code: 'custom',
+      path,
+      message: 'Use either inline or shared daily pools, not both.',
+    })
+  }
+  const keys = day.offBannerPoolKeys ?? []
+  if (
+    keys.length !== new Set(keys).size ||
+    keys.some((key) => !Object.hasOwn(banner.dailyOffBannerPools ?? {}, key))
+  ) {
+    ctx.addIssue({
+      code: 'custom',
+      path,
+      message: 'Daily pool keys must name distinct shared pools.',
+    })
+  }
+  if (banner.rulesProfile === 'split-daily') {
+    const offBanner =
+      day.offBanner ?? keys.flatMap((key) => banner.dailyOffBannerPools?.[key] ?? [])
+    const kindOf = (entry: FeaturedInput) => (typeof entry === 'string' ? undefined : entry.kind)
+    const rateUpKinds = day.featured.map(kindOf)
+    const offBannerKinds = offBanner.map(kindOf)
+    if (
+      rateUpKinds.length !== 2 ||
+      !rateUpKinds.includes('awakener') ||
+      !rateUpKinds.includes('wheel') ||
+      !offBannerKinds.includes('awakener') ||
+      !offBannerKinds.includes('wheel') ||
+      offBannerKinds.some((kind) => kind !== 'awakener' && kind !== 'wheel')
+    ) {
+      ctx.addIssue({
+        code: 'custom',
+        path,
+        message:
+          'Split daily banners need an Awakener and Wheel rate-up and separate typed off-banner pools.',
+      })
+    }
+  }
+}
 
 const eventInputSchema: z.ZodType<EventInput> = z.object({
   id: nonEmptyStringSchema,
@@ -413,14 +508,30 @@ function loadBanner(raw: BannerInput): BannerEntry {
     )
   }
   if (raw.dailySchedule) {
-    entry.dailySchedule = raw.dailySchedule.map((scheduleEntry) => ({
-      day: scheduleEntry.day,
-      featured: scheduleEntry.featured.map(resolveUnit),
-      ...(scheduleEntry.offBanner ? {offBanner: scheduleEntry.offBanner.map(resolveUnit)} : {}),
-    }))
+    const pools = new Map(
+      Object.entries(raw.dailyOffBannerPools ?? {}).map(([key, units]) => [
+        key,
+        units.map(resolveUnit),
+      ]),
+    )
+    entry.dailySchedule = raw.dailySchedule.map(
+      ({day, featured, offBanner, offBannerPoolKeys}) => ({
+        day,
+        featured: featured.map(resolveUnit),
+        offBanner:
+          offBannerPoolKeys?.flatMap((key) => pools.get(key) ?? []) ?? offBanner?.map(resolveUnit),
+      }),
+    )
   }
   if (raw.poolSlots) {
     entry.poolSlots = resolvePoolSlots(raw.poolSlots)
+  }
+  if (raw.realmPools) {
+    entry.realmPools = raw.realmPools.map(({realmId, awakeners, wheels}) => ({
+      realmId,
+      awakeners: awakeners.map((name) => resolveUnit({name, kind: 'awakener'})),
+      wheels: wheels.map((name) => resolveUnit({name, kind: 'wheel'})),
+    }))
   }
   if (raw.derivedPool) {
     entry.poolSlots = resolveDerivedPool(raw.derivedPool, raw.id, raw.startDate)
@@ -478,6 +589,7 @@ const patchInputSchema = z
     kind: z.enum(TIMELINE_PATCH_KINDS),
     date: gameDateSchema,
     endDate: gameDateSchema.optional(),
+    launchNote: nonEmptyStringSchema.optional(),
   })
   .refine(({date, endDate}) => !endDate || parseGameDate(endDate) > parseGameDate(date), {
     path: ['endDate'],

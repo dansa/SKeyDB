@@ -1,5 +1,802 @@
 [
   {
+    "id": "galaxy-shines-261130",
+    "title": "When the Galaxy Shines",
+    "type": "daily",
+    "rulesProfile": "split-daily",
+    "description": "Separate Awakener and Wheel banners rotate daily.\nEach pair is available for 24 hours from the daily reset at 09:00 (UTC+8). Tulu and Hymn of the Sovereign return on the final day.",
+    "startDate": "2026/11/30 09:00",
+    "endDate": "2027/01/04 09:00",
+    "dailyOffBannerPools": {
+      "aequor": [
+        {
+          "name": "Goliath",
+          "kind": "awakener"
+        },
+        {
+          "name": "Faros",
+          "kind": "awakener"
+        },
+        {
+          "name": "Caecus",
+          "kind": "awakener"
+        },
+        {
+          "name": "Sanga",
+          "kind": "awakener"
+        },
+        {
+          "name": "Celeste",
+          "kind": "awakener"
+        }
+      ],
+      "wheels": [
+        {
+          "name": "Memory Spiral",
+          "kind": "wheel"
+        },
+        {
+          "name": "Gift of Decay",
+          "kind": "wheel"
+        },
+        {
+          "name": "Drifting in Desire",
+          "kind": "wheel"
+        },
+        {
+          "name": "Will Unyielding",
+          "kind": "wheel"
+        },
+        {
+          "name": "Silent Banquet",
+          "kind": "wheel"
+        },
+        {
+          "name": "Blade of the Titan",
+          "kind": "wheel"
+        },
+        {
+          "name": "Amidst the Downpour",
+          "kind": "wheel"
+        },
+        {
+          "name": "Fin of Sorrow",
+          "kind": "wheel"
+        },
+        {
+          "name": "Death of Ms. Coral",
+          "kind": "wheel"
+        },
+        {
+          "name": "Sail of Providence",
+          "kind": "wheel"
+        },
+        {
+          "name": "Chains Unbound",
+          "kind": "wheel"
+        },
+        {
+          "name": "Pale Descendant",
+          "kind": "wheel"
+        },
+        {
+          "name": "Bloody Feast",
+          "kind": "wheel"
+        },
+        {
+          "name": "The Glutton's Tale",
+          "kind": "wheel"
+        },
+        {
+          "name": "Lullaby Devoured",
+          "kind": "wheel"
+        },
+        {
+          "name": "Fouetté",
+          "kind": "wheel"
+        },
+        {
+          "name": "Song of the Bound",
+          "kind": "wheel"
+        },
+        {
+          "name": "Incalculable Factor",
+          "kind": "wheel"
+        },
+        {
+          "name": "Path Forsaken",
+          "kind": "wheel"
+        },
+        {
+          "name": "Happy Magic Show",
+          "kind": "wheel"
+        }
+      ],
+      "ultra": [
+        {
+          "name": "Liz",
+          "kind": "awakener"
+        },
+        {
+          "name": "Tinct",
+          "kind": "awakener"
+        },
+        {
+          "name": "Winkle",
+          "kind": "awakener"
+        },
+        {
+          "name": "Jenkin",
+          "kind": "awakener"
+        },
+        {
+          "name": "Casiah",
+          "kind": "awakener"
+        }
+      ],
+      "caro": [
+        {
+          "name": "Helot",
+          "kind": "awakener"
+        },
+        {
+          "name": "Agrippa",
+          "kind": "awakener"
+        },
+        {
+          "name": "Uvhash",
+          "kind": "awakener"
+        },
+        {
+          "name": "Leigh",
+          "kind": "awakener"
+        },
+        {
+          "name": "Faint",
+          "kind": "awakener"
+        }
+      ],
+      "chaos": [
+        {
+          "name": "Nautila",
+          "kind": "awakener"
+        },
+        {
+          "name": "Nymphaea",
+          "kind": "awakener"
+        },
+        {
+          "name": "Pandia",
+          "kind": "awakener"
+        },
+        {
+          "name": "Alva",
+          "kind": "awakener"
+        },
+        {
+          "name": "Karen",
+          "kind": "awakener"
+        }
+      ]
+    },
+    "dailySchedule": [
+      {
+        "day": 1,
+        "offBannerPoolKeys": ["aequor", "wheels"],
+        "featured": [
+          {
+            "name": "Tulu",
+            "kind": "awakener"
+          },
+          {
+            "name": "Hymn of the Sovereign",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "offBannerPoolKeys": ["ultra", "wheels"],
+        "featured": [
+          {
+            "name": "Daffodil",
+            "kind": "awakener"
+          },
+          {
+            "name": "Treasured Rarity",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "offBannerPoolKeys": ["caro", "wheels"],
+        "featured": [
+          {
+            "name": "Sorel",
+            "kind": "awakener"
+          },
+          {
+            "name": "By Rose Alone",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "offBannerPoolKeys": ["chaos", "wheels"],
+        "featured": [
+          {
+            "name": "Lily",
+            "kind": "awakener"
+          },
+          {
+            "name": "Grace Through Pain",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "offBannerPoolKeys": ["aequor", "wheels"],
+        "featured": [
+          {
+            "name": "Murphy",
+            "kind": "awakener"
+          },
+          {
+            "name": "Shrouded Birth",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "offBannerPoolKeys": ["ultra", "wheels"],
+        "featured": [
+          {
+            "name": "Wanda",
+            "kind": "awakener"
+          },
+          {
+            "name": "Queen's Edict",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "offBannerPoolKeys": ["caro", "wheels"],
+        "featured": [
+          {
+            "name": "Salvador",
+            "kind": "awakener"
+          },
+          {
+            "name": "Tablet of Scriptures",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 8,
+        "offBannerPoolKeys": ["chaos", "wheels"],
+        "featured": [
+          {
+            "name": "24",
+            "kind": "awakener"
+          },
+          {
+            "name": "Aberrant Devour",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 9,
+        "offBannerPoolKeys": ["caro", "wheels"],
+        "featured": [
+          {
+            "name": "Thais",
+            "kind": "awakener"
+          },
+          {
+            "name": "Merciful Nurturing",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 10,
+        "offBannerPoolKeys": ["aequor", "wheels"],
+        "featured": [
+          {
+            "name": "Miryam",
+            "kind": "awakener"
+          },
+          {
+            "name": "Power of the Pious",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 11,
+        "offBannerPoolKeys": ["ultra", "wheels"],
+        "featured": [
+          {
+            "name": "Horla",
+            "kind": "awakener"
+          },
+          {
+            "name": "The Last Verse",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 12,
+        "offBannerPoolKeys": ["chaos", "wheels"],
+        "featured": [
+          {
+            "name": "Ryker",
+            "kind": "awakener"
+          },
+          {
+            "name": "Hour of Fortune",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 13,
+        "offBannerPoolKeys": ["chaos", "wheels"],
+        "featured": [
+          {
+            "name": "Hameln",
+            "kind": "awakener"
+          },
+          {
+            "name": "Eternal Requiem",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 14,
+        "offBannerPoolKeys": ["caro", "wheels"],
+        "featured": [
+          {
+            "name": "Helot: Catena",
+            "kind": "awakener"
+          },
+          {
+            "name": "Drowning in Crimson",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 15,
+        "offBannerPoolKeys": ["chaos", "wheels"],
+        "featured": [
+          {
+            "name": "Tawil",
+            "kind": "awakener"
+          },
+          {
+            "name": "Wheel Unseen",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 16,
+        "offBannerPoolKeys": ["chaos", "wheels"],
+        "featured": [
+          {
+            "name": "Doll: Inferno",
+            "kind": "awakener"
+          },
+          {
+            "name": "Manikin of Oblivion",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 17,
+        "offBannerPoolKeys": ["ultra", "wheels"],
+        "featured": [
+          {
+            "name": "Clementine",
+            "kind": "awakener"
+          },
+          {
+            "name": "Veiled Anguish",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 18,
+        "offBannerPoolKeys": ["aequor", "wheels"],
+        "featured": [
+          {
+            "name": "Corposant",
+            "kind": "awakener"
+          },
+          {
+            "name": "Flamebound Navigator",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 19,
+        "offBannerPoolKeys": ["ultra", "wheels"],
+        "featured": [
+          {
+            "name": "Castor",
+            "kind": "awakener"
+          },
+          {
+            "name": "Unbearable Freedom",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 20,
+        "offBannerPoolKeys": ["caro", "wheels"],
+        "featured": [
+          {
+            "name": "Doresain",
+            "kind": "awakener"
+          },
+          {
+            "name": "Kiss of Repose",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 21,
+        "offBannerPoolKeys": ["chaos", "wheels"],
+        "featured": [
+          {
+            "name": "Kathigu-Ra",
+            "kind": "awakener"
+          },
+          {
+            "name": "Amber-Tinted Death",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 22,
+        "offBannerPoolKeys": ["caro", "wheels"],
+        "featured": [
+          {
+            "name": "Pickman",
+            "kind": "awakener"
+          },
+          {
+            "name": "Paradoxical Realism",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 23,
+        "offBannerPoolKeys": ["ultra", "wheels"],
+        "featured": [
+          {
+            "name": "Pollux",
+            "kind": "awakener"
+          },
+          {
+            "name": "Twisted Knight Ballad",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 24,
+        "offBannerPoolKeys": ["aequor", "wheels"],
+        "featured": [
+          {
+            "name": "Murphy: Fauxborn",
+            "kind": "awakener"
+          },
+          {
+            "name": "Uteri Somnia",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 25,
+        "offBannerPoolKeys": ["chaos", "wheels"],
+        "featured": [
+          {
+            "name": "Mouchette",
+            "kind": "awakener"
+          },
+          {
+            "name": "Doomsday Rampage",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 26,
+        "offBannerPoolKeys": ["caro", "wheels"],
+        "featured": [
+          {
+            "name": "Xu",
+            "kind": "awakener"
+          },
+          {
+            "name": "Vain Regrets",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 27,
+        "offBannerPoolKeys": ["aequor", "wheels"],
+        "featured": [
+          {
+            "name": "Vortice",
+            "kind": "awakener"
+          },
+          {
+            "name": "The Faraway Eden",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 28,
+        "offBannerPoolKeys": ["ultra", "wheels"],
+        "featured": [
+          {
+            "name": "Arachne",
+            "kind": "awakener"
+          },
+          {
+            "name": "Eternal Weave",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 29,
+        "offBannerPoolKeys": ["caro", "wheels"],
+        "featured": [
+          {
+            "name": "Saya",
+            "kind": "awakener"
+          },
+          {
+            "name": "Fragrant Morphogenesis",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 30,
+        "offBannerPoolKeys": ["aequor", "wheels"],
+        "featured": [
+          {
+            "name": "Pontos",
+            "kind": "awakener"
+          },
+          {
+            "name": "Living Cage",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 31,
+        "offBannerPoolKeys": ["chaos", "wheels"],
+        "featured": [
+          {
+            "name": "Lotan: Cetarchon",
+            "kind": "awakener"
+          },
+          {
+            "name": "Cetus Occasus",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 32,
+        "offBannerPoolKeys": ["caro", "wheels"],
+        "featured": [
+          {
+            "name": "Caraboo",
+            "kind": "awakener"
+          },
+          {
+            "name": "Honeyed Deceit",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 33,
+        "offBannerPoolKeys": ["chaos", "wheels"],
+        "featured": [
+          {
+            "name": "Ogier: Oathbound",
+            "kind": "awakener"
+          },
+          {
+            "name": "Ever Sunward",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 34,
+        "offBannerPoolKeys": ["chaos", "wheels"],
+        "featured": [
+          {
+            "name": "Vivian",
+            "kind": "awakener"
+          },
+          {
+            "name": "The Seer's Riddle",
+            "kind": "wheel"
+          }
+        ]
+      },
+      {
+        "day": 35,
+        "offBannerPoolKeys": ["aequor", "wheels"],
+        "featured": [
+          {
+            "name": "Tulu",
+            "kind": "awakener"
+          },
+          {
+            "name": "Hymn of the Sovereign",
+            "kind": "wheel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stars-bloom-faded-261130",
+    "title": "Stars in Full Bloom: Faded Legacy",
+    "type": "premium",
+    "description": "Guaranteed limited SSRs with triple copies.\nOne paid five-pull per realm in this arc. Each five-pull grants two limited SSR Awakeners and three limited SSR Wheels, with three copies of each result. Awakeners below max Enlighten and Wheels below max Ascension take priority.",
+    "startDate": "2026/11/30 09:00",
+    "endDate": "2027/01/04 09:00",
+    "pricing": "USD 29.99",
+    "realmPools": [
+      {
+        "realmId": "CHAOS",
+        "awakeners": ["Lily", "24", "Ryker", "Hameln", "Tawil"],
+        "wheels": ["Grace Through Pain", "Aberrant Devour", "Hour of Fortune", "Eternal Requiem", "Wheel Unseen"]
+      },
+      {
+        "realmId": "AEQUOR",
+        "awakeners": ["Tulu", "Murphy", "Miryam"],
+        "wheels": ["Hymn of the Sovereign", "Shrouded Birth", "Power of the Pious"]
+      },
+      {
+        "realmId": "CARO",
+        "awakeners": ["Sorel", "Salvador", "Thais", "Helot: Catena"],
+        "wheels": ["By Rose Alone", "Tablet of Scriptures", "Merciful Nurturing", "Drowning in Crimson"]
+      },
+      {
+        "realmId": "ULTRA",
+        "awakeners": ["Wanda", "Horla", "Daffodil"],
+        "wheels": ["Queen's Edict", "The Last Verse", "Treasured Rarity"]
+      }
+    ]
+  },
+  {
+    "id": "stars-bloom-astral-261130",
+    "title": "Stars in Full Bloom: Astral Reign",
+    "type": "premium",
+    "description": "Guaranteed limited SSRs with triple copies.\nOne paid five-pull per realm in this arc. Each five-pull grants two limited SSR Awakeners and three limited SSR Wheels, with three copies of each result. Awakeners below max Enlighten and Wheels below max Ascension take priority.",
+    "startDate": "2026/11/30 09:00",
+    "endDate": "2027/01/04 09:00",
+    "pricing": "USD 29.99",
+    "realmPools": [
+      {
+        "realmId": "CHAOS",
+        "awakeners": ["Doll: Inferno", "Kathigu-Ra", "Mouchette", "Lotan: Cetarchon", "Ogier: Oathbound", "Vivian"],
+        "wheels": ["Manikin of Oblivion", "Amber-Tinted Death", "Doomsday Rampage", "Cetus Occasus", "Ever Sunward", "The Seer's Riddle"]
+      },
+      {
+        "realmId": "AEQUOR",
+        "awakeners": ["Corposant", "Murphy: Fauxborn", "Vortice", "Pontos"],
+        "wheels": ["Flamebound Navigator", "Uteri Somnia", "The Faraway Eden", "Living Cage"]
+      },
+      {
+        "realmId": "CARO",
+        "awakeners": ["Doresain", "Pickman", "Xu", "Saya", "Caraboo"],
+        "wheels": ["Kiss of Repose", "Paradoxical Realism", "Vain Regrets", "Fragrant Morphogenesis", "Honeyed Deceit"]
+      },
+      {
+        "realmId": "ULTRA",
+        "awakeners": ["Clementine", "Castor", "Pollux", "Arachne"],
+        "wheels": ["Veiled Anguish", "Unbearable Freedom", "Twisted Knight Ballad", "Eternal Weave"]
+      }
+    ]
+  },
+  {
+    "id": "godking-duo-261130",
+    "title": "The Long Vigil / Celestial Diadem",
+    "type": "awaken",
+    "description": "Separate rate-up Awakenings for Tulu: Godking and A Sleepless Wish.",
+    "startDate": "2026/11/30 09:00",
+    "endDate": "2027/01/04 09:00",
+    "featured": [
+      {
+        "name": "Tulu: Godking",
+        "kind": "awakener"
+      },
+      {
+        "name": "A Sleepless Wish",
+        "kind": "wheel"
+      }
+    ],
+    "related": ["other-shore-261130"],
+    "rateUpGroups": [
+      {
+        "kind": "awakener",
+        "options": [
+          {
+            "title": "The Long Vigil",
+            "rateUp": "Tulu: Godking",
+            "offBanner": ["Goliath", "Faros", "Caecus", "Sanga", "Celeste"]
+          }
+        ]
+      },
+      {
+        "kind": "wheel",
+        "options": [
+          {
+            "title": "Celestial Diadem",
+            "rateUp": "A Sleepless Wish"
+          }
+        ],
+        "sharedOffBanner": [
+          "Memory Spiral",
+          "Gift of Decay",
+          "Drifting in Desire",
+          "Will Unyielding",
+          "Silent Banquet",
+          "Blade of the Titan",
+          "Amidst the Downpour",
+          "Fin of Sorrow",
+          "Death of Ms. Coral",
+          "Sail of Providence",
+          "Chains Unbound",
+          "Pale Descendant",
+          "Bloody Feast",
+          "The Glutton's Tale",
+          "Lullaby Devoured",
+          "Fouetté",
+          "Song of the Bound",
+          "Incalculable Factor",
+          "Path Forsaken",
+          "Happy Magic Show"
+        ]
+      }
+    ]
+  },
+  {
     "id": "vortice-duo-260309",
     "title": "Maelstrom of Woe / Forsaken Isle",
     "type": "awaken",
