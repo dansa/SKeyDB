@@ -46,7 +46,13 @@
           "value": "2"
         }
       },
-      "lore": "Welcome to Miss Casiah's Wonderland Circus! Be careful, don't touch the magic items. If you get bitten, it could be bad.\nLast time it tasted blood, the outcome was terrible.\n\nThe top hat winked as if ready to emerge."
+      "lore": "Welcome to Miss Casiah's Wonderland Circus! Be careful, don't touch the magic items. If you get bitten, it could be bad.\nLast time it tasted blood, the outcome was terrible.\n\nThe top hat winked as if ready to emerge.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-origin",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0510",

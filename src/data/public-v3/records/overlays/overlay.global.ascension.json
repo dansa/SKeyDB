@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.ascension",
+  "name": "Ascension",
+  "route": {
+    "slug": "ascension",
+    "canonicalPath": "/database/overlays/ascension"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "This Awakener's next Exalt counts as an Over-Exaltation. {Ascension} is consumed by that Exalt or expires at turn end.",
+  "descriptionArgs": {}
+}

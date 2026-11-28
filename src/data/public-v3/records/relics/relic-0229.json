@@ -68,7 +68,13 @@
           "value": "200"
         }
       },
-      "lore": "The withered corpse let out a screech."
+      "lore": "The withered corpse let out a screech.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0381",

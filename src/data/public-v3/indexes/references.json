@@ -139,6 +139,12 @@
         "id": "overlay.global.final-rule"
       }
     ],
+    "abyss": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.abyss"
+      }
+    ],
     "abyss echo": [
       {
         "kind": "orison",
@@ -421,6 +427,12 @@
         "id": "overlay.global.annihilation"
       }
     ],
+    "annihilation charge": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.realm-charge"
+      }
+    ],
     "answer of the gate": [
       {
         "kind": "posse",
@@ -545,6 +557,12 @@
       {
         "kind": "derivedSkill",
         "id": "derived.hameln.ascending-scale"
+      }
+    ],
+    "ascension": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.ascension"
       }
     ],
     "ascent of the tyrant": [
@@ -779,6 +797,12 @@
       {
         "kind": "skill",
         "id": "skill.saya.biomimicry"
+      }
+    ],
+    "bird eating spider": [
+      {
+        "kind": "relic",
+        "id": "relic-0341"
       }
     ],
     "birth": [
@@ -1021,10 +1045,28 @@
         "id": "wheel-0008"
       }
     ],
+    "bloody glory": [
+      {
+        "kind": "relic",
+        "id": "relic-0337"
+      }
+    ],
     "bloody pebble": [
       {
         "kind": "relic",
         "id": "relic-0079"
+      }
+    ],
+    "blooming hour": [
+      {
+        "kind": "relic",
+        "id": "relic-0330"
+      }
+    ],
+    "blooming time": [
+      {
+        "kind": "relic",
+        "id": "relic-0330"
       }
     ],
     "blossoms and verses reunited": [
@@ -1219,6 +1261,12 @@
         "id": "enlighten.tulu-godking.by-this-stele-i-ordain"
       }
     ],
+    "cabin chronometer": [
+      {
+        "kind": "relic",
+        "id": "relic-0343"
+      }
+    ],
     "caecus": [
       {
         "kind": "awakener",
@@ -1247,6 +1295,12 @@
       {
         "kind": "derivedSkill",
         "id": "derived.miryam.call-of-the-divine-realm"
+      }
+    ],
+    "candle tears": [
+      {
+        "kind": "relic",
+        "id": "relic-0348"
       }
     ],
     "caraboo": [
@@ -1325,6 +1379,12 @@
       {
         "kind": "relic",
         "id": "relic-0085"
+      }
+    ],
+    "causality": [
+      {
+        "kind": "relic",
+        "id": "relic-0350"
       }
     ],
     "ceaseless warlust": [
@@ -1451,6 +1511,12 @@
       {
         "kind": "skill",
         "id": "skill.pickman.chromaphage"
+      }
+    ],
+    "chronicle of changes": [
+      {
+        "kind": "relic",
+        "id": "relic-0336"
       }
     ],
     "chrono pendulum backlash": [
@@ -1969,6 +2035,12 @@
         "id": "relic-0137"
       }
     ],
+    "crimson frenzy": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.crimson-frenzy"
+      }
+    ],
     "crimson furnace": [
       {
         "kind": "overlay",
@@ -2015,6 +2087,12 @@
       {
         "kind": "enlighten",
         "id": "enlighten.pickman.cross-hatched-rendering"
+      }
+    ],
+    "crossed shears": [
+      {
+        "kind": "relic",
+        "id": "relic-0335"
       }
     ],
     "cruel homage": [
@@ -2713,6 +2791,12 @@
         "id": "relic-0050"
       }
     ],
+    "dimensional image tulu godking": [
+      {
+        "kind": "relic",
+        "id": "relic-0352"
+      }
+    ],
     "dimensional image uvhash": [
       {
         "kind": "relic",
@@ -2947,6 +3031,12 @@
         "id": "orison-0011"
       }
     ],
+    "doom recurring": [
+      {
+        "kind": "covenant",
+        "id": "covenant-0023"
+      }
+    ],
     "doomsday rampage": [
       {
         "kind": "wheel",
@@ -3089,6 +3179,12 @@
       {
         "kind": "relic",
         "id": "relic-0157"
+      }
+    ],
+    "effective vision": [
+      {
+        "kind": "relic",
+        "id": "relic-0333"
       }
     ],
     "ego beyond the fog": [
@@ -3251,6 +3347,12 @@
       {
         "kind": "skill",
         "id": "skill.winkle.energy-beam"
+      }
+    ],
+    "engine room telegraph": [
+      {
+        "kind": "relic",
+        "id": "relic-0343"
       }
     ],
     "enhance": [
@@ -3751,6 +3853,12 @@
         "id": "enlighten.sorel.flowing-rill"
       }
     ],
+    "folded route": [
+      {
+        "kind": "relic",
+        "id": "relic-0338"
+      }
+    ],
     "fond reminiscence": [
       {
         "kind": "relic",
@@ -3931,6 +4039,12 @@
         "id": "posse-0008"
       }
     ],
+    "furnace charge": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.realm-charge"
+      }
+    ],
     "fury of the inchoate": [
       {
         "kind": "enlighten",
@@ -3971,6 +4085,12 @@
       {
         "kind": "awakener",
         "id": "awakener-0020"
+      }
+    ],
+    "g tulu": [
+      {
+        "kind": "awakener",
+        "id": "awakener-0063"
       }
     ],
     "gateway of all realms": [
@@ -4255,6 +4375,12 @@
         "id": "overlay.horla.grief"
       }
     ],
+    "gtulu": [
+      {
+        "kind": "awakener",
+        "id": "awakener-0063"
+      }
+    ],
     "gu wang yan": [
       {
         "kind": "enlighten",
@@ -4471,6 +4597,12 @@
         "id": "relic-0181"
       }
     ],
+    "history of changes": [
+      {
+        "kind": "relic",
+        "id": "relic-0336"
+      }
+    ],
     "hive resonance": [
       {
         "kind": "talent",
@@ -4639,10 +4771,22 @@
         "id": "wheel-0050"
       }
     ],
+    "hyper spectrum": [
+      {
+        "kind": "relic",
+        "id": "relic-0340"
+      }
+    ],
     "hyperflare": [
       {
         "kind": "derivedSkill",
         "id": "derived.kathigu-ra.hyperflare"
+      }
+    ],
+    "hyperspectrum": [
+      {
+        "kind": "relic",
+        "id": "relic-0340"
       }
     ],
     "hyperstring abyssal elixir": [
@@ -4831,6 +4975,12 @@
         "id": "derived.global.inspire-offsprings"
       }
     ],
+    "interlocking shears": [
+      {
+        "kind": "relic",
+        "id": "relic-0335"
+      }
+    ],
     "inverted pregnancy": [
       {
         "kind": "enlighten",
@@ -4981,6 +5131,18 @@
         "id": "overlay.global.keyflare-rouse"
       }
     ],
+    "kind mineral": [
+      {
+        "kind": "relic",
+        "id": "relic-0344"
+      }
+    ],
+    "kindly mineral": [
+      {
+        "kind": "relic",
+        "id": "relic-0344"
+      }
+    ],
     "kiss of farewell": [
       {
         "kind": "wheel",
@@ -5033,6 +5195,12 @@
       {
         "kind": "relic",
         "id": "relic-0193"
+      }
+    ],
+    "lady ian": [
+      {
+        "kind": "relic",
+        "id": "relic-0347"
       }
     ],
     "lady of dreamless land": [
@@ -5389,6 +5557,12 @@
         "id": "relic-0206"
       }
     ],
+    "lunawright": [
+      {
+        "kind": "covenant",
+        "id": "covenant-0022"
+      }
+    ],
     "lure of light": [
       {
         "kind": "enlighten",
@@ -5483,6 +5657,12 @@
       {
         "kind": "posse",
         "id": "posse-0047"
+      }
+    ],
+    "mare cogitans": [
+      {
+        "kind": "covenant",
+        "id": "covenant-0024"
       }
     ],
     "marvelous cuisine": [
@@ -6205,6 +6385,12 @@
         "id": "overlay.global.ancient-embers"
       }
     ],
+    "old friend": [
+      {
+        "kind": "relic",
+        "id": "relic-0346"
+      }
+    ],
     "omen of unknowns": [
       {
         "kind": "enlighten",
@@ -6751,6 +6937,12 @@
         "id": "skill.casiah.poof"
       }
     ],
+    "portable faith": [
+      {
+        "kind": "relic",
+        "id": "relic-0334"
+      }
+    ],
     "potion": [
       {
         "kind": "derivedSkill",
@@ -7231,6 +7423,12 @@
         "id": "overlay.global.raging-waves"
       }
     ],
+    "raging waves charge": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.realm-charge"
+      }
+    ],
     "raid gaunt": [
       {
         "kind": "derivedSkill",
@@ -7295,6 +7493,12 @@
       {
         "kind": "overlay",
         "id": "overlay.24.realm-and-persona"
+      }
+    ],
+    "realm charge": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.realm-charge"
       }
     ],
     "realm of oblivion": [
@@ -7633,6 +7837,12 @@
         "id": "overlay.global.rouse"
       }
     ],
+    "route fold": [
+      {
+        "kind": "relic",
+        "id": "relic-0338"
+      }
+    ],
     "rule by the strongest": [
       {
         "kind": "enlighten",
@@ -7805,6 +8015,12 @@
       {
         "kind": "skill",
         "id": "skill.helot-catena.sanguine-fetters"
+      }
+    ],
+    "sanguine glory": [
+      {
+        "kind": "relic",
+        "id": "relic-0337"
       }
     ],
     "sanguivore": [
@@ -8113,6 +8329,12 @@
         "id": "wheel-0096"
       }
     ],
+    "silver key dawn": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.silver-key-dawn"
+      }
+    ],
     "silver key gleam": [
       {
         "kind": "derivedSkill",
@@ -8207,6 +8429,12 @@
       {
         "kind": "relic",
         "id": "relic-0234"
+      }
+    ],
+    "sinful smelting": [
+      {
+        "kind": "relic",
+        "id": "relic-0342"
       }
     ],
     "sinful swarm mind": [
@@ -8437,6 +8665,12 @@
         "id": "skill.pollux.soulsearing-light"
       }
     ],
+    "sound of triumph": [
+      {
+        "kind": "relic",
+        "id": "relic-0345"
+      }
+    ],
     "soup rains from above": [
       {
         "kind": "skill",
@@ -8509,6 +8743,12 @@
         "id": "skill.wanda.spine-needle-chains"
       }
     ],
+    "spiral": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.spiral"
+      }
+    ],
     "spiritual evolution": [
       {
         "kind": "derivedSkill",
@@ -8543,6 +8783,12 @@
       {
         "kind": "skill",
         "id": "skill.faint.sprouting-bud"
+      }
+    ],
+    "spyglass": [
+      {
+        "kind": "relic",
+        "id": "relic-0339"
       }
     ],
     "stagger": [
@@ -8701,6 +8947,18 @@
         "id": "wheel-0121"
       }
     ],
+    "sunken artifact": [
+      {
+        "kind": "relic",
+        "id": "relic-0331"
+      }
+    ],
+    "sunken device": [
+      {
+        "kind": "relic",
+        "id": "relic-0331"
+      }
+    ],
     "sunken in the profound": [
       {
         "kind": "skill",
@@ -8761,6 +9019,12 @@
         "id": "covenant-0016"
       }
     ],
+    "swelling chorus": [
+      {
+        "kind": "relic",
+        "id": "relic-0345"
+      }
+    ],
     "swords unleashed": [
       {
         "kind": "enlighten",
@@ -8809,6 +9073,12 @@
         "id": "wheel-0002"
       }
     ],
+    "tarantula": [
+      {
+        "kind": "relic",
+        "id": "relic-0341"
+      }
+    ],
     "taverns opening": [
       {
         "kind": "posse",
@@ -8839,6 +9109,12 @@
         "id": "skill.casiah.telekinesis"
       }
     ],
+    "telescope": [
+      {
+        "kind": "relic",
+        "id": "relic-0339"
+      }
+    ],
     "temporary counter": [
       {
         "kind": "overlay",
@@ -8867,6 +9143,12 @@
       {
         "kind": "overlay",
         "id": "overlay.global.tentacle-dmg"
+      }
+    ],
+    "tentacle gathering": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.tentacle-gathering"
       }
     ],
     "terminal of truth and abyss": [
@@ -9097,6 +9379,12 @@
         "id": "wheel-0115"
       }
     ],
+    "thought shuttle": [
+      {
+        "kind": "relic",
+        "id": "relic-0332"
+      }
+    ],
     "thousand mirage base cards": [
       {
         "kind": "derivedSkill",
@@ -9269,6 +9557,12 @@
       {
         "kind": "overlay",
         "id": "overlay.global.tranquil-sea"
+      }
+    ],
+    "transcendence": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.transcendence"
       }
     ],
     "treasured rarity": [
@@ -10027,6 +10321,12 @@
         "id": "wheel-0126"
       }
     ],
+    "weathervane": [
+      {
+        "kind": "relic",
+        "id": "relic-0349"
+      }
+    ],
     "weaver": [
       {
         "kind": "overlay",
@@ -10151,6 +10451,12 @@
       {
         "kind": "skill",
         "id": "skill.kathigu-ra.world-ending-inferno"
+      }
+    ],
+    "world in a box": [
+      {
+        "kind": "relic",
+        "id": "relic-0351"
       }
     ],
     "world in the painting": [
@@ -11791,16 +12097,6 @@
       {
         "kind": "relic",
         "id": "relic-0227"
-      }
-    ],
-    "silver key dawn": [
-      {
-        "kind": "derivedSkill",
-        "id": "derived.global.silver-key-dawn"
-      },
-      {
-        "kind": "derivedSkill",
-        "id": "derived.tawil.silver-key-dawn"
       }
     ],
     "silverheart resonance": [

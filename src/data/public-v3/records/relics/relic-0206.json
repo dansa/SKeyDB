@@ -40,7 +40,13 @@
           "value": "1"
         }
       },
-      "lore": "A measurable amount of time."
+      "lore": "A measurable amount of time.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0336",
@@ -56,7 +62,13 @@
           "value": "2"
         }
       },
-      "lore": "A measurable amount of time."
+      "lore": "A measurable amount of time.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0334",

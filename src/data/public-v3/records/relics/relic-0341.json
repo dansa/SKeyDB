@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0341",
+  "name": "Bird-Eating Spider",
+  "route": {
+    "slug": "bird-eating-spider",
+    "canonicalPath": "/database/relics/bird-eating-spider"
+  },
+  "assets": {
+    "icon": "asset-relic-0341-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0606",
+  "rarity": "N",
+  "aliases": ["Tarantula+"],
+  "descriptionTemplate": "After a {Caro} Awakener Unleashes Exalt, {Ultra} Awakeners gain [Arg1] {Crimson Frenzy}. If this Exalt triggered {Devour}, the Effect is doubled.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "10"
+    }
+  },
+  "lore": "The form of the nutrient source is not what matters.",
+  "variants": [
+    {
+      "id": "relic-variant-0606",
+      "name": "Bird-Eating Spider",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "After a {Caro} Awakener Unleashes Exalt, {Ultra} Awakeners gain [Arg1] {Crimson Frenzy}. If this Exalt triggered {Devour}, the Effect is doubled.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "10"
+        }
+      },
+      "lore": "The form of the nutrient source is not what matters.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0607",
+      "name": "Tarantula+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "After a {Caro} Awakener Unleashes Exalt, {Ultra} Awakeners gain [Arg1] {Crimson Frenzy}. If this Exalt triggered {Devour}, the Effect is doubled.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "20"
+        }
+      },
+      "lore": "The form of the nutrient source is not what matters.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

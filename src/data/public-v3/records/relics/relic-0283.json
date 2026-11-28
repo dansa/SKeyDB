@@ -40,7 +40,13 @@
           "value": "3"
         }
       },
-      "lore": "No longer symbolizes justice."
+      "lore": "No longer symbolizes justice.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-origin",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0502",
@@ -56,7 +62,13 @@
           "value": "6"
         }
       },
-      "lore": "No longer symbolizes justice."
+      "lore": "No longer symbolizes justice.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-origin",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0500",

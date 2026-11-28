@@ -40,7 +40,13 @@
           "value": "1"
         }
       },
-      "lore": "Unlike the unpredictable fate, the stars follow their own laws."
+      "lore": "Unlike the unpredictable fate, the stars follow their own laws.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0063",
@@ -56,7 +62,13 @@
           "value": "2"
         }
       },
-      "lore": "Unlike the unpredictable fate, the stars follow their own laws."
+      "lore": "Unlike the unpredictable fate, the stars follow their own laws.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0061",

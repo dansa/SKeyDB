@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "covenants",
   "kind": "covenant",
-  "recordCount": 21,
+  "recordCount": 24,
   "records": [
     {
       "kind": "covenant",
@@ -296,6 +296,48 @@
         "icon": "asset-covenant-0021-icon"
       },
       "lineupToken": "C",
+      "setBonuses": [3, 6]
+    },
+    {
+      "kind": "covenant",
+      "id": "covenant-0022",
+      "name": "Lunawright",
+      "route": {
+        "slug": "lunawright",
+        "canonicalPath": "/database/covenants/lunawright"
+      },
+      "assets": {
+        "icon": "asset-covenant-0022-icon"
+      },
+      "lineupToken": "H",
+      "setBonuses": [3, 6]
+    },
+    {
+      "kind": "covenant",
+      "id": "covenant-0023",
+      "name": "Doom Recurring",
+      "route": {
+        "slug": "doom-recurring",
+        "canonicalPath": "/database/covenants/doom-recurring"
+      },
+      "assets": {
+        "icon": "asset-covenant-0023-icon"
+      },
+      "lineupToken": "I",
+      "setBonuses": [3, 6]
+    },
+    {
+      "kind": "covenant",
+      "id": "covenant-0024",
+      "name": "Mare Cogitans",
+      "route": {
+        "slug": "mare-cogitans",
+        "canonicalPath": "/database/covenants/mare-cogitans"
+      },
+      "assets": {
+        "icon": "asset-covenant-0024-icon"
+      },
+      "lineupToken": "J",
       "setBonuses": [3, 6]
     }
   ]

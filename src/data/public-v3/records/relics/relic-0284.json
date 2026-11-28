@@ -40,7 +40,13 @@
           "value": "50"
         }
       },
-      "lore": "A pocket watch found both in a clock shop and an insect museum.\nIt has been incorporated into the university's collection since the Flood."
+      "lore": "A pocket watch found both in a clock shop and an insect museum.\nIt has been incorporated into the university's collection since the Flood.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0505",
@@ -56,7 +62,13 @@
           "value": "100"
         }
       },
-      "lore": "A pocket watch found both in a clock shop and an insect museum.\nIt has been incorporated into the university's collection since the Flood."
+      "lore": "A pocket watch found both in a clock shop and an insect museum.\nIt has been incorporated into the university's collection since the Flood.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0503",

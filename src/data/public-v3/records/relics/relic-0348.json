@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0348",
+  "name": "Candle Tears",
+  "route": {
+    "slug": "candle-tears",
+    "canonicalPath": "/database/relics/candle-tears"
+  },
+  "assets": {
+    "icon": "asset-relic-0348-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0618",
+  "rarity": "N",
+  "aliases": ["Candle Tears+"],
+  "descriptionTemplate": "After each Tentacle attack, {Embryo Fusion} +[Arg1], triggering at most 20 times per turn. {Raging Waves} Charge: this effect's {Embryo Fusion} gain is doubled this turn. Affected by {Realm Charge} cooldown.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "2"
+    }
+  },
+  "lore": "If the ocean could weep, what color would its tears be?",
+  "variants": [
+    {
+      "id": "relic-variant-0618",
+      "name": "Candle Tears",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "After each Tentacle attack, {Embryo Fusion} +[Arg1], triggering at most 20 times per turn. {Raging Waves} Charge: this effect's {Embryo Fusion} gain is doubled this turn. Affected by {Realm Charge} cooldown.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "2"
+        }
+      },
+      "lore": "If the ocean could weep, what color would its tears be?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-overflow",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0619",
+      "name": "Candle Tears+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "After each Tentacle attack, {Embryo Fusion} +[Arg1], triggering at most 20 times per turn. {Raging Waves} Charge: this effect's {Embryo Fusion} gain is doubled this turn. Affected by {Realm Charge} cooldown.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "4"
+        }
+      },
+      "lore": "If the ocean could weep, what color would its tears be?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-overflow",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

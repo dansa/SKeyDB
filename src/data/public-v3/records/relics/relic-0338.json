@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0338",
+  "name": "Folded Route",
+  "route": {
+    "slug": "folded-route",
+    "canonicalPath": "/database/relics/folded-route"
+  },
+  "assets": {
+    "icon": "asset-relic-0338-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0600",
+  "rarity": "N",
+  "aliases": ["Route Fold+"],
+  "descriptionTemplate": "{Furnace Charge}: For every {Crimson Furnace} consumed equal to 1% of Max HP, {Tentacle DMG} increases by [Arg1]% this turn, up to [Arg3]%. Stacks with the effect of {Raging Waves}.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "2",
+      "suffix": "%"
+    },
+    "Arg3": {
+      "kind": "fixed",
+      "value": "50",
+      "suffix": "%"
+    }
+  },
+  "lore": "Scylla's route is the safe one.",
+  "variants": [
+    {
+      "id": "relic-variant-0600",
+      "name": "Folded Route",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "{Furnace Charge}: For every {Crimson Furnace} consumed equal to 1% of Max HP, {Tentacle DMG} increases by [Arg1]% this turn, up to [Arg3]%. Stacks with the effect of {Raging Waves}.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "2",
+          "suffix": "%"
+        },
+        "Arg3": {
+          "kind": "fixed",
+          "value": "50",
+          "suffix": "%"
+        }
+      },
+      "lore": "Scylla's route is the safe one.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-overflow",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0601",
+      "name": "Route Fold+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "{Furnace Charge}: For every {Crimson Furnace} consumed equal to 1% of Max HP, {Tentacle DMG} increases by [Arg1]% this turn, up to [Arg3]%. Stacks with the effect of {Raging Waves}.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "4",
+          "suffix": "%"
+        },
+        "Arg3": {
+          "kind": "fixed",
+          "value": "100",
+          "suffix": "%"
+        }
+      },
+      "lore": "Scylla's route is the safe one.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-overflow",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

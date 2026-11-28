@@ -56,7 +56,13 @@
           "value": "2"
         }
       },
-      "lore": "\"Don't be afraid, it's just an illusion.\""
+      "lore": "\"Don't be afraid, it's just an illusion.\"",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0073",
@@ -80,7 +86,13 @@
           "value": "2"
         }
       },
-      "lore": "\"Don't be afraid, it's just an illusion.\""
+      "lore": "\"Don't be afraid, it's just an illusion.\"",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0559",

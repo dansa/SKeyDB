@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0334",
+  "name": "Portable Faith",
+  "route": {
+    "slug": "portable-faith",
+    "canonicalPath": "/database/relics/portable-faith"
+  },
+  "assets": {
+    "icon": "asset-relic-0334-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0592",
+  "rarity": "N",
+  "aliases": ["Portable Faith+"],
+  "descriptionTemplate": "After an {Aequor} Awakener grants Shield or HP Recovery, the base Shield and HP Recovery granted by {Caro} Awakeners this turn increases by [Arg1]%, stacking up to [Arg2]%.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "5",
+      "suffix": "%"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "25",
+      "suffix": "%"
+    }
+  },
+  "lore": "One bite, one measure of faith; one bite, one thread of hope.",
+  "variants": [
+    {
+      "id": "relic-variant-0592",
+      "name": "Portable Faith",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "After an {Aequor} Awakener grants Shield or HP Recovery, the base Shield and HP Recovery granted by {Caro} Awakeners this turn increases by [Arg1]%, stacking up to [Arg2]%.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "5",
+          "suffix": "%"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "25",
+          "suffix": "%"
+        }
+      },
+      "lore": "One bite, one measure of faith; one bite, one thread of hope.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-overflow",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0593",
+      "name": "Portable Faith+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "After an {Aequor} Awakener grants Shield or HP Recovery, the base Shield and HP Recovery granted by {Caro} Awakeners this turn increases by [Arg1]%, stacking up to [Arg2]%.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "10",
+          "suffix": "%"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "50",
+          "suffix": "%"
+        }
+      },
+      "lore": "One bite, one measure of faith; one bite, one thread of hope.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-overflow",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

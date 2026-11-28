@@ -42,7 +42,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Someone once discovered the truth through it."
+      "lore": "Someone once discovered the truth through it.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0533",
@@ -59,7 +65,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Someone once discovered the truth through it."
+      "lore": "Someone once discovered the truth through it.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0531",

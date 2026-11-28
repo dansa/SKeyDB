@@ -60,7 +60,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It grants your wish."
+      "lore": "It grants your wish.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0411",
@@ -86,7 +92,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It grants your wish."
+      "lore": "It grants your wish.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0409",

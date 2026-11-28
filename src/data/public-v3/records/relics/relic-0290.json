@@ -50,7 +50,13 @@
           "suffix": "%"
         }
       },
-      "lore": "It conveys countless secrets, whether spoken actively or passively."
+      "lore": "It conveys countless secrets, whether spoken actively or passively.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-insight",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0520",
@@ -71,7 +77,13 @@
           "suffix": "%"
         }
       },
-      "lore": "It conveys countless secrets, whether spoken actively or passively."
+      "lore": "It conveys countless secrets, whether spoken actively or passively.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-insight",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0518",

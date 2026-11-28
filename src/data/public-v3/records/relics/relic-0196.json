@@ -48,7 +48,13 @@
           "value": "100"
         }
       },
-      "lore": "Silver cufflinks engraved with osmanthus leaf patterns.\nFinely crafted and gleaming, they once embodied the friendship of two children."
+      "lore": "Silver cufflinks engraved with osmanthus leaf patterns.\nFinely crafted and gleaming, they once embodied the friendship of two children.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-potential",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0319",
@@ -68,7 +74,13 @@
           "value": "200"
         }
       },
-      "lore": "Silver cufflinks engraved with osmanthus leaf patterns.\nFinely crafted and gleaming, they once embodied the friendship of two children."
+      "lore": "Silver cufflinks engraved with osmanthus leaf patterns.\nFinely crafted and gleaming, they once embodied the friendship of two children.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-potential",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0317",

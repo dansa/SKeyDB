@@ -46,7 +46,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The violin of the renowned violinist Eric Eckstein.\nNow, it can no longer be played."
+      "lore": "The violin of the renowned violinist Eric Eckstein.\nNow, it can no longer be played.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0471",
@@ -65,7 +71,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The violin of the renowned violinist Eric Eckstein.\nNow, it can no longer be played."
+      "lore": "The violin of the renowned violinist Eric Eckstein.\nNow, it can no longer be played.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0469",

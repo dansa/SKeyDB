@@ -87,7 +87,10 @@
       "covenant-0018",
       "covenant-0019",
       "covenant-0020",
-      "covenant-0021"
+      "covenant-0021",
+      "covenant-0022",
+      "covenant-0023",
+      "covenant-0024"
     ],
     "posses": [
       "posse-0001",
@@ -458,7 +461,30 @@
       "relic-0326",
       "relic-0327",
       "relic-0328",
-      "relic-0329"
+      "relic-0329",
+      "relic-0330",
+      "relic-0331",
+      "relic-0332",
+      "relic-0333",
+      "relic-0334",
+      "relic-0335",
+      "relic-0336",
+      "relic-0337",
+      "relic-0338",
+      "relic-0339",
+      "relic-0340",
+      "relic-0341",
+      "relic-0342",
+      "relic-0343",
+      "relic-0344",
+      "relic-0345",
+      "relic-0346",
+      "relic-0347",
+      "relic-0348",
+      "relic-0349",
+      "relic-0350",
+      "relic-0351",
+      "relic-0352"
     ],
     "wheels": [
       "wheel-0001",
@@ -960,7 +986,25 @@
         "relic-0317",
         "relic-0318",
         "relic-0320",
-        "relic-0321"
+        "relic-0321",
+        "relic-0330",
+        "relic-0331",
+        "relic-0332",
+        "relic-0333",
+        "relic-0334",
+        "relic-0335",
+        "relic-0336",
+        "relic-0337",
+        "relic-0338",
+        "relic-0339",
+        "relic-0340",
+        "relic-0341",
+        "relic-0343",
+        "relic-0344",
+        "relic-0345",
+        "relic-0346",
+        "relic-0348",
+        "relic-0350"
       ],
       "SR": [
         "relic-0067",
@@ -1025,7 +1069,8 @@
         "relic-0227",
         "relic-0230",
         "relic-0244",
-        "relic-0275"
+        "relic-0275",
+        "relic-0351"
       ],
       "SSR": [
         "relic-0001",
@@ -1142,7 +1187,8 @@
         "relic-0326",
         "relic-0327",
         "relic-0328",
-        "relic-0329"
+        "relic-0329",
+        "relic-0352"
       ]
     },
     "wheelsByRealm": {

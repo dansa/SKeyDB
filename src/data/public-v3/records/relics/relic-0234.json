@@ -80,7 +80,13 @@
           "value": "3"
         }
       },
-      "lore": "A part of the sacred.\nEven though it has separated from the body, its footprints have spread across the world."
+      "lore": "A part of the sacred.\nEven though it has separated from the body, its footprints have spread across the world.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-insight",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0393",

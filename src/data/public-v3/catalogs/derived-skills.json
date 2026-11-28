@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "derived-skills",
   "kind": "derivedSkill",
-  "recordCount": 218,
+  "recordCount": 219,
   "records": [
     {
       "kind": "derivedSkill",
@@ -1782,6 +1782,17 @@
       "route": {
         "slug": "soul-synchronization",
         "canonicalPath": "/database/derived-skills/soul-synchronization"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.spiral",
+      "name": "Spiral",
+      "route": {
+        "slug": "spiral",
+        "canonicalPath": "/database/derived-skills/spiral"
       },
       "cardFamily": "buff",
       "cardTypes": ["buff"]

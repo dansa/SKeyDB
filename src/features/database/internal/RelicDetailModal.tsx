@@ -7,6 +7,7 @@ import type {RelicDatabaseDescriptionRecord} from '@/domain/description-records'
 import {buildGlobalDatabaseReferenceLayer} from '@/domain/global-database-reference-layer'
 import {buildPublicFormulaContext} from '@/domain/public-formula-context'
 import {getRelicAssetByAssetId} from '@/domain/relic-assets'
+import {getRelicSet, getRelicSetLabel} from '@/domain/relic-sets'
 import {
   getDefaultRelicVariant,
   getRelicVariantById,
@@ -29,6 +30,7 @@ import {
   getDatabaseDetailSectionHeadingStyle,
 } from '@/features/database/internal/database-detail-typography'
 import {collectionOwnershipStore} from '@/stores/collectionOwnershipStore'
+import {GameLoreMarkupText} from '@/ui/game-content/GameLoreMarkupText'
 
 import type {DatabaseDetailResultNavigation} from '../detail/database-detail-result-navigation'
 import {DatabaseFamilyVariantMobileSwitcher} from './DatabaseFamilyVariantMobileSwitcher'
@@ -112,7 +114,10 @@ export function RelicDetailModal({
     showTagIcons: preferences.shared.showTagIcons,
   })
   const artAsset = getRelicAssetByAssetId(item.assetId)
-  const metadataLabels = getRelicVariantMetadataLabels(selectedVariant)
+  const setLabels = (selectedVariant.setMemberships ?? [])
+    .map(({setId}) => getRelicSetLabel(setId))
+    .filter((label) => label !== undefined)
+  const metadataLabels = [...getRelicVariantMetadataLabels(selectedVariant), ...setLabels]
   const ownerAwakenerId = selectedVariant.ownerAwakenerId ?? fullData.ownerAwakenerId
   const ownerAwakenerName = selectedVariant.ownerAwakenerName ?? fullData.ownerAwakenerName
   const lore = getNonEmptyText(selectedVariant.lore, fullData.lore)
@@ -166,6 +171,11 @@ export function RelicDetailModal({
               </ResponsiveDetailArt>
               <div className='min-w-0'>
                 <h3 className={DATABASE_DETAIL_HEADER_TITLE_CLASS}>{item.name}</h3>
+                {/@[1-4]/.test(selectedVariant.name) ? (
+                  <p className='mt-1 text-xs leading-snug text-slate-300 md:hidden'>
+                    <GameLoreMarkupText text={selectedVariant.name} />
+                  </p>
+                ) : null}
                 <p
                   className={`${DATABASE_DETAIL_META_ROW_CLASS} ${DATABASE_DETAIL_HEADER_META_CLASS}`}
                 >
@@ -228,6 +238,49 @@ export function RelicDetailModal({
                   </p>
                 )}
               </section>
+
+              {selectedVariant.setMemberships?.map(({setId, points}) => {
+                const set = getRelicSet(setId)
+                if (!set) return null
+                return (
+                  <section className='mt-5 border-t border-slate-800/80 pt-4' key={setId}>
+                    <h4
+                      className={DATABASE_DETAIL_SECTION_HEADING_CLASS}
+                      style={getDatabaseDetailSectionHeadingStyle()}
+                    >
+                      Relic Set: {set.name}
+                    </h4>
+                    <p className='mt-2 text-sm text-slate-300'>
+                      This variant contributes {points} {points === 1 ? 'point' : 'points'}.
+                    </p>
+                    <dl className='mt-3 grid max-w-[68ch] grid-cols-[auto_minmax(0,1fr)] gap-x-3 gap-y-2'>
+                      {set.bonuses.map((bonus) => (
+                        <Fragment key={bonus.points}>
+                          <dt className='text-sm font-semibold text-slate-200'>
+                            {bonus.points} points
+                          </dt>
+                          <dd
+                            className={DATABASE_DETAIL_BODY_CLASS}
+                            style={getDatabaseDetailBodyStyle()}
+                          >
+                            <DatabaseScopedRichDescription
+                              formulaContext={formulaContext}
+                              record={{
+                                ...bonus,
+                                id: `${setId}-${bonus.points.toString()}`,
+                                kind: 'relic',
+                                displayName: set.name,
+                              }}
+                              referenceLayer={referenceLayer}
+                              showTagIcons={preferences.shared.showTagIcons}
+                            />
+                          </dd>
+                        </Fragment>
+                      ))}
+                    </dl>
+                  </section>
+                )
+              })}
 
               <section className='mt-5 border-t border-slate-800/80 pt-4'>
                 <h4

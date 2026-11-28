@@ -50,6 +50,7 @@ const relicVariantTierSchema = z.enum(RELIC_VARIANT_TIERS)
 const relicVariantCategoryTierSchema = z.object({
   category: relicCategorySchema.nullable(),
   tier: relicVariantTierSchema,
+  setIds: z.array(nonEmptyStringSchema).optional(),
 })
 const relicRouteSchema = z.object({
   slug: nonEmptyStringSchema,
@@ -90,6 +91,9 @@ export const publicRelicVariantSchema = z
     mechanicOwner: nonEmptyStringSchema.optional(),
     descriptionTemplate: z.string().default(''),
     descriptionArgs: publicDescriptionArgsSchema.default({}),
+    setMemberships: z
+      .array(z.object({setId: nonEmptyStringSchema, points: z.number().int().positive()}))
+      .optional(),
     lore: z.string().optional(),
   })
   .loose()
@@ -326,6 +330,7 @@ export function getDefaultRelicVariant(record: PublicRelicRecord): PublicRelicVa
 interface PreferredRelicVariantFilters {
   category: RelicCategory | null
   tier: RelicVariantTier | null
+  setId?: string | null
 }
 
 export function resolvePreferredRelicVariant(
@@ -333,12 +338,21 @@ export function resolvePreferredRelicVariant(
   filters: PreferredRelicVariantFilters,
 ): PublicRelicVariant {
   const defaultVariant = getDefaultRelicVariant(record)
-  const {category, tier} = filters
+  const {category, tier, setId} = filters
   const selectCandidate = (candidates: PublicRelicVariant[]): PublicRelicVariant | undefined => {
     if (candidates.length === 0) return undefined
     return candidates.find((variant) => variant.id === defaultVariant.id) ?? candidates[0]
   }
 
+  if (setId) {
+    const members = record.variants.filter((variant) =>
+      variant.setMemberships?.some((membership) => membership.setId === setId),
+    )
+    const exact = members.filter(
+      (variant) => (!category || variant.category === category) && (!tier || variant.tier === tier),
+    )
+    return selectCandidate(exact) ?? selectCandidate(members) ?? defaultVariant
+  }
   if (tier && category) {
     const exact = record.variants.filter(
       (variant) => variant.tier === tier && variant.category === category,

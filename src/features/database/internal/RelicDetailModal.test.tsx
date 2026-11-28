@@ -81,6 +81,52 @@ describe('RelicDetailModal', () => {
     expect(onRelicVariantChange).not.toHaveBeenCalled()
   })
 
+  it('shows both set bonuses and updates the contribution for the forged variant', async () => {
+    const {fullData, item} = await loadFixture('relic-0330')
+    const forgedVariant = fullData.variants.find((variant) => variant.tier === 'Gold')
+    expect(fullData.variants).toHaveLength(2)
+    if (!forgedVariant) throw new Error('Missing forged Blooming Hour variant')
+
+    const modal = (selectedVariantId?: string) => (
+      <MemoryRouter>
+        <RelicDetailModal
+          fullData={fullData}
+          item={item}
+          onClose={vi.fn()}
+          selectedVariantId={selectedVariantId}
+        />
+      </MemoryRouter>
+    )
+    const view = render(modal())
+    expect(screen.getByText('Intertwine', {exact: true})).toBeVisible()
+    expect(screen.getByRole('heading', {name: 'Relic Set: Intertwine'})).toBeVisible()
+    expect(screen.getByText('This variant contributes 1 point.')).toBeVisible()
+    expect(screen.getByText('3 points', {selector: 'dt'})).toBeVisible()
+    expect(screen.getByText('6 points', {selector: 'dt'})).toBeVisible()
+
+    view.rerender(modal(forgedVariant.id))
+    expect(screen.getByText('This variant contributes 2 points.')).toBeVisible()
+  })
+
+  it('keeps the Rail IV Camera in the family and renders its censored name as glyphs', async () => {
+    setModalViewport(390)
+    const {fullData, item} = await loadFixture('relic-0200')
+    expect(fullData.variants).toHaveLength(4)
+    render(
+      <MemoryRouter>
+        <RelicDetailModal
+          fullData={fullData}
+          item={item}
+          onClose={vi.fn()}
+          selectedVariantId='relic-variant-0625'
+        />
+      </MemoryRouter>,
+    )
+    expect(screen.getByRole('option', {name: 'Rail Difficulty IV'})).toBeInTheDocument()
+    expect(screen.getAllByRole('img', {name: 'Redacted lore text'}).length).toBeGreaterThan(0)
+    expect(screen.queryByText(/@4 Camera/)).not.toBeInTheDocument()
+  })
+
   it('falls back to non-empty family Effect and Lore when variant fields are blank', async () => {
     const {fullData, item} = await loadFixture('relic-0207')
     const firstVariant = fullData.variants[0]

@@ -40,7 +40,13 @@
           "value": "1"
         }
       },
-      "lore": "\"The light is composed of seven colors.\""
+      "lore": "\"The light is composed of seven colors.\"",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0514",
@@ -56,7 +62,13 @@
           "value": "2"
         }
       },
-      "lore": "\"The light is composed of seven colors.\""
+      "lore": "\"The light is composed of seven colors.\"",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0512",

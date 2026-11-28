@@ -46,7 +46,13 @@
           "value": "1"
         }
       },
-      "lore": "This imprint endures for millennia without decay."
+      "lore": "This imprint endures for millennia without decay.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-rouse",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0304",

@@ -60,7 +60,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Burn in clarity, fall into illusion."
+      "lore": "Burn in clarity, fall into illusion.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0084",

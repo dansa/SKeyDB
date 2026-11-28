@@ -40,7 +40,13 @@
           "value": "1"
         }
       },
-      "lore": "His voice faded into the wind."
+      "lore": "His voice faded into the wind.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0360",
@@ -56,7 +62,13 @@
           "value": "2"
         }
       },
-      "lore": "His voice faded into the wind."
+      "lore": "His voice faded into the wind.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0358",

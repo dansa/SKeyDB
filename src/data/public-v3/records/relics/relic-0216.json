@@ -46,7 +46,13 @@
           "value": "30"
         }
       },
-      "lore": "The ancient tribe believed that engraving special symbols on the skulls of the dead could keep their souls for eternal companionship."
+      "lore": "The ancient tribe believed that engraving special symbols on the skulls of the dead could keep their souls for eternal companionship.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-potential",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0350",

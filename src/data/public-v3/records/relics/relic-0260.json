@@ -62,7 +62,13 @@
           "value": "1"
         }
       },
-      "lore": "Embrace the agony."
+      "lore": "Embrace the agony.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-aequor",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0451",

@@ -46,7 +46,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Unable to identify the liquid that has been contaminated."
+      "lore": "Unable to identify the liquid that has been contaminated.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0370",
@@ -65,7 +71,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Unable to identify the liquid that has been contaminated."
+      "lore": "Unable to identify the liquid that has been contaminated.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0368",

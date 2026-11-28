@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 3,
+  "sets": {
+    "relic-set-aequor": {
+      "name": "Aequor",
+      "sortOrder": 16,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "Tentacle DMG dealt by all Awakeners increases by 10%. At turn start, gain 2 stacks of {Tentacle Gathering}.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "Tentacle DMG dealt by all Awakeners increases by 30%. At turn start, gain 6 stacks of {Tentacle Gathering}.",
+          "descriptionArgs": {}
+        }
+      ]
+    },
+    "relic-set-apoptosis": {
+      "name": "Apoptosis",
+      "sortOrder": 8,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "Final DMG dealt by all Awakeners is increased by 10%.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "Final DMG dealt by all Awakeners is increased by 30%.",
+          "descriptionArgs": {}
+        }
+      ]
+    },
+    "relic-set-argent": {
+      "name": "Argent",
+      "sortOrder": 10,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "The first Posse each turn has a 33% chance to take effect 1 additional time.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "The first Posse each turn takes effect 1 additional time.",
+          "descriptionArgs": {}
+        }
+      ]
+    },
+    "relic-set-blood-sacrifice": {
+      "name": "Blood Sacrifice",
+      "sortOrder": 9,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "After the turn starts, the Awakener with the lowest Aliemus gains 15 Aliemus.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "After the turn begins, the Awakener with the lowest Aliemus gains 50 Aliemus.",
+          "descriptionArgs": {}
+        }
+      ]
+    },
+    "relic-set-caro": {
+      "name": "Caro",
+      "sortOrder": 15,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "The first 2 times {Devour} is triggered each turn, refund 15% of maximum {Embryo Fusion}.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "The first 2 times {Devour} is triggered each turn, refund 50% of maximum {Embryo Fusion}.",
+          "descriptionArgs": {}
+        }
+      ]
+    },
+    "relic-set-confluence": {
+      "name": "Confluence",
+      "sortOrder": 12,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "Realm Mastery +100.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "Realm Mastery +300.",
+          "descriptionArgs": {}
+        }
+      ]
+    },
+    "relic-set-corrosion": {
+      "name": "Corrosion",
+      "sortOrder": 6,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "Fixed {Poison} dealt by all Awakeners and Relics is increased by 10%, and they can inflict {Poison} equal to 2% of the Active DMG and {Fixed DMG} dealt.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "Fixed {Poison} dealt by all Awakeners and Relics is increased by 30%, and they can inflict {Poison} equal to 6% of the Active DMG and {Fixed DMG} dealt.",
+          "descriptionArgs": {}
+        }
+      ]
+    },
+    "relic-set-dominion-damage": {
+      "name": "Dominion",
+      "sortOrder": 2,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "DMG Amplification +35%.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "DMG Amplification +100%.",
+          "descriptionArgs": {}
+        }
+      ],
+      "qualifier": "DMG Amplification"
+    },
+    "relic-set-dominion-rouse": {
+      "name": "Dominion",
+      "sortOrder": 4,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "The first {Gnosis Rouse} each battle grants the corresponding Awakener's next Exalt this turn {Ascension}.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "The first 3 {Gnosis Rouse} uses each battle grant the corresponding Awakener's next Exalt this turn {Ascension}.",
+          "descriptionArgs": {}
+        }
+      ],
+      "qualifier": "Rouse"
+    },
+    "relic-set-execution": {
+      "name": "Execution",
+      "sortOrder": 5,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "At turn start, gain [Arg1] STR.",
+          "descriptionArgs": {
+            "Arg1": {
+              "kind": "computed",
+              "formulaKey": "scaled",
+              "baseFormula": "esotericResearchDepth",
+              "inputs": ["accountLevel", "ownedPosseCount"],
+              "multiplier": 0.03125
+            }
+          }
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "At turn start, gain [Arg1] STR.",
+          "descriptionArgs": {
+            "Arg1": {
+              "kind": "computed",
+              "formulaKey": "scaled",
+              "baseFormula": "esotericResearchDepth",
+              "inputs": ["accountLevel", "ownedPosseCount"],
+              "multiplier": 0.09375
+            }
+          }
+        }
+      ]
+    },
+    "relic-set-insight": {
+      "name": "Insight",
+      "sortOrder": 7,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "Fixed {Counter} from all Awakeners and Relics is increased by 10%, and they can gain {Counter} equal to 1% of the Active DMG and {Fixed DMG} dealt.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "Fixed {Counter} from all Awakeners and Relics is increased by 30%, and they can gain {Counter} equal to 3% of the Active DMG and {Fixed DMG} dealt.",
+          "descriptionArgs": {}
+        }
+      ]
+    },
+    "relic-set-intertwine": {
+      "name": "Intertwine",
+      "sortOrder": 13,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "Realm Mastery +100.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "Realm Mastery +300.",
+          "descriptionArgs": {}
+        }
+      ]
+    },
+    "relic-set-origin": {
+      "name": "Origin",
+      "sortOrder": 1,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "Hand Limit +1. At turn start, 33% chance to add 1 {derived:Insight} into hand.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "Hand Limit +3. At turn start, add 1 {derived:Insight} into hand.",
+          "descriptionArgs": {}
+        }
+      ]
+    },
+    "relic-set-overflow": {
+      "name": "Overflow",
+      "sortOrder": 11,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "Realm Mastery +100.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "Realm Mastery +300.",
+          "descriptionArgs": {}
+        }
+      ]
+    },
+    "relic-set-potential": {
+      "name": "Potential",
+      "sortOrder": 3,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "After using {Keyflare Rouse} for the first time each battle, place 1 {derived:Silver Key Dawn} into your Hand.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "After using {Keyflare Rouse} for the first 3 times each battle, place 1 {derived:Silver Key Dawn} into your Hand.",
+          "descriptionArgs": {}
+        }
+      ]
+    },
+    "relic-set-ultra": {
+      "name": "Ultra",
+      "sortOrder": 14,
+      "bonuses": [
+        {
+          "points": 3,
+          "descriptionTemplate": "After entering an {Ultra Round}, the next Command Card you play takes effect twice.",
+          "descriptionArgs": {}
+        },
+        {
+          "points": 6,
+          "descriptionTemplate": "After entering an {Ultra Round}, the next 3 Command Cards you play take effect twice.",
+          "descriptionArgs": {}
+        }
+      ]
+    }
+  }
+}

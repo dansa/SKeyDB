@@ -48,7 +48,13 @@
           "value": "1"
         }
       },
-      "lore": "Guess, is it black or white?"
+      "lore": "Guess, is it black or white?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0480",
@@ -68,7 +74,13 @@
           "value": "2"
         }
       },
-      "lore": "Guess, is it black or white?"
+      "lore": "Guess, is it black or white?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0478",

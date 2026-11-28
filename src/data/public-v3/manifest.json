@@ -1,11 +1,11 @@
 {
   "schemaVersion": 3,
   "gameDataVersion": "compiled-sha256-66bca2ac948abe8b",
-  "generatedAt": "2026-11-26T19:57:22Z",
-  "buildId": "public-v3-sha256-864320caee9f3c07",
+  "generatedAt": "2026-11-28T14:01:10Z",
+  "buildId": "public-v3-sha256-2ff9d4cdfc1b585e",
   "build": {
     "gameDataVersion": "compiled-sha256-66bca2ac948abe8b",
-    "recordCount": 2072,
+    "recordCount": 2105,
     "scopes": [
       "awakeners",
       "wheels",
@@ -38,7 +38,7 @@
       "kind": "relic",
       "catalog": "catalogs/relics.json",
       "recordPattern": "records/relics/{id}.json",
-      "count": 310
+      "count": 333
     },
     "orisons": {
       "kind": "orison",
@@ -50,7 +50,7 @@
       "kind": "covenant",
       "catalog": "catalogs/covenants.json",
       "recordPattern": "records/covenants/{id}.json",
-      "count": 21
+      "count": 24
     },
     "posses": {
       "kind": "posse",
@@ -68,7 +68,7 @@
       "kind": "derivedSkill",
       "catalog": "catalogs/derived-skills.json",
       "recordPattern": "records/derived-skills/{id}.json",
-      "count": 218
+      "count": 219
     },
     "talents": {
       "kind": "talent",
@@ -86,7 +86,7 @@
       "kind": "overlay",
       "catalog": "catalogs/overlays.json",
       "recordPattern": "records/overlays/{id}.json",
-      "count": 169
+      "count": 175
     },
     "awakener-builds": {
       "kind": "awakenerBuild",
@@ -106,6 +106,7 @@
     "searchTags": "indexes/search-tags.json",
     "collectionCatalog": "indexes/collection-catalog.json",
     "builderCatalog": "indexes/builder-catalog.json",
+    "relicSets": "indexes/relic-sets.json",
     "searchAwakeners": "indexes/search-awakeners.json",
     "searchCovenants": "indexes/search-covenants.json",
     "searchOrisons": "indexes/search-orisons.json",
@@ -126,12 +127,12 @@
       "sha256": "6b9a30cef08a8285c76df337d0ff36cf8f8f9989a5692bf1bfa58e6366b61e4b"
     },
     "catalogs/covenants.json": {
-      "bytes": 7413,
-      "sha256": "5832835009dc99e350259267c602e122062a9fa735d52df61c7d2794d7bdfe7b"
+      "bytes": 8433,
+      "sha256": "813b292810e2d89ba8d196332f470f1c4dfd9eba7d0f30e7ecb1a34666331166"
     },
     "catalogs/derived-skills.json": {
-      "bytes": 101532,
-      "sha256": "1b6601f59e34370871c4f1ca74aafbd31d13f032fee51a6113e03c12c9264d3e"
+      "bytes": 101803,
+      "sha256": "7242315d53a37cef8779675f8a6f40f2626a6e70fbb677fac3b3b2c64d0cada9"
     },
     "catalogs/enlightens.json": {
       "bytes": 118413,
@@ -142,16 +143,16 @@
       "sha256": "cf4f0c75196f0cb8a7965ada9a2da9f5b4fec602792cb81ee15110d27503a341"
     },
     "catalogs/overlays.json": {
-      "bytes": 64244,
-      "sha256": "04fa10cc7e050b38bd977bc676e60b31a8080e1beb780da4f3cea1d3268419e3"
+      "bytes": 66280,
+      "sha256": "b5f03d369cd16e7b77b07cab80e2cd0706e38e92768bb3bca0afc03585b4044f"
     },
     "catalogs/posses.json": {
       "bytes": 35522,
       "sha256": "8e80636cac46afbe3bbc557eb6ffb9a68fc66715c512ef9fec9cc8c5184c40d7"
     },
     "catalogs/relics.json": {
-      "bytes": 226072,
-      "sha256": "5191b7a3368b337f2483595a28118e544d8eba71d6fb04c7b57cee6c40ea597a"
+      "bytes": 251671,
+      "sha256": "318a8ecb53d4ec409253a738d38191d96d57ce7408fa66a5d0e5f1ab42abd739"
     },
     "catalogs/skills.json": {
       "bytes": 181865,
@@ -166,48 +167,52 @@
       "sha256": "fe1d391072a93dba421ae6039e7924313356a5089b48ef844c69078931396853"
     },
     "indexes/assets.json": {
-      "bytes": 495899,
-      "sha256": "c6f3b7d2e786e4ce85d72f4c33c684d0612393a82e4887513019ce241d8ed0b4"
+      "bytes": 513513,
+      "sha256": "e5c1aaef9cf12c540ac636e68957453837fcb769b9cb6e0613deb92f4f9f3fff"
     },
     "indexes/builder-catalog.json": {
-      "bytes": 24693,
-      "sha256": "1e47d38765528d45493fbd337d0f1622db82c404ce4b42c8eda84dda2f902122"
+      "bytes": 24990,
+      "sha256": "5fa87c12990f511c372859828b9999c362a55129505e129285aafd8591d2d699"
     },
     "indexes/collection-catalog.json": {
-      "bytes": 32184,
-      "sha256": "f507b2ea3bd951b5251c2952d16f303ade42a8c2ff2cadc31a31e79693f98ff3"
+      "bytes": 33153,
+      "sha256": "c42c746f7857676a01575e3a29ced654553ff882e56a3737a6d73decf435128c"
     },
     "indexes/entities.json": {
-      "bytes": 882810,
-      "sha256": "ae1119487bfbca3ec83f6b6a7342f1b5ac775a3116f17c0bec3d50a411ba51cc"
+      "bytes": 893921,
+      "sha256": "a07685716b9d15f0b7d8c81d0238fc6b81cdcd394ea6f9758ac6b38118e411d3"
     },
     "indexes/facets.json": {
-      "bytes": 65916,
-      "sha256": "1654557fcf06c772d6675a3f39d5b4bef30aec90cdfc02c456b9914473c9cfaa"
+      "bytes": 66021,
+      "sha256": "23c9f64bf74632c160193c4a8fc837ab62c988f42d1db60114d15775ab988d5c"
     },
     "indexes/references.json": {
-      "bytes": 250562,
-      "sha256": "f51f4a346a62ccab92d30d10fed27091e44900aadd89b194e371402807d07301"
+      "bytes": 255605,
+      "sha256": "a41546a37cd0a1b3a835349d7499de4d1d95b5d786b0edbe7cc7ff28d32a4a9a"
     },
     "indexes/relationships.json": {
-      "bytes": 282953,
-      "sha256": "0ad0c6caa56366b4d24e8d28adac1af1207cdff531d26c9083eba556bf19e319"
+      "bytes": 284730,
+      "sha256": "b5288f77fb4a8fda426c2df9eccf17c10b846b10c40129d8bf88ece5bd5f3c35"
+    },
+    "indexes/relic-sets.json": {
+      "bytes": 8388,
+      "sha256": "0164b0512ec10dbcea627ad4fa4a027fc1ba7251aac1ad502d6a9f58f83d8997"
     },
     "indexes/routes.json": {
-      "bytes": 475537,
-      "sha256": "e372368f388e901b3f709e3349962139c7d8ebc5536ce3f6bbee5cc9ef70d28c"
+      "bytes": 481922,
+      "sha256": "820df5fc2871481b7f71aff78dca71054cda1d241ee4b1010ef0e6e8e1a14073"
     },
     "indexes/scopes.json": {
       "bytes": 5354,
-      "sha256": "9d9398631253529f8eee28b8b15300f2d87069e7a0ade2f367371d2c34496426"
+      "sha256": "f04f493e6b3ab1d5dc27cc1f42c2eb968d25453aec5f3811eb9b50c53f26e30f"
     },
     "indexes/search-awakeners.json": {
       "bytes": 90682,
       "sha256": "685459014c822da03a6dc1f98b3b79b40227d0c6bfdf920c1cabf4c9dec52c85"
     },
     "indexes/search-covenants.json": {
-      "bytes": 5517,
-      "sha256": "0b0af58f64e3b7cd32ffedd69b5107c286ec3773cb67046330cb112a301843e1"
+      "bytes": 6232,
+      "sha256": "339874335b9c5a2006add34cd5be79c32d93887bf0b7008a98f6bde651e1ada5"
     },
     "indexes/search-orisons.json": {
       "bytes": 9598,
@@ -218,8 +223,8 @@
       "sha256": "2d84f6b843c73d31a6d6ca364a1181e170fb0f76b17cfcc1e260bba125a452aa"
     },
     "indexes/search-relics.json": {
-      "bytes": 199460,
-      "sha256": "efe674965bc43019a395d7487db3f4bada18efe0d6687d2d298a1b55d602fbec"
+      "bytes": 224144,
+      "sha256": "fc8e0dc270e6409420db3a36f26eede8584e186fad28b4c673498937329ad6f3"
     },
     "indexes/search-tags.json": {
       "bytes": 7285,
@@ -793,6 +798,18 @@
       "bytes": 945,
       "sha256": "72533f639206cea41f1c4c5fa5c1ea533323d666a6642912aa798023b44a01f0"
     },
+    "records/covenants/covenant-0022.json": {
+      "bytes": 868,
+      "sha256": "84ff06dee0c1319f66b175923b5cd2459942be910806f09f8176ae1368518331"
+    },
+    "records/covenants/covenant-0023.json": {
+      "bytes": 981,
+      "sha256": "a9c1f0413d3770a0b124a68ef0ab67ec60fcdebf9ffadaf73995967862d9e26e"
+    },
+    "records/covenants/covenant-0024.json": {
+      "bytes": 954,
+      "sha256": "3aed51af6b4bf65321e5b32d2d148aae245fce6c150dd424fd0c3ced135ddefc"
+    },
     "records/derived-skills/derived.arachne.guiding-strings.json": {
       "bytes": 1150,
       "sha256": "f9efd3e877dd03ed3ea27063f79b3fd55c63af06d05f114a81711f2b72536275"
@@ -1328,6 +1345,10 @@
     "records/derived-skills/derived.global.soul-synchronization.json": {
       "bytes": 1023,
       "sha256": "08c422bc1732790181ce035d0419eb411bb2cb1f6bcca59510df42cf3f3fd4d1"
+    },
+    "records/derived-skills/derived.global.spiral.json": {
+      "bytes": 631,
+      "sha256": "16573371c04b9b309d067f9da779bfbbb552300f85ad5a4e0c3dce014252c6df"
     },
     "records/derived-skills/derived.global.spiritual-evolution.json": {
       "bytes": 751,
@@ -3089,6 +3110,10 @@
       "bytes": 593,
       "sha256": "45e7d6bed2303662db2f94f50e4815a87c46a8492298bc55e1893ce75bc2d63f"
     },
+    "records/overlays/overlay.global.abyss.json": {
+      "bytes": 663,
+      "sha256": "63f161530fee90af22267ee8958686f95899f0669f64521c2b9156285941a965"
+    },
     "records/overlays/overlay.global.aequor.json": {
       "bytes": 613,
       "sha256": "35afde7ecabef2acec6be0f993392cf1e4095a445ed18356977baaca7f6350bd"
@@ -3112,6 +3137,10 @@
     "records/overlays/overlay.global.arithmetica-harmony.json": {
       "bytes": 620,
       "sha256": "927c4456f2aac4a0f2b655d55569c5206f53281a235c04cc8bf67e0d983833be"
+    },
+    "records/overlays/overlay.global.ascension.json": {
+      "bytes": 418,
+      "sha256": "df89d506bc3ac8aa222220a9d7ae1a8f9948c930099a84b00beb3479fcdbea0d"
     },
     "records/overlays/overlay.global.ashen-ruins.json": {
       "bytes": 478,
@@ -3160,6 +3189,10 @@
     "records/overlays/overlay.global.counter.json": {
       "bytes": 502,
       "sha256": "2ab1dd5cb2cb3b3166d35aebe0a72c25c55b9401472d46487857bc074f0b207e"
+    },
+    "records/overlays/overlay.global.crimson-frenzy.json": {
+      "bytes": 611,
+      "sha256": "2d2172ecd5cbd7ed339b8229b749fbe15eb3a05774819fc3b5adbad1746363f5"
     },
     "records/overlays/overlay.global.crimson-furnace.json": {
       "bytes": 853,
@@ -3365,6 +3398,10 @@
       "bytes": 911,
       "sha256": "bb188ad62cc87ab1a1945a1a2800d30a53b0487dbe292cee6a29066b284236c3"
     },
+    "records/overlays/overlay.global.realm-charge.json": {
+      "bytes": 588,
+      "sha256": "4fb04d04b9df650b323dafb28f043e8165926cf1da8650e05191021eb87ef1f3"
+    },
     "records/overlays/overlay.global.resonance.json": {
       "bytes": 628,
       "sha256": "cb229c22aa04b492c78e2f1cff2ff0175fe48257cdc688d4bc7d555f6171441b"
@@ -3457,9 +3494,17 @@
       "bytes": 360,
       "sha256": "30867a1b279d77017ae185c75042adb4c39a33ef30c199b5912c9f6c1343ae46"
     },
+    "records/overlays/overlay.global.tentacle-gathering.json": {
+      "bytes": 614,
+      "sha256": "806e6dbce66c0d3a26ea7c7d5e1616f9ec29ca56ee7c8c67147bededc9dffecf"
+    },
     "records/overlays/overlay.global.tranquil-sea.json": {
       "bytes": 667,
       "sha256": "7628ac39c0827a6ab289f1080e569da4180bba3bc0342fa5c78a0613f3d9b4a2"
+    },
+    "records/overlays/overlay.global.transcendence.json": {
+      "bytes": 790,
+      "sha256": "8a1403a51e9dafd5c1a7b6a339f0eee0485a62fc093069a3b9c312d7c7d8b91f"
     },
     "records/overlays/overlay.global.turn-unique.json": {
       "bytes": 369,
@@ -4198,8 +4243,8 @@
       "sha256": "cce1f69c8af5b21c9e1c66e29e1b6d272e049ce14421f66054135df844b484ff"
     },
     "records/relics/relic-0061.json": {
-      "bytes": 2811,
-      "sha256": "51710842aead689f7957f9e15119a0945518af1c9861fbba5f60bb137f6cf61d"
+      "bytes": 3041,
+      "sha256": "49297cac99790e39b9afb09a628b8ac24f25b432119f1ea6b734677c11c65776"
     },
     "records/relics/relic-0062.json": {
       "bytes": 1681,
@@ -4210,16 +4255,16 @@
       "sha256": "2bfbcc0cf5ffdc80577ec3cad97e43cdc86085be7b140f0bb9d2ded2c80c0e80"
     },
     "records/relics/relic-0064.json": {
-      "bytes": 2696,
-      "sha256": "6fd4007e1125fcc3c0499dc8bb1fe10d7c4827ee80f2ddece7d3ddd0296a57ee"
+      "bytes": 2930,
+      "sha256": "37b70ceff0c0eca615237085854698b2cc966a33574aea869ea1e335888fab36"
     },
     "records/relics/relic-0065.json": {
-      "bytes": 2817,
-      "sha256": "6147d68b5c4c74b4f4e08b7123dc12a9f69bfaa1c11cb18b514f66e7bfa244f0"
+      "bytes": 3055,
+      "sha256": "cfa22a75285cb7ea0f670a8b00f96db1c64fd3e7334e6c1047d825ec7b38bf05"
     },
     "records/relics/relic-0066.json": {
-      "bytes": 2983,
-      "sha256": "b714f8ed38ff726272a31e7810eb630ec05f0a54736cf2db151cc9d2c111d11c"
+      "bytes": 3233,
+      "sha256": "421aa8f0a552defa5e765220f4ff7b36b8fe0c072cfb8d2d1f87bb058136c8bd"
     },
     "records/relics/relic-0067.json": {
       "bytes": 5649,
@@ -4234,28 +4279,28 @@
       "sha256": "c148df1dddc618e350bcd35e3bab6a6ffc911f66f3e91cc8c9d2b0908b0e6ed3"
     },
     "records/relics/relic-0076.json": {
-      "bytes": 3074,
-      "sha256": "c4fcc96e999f8f9bb8057354eb23984371b5559ffe8cf36f0fa9fd078a20ac50"
+      "bytes": 3193,
+      "sha256": "68e09d4dcfb18d2f5536d0c91320afb91e72d90c146a80293dd7729a5a568650"
     },
     "records/relics/relic-0077.json": {
       "bytes": 1395,
       "sha256": "b2758de462cb947ee213e78f1e44cfa77cddc3a00ccb3fa4fbc4636287269d54"
     },
     "records/relics/relic-0078.json": {
-      "bytes": 4263,
-      "sha256": "7f85e2bf45cd8482aa6e07062b5f9aac8815682e070814d725ffde2dab0ccdf1"
+      "bytes": 4495,
+      "sha256": "e2ad6d2456a5d9c10f7e04be4477529d0d25ed13a02e5ee7fcf673a723185227"
     },
     "records/relics/relic-0079.json": {
-      "bytes": 4068,
-      "sha256": "15b93a5fa627ea67eeec1dc2078683b134d77c3de3af6cdf3a0fae620c789a8c"
+      "bytes": 4296,
+      "sha256": "bdb93abbd7b8a78aae04c36300c22606df1bb3c7a4d84621d1e75142be690247"
     },
     "records/relics/relic-0080.json": {
       "bytes": 1293,
       "sha256": "a292e91de4336d0b47447427a424ef85477826c76ee75eebadf44c88326b856f"
     },
     "records/relics/relic-0081.json": {
-      "bytes": 2669,
-      "sha256": "bf9ed0982f03b5076d0b04ff0d2fffb9ea9af2cbefbf0e483b27909f46e13bfe"
+      "bytes": 2907,
+      "sha256": "ee8fdcd6bcd07cfd8808c25067e208146d4ddc8e57ad2173204c221a810af44c"
     },
     "records/relics/relic-0082.json": {
       "bytes": 1371,
@@ -4274,16 +4319,16 @@
       "sha256": "a3c275ec29e63af75516f30142c1cf241cda41f3ed25f151aeb80167eeb05436"
     },
     "records/relics/relic-0086.json": {
-      "bytes": 2548,
-      "sha256": "3f95a09cafac0e67c26f64b724345ec9ba147610aa35bc7fd73e84cae4901624"
+      "bytes": 2796,
+      "sha256": "9e5ab2e748e9136743c9f58c15aa521989da3524cc7567c31f1418d2b0324418"
     },
     "records/relics/relic-0087.json": {
       "bytes": 1939,
       "sha256": "869bda69c1c58c365869a9660ab65f55e9ad73df0b337422b9b43454ffd84e8e"
     },
     "records/relics/relic-0088.json": {
-      "bytes": 2830,
-      "sha256": "a518ccd80fc168fbc87897ac8738376d452c70868518af452a42ac1139ef138f"
+      "bytes": 3062,
+      "sha256": "55cdc16a37cc4be4a67ebfea0a31e16ff4d95030a542bd7edfd4549c8cfc4a0c"
     },
     "records/relics/relic-0089.json": {
       "bytes": 1245,
@@ -4462,8 +4507,8 @@
       "sha256": "de57be7b819a75029390cb9583359a59b1b9ac662a2ebf67b94b7c07e2c6419a"
     },
     "records/relics/relic-0133.json": {
-      "bytes": 2553,
-      "sha256": "339d79f8064fd679fdd907dded6b84d45daa60161fb64ba5e8a37f3b360881ca"
+      "bytes": 2785,
+      "sha256": "fdff3baa4938bd0ebf7ff3434b14dfa7ac454de37fa73ce17005b8d58b138d9b"
     },
     "records/relics/relic-0134.json": {
       "bytes": 1285,
@@ -4478,20 +4523,20 @@
       "sha256": "6bc5a8e63b8826f099175ce531ac6926f1dc07fc257be8b32158b9a2cfb64f16"
     },
     "records/relics/relic-0137.json": {
-      "bytes": 2630,
-      "sha256": "1b9cc98750611e4a248d77dab99be59461bb485c1f61b5474d79610a46fce287"
+      "bytes": 2880,
+      "sha256": "435b1effee24dcfdaa08e4b325bed2eea27bf067a5f2d3531133cb31c354b41a"
     },
     "records/relics/relic-0138.json": {
       "bytes": 1514,
       "sha256": "4d352faee6f538665de860fc8fb6893a6475df8529235ff5acef41ed9b738ef0"
     },
     "records/relics/relic-0139.json": {
-      "bytes": 2939,
-      "sha256": "981c9cd248192122f1627fa918d43d7e1b4934016c1ad16e99cf80e5f6aa291d"
+      "bytes": 3167,
+      "sha256": "96e3f8c660fd76aac6ce267d27d08e1f9fc03f6ad017faa493844e3ee553c4eb"
     },
     "records/relics/relic-0140.json": {
-      "bytes": 3038,
-      "sha256": "eb76066cfbbbf7386f094dd25a886141f41c5686f5833b5861fadd702d042ed3"
+      "bytes": 3272,
+      "sha256": "f78a07efc5390867f21483de75e8a31b2ee84279f6a829c13591dd7148df9241"
     },
     "records/relics/relic-0141.json": {
       "bytes": 1231,
@@ -4502,8 +4547,8 @@
       "sha256": "508ad5b93d5a9b1267fb32f670da3a5fb62156f4858882c6ca86d35e7a114164"
     },
     "records/relics/relic-0143.json": {
-      "bytes": 2168,
-      "sha256": "c8755560950911ae2ab7be26902ccc584f39820d6ec5285bea6deceb8e9e8aa7"
+      "bytes": 2418,
+      "sha256": "37c96576427dddf2c34649c2c0f0dd7dbc84104a3d45fa762bd2d7f18b9c2e6b"
     },
     "records/relics/relic-0144.json": {
       "bytes": 1479,
@@ -4538,8 +4583,8 @@
       "sha256": "f26125520f1ccceb029cbf5949dd3d2586d9917f9c7eec852fee1966bf1a3de6"
     },
     "records/relics/relic-0152.json": {
-      "bytes": 3327,
-      "sha256": "815f31054389ea962c8f75201fd8f8bc638f632b6fde3cd6fe478e9674f6fcb2"
+      "bytes": 3577,
+      "sha256": "5a7da6cf795d49c73e7da67ee17ffb0ba38af1a45aca5ef39485013b679628de"
     },
     "records/relics/relic-0153.json": {
       "bytes": 1083,
@@ -4550,16 +4595,16 @@
       "sha256": "6dcf7b21ac44d78e19ff7c751315fa909ecce14c9261a67980bb934fef659ac8"
     },
     "records/relics/relic-0155.json": {
-      "bytes": 2185,
-      "sha256": "b1ee4b7581204a6be4976ee8be67345977e3ceaa4814a7c404093c2f6102b9d7"
+      "bytes": 2417,
+      "sha256": "fb0969f12ea7aedb8da05612a4be700c0dc098f8ecba6ef4ec920453b441afbc"
     },
     "records/relics/relic-0156.json": {
       "bytes": 3499,
       "sha256": "15a63123f88b1d84090a34ef6246a0efbd8e6c6cb9f966ccc90a6e0e44aac426"
     },
     "records/relics/relic-0157.json": {
-      "bytes": 2841,
-      "sha256": "4fbdcecf9bca00f3420769f619fea66211cc2701126cc0fad873342c4731c7a9"
+      "bytes": 2966,
+      "sha256": "292e434c9ff92f36804b903dce73fc6e5f67e35e63f7b7e08413761b4eddf010"
     },
     "records/relics/relic-0158.json": {
       "bytes": 951,
@@ -4582,32 +4627,32 @@
       "sha256": "d49fe5af3f0ec301cbedc09977dd67d44aee7fef090f7857ddf937e6f06f7e49"
     },
     "records/relics/relic-0164.json": {
-      "bytes": 4394,
-      "sha256": "b87a5edc05655a756198ab43b5a84dbd61ad2d864c5cf62abca8a65bef957c47"
+      "bytes": 4632,
+      "sha256": "d74476fc1873b44e740b0b9edb357ec6b18d87fc14dd0d057f71adc054f0b2e1"
     },
     "records/relics/relic-0165.json": {
       "bytes": 1345,
       "sha256": "978032e0215c1a95c192cc3f8d92e2c34aafce8ea461006389250f58e087ddd1"
     },
     "records/relics/relic-0166.json": {
-      "bytes": 2125,
-      "sha256": "9bb6b4150e1d2b200226e975aa308a6adcf73e984e9437f833433cf8d8afcac7"
+      "bytes": 2363,
+      "sha256": "b2b84b5bedc2364d0fc35a2b8ba020aba87aa606e4691d0082df5edc622b1865"
     },
     "records/relics/relic-0167.json": {
-      "bytes": 2699,
-      "sha256": "71c0e06f69bff9b52615392f053370c4e4927c973790f71a8e9746e1bb27390e"
+      "bytes": 2947,
+      "sha256": "05ba968253af84761f2d7f1e70a37e575b8cb84fc4e6e4ea0821308e57e237de"
     },
     "records/relics/relic-0168.json": {
-      "bytes": 3751,
-      "sha256": "60fbb803befeae45fb7376d192bbcf36cabd997717c35fd2b4dfb0bb0a372df3"
+      "bytes": 3989,
+      "sha256": "1bc670c4306e526008c03793806dcb35ca727855926ea13f0b2294d70e22eafe"
     },
     "records/relics/relic-0169.json": {
-      "bytes": 3204,
-      "sha256": "57671fac7e59863cb587203db81f92b784f6d53415d4258e83c14003539cd3f1"
+      "bytes": 3452,
+      "sha256": "53963a12ab2afd8047d7be5cd031ddb75ac3958d8490c1d705bf5f92dbcc2791"
     },
     "records/relics/relic-0170.json": {
-      "bytes": 2679,
-      "sha256": "22c4ede1a9ea262d0d357e03452b6308e7662a75029d7ec1ac3bb7c1364c07e0"
+      "bytes": 2917,
+      "sha256": "1245d42e525b971d3bcfb03573777fafdc96e67e2e5e7af958231ad2f7332db5"
     },
     "records/relics/relic-0171.json": {
       "bytes": 4772,
@@ -4622,36 +4667,36 @@
       "sha256": "73a7a51883a6305339ab43ad48060d0fab99915a00896c5b12e5705c76b4ec24"
     },
     "records/relics/relic-0174.json": {
-      "bytes": 3337,
-      "sha256": "f07d449dcdd5e0f439fa610bfad8a45d47f0b41614a3166d28aacf2204fc62ba"
+      "bytes": 3565,
+      "sha256": "62df577fca4c918ca79011114e2e582aca9b923b62d321511835baf6e944f925"
     },
     "records/relics/relic-0175.json": {
       "bytes": 1133,
       "sha256": "b9f50a1dfc1dad20f0caf8d34175b1c389b9de50d04c1f4be6ad36ca34195457"
     },
     "records/relics/relic-0176.json": {
-      "bytes": 3006,
-      "sha256": "baabfbfd4db7fdd5fff914ee7294aa372bd5cf895e42986866a41c4eca128e15"
+      "bytes": 3256,
+      "sha256": "952cc3f0529b5812fc55d5d1d204c876e8ea569b8502c00a8f42bd1078874fcc"
     },
     "records/relics/relic-0177.json": {
       "bytes": 1723,
       "sha256": "6754852195348c84882bf83dfde7c37737f1b38b7e0630a3a4716998fc431f33"
     },
     "records/relics/relic-0178.json": {
-      "bytes": 2868,
-      "sha256": "ed1b13113af4d1b3365c87bc6ba467eea40096ca5031199eb4421ade5cad353e"
+      "bytes": 3100,
+      "sha256": "af352dc76bc89180e3516ba7c65ddb38a405989ebe7b4bf74fb41dee67ecc1ad"
     },
     "records/relics/relic-0179.json": {
       "bytes": 1507,
       "sha256": "461b0bd12862022617381f16fcf8402ee6ffeae1294421b51ffe3bb00be42e34"
     },
     "records/relics/relic-0180.json": {
-      "bytes": 3417,
-      "sha256": "afb8122658ccc24376baef0b3c93fe95e37b6ee081e8d78b5ada7b01474eefca"
+      "bytes": 3655,
+      "sha256": "359c59daff9f98cf9e8ab4c3effff0da8b42e9bbaec29c3e14016b3aaa9641b3"
     },
     "records/relics/relic-0181.json": {
-      "bytes": 3577,
-      "sha256": "9708dd3aedb8f4c11ee2f4d98cd6f0eb2ee417a8d61efd823b40cdaf9fe8f2f4"
+      "bytes": 3815,
+      "sha256": "65ddedf93f8e52ccdb32da9160b04c44ab217c1e9a11bdaa0d68c8f40c9bbd83"
     },
     "records/relics/relic-0182.json": {
       "bytes": 1533,
@@ -4666,36 +4711,36 @@
       "sha256": "d9f1905e4d63081b7b42a1dd8045790636202f1d9b563664d8a14bba22f675ee"
     },
     "records/relics/relic-0185.json": {
-      "bytes": 2682,
-      "sha256": "e44d91223f21d7c5a1ea4212e2562d22836f2469777f5f16ea1afd7df2adbdd3"
+      "bytes": 2912,
+      "sha256": "64bc8672c30c70cf73a15f08b48d6a92b1189b9f6aabe83bf4fd0a595bc11d45"
     },
     "records/relics/relic-0186.json": {
-      "bytes": 2294,
-      "sha256": "452b7f19f907de1ef9fc6906fbbfbee529ef5c4fb83640bef675be3eeacc6152"
+      "bytes": 2526,
+      "sha256": "0bd27fc9fcd2aaee5c4f314b78848cb0bf4cd574757bc963c75823eb411556fb"
     },
     "records/relics/relic-0187.json": {
       "bytes": 1170,
       "sha256": "ee9b1a66add44f6f644022844acd9e21701f90f6229df08352dd02b714fc2c28"
     },
     "records/relics/relic-0188.json": {
-      "bytes": 4503,
-      "sha256": "4a89cdc499e8eea4408eafdc8111f187b1ef30bf9162f67c3c84389ca654f386"
+      "bytes": 4741,
+      "sha256": "c8c80db0e8b99f4c319b4a2858f4f44d8c83bce7a268f8306d4a990f2ebaf4a9"
     },
     "records/relics/relic-0189.json": {
       "bytes": 963,
       "sha256": "e7ab58adfb6c0144bf5d0e54f5d9f92b490fdae5c7e6d19f4b51b66ccd5ea0ae"
     },
     "records/relics/relic-0190.json": {
-      "bytes": 3032,
-      "sha256": "3d97fef17dcf0f5ddcbed8b905e131c641eef5a8437205bf2e8ea747209864dd"
+      "bytes": 3156,
+      "sha256": "db794cc74d9f2df2e3ccf0ddbc88daa0f03f621721df5e27eb22036d7e3cee65"
     },
     "records/relics/relic-0191.json": {
       "bytes": 1267,
       "sha256": "19ebb24560b6a42209fcb96ff305f2072233057ed9b1f901cc60caf500671525"
     },
     "records/relics/relic-0192.json": {
-      "bytes": 2449,
-      "sha256": "eda38d5ef73fd9517a54f57169fc962e8cd9cc320a25008a3f7f223af585bfa3"
+      "bytes": 2687,
+      "sha256": "2e1cbffe3feef09823f4f380fdb00a30f400bfb640384612b3021e9988b46eba"
     },
     "records/relics/relic-0193.json": {
       "bytes": 1021,
@@ -4710,12 +4755,12 @@
       "sha256": "057ddd0159317f7e877b4974956e0960848c518db0f533b3ca25b82cd503f0d3"
     },
     "records/relics/relic-0196.json": {
-      "bytes": 2787,
-      "sha256": "b72960e5811d4f5e7d1369c4e7dfe60c05ead80121a5c53e54bd777250490503"
+      "bytes": 3025,
+      "sha256": "f81a2a4fada6f99bee73591dffb9fa5c13491017956f054af87c212f663f23dc"
     },
     "records/relics/relic-0197.json": {
-      "bytes": 2724,
-      "sha256": "e0cbcb9a6ff26533066a21ae46fce193448dced27dc5968101231d2f1bac368b"
+      "bytes": 2956,
+      "sha256": "e2a0d314070f591390d58065b66ef0a8f3f3c8dae4e31f0795e2aa7c7e4e5c23"
     },
     "records/relics/relic-0198.json": {
       "bytes": 1839,
@@ -4726,28 +4771,28 @@
       "sha256": "75488e21f345b0108b15a63adbd0e1caaef3acea24a4beb8753e6b8d023a5371"
     },
     "records/relics/relic-0200.json": {
-      "bytes": 3593,
-      "sha256": "7d2ad339036ed9eaa6e60e0bc1cbe868ec37854f6491a9f3b94b56d5c4f54527"
+      "bytes": 5061,
+      "sha256": "fcbbb86de902616a72ba2708f62d92ceadb1c22938eb84a0483dde15a8d29cde"
     },
     "records/relics/relic-0203.json": {
       "bytes": 1703,
       "sha256": "e9bcf75bcfe6cac74a9fa199f0cc670118b8059f6237245f0fa2f5d8391ebba5"
     },
     "records/relics/relic-0204.json": {
-      "bytes": 2177,
-      "sha256": "724e4209dae5c227cb3274667d33f2ff0f1463936c4743f166d5c2978771ee2d"
+      "bytes": 2409,
+      "sha256": "30e6612885f81fb02ccffc2822a63c13d4e073ef36a0ba1eae1aa4f51db6e622"
     },
     "records/relics/relic-0205.json": {
       "bytes": 1673,
       "sha256": "1023b7b01c17fdd341af42a73c0bc1d78f24a4920ec8455c79ffeb8f428724d5"
     },
     "records/relics/relic-0206.json": {
-      "bytes": 2265,
-      "sha256": "2bb21facd6793f3757bb17fca2e91d437d8acbb2dcbedc1f25f780dbdd70830e"
+      "bytes": 2495,
+      "sha256": "991c52a0dec07893513b292622760dfa0256273a168804311fec1f33966bf7f3"
     },
     "records/relics/relic-0207.json": {
-      "bytes": 4552,
-      "sha256": "c406b27b67cd89dde9c0ba309120456b5f93d787b1727860b960721400031111"
+      "bytes": 4790,
+      "sha256": "f0cee38b4f3cfc2530307cf8259ea7729e67a87689a51cd6938e93498b193488"
     },
     "records/relics/relic-0208.json": {
       "bytes": 2035,
@@ -4766,8 +4811,8 @@
       "sha256": "881870c0b22a391da07db29eb2489d88fd1ae0cf231e5d04d0678bcce2ae6384"
     },
     "records/relics/relic-0216.json": {
-      "bytes": 3489,
-      "sha256": "b599d49b62f4a5030d5af4485afd33868200c4bc08252f0b1201c9c19185ad1a"
+      "bytes": 3608,
+      "sha256": "9518f6b728a09b7e89732933f63e6dd1850bdb054ad8dfa8b6ac116f1a7a0f8e"
     },
     "records/relics/relic-0217.json": {
       "bytes": 1662,
@@ -4782,32 +4827,32 @@
       "sha256": "c92473d362c631ddac9358172cd11de384ff6ff3bd00f52f75c036c75f73a1fa"
     },
     "records/relics/relic-0220.json": {
-      "bytes": 2424,
-      "sha256": "85fb1ed367db0c3a59dc37bb5d96f2cef50fa91aa6717bba93104016527d7508"
+      "bytes": 2662,
+      "sha256": "06fc3a62587fdf83cf827d42ad6f56ac6c807304e605b0e679c06ec8453f1043"
     },
     "records/relics/relic-0221.json": {
       "bytes": 1583,
       "sha256": "b53378763efc88d3131ef102b50c07174e4648b2279553c250d9295fb03cf5b0"
     },
     "records/relics/relic-0222.json": {
-      "bytes": 2833,
-      "sha256": "8f96098d1ab4d573fbdc6a6644c874b760fe9774aba52790ae072091a859fa0a"
+      "bytes": 3071,
+      "sha256": "9176692d001dfb6c06ce91c67c88ada5e1241525b57d665b340dfd1c50bced42"
     },
     "records/relics/relic-0223.json": {
-      "bytes": 2918,
-      "sha256": "e8c8fcf7f2cc22c211a6dd1c792946fc15054742d5de3df231c337522de27b35"
+      "bytes": 3150,
+      "sha256": "334289f5abb6e81832e6446e173ddf6fe736956c176121553a10a35cb96d5d69"
     },
     "records/relics/relic-0224.json": {
-      "bytes": 3164,
-      "sha256": "92ad7fcf519cd04c6d21a8ad0391854a96832edf74f16687ba1fa7bf2fee6d9c"
+      "bytes": 3414,
+      "sha256": "45e8c2149c557cfffb2db21482820ddd61001a5555f0c48902bc9d80a7238362"
     },
     "records/relics/relic-0225.json": {
-      "bytes": 2737,
-      "sha256": "57ad678db052029d594aa78ee7928403f1c62ae149a094dd36c9f4e4e9c95e31"
+      "bytes": 2987,
+      "sha256": "744c56f2979eacdb124f437dec5c2e8a8fb1a271c14c296047bc4bcbe2369042"
     },
     "records/relics/relic-0226.json": {
-      "bytes": 2756,
-      "sha256": "ded68c000447c4b7f8f6a70152cf391a2baf1c974cab61a6eab4b18b293d9f13"
+      "bytes": 2872,
+      "sha256": "acbba399c72f2a5abd7c140e8aef0895ee2cd64f159493c06cfdeaabc9303162"
     },
     "records/relics/relic-0227.json": {
       "bytes": 1773,
@@ -4818,36 +4863,36 @@
       "sha256": "d2a5019755f30e9042eef1c15c03bbc50f7e7d0d3e113bd76513893bdf5a09f1"
     },
     "records/relics/relic-0229.json": {
-      "bytes": 5269,
-      "sha256": "74a739813a98c5ddeef14e52ecbbb1459d00400086af5fe56a4a4b57f21c5e55"
+      "bytes": 5388,
+      "sha256": "7c7b7b0f8e5e9e37291f9526aa02b76ed46118813de2d2c5938f469c87e43fba"
     },
     "records/relics/relic-0230.json": {
       "bytes": 1093,
       "sha256": "f9752137dba7fbad576e82a990ab07e7efd94f01f845fea629c31ef71bd09d74"
     },
     "records/relics/relic-0231.json": {
-      "bytes": 3066,
-      "sha256": "dbe36636e389483d4c721f7e13f0d68d41163027c247c8e98f94e8019f04cecd"
+      "bytes": 3304,
+      "sha256": "5c560dcb7fb25fbfc9276169cae5dbf4a131986a7ee052882fb439382dc4180a"
     },
     "records/relics/relic-0232.json": {
-      "bytes": 3499,
-      "sha256": "9795a1314d03529a736c155e0cb28cbbb1372008200250e5d4d1f8b85c7cefb5"
+      "bytes": 3747,
+      "sha256": "9e5908104004435ce6f96c584cd2988ec6e942035e6344eb5212994bafbb1486"
     },
     "records/relics/relic-0233.json": {
       "bytes": 1583,
       "sha256": "3e507e0282419583bd722125725964ee04c60120841116345d76acc59798b5d2"
     },
     "records/relics/relic-0234.json": {
-      "bytes": 4374,
-      "sha256": "79056ee7a12e97092136581ca5ed71a519a221b995a429d99463f8328ad535d6"
+      "bytes": 4491,
+      "sha256": "2c5d507b522ca33cccd61173da4a78d52f745de27b1b8c968f658750d8f1360c"
     },
     "records/relics/relic-0235.json": {
-      "bytes": 3037,
-      "sha256": "84e747368ad975a2f80b3466340a858c1697bb0fa1b7f2be5d334056cb881dd9"
+      "bytes": 3265,
+      "sha256": "d01bc0deba616eb7165fca1202ff85a67252f379d9b40816384e4952810a0887"
     },
     "records/relics/relic-0236.json": {
-      "bytes": 2414,
-      "sha256": "8774e6d66075703f828af68661230d1d61ba78cab123ef70207a3df26c5f11f6"
+      "bytes": 2642,
+      "sha256": "20802feccc8a4abeef42b2125c95bfccdc47fbb31b8f121c56aac1eed0d6a70c"
     },
     "records/relics/relic-0237.json": {
       "bytes": 1057,
@@ -4858,20 +4903,20 @@
       "sha256": "3616d9c6fd5302a78158adb32b3bc4a678ebdcd6d960fd88ba08866bc186edfb"
     },
     "records/relics/relic-0239.json": {
-      "bytes": 3351,
-      "sha256": "39fabedd90bce9061e2fbaf48977ad7beef68b4b57972a5c02d4961e77719495"
+      "bytes": 3589,
+      "sha256": "69fc816e9b9d53a829f2fc182f98daae8f803a8272174233f94c277f2e7e2d07"
     },
     "records/relics/relic-0240.json": {
       "bytes": 1183,
       "sha256": "aa01a804930322e20e6f814c9d5d3823a165ab77761a5f627094de9c62896097"
     },
     "records/relics/relic-0241.json": {
-      "bytes": 3450,
-      "sha256": "e62225aeca54b29e349dacf5dc1cebae81c47ba46929ebd227a2387a6c3c7305"
+      "bytes": 3682,
+      "sha256": "feb39964f194c9a7f10c57c52e85e2ea210b3d7d0789985bd3bc182249b01277"
     },
     "records/relics/relic-0242.json": {
-      "bytes": 1985,
-      "sha256": "52a5045c9b0d90d48f5ba6c5a8fb4e91f4df931552cb4158fe96d00787999a04"
+      "bytes": 2217,
+      "sha256": "f001ee9c6a9a1faa2a6e9ac178eeefbbbc869aa446ea0b84b09b478d78a66fab"
     },
     "records/relics/relic-0243.json": {
       "bytes": 1107,
@@ -4882,64 +4927,64 @@
       "sha256": "57896e0b7ac562cf45b6a96b69840cdf0569ec3d36a1790c6432c0e3a4479db5"
     },
     "records/relics/relic-0251.json": {
-      "bytes": 3357,
-      "sha256": "46f8034bdaeddcef3e8e10ad9b9cc62460c471b856ca04816e48332ecbf330bd"
+      "bytes": 3591,
+      "sha256": "31e3e74b879efc7cd7d35be223d633cb181a678ebad6f3ecd9e82b656b08e194"
     },
     "records/relics/relic-0252.json": {
-      "bytes": 3281,
-      "sha256": "7a034ae393233491731d0f55b941cb9a83ea52fb5a72e1f647e9c8e65d184316"
+      "bytes": 3519,
+      "sha256": "73f135fdbaec9a19d53b8058050ca1bc8886c3c32ba1b5aafe3bd8aeb71416be"
     },
     "records/relics/relic-0253.json": {
-      "bytes": 2162,
-      "sha256": "6f0f047ceaba66e266a8982d4a9b3ccf025ef28786d4d435c9a651a4eb3752a6"
+      "bytes": 2410,
+      "sha256": "cdd321e4cc1ed76723d8182b03550ebb17ea30313ceaca3652e7c977ef7c8e5f"
     },
     "records/relics/relic-0254.json": {
-      "bytes": 2860,
-      "sha256": "8150daf24f9e728aed724b01e3fa8da1f583bac1cdc962e3261b5968184e3fcf"
+      "bytes": 3098,
+      "sha256": "47b00b6c4d5545f7e6d4c142a70d175ee80e3f5db6f82cf8ccd2d241564559c4"
     },
     "records/relics/relic-0255.json": {
-      "bytes": 4794,
-      "sha256": "b4b98dad3dbf9491f623396ae3264e98a019bf333280af7c931f7b9b0ab1702b"
+      "bytes": 5032,
+      "sha256": "94dcb0e741233fa0bb21ef97f8a093bd23480d3aabaeab3a1a2655fabe64d3e0"
     },
     "records/relics/relic-0256.json": {
-      "bytes": 3282,
-      "sha256": "0b8455d83fb47e290e4e5d2782b0f21de426547b876a4b7a76f9ca53701f015a"
+      "bytes": 3516,
+      "sha256": "79babc995c497b5c9b1731b30d8da6b28734152abce70bbd1a436853767f17a9"
     },
     "records/relics/relic-0257.json": {
       "bytes": 1629,
       "sha256": "d76f8d36d8a89e5e42b003b2042a10008910c943035de17fa9b9fc3724eccb8a"
     },
     "records/relics/relic-0258.json": {
-      "bytes": 3939,
-      "sha256": "c9d2b7731b12228f746546cdf11d6cbb9f3ebeb3bca988c74789c2bb0e436b00"
+      "bytes": 4167,
+      "sha256": "e9f84ecf27f9c791c75db61245c6aa9f03ecabc83d96ad2ffaf89c34c5e9e070"
     },
     "records/relics/relic-0259.json": {
-      "bytes": 2634,
-      "sha256": "6da0bcb049dfa27318ce0e0fef47d96a36098d39153fbf15108b55c61ef31cb5"
+      "bytes": 2872,
+      "sha256": "ffea3b9bc30106f1c04f0b68e9a35c196bd248fb5a2519472749de44dede7477"
     },
     "records/relics/relic-0260.json": {
-      "bytes": 2101,
-      "sha256": "a7d13885a398d79ab570886490bf1b2afd5641312fe3a529e107dd591567c567"
+      "bytes": 2217,
+      "sha256": "7e6e819db886e8020076a8f80595cbce6b8f6ac342c322d362f1f5f93816b610"
     },
     "records/relics/relic-0261.json": {
-      "bytes": 3560,
-      "sha256": "505f7276df59ce7876385355e946720500913813f1cf584c87dccfd2d5446881"
+      "bytes": 3794,
+      "sha256": "f0b9403f944edcb8548ba13c1e7102a9d8a75ede6638a4805a8b92dc0e04a134"
     },
     "records/relics/relic-0262.json": {
       "bytes": 1207,
       "sha256": "378f7ea23a9524528c56120f35cc91120bd70e8c986db0b4aa02b7b88bdcd48f"
     },
     "records/relics/relic-0263.json": {
-      "bytes": 3273,
-      "sha256": "f65a51296002fb05dda0afb7b8732ce88c420457252d6ff61c6eb26983c3e34d"
+      "bytes": 3392,
+      "sha256": "2c2d274e168013753018038ff92e1ef2d00f55f64748cf6fd39f39cdf8dcc6b5"
     },
     "records/relics/relic-0264.json": {
-      "bytes": 2682,
-      "sha256": "0d4ed7468fb6d9644e6dc7b3c26f1a7ef1183addb464ee677a63edf4592dd9ee"
+      "bytes": 2932,
+      "sha256": "c6d3a489bb21c57617b2ef56bc673a3ab1859a6c93cad6174f926044fcbf3805"
     },
     "records/relics/relic-0265.json": {
-      "bytes": 3003,
-      "sha256": "67c1b2cef4f9d65c9476663edfb9d8302666eea995d9bff72961a782f6ebbd01"
+      "bytes": 3235,
+      "sha256": "53f458d93b539084c1fba517c7ba34e80be30b1aa6aa3e6157c8992b716cca9c"
     },
     "records/relics/relic-0266.json": {
       "bytes": 1763,
@@ -4954,24 +4999,24 @@
       "sha256": "9707ea35d164d0d52bb37fd9e49763465d57f8894e21c590c846a6fa8e7bea06"
     },
     "records/relics/relic-0269.json": {
-      "bytes": 2911,
-      "sha256": "e41c015a18ccfea28ba171d977a56ef44e753f03c875e10d62157168feaa319b"
+      "bytes": 3149,
+      "sha256": "9deb0faa02467a177055009c8d1f4ef25775ad11b1bd83bd71a5753a203fb301"
     },
     "records/relics/relic-0270.json": {
       "bytes": 1239,
       "sha256": "9eb60aa2eed49f24aa33e0026dc03c565ff83141a54f7220a393440f95b06a23"
     },
     "records/relics/relic-0271.json": {
-      "bytes": 2162,
-      "sha256": "3b3d7292cc9f3b0f29d52681995f5d160e2a912c828f96b6a33532e07c58da8b"
+      "bytes": 2394,
+      "sha256": "3ccf176be8b9c90694daa17498ce4ebed50af138ac514fed5d9c3335bd05ac4f"
     },
     "records/relics/relic-0272.json": {
       "bytes": 1233,
       "sha256": "1f40132e395edc8dad8de615f230a091a051ccf8a4caf602e4a60207c8bc729d"
     },
     "records/relics/relic-0273.json": {
-      "bytes": 3127,
-      "sha256": "ebe5a4fe77ecb0853cc9cf14ce3efb1ba5759dbed83a8761230dcac620e4d8ef"
+      "bytes": 3377,
+      "sha256": "7c18de5d788ac76d92abc5ccae6d20428560735eac63b97a76b53974305b4ce3"
     },
     "records/relics/relic-0274.json": {
       "bytes": 2073,
@@ -4982,64 +5027,64 @@
       "sha256": "0cfa0c6ce191f8fc4341b120bd2b67e57a2d3b93ce68f0d6a37ec111b0a0c268"
     },
     "records/relics/relic-0276.json": {
-      "bytes": 2854,
-      "sha256": "65d44605ab1f259a6ce047246d09fbbe9c26beee0f271c3f1310f450bf7be5e1"
+      "bytes": 3084,
+      "sha256": "4cef71e5c0f15f901e7bcef6cb6907951cddae1d80c98b6d707377b1eb050805"
     },
     "records/relics/relic-0277.json": {
       "bytes": 1587,
       "sha256": "c628e5efacd95dc6942b51bb6417adebe98ce2adf2c4d2a2a2b417d038015ff8"
     },
     "records/relics/relic-0278.json": {
-      "bytes": 2622,
-      "sha256": "8bd4671d16faf84250e00697c93c957d3d4bfd114b08f35d04d7575d83122a06"
+      "bytes": 2872,
+      "sha256": "99c49b34cbb06e10d9c9cbd7eaa34784627eac455c0fbe4424f45c083f265dc0"
     },
     "records/relics/relic-0279.json": {
-      "bytes": 2415,
-      "sha256": "0fbb02a769304a624998c93d94d214131c5227e938d860fe9eee2ee0d8c3b239"
+      "bytes": 2647,
+      "sha256": "59c9cfbdd6fc768d2be8dce90b2afd461955c3bfca3a3aaca1e6536c7b863018"
     },
     "records/relics/relic-0280.json": {
       "bytes": 1083,
       "sha256": "3a7b1b437564def46c991c1b8f303dc6de5d47ed7f5e55a090071ceeab27cf93"
     },
     "records/relics/relic-0281.json": {
-      "bytes": 4905,
-      "sha256": "8fa27496e4c20dedaf9e08efe661c3aa8399c0f3623d4518f5207d65ba3f79e9"
+      "bytes": 5020,
+      "sha256": "bc577843e3e2b4ba92a937a55904efc69d0c2f49f86e9cd0ab831649c2e5bd2c"
     },
     "records/relics/relic-0282.json": {
       "bytes": 3111,
       "sha256": "aa7a512318b61376c3f7bdca15df67fe8361aefaf27169c6735ca4066c015054"
     },
     "records/relics/relic-0283.json": {
-      "bytes": 2130,
-      "sha256": "27920fd4db40d2ff13c1e5bbf38085fbf32945beaad3b268866d006ae83b3d83"
+      "bytes": 2362,
+      "sha256": "eec407f66f749e00cefa40b4806107f1069e21ba9bd0aebfd9e9f2b51710a4e2"
     },
     "records/relics/relic-0284.json": {
-      "bytes": 2590,
-      "sha256": "2903165949d108ede8698bac0e6f223d1298252d48777f712a696bca44a4c4f6"
+      "bytes": 2820,
+      "sha256": "d62fc0ba3a3e2c620e3fb3dcfba5344fd12e0bfb1a37e6e430da54ea95468d2d"
     },
     "records/relics/relic-0285.json": {
       "bytes": 1037,
       "sha256": "296321e2da983912afcd35cdbcb5b3b4876a24305b9c01f23c7687063d2bf767"
     },
     "records/relics/relic-0286.json": {
-      "bytes": 4557,
-      "sha256": "002dbd4767c7af7e840d89028b5b4d71d4f6e302c78c5dc116bccb56759c1502"
+      "bytes": 4795,
+      "sha256": "e2782c757279041b38fc67e3d45a609de2a3fdfd494d0a49b796728afee191dc"
     },
     "records/relics/relic-0287.json": {
-      "bytes": 2486,
-      "sha256": "dbcb975027c7323be0bba3cf15d9caf6e6755dac81e0a4dcba9c5df5bb92cd7b"
+      "bytes": 2602,
+      "sha256": "2efe044db9a1921a14e6e718be42b050f69d065d93647a5034887e9ad2d55b38"
     },
     "records/relics/relic-0288.json": {
-      "bytes": 3132,
-      "sha256": "daa7a155bc2691c3938fe7725d8cf160f5f512bf72a773a665760e806b73e8d7"
+      "bytes": 3362,
+      "sha256": "54fd0d9b8f21e8ef2b989be45816d98c57d6b036e46e1882f702bfdfecdd955f"
     },
     "records/relics/relic-0289.json": {
-      "bytes": 2139,
-      "sha256": "52446d7a449a7c511e5c2d93379f229e2ad1b8e490b557159ed46e90ce06dc5f"
+      "bytes": 2371,
+      "sha256": "0c1abde7f9f9ebfa4b741298a1eb2baed3a025ad79a9cc3f77a0d3a2fa1b8064"
     },
     "records/relics/relic-0290.json": {
-      "bytes": 2986,
-      "sha256": "d4df86f1489b9ffbfcf881bba31cf8e0d3218568f182ee031a4fe4ad7bd16760"
+      "bytes": 3220,
+      "sha256": "42ec17f92a02e5190c298f422f73b7ceca47ea2f7c6b230090752be0dd3880e4"
     },
     "records/relics/relic-0291.json": {
       "bytes": 2051,
@@ -5054,52 +5099,52 @@
       "sha256": "151375b0259581a4f2f0fddddbf6e070b4761e30d1462474d786c2ff76d91d71"
     },
     "records/relics/relic-0294.json": {
-      "bytes": 3297,
-      "sha256": "5ae859d8e6c00d9aa96e413251b8e5f14d48efc0a93527dc1d3c677f68292fd8"
+      "bytes": 3545,
+      "sha256": "43fcd46f252709d72f51b8196f1c29f9e1691a52ac36134efc39da9a7bc2d4c4"
     },
     "records/relics/relic-0295.json": {
       "bytes": 1109,
       "sha256": "91cc00f779e804c82d83dcf5ed2963601dc78c671afe0701dc7067d510f519b4"
     },
     "records/relics/relic-0296.json": {
-      "bytes": 2613,
-      "sha256": "6b6ddeac2ffa6d61a571975bff98b9568fba1814b05d51e44a0a340506d726ce"
+      "bytes": 2863,
+      "sha256": "f902ebeace1f3e6e272f8cbb9c071cdf787730a9f6424ea86b37b5609d0e8e34"
     },
     "records/relics/relic-0297.json": {
-      "bytes": 2284,
-      "sha256": "a9f1797793b5bed636903a58a890fb59904edcc3056537097a7705042393c8d4"
+      "bytes": 2522,
+      "sha256": "aa2cfd68941d16cd2a3d448899e49a0008e56dab8ec3e9bece1fa0425769afc9"
     },
     "records/relics/relic-0298.json": {
-      "bytes": 1950,
-      "sha256": "cd4aa188366840d4662210a13e1ba44ed0be826c18c596d0275c3f05b455579e"
+      "bytes": 2182,
+      "sha256": "f3cb3aeb3deab598ec4a9d8f5785246a1f16dabd7f31a176100e604659dc85be"
     },
     "records/relics/relic-0299.json": {
-      "bytes": 3097,
-      "sha256": "d3d0a0715cb53cfc8b95b042f8c401d7b6e3606cf30e0c7caa0d8735e2f333ce"
+      "bytes": 3335,
+      "sha256": "9b65f84f626fba573e6734b4e2e26e6fb5e86d219e46f03aeec2d6011499762b"
     },
     "records/relics/relic-0300.json": {
-      "bytes": 1929,
-      "sha256": "d0b1d67b15d88776aff603b43e3f40f6a0c9096d1630bea69fbbd0eb2e15b589"
+      "bytes": 2054,
+      "sha256": "5229a659e218b595923972496f5153ba46c617e513361df01efff1f825d0f2a7"
     },
     "records/relics/relic-0301.json": {
       "bytes": 1141,
       "sha256": "0cec71e7f5a9213e1b5827a2d963afd9e1373c766d0e71eeb48b28e951bef736"
     },
     "records/relics/relic-0302.json": {
-      "bytes": 2366,
-      "sha256": "40f366bd214737f14762400aedf887ad711c25e77b6b8e9f5f71b5467aa86fc9"
+      "bytes": 2616,
+      "sha256": "e0feaa408312d37be3900123121daae3c56ae2645498510b25c4a9afc89d35f2"
     },
     "records/relics/relic-0303.json": {
       "bytes": 3534,
       "sha256": "e2ad1ec5ccc10be9ac9e4585697d5ba506de15e3d99b948062af2d2cbe4c989b"
     },
     "records/relics/relic-0304.json": {
-      "bytes": 1559,
-      "sha256": "f29b41f422b0b3bd73504966c417e0cd17df8ee9ad77b2e2485c71d7a4dda097"
+      "bytes": 1673,
+      "sha256": "3f33e7a875cd21445bc30f94e0fe9b5a423f5c3e8742dddfa289eb8ce4a0274b"
     },
     "records/relics/relic-0305.json": {
-      "bytes": 2486,
-      "sha256": "b77efd56cbfbb81fc295e64f804705a4c3e4b5f9b31d1b1bf319867fe29852a2"
+      "bytes": 2718,
+      "sha256": "f9c501a5dad41b1bb729518207108163a6f19ae241ce5328bf04859d25cc0489"
     },
     "records/relics/relic-0306.json": {
       "bytes": 1864,
@@ -5196,6 +5241,98 @@
     "records/relics/relic-0329.json": {
       "bytes": 1673,
       "sha256": "c27a5883bcc24dad6b658e5b300e52c7f57ea700a751b7b59569ba6e1faadb07"
+    },
+    "records/relics/relic-0330.json": {
+      "bytes": 2045,
+      "sha256": "461d3aeac3859c5038548f3a3fe06526b9a39d3ea4c22bd396c587f9b3f44729"
+    },
+    "records/relics/relic-0331.json": {
+      "bytes": 2371,
+      "sha256": "a62bd84036af9d42f78e52b5d7e66dc3e62539ace98253a0a9e6486ce07d1551"
+    },
+    "records/relics/relic-0332.json": {
+      "bytes": 2458,
+      "sha256": "24950bdc0ef2f5e19c0b1124db72db4b4abe923a897300b080a87f2580f4fbae"
+    },
+    "records/relics/relic-0333.json": {
+      "bytes": 2724,
+      "sha256": "3d742cc38ab61e8549861629738400e8a599356465d733a3678780a8e17a5bf9"
+    },
+    "records/relics/relic-0334.json": {
+      "bytes": 2647,
+      "sha256": "98d1932a07f8082beb662cd71f9b70542cbf44f727d835f431eca933f971ab27"
+    },
+    "records/relics/relic-0335.json": {
+      "bytes": 2249,
+      "sha256": "1f7f8c0c56fb49d246574379670ccad83c7ea1e0e57ff2d3aaf5bf35b8fca0bc"
+    },
+    "records/relics/relic-0336.json": {
+      "bytes": 2400,
+      "sha256": "652cd757b95b59707931e2bb1c2ade5088f0aed28a213af44ff8e6704edf6561"
+    },
+    "records/relics/relic-0337.json": {
+      "bytes": 2550,
+      "sha256": "fd71903e7369dbee401deff0b1add5fa5427335ebfe2e56c934f8b5907e7e3af"
+    },
+    "records/relics/relic-0338.json": {
+      "bytes": 2568,
+      "sha256": "950c968cca2257f11716640cd4aa538122748df69f5185297e2cd43fe3eb4834"
+    },
+    "records/relics/relic-0339.json": {
+      "bytes": 2575,
+      "sha256": "93ba16199f04986c5b390649ae62ef8617291063cab9cbfb46799c760b24e06a"
+    },
+    "records/relics/relic-0340.json": {
+      "bytes": 2333,
+      "sha256": "f9629c2f7d1315140fadf1b2fd150604231eedb9d60107e889f7b651f0aea165"
+    },
+    "records/relics/relic-0341.json": {
+      "bytes": 2185,
+      "sha256": "db19c0c1bfc441e710e657f62e437fbb7ebcf042b7fda11bdac7cb691ff053e9"
+    },
+    "records/relics/relic-0342.json": {
+      "bytes": 2301,
+      "sha256": "98e32d923268eaef562adee734f5ad1411ebcf0ffab31193f7547f5b49370cf4"
+    },
+    "records/relics/relic-0343.json": {
+      "bytes": 2463,
+      "sha256": "c8081da5e4c4ee6ee7cee29af6b8763aec57c6d95864451593c57339122b14a7"
+    },
+    "records/relics/relic-0344.json": {
+      "bytes": 2283,
+      "sha256": "cb2b6f2be92e73b49acfcf1fa9da8b67fb37b448f9ffc6341484808dbbd4f33c"
+    },
+    "records/relics/relic-0345.json": {
+      "bytes": 2457,
+      "sha256": "e58c4362a925d1aeb71592be689ae9948ad9bb9ef120e7096fb2b7613c7a824b"
+    },
+    "records/relics/relic-0346.json": {
+      "bytes": 2161,
+      "sha256": "51d6496f26a1c4e399d227768b56d3a70f085ed94c2f5cf8f9db9e692521ed89"
+    },
+    "records/relics/relic-0347.json": {
+      "bytes": 2243,
+      "sha256": "7e4c55ad979d77b7522625df3d2ae634f739022f4dcbf456308d36f7d7afeac7"
+    },
+    "records/relics/relic-0348.json": {
+      "bytes": 2355,
+      "sha256": "d0fa30b64c43f7eec4dedeb4242f2f76c7b1e181974020c4200254d72dd82e52"
+    },
+    "records/relics/relic-0349.json": {
+      "bytes": 2377,
+      "sha256": "651ee3a4cb01560f7e1dea3cf4240012db9ee4f4dcee41c50efc730e6b5797f1"
+    },
+    "records/relics/relic-0350.json": {
+      "bytes": 2628,
+      "sha256": "14c307cf7db2edf639a26e22195ed83980a73d5885531fc6faec4243a56fcfdd"
+    },
+    "records/relics/relic-0351.json": {
+      "bytes": 1407,
+      "sha256": "354f6aa9a76ae21d788170e27990bf35cbb08a3ea9ce7779cf910ca77bd31eaf"
+    },
+    "records/relics/relic-0352.json": {
+      "bytes": 2258,
+      "sha256": "10d8aad1073e3cd75cb1df3c96083165bb0c158dc9c3cfd2914de3464d4b6fd9"
     },
     "records/skills/skill.24.aberrant-vivisection.json": {
       "bytes": 552,

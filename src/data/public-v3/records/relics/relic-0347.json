@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0347",
+  "name": "Lady Ian",
+  "route": {
+    "slug": "lady-ian",
+    "canonicalPath": "/database/relics/lady-ian"
+  },
+  "assets": {
+    "icon": "asset-relic-0347-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 1,
+  "defaultVariantId": "relic-variant-0617",
+  "aliases": [],
+  "descriptionTemplate": "{Furnace Charge}: Randomly select [Arg1] Command Card from each Awakener's Command Cards in {overlay:Ultra Space} and gain a Basic Copy of it, but shuffle [Arg2] Symptom Cards into the Draw Pile. {Annihilation Charge}: Heal HP equal to [Arg3]% of {Crimson Furnace}, but shuffle [Arg4] Symptom Cards into the Discard Pile.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "1"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "1"
+    },
+    "Arg3": {
+      "kind": "fixed",
+      "value": "50",
+      "suffix": "%"
+    },
+    "Arg4": {
+      "kind": "fixed",
+      "value": "1"
+    }
+  },
+  "lore": "Peerless power, and a tragedy born of improper handling.",
+  "variants": [
+    {
+      "id": "relic-variant-0617",
+      "name": "Lady Ian",
+      "label": "Astral Reign - Cursed",
+      "variantType": "STANDARD",
+      "tier": "Cursed",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "{Furnace Charge}: Randomly select [Arg1] Command Card from each Awakener's Command Cards in {overlay:Ultra Space} and gain a Basic Copy of it, but shuffle [Arg2] Symptom Cards into the Draw Pile. {Annihilation Charge}: Heal HP equal to [Arg3]% of {Crimson Furnace}, but shuffle [Arg4] Symptom Cards into the Discard Pile.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg3": {
+          "kind": "fixed",
+          "value": "50",
+          "suffix": "%"
+        },
+        "Arg4": {
+          "kind": "fixed",
+          "value": "1"
+        }
+      },
+      "lore": "Peerless power, and a tragedy born of improper handling.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

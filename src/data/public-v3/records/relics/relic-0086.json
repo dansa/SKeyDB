@@ -50,7 +50,13 @@
           "value": "100"
         }
       },
-      "lore": "The wonders of the universe."
+      "lore": "The wonders of the universe.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-rouse",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0109",
@@ -71,7 +77,13 @@
           "value": "200"
         }
       },
-      "lore": "The wonders of the universe."
+      "lore": "The wonders of the universe.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-rouse",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0107",

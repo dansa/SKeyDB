@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.abyss",
+  "name": "Abyss",
+  "route": {
+    "slug": "abyss",
+    "canonicalPath": "/database/overlays/abyss"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "textColor": "affliction",
+  "descriptionTemplate": "·Odd-numbered turns: Final DMG dealt, {Fixed DMG}, Shield, and HP Recovery are all reduced by [DescArg1]%.\nEven-numbered turns: Aliemus dealt is reduced by [DescArg2]%.",
+  "descriptionArgs": {
+    "DescArg1": {
+      "kind": "fixed",
+      "value": "50",
+      "suffix": "%"
+    },
+    "DescArg2": {
+      "kind": "fixed",
+      "value": "50",
+      "suffix": "%"
+    }
+  }
+}

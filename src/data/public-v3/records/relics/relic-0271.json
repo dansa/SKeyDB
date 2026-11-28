@@ -40,7 +40,13 @@
           "value": "100"
         }
       },
-      "lore": "Not only merchants are eloquent, but also the devout."
+      "lore": "Not only merchants are eloquent, but also the devout.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0475",
@@ -56,7 +62,13 @@
           "value": "200"
         }
       },
-      "lore": "Not only merchants are eloquent, but also the devout."
+      "lore": "Not only merchants are eloquent, but also the devout.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0473",

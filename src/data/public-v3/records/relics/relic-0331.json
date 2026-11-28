@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0331",
+  "name": "Sunken Artifact",
+  "route": {
+    "slug": "sunken-artifact",
+    "canonicalPath": "/database/relics/sunken-artifact"
+  },
+  "assets": {
+    "icon": "asset-relic-0331-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0586",
+  "rarity": "N",
+  "aliases": ["Sunken Device+"],
+  "descriptionTemplate": "At turn start, for each Permanent Tentacle, all Awakeners gain [Arg1] stack(s) of {Crimson Frenzy}, up to [Arg2] stacks.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "2"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "20"
+    }
+  },
+  "lore": "It should never have fallen into the sands at the bottom of the sea.",
+  "variants": [
+    {
+      "id": "relic-variant-0586",
+      "name": "Sunken Artifact",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "At turn start, for each Permanent Tentacle, all Awakeners gain [Arg1] stack(s) of {Crimson Frenzy}, up to [Arg2] stacks.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "2"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "20"
+        }
+      },
+      "lore": "It should never have fallen into the sands at the bottom of the sea.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-overflow",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0587",
+      "name": "Sunken Device+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "At turn start, for each Permanent Tentacle, all Awakeners gain [Arg1] stack(s) of {Crimson Frenzy}, up to [Arg2] stacks.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "4"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "40"
+        }
+      },
+      "lore": "It should never have fallen into the sands at the bottom of the sea.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-overflow",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

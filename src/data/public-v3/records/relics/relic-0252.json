@@ -42,7 +42,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Displayed in a private collector's showroom.\nThe collector was captivated by its beautiful fluorescence, admiring it day and night, until he eventually withered away and became one of its kind."
+      "lore": "Displayed in a private collector's showroom.\nThe collector was captivated by its beautiful fluorescence, admiring it day and night, until he eventually withered away and became one of its kind.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0427",
@@ -59,7 +65,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Displayed in a private collector's showroom.\nThe collector was captivated by its beautiful fluorescence, admiring it day and night, until he eventually withered away and became one of its kind."
+      "lore": "Displayed in a private collector's showroom.\nThe collector was captivated by its beautiful fluorescence, admiring it day and night, until he eventually withered away and became one of its kind.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0556",

@@ -52,7 +52,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Gradually melting away."
+      "lore": "Gradually melting away.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0255",
@@ -74,7 +80,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Gradually melting away."
+      "lore": "Gradually melting away.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0253",

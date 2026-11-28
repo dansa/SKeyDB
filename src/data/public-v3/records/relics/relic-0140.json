@@ -46,7 +46,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Carrying memories and sorrow, moving toward the unknown."
+      "lore": "Carrying memories and sorrow, moving toward the unknown.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-insight",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0201",
@@ -65,7 +71,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Carrying memories and sorrow, moving toward the unknown."
+      "lore": "Carrying memories and sorrow, moving toward the unknown.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-insight",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0199",

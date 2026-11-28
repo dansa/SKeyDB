@@ -532,57 +532,61 @@ describe('DbDetailModalHost route entries', () => {
     )
   })
 
-  it('renders the filter-preferred relic variant on its first committed frame', async () => {
-    const goldVariantId = 'relic-variant-0002'
-    vi.mocked(dbDetailRegistry.relic.render).mockClear()
-    vi.mocked(dbDetailRegistry.relic.loadRecord).mockResolvedValue({
-      ...mockRelicRecord,
-      categories: ['ASTRAL_REIGN'],
-      relicType: 'Relic',
-      variantCount: 2,
-      variantCategoryTiers: [
-        {category: 'ASTRAL_REIGN', tier: 'Silver'},
-        {category: 'ASTRAL_REIGN', tier: 'Gold'},
-      ],
-      variantTiers: ['Silver', 'Gold'],
-      variants: [
-        {
-          ...mockRelicRecord.variants[0],
-          category: 'ASTRAL_REIGN',
-          label: 'Astral Reign - Silver',
-          tier: 'Silver',
-          variantType: 'STANDARD',
-        },
-        {
-          ...mockRelicRecord.variants[0],
-          category: 'ASTRAL_REIGN',
-          id: goldVariantId,
-          label: 'Astral Reign - Gold',
-          tier: 'Gold',
-          variantType: 'STANDARD',
-        },
-      ],
-    })
+  it.each(['tier=GOLD', 'set=relic-set-origin'])(
+    'renders the relic variant for %s on its first committed frame',
+    async (filter) => {
+      const goldVariantId = 'relic-variant-0002'
+      vi.mocked(dbDetailRegistry.relic.render).mockClear()
+      vi.mocked(dbDetailRegistry.relic.loadRecord).mockResolvedValue({
+        ...mockRelicRecord,
+        categories: ['ASTRAL_REIGN'],
+        relicType: 'Relic',
+        variantCount: 2,
+        variantCategoryTiers: [
+          {category: 'ASTRAL_REIGN', tier: 'Silver'},
+          {category: 'ASTRAL_REIGN', tier: 'Gold', setIds: ['relic-set-origin']},
+        ],
+        variantTiers: ['Silver', 'Gold'],
+        variants: [
+          {
+            ...mockRelicRecord.variants[0],
+            category: 'ASTRAL_REIGN',
+            label: 'Astral Reign - Silver',
+            tier: 'Silver',
+            variantType: 'STANDARD',
+          },
+          {
+            ...mockRelicRecord.variants[0],
+            category: 'ASTRAL_REIGN',
+            id: goldVariantId,
+            label: 'Astral Reign - Gold',
+            tier: 'Gold',
+            variantType: 'STANDARD',
+            setMemberships: [{setId: 'relic-set-origin', points: 2}],
+          },
+        ],
+      })
 
-    render(
-      <MemoryRouter initialEntries={['/database/relics/dimensional-image-24?tier=GOLD']}>
-        <DbDetailModalHost
-          awakeners={awakeners}
-          navigationPort={createNavigationPort()}
-          relics={relics}
-          routeItem={{kind: 'relic', item: relics[0]}}
-          wheels={wheels}
-        />
-      </MemoryRouter>,
-    )
+      render(
+        <MemoryRouter initialEntries={[`/database/relics/dimensional-image-24?${filter}`]}>
+          <DbDetailModalHost
+            awakeners={awakeners}
+            navigationPort={createNavigationPort()}
+            relics={relics}
+            routeItem={{kind: 'relic', item: relics[0]}}
+            wheels={wheels}
+          />
+        </MemoryRouter>,
+      )
 
-    await waitFor(() => {
-      expect(dbDetailRegistry.relic.render).toHaveBeenCalled()
-    })
-    expect(vi.mocked(dbDetailRegistry.relic.render).mock.calls[0]?.[0].item.variantId).toBe(
-      goldVariantId,
-    )
-  })
+      await waitFor(() => {
+        expect(dbDetailRegistry.relic.render).toHaveBeenCalled()
+      })
+      expect(vi.mocked(dbDetailRegistry.relic.render).mock.calls[0]?.[0].item.variantId).toBe(
+        goldVariantId,
+      )
+    },
+  )
 
   it('renders the family default on the first frame for a foreign relic variant', async () => {
     vi.mocked(dbDetailRegistry.relic.render).mockClear()

@@ -50,7 +50,13 @@
           "value": "1"
         }
       },
-      "lore": "Here is the question: 10 monks share 6 loaves of bread. How much does each monk receive?"
+      "lore": "Here is the question: 10 monks share 6 loaves of bread. How much does each monk receive?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0433",
@@ -71,7 +77,13 @@
           "value": "2"
         }
       },
-      "lore": "Here is the question: 10 monks share 6 loaves of bread. How much does each monk receive?"
+      "lore": "Here is the question: 10 monks share 6 loaves of bread. How much does each monk receive?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0431",

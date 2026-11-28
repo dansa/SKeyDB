@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "relics",
   "kind": "relic",
-  "recordCount": 310,
+  "recordCount": 333,
   "records": [
     {
       "kind": "relic",
@@ -1641,11 +1641,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "FADED_LEGACY",
@@ -1724,11 +1726,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "FADED_LEGACY",
@@ -1757,11 +1761,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "FADED_LEGACY",
@@ -1790,11 +1796,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-blood-sacrifice"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-blood-sacrifice"]
         },
         {
           "category": "EVENT",
@@ -1909,7 +1917,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "FADED_LEGACY",
@@ -1970,11 +1979,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "FADED_LEGACY",
@@ -2011,11 +2022,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "FADED_LEGACY",
@@ -2077,11 +2090,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "FADED_LEGACY",
@@ -2209,11 +2224,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "FADED_LEGACY",
@@ -2267,11 +2284,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "FADED_LEGACY",
@@ -3414,11 +3433,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "FADED_LEGACY",
@@ -3522,11 +3543,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "FADED_LEGACY",
@@ -3583,11 +3606,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "FADED_LEGACY",
@@ -3616,11 +3641,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "FADED_LEGACY",
@@ -3699,11 +3726,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-blood-sacrifice"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-blood-sacrifice"]
         },
         {
           "category": "EVENT",
@@ -3936,11 +3965,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-blood-sacrifice"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-blood-sacrifice"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4019,11 +4050,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4076,7 +4109,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4241,11 +4275,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4307,11 +4343,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4340,11 +4378,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4373,11 +4413,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "EVENT",
@@ -4410,11 +4452,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4443,11 +4487,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4561,11 +4607,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4627,11 +4675,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-blood-sacrifice"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-blood-sacrifice"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4685,11 +4735,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4743,11 +4795,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4780,11 +4834,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4888,11 +4944,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4921,11 +4979,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "FADED_LEGACY",
@@ -4979,11 +5039,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5044,7 +5106,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5105,11 +5168,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5220,11 +5285,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5253,11 +5320,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5328,7 +5397,7 @@
       },
       "relicType": "Event",
       "categories": ["EVENT"],
-      "variantCount": 3,
+      "variantCount": 4,
       "defaultVariantId": "relic-variant-0326",
       "aliases": ["Little N's Chaotic Camera", "Little N's Pristine Camera", "Little N's Worn Camera"],
       "variantTiers": ["Gold"],
@@ -5385,11 +5454,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5447,11 +5518,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5480,11 +5553,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5620,7 +5695,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5736,11 +5812,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5794,11 +5872,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5827,11 +5907,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5860,11 +5942,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5893,11 +5977,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "FADED_LEGACY",
@@ -5925,7 +6011,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6015,7 +6102,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6077,11 +6165,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6110,11 +6200,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6167,7 +6259,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6204,11 +6297,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6237,11 +6332,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6320,11 +6417,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6378,11 +6477,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6411,11 +6512,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6502,11 +6605,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6535,11 +6640,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "EVENT",
@@ -6568,11 +6675,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6601,11 +6710,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6634,11 +6745,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6675,11 +6788,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6733,11 +6848,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6774,11 +6891,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6806,7 +6925,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6835,11 +6955,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6892,7 +7014,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-corrosion"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6921,11 +7044,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "FADED_LEGACY",
@@ -6954,11 +7079,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7066,11 +7193,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7124,11 +7253,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-argent"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7182,11 +7313,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-blood-sacrifice"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-blood-sacrifice"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7269,11 +7402,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7327,11 +7462,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7364,11 +7501,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7421,7 +7560,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7483,11 +7623,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7516,11 +7658,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7574,11 +7718,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-execution"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7606,7 +7752,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7635,11 +7782,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-ultra"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7668,11 +7817,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7701,11 +7852,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-insight"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7809,11 +7962,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-dominion-rouse"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7867,11 +8022,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-blood-sacrifice"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-blood-sacrifice"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7900,11 +8057,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-apoptosis"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7933,11 +8092,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-origin"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7966,11 +8127,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-potential"]
         },
         {
           "category": "FADED_LEGACY",
@@ -7998,7 +8161,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-blood-sacrifice"]
         }
       ]
     },
@@ -8048,11 +8212,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-dominion-damage"]
         },
         {
           "category": "FADED_LEGACY",
@@ -8105,7 +8271,8 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Cursed"
+          "tier": "Cursed",
+          "setIds": ["relic-set-caro"]
         },
         {
           "category": "FADED_LEGACY",
@@ -8134,11 +8301,13 @@
       "variantCategoryTiers": [
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Silver"
+          "tier": "Silver",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "ASTRAL_REIGN",
-          "tier": "Gold"
+          "tier": "Gold",
+          "setIds": ["relic-set-aequor"]
         },
         {
           "category": "FADED_LEGACY",
@@ -8750,6 +8919,691 @@
         {
           "category": "EVENT",
           "tier": "Special"
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0330",
+      "name": "Blooming Hour",
+      "route": {
+        "slug": "blooming-hour",
+        "canonicalPath": "/database/relics/blooming-hour"
+      },
+      "assets": {
+        "icon": "asset-relic-0330-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0584",
+      "aliases": ["Blooming Time+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-intertwine"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-intertwine"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0331",
+      "name": "Sunken Artifact",
+      "route": {
+        "slug": "sunken-artifact",
+        "canonicalPath": "/database/relics/sunken-artifact"
+      },
+      "assets": {
+        "icon": "asset-relic-0331-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0586",
+      "aliases": ["Sunken Device+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-overflow"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-overflow"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0332",
+      "name": "Thought Shuttle",
+      "route": {
+        "slug": "thought-shuttle",
+        "canonicalPath": "/database/relics/thought-shuttle"
+      },
+      "assets": {
+        "icon": "asset-relic-0332-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0588",
+      "aliases": ["Thought Shuttle+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-intertwine"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-intertwine"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0333",
+      "name": "Effective Vision",
+      "route": {
+        "slug": "effective-vision",
+        "canonicalPath": "/database/relics/effective-vision"
+      },
+      "assets": {
+        "icon": "asset-relic-0333-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0590",
+      "aliases": ["Effective Vision+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-confluence"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-confluence"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0334",
+      "name": "Portable Faith",
+      "route": {
+        "slug": "portable-faith",
+        "canonicalPath": "/database/relics/portable-faith"
+      },
+      "assets": {
+        "icon": "asset-relic-0334-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0592",
+      "aliases": ["Portable Faith+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-overflow"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-overflow"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0335",
+      "name": "Crossed Shears",
+      "route": {
+        "slug": "crossed-shears",
+        "canonicalPath": "/database/relics/crossed-shears"
+      },
+      "assets": {
+        "icon": "asset-relic-0335-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0594",
+      "aliases": ["Interlocking Shears+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-intertwine"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-intertwine"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0336",
+      "name": "Chronicle of Changes",
+      "route": {
+        "slug": "chronicle-of-changes",
+        "canonicalPath": "/database/relics/chronicle-of-changes"
+      },
+      "assets": {
+        "icon": "asset-relic-0336-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0596",
+      "aliases": ["History of Changes+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-confluence"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-confluence"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0337",
+      "name": "Sanguine Glory",
+      "route": {
+        "slug": "sanguine-glory",
+        "canonicalPath": "/database/relics/sanguine-glory"
+      },
+      "assets": {
+        "icon": "asset-relic-0337-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0598",
+      "aliases": ["Bloody Glory+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-overflow"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-overflow"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0338",
+      "name": "Folded Route",
+      "route": {
+        "slug": "folded-route",
+        "canonicalPath": "/database/relics/folded-route"
+      },
+      "assets": {
+        "icon": "asset-relic-0338-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0600",
+      "aliases": ["Route Fold+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-overflow"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-overflow"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0339",
+      "name": "Spyglass",
+      "route": {
+        "slug": "spyglass",
+        "canonicalPath": "/database/relics/spyglass"
+      },
+      "assets": {
+        "icon": "asset-relic-0339-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0602",
+      "aliases": ["Telescope+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-overflow"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-overflow"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0340",
+      "name": "Hyperspectrum",
+      "route": {
+        "slug": "hyperspectrum",
+        "canonicalPath": "/database/relics/hyperspectrum"
+      },
+      "assets": {
+        "icon": "asset-relic-0340-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0604",
+      "aliases": ["Hyper Spectrum+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-confluence"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-confluence"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0341",
+      "name": "Bird-Eating Spider",
+      "route": {
+        "slug": "bird-eating-spider",
+        "canonicalPath": "/database/relics/bird-eating-spider"
+      },
+      "assets": {
+        "icon": "asset-relic-0341-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0606",
+      "aliases": ["Tarantula+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-intertwine"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-intertwine"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0342",
+      "name": "Sinful Smelting",
+      "route": {
+        "slug": "sinful-smelting",
+        "canonicalPath": "/database/relics/sinful-smelting"
+      },
+      "assets": {
+        "icon": "asset-relic-0342-icon"
+      },
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 1,
+      "defaultVariantId": "relic-variant-0608",
+      "aliases": [],
+      "variantTiers": ["Cursed"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Cursed",
+          "setIds": ["relic-set-overflow"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0343",
+      "name": "Cabin Chronometer",
+      "route": {
+        "slug": "cabin-chronometer",
+        "canonicalPath": "/database/relics/cabin-chronometer"
+      },
+      "assets": {
+        "icon": "asset-relic-0343-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0609",
+      "aliases": ["Engine Room Telegraph+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-confluence"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-confluence"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0344",
+      "name": "Kindly Mineral",
+      "route": {
+        "slug": "kindly-mineral",
+        "canonicalPath": "/database/relics/kindly-mineral"
+      },
+      "assets": {
+        "icon": "asset-relic-0344-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0611",
+      "aliases": ["Kind Mineral+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-confluence"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-confluence"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0345",
+      "name": "Swelling Chorus",
+      "route": {
+        "slug": "swelling-chorus",
+        "canonicalPath": "/database/relics/swelling-chorus"
+      },
+      "assets": {
+        "icon": "asset-relic-0345-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0613",
+      "aliases": ["Sound of Triumph+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-confluence"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-confluence"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0346",
+      "name": "Old Friend",
+      "route": {
+        "slug": "old-friend",
+        "canonicalPath": "/database/relics/old-friend"
+      },
+      "assets": {
+        "icon": "asset-relic-0346-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0615",
+      "aliases": ["Old Friend+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-intertwine"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-intertwine"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0347",
+      "name": "Lady Ian",
+      "route": {
+        "slug": "lady-ian",
+        "canonicalPath": "/database/relics/lady-ian"
+      },
+      "assets": {
+        "icon": "asset-relic-0347-icon"
+      },
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 1,
+      "defaultVariantId": "relic-variant-0617",
+      "aliases": [],
+      "variantTiers": ["Cursed"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Cursed",
+          "setIds": ["relic-set-intertwine"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0348",
+      "name": "Candle Tears",
+      "route": {
+        "slug": "candle-tears",
+        "canonicalPath": "/database/relics/candle-tears"
+      },
+      "assets": {
+        "icon": "asset-relic-0348-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0618",
+      "aliases": ["Candle Tears+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-overflow"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-overflow"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0349",
+      "name": "Weathervane",
+      "route": {
+        "slug": "weathervane",
+        "canonicalPath": "/database/relics/weathervane"
+      },
+      "assets": {
+        "icon": "asset-relic-0349-icon"
+      },
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 1,
+      "defaultVariantId": "relic-variant-0620",
+      "aliases": [],
+      "variantTiers": ["Cursed"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Cursed",
+          "setIds": ["relic-set-confluence"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0350",
+      "name": "Causality",
+      "route": {
+        "slug": "causality",
+        "canonicalPath": "/database/relics/causality"
+      },
+      "assets": {
+        "icon": "asset-relic-0350-icon"
+      },
+      "rarity": "N",
+      "relicType": "Relic",
+      "categories": ["ASTRAL_REIGN"],
+      "variantCount": 2,
+      "defaultVariantId": "relic-variant-0621",
+      "aliases": ["Causality+"],
+      "variantTiers": ["Silver", "Gold"],
+      "variantCategoryTiers": [
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Silver",
+          "setIds": ["relic-set-intertwine"]
+        },
+        {
+          "category": "ASTRAL_REIGN",
+          "tier": "Gold",
+          "setIds": ["relic-set-intertwine"]
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0351",
+      "name": "World in a Box",
+      "route": {
+        "slug": "world-in-a-box",
+        "canonicalPath": "/database/relics/world-in-a-box"
+      },
+      "assets": {
+        "icon": "asset-relic-0351-icon"
+      },
+      "rarity": "SR",
+      "relicType": "Event",
+      "categories": ["EVENT"],
+      "variantCount": 1,
+      "defaultVariantId": "relic-variant-0623",
+      "aliases": [],
+      "variantTiers": ["Special"],
+      "variantCategoryTiers": [
+        {
+          "category": "EVENT",
+          "tier": "Special"
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0352",
+      "name": "Dimensional Image: Tulu: Godking",
+      "route": {
+        "slug": "dimensional-image-tulu-godking",
+        "canonicalPath": "/database/relics/dimensional-image-tulu-godking"
+      },
+      "assets": {
+        "icon": "asset-relic-0352-icon"
+      },
+      "rarity": "SSR",
+      "ownerAwakenerId": "awakener-0063",
+      "ownerAwakenerName": "Tulu: Godking",
+      "relicType": "Dimensional Image",
+      "categories": ["DIMENSIONAL_IMAGE"],
+      "variantCount": 1,
+      "defaultVariantId": "relic-variant-0624",
+      "aliases": [],
+      "variantTiers": ["Unique"],
+      "variantCategoryTiers": [
+        {
+          "category": "DIMENSIONAL_IMAGE",
+          "tier": "Unique"
         }
       ]
     }

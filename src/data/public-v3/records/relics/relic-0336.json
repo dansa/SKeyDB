@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0336",
+  "name": "Chronicle of Changes",
+  "route": {
+    "slug": "chronicle-of-changes",
+    "canonicalPath": "/database/relics/chronicle-of-changes"
+  },
+  "assets": {
+    "icon": "asset-relic-0336-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0596",
+  "rarity": "N",
+  "aliases": ["History of Changes+"],
+  "descriptionTemplate": "{Annihilation Charge}: {Tentacle DMG} +[Arg1].",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "computed",
+      "formulaKey": "scaled",
+      "baseFormula": "esotericResearchDepth",
+      "multiplier": 0.08,
+      "inputs": ["accountLevel", "ownedPosseCount"]
+    }
+  },
+  "lore": "For the above reasons, no boundary was inscribed upon the instrument.",
+  "variants": [
+    {
+      "id": "relic-variant-0596",
+      "name": "Chronicle of Changes",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "{Annihilation Charge}: {Tentacle DMG} +[Arg1].",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "computed",
+          "formulaKey": "scaled",
+          "baseFormula": "esotericResearchDepth",
+          "multiplier": 0.08,
+          "inputs": ["accountLevel", "ownedPosseCount"]
+        }
+      },
+      "lore": "For the above reasons, no boundary was inscribed upon the instrument.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-confluence",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0597",
+      "name": "History of Changes+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "{Annihilation Charge}: {Tentacle DMG} +[Arg1].",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "computed",
+          "formulaKey": "scaled",
+          "baseFormula": "esotericResearchDepth",
+          "multiplier": 0.16,
+          "inputs": ["accountLevel", "ownedPosseCount"]
+        }
+      },
+      "lore": "For the above reasons, no boundary was inscribed upon the instrument.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-confluence",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

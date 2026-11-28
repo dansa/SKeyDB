@@ -46,7 +46,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Extract, refine."
+      "lore": "Extract, refine.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0373",
@@ -65,7 +71,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Extract, refine."
+      "lore": "Extract, refine.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0371",

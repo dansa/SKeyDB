@@ -46,7 +46,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It's probably just ordinary agate patterns. Perhaps."
+      "lore": "It's probably just ordinary agate patterns. Perhaps.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0237",
@@ -65,7 +71,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It's probably just ordinary agate patterns. Perhaps."
+      "lore": "It's probably just ordinary agate patterns. Perhaps.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0235",

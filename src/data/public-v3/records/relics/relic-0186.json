@@ -40,7 +40,13 @@
           "value": "750"
         }
       },
-      "lore": "Let's take a photo together! Experience the feeling of real pain."
+      "lore": "Let's take a photo together! Experience the feeling of real pain.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0296",
@@ -56,7 +62,13 @@
           "value": "350"
         }
       },
-      "lore": "Let's take a photo together! Experience the feeling of real pain."
+      "lore": "Let's take a photo together! Experience the feeling of real pain.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0294",

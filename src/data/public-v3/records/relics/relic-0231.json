@@ -54,7 +54,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It is not a demon, but It indeed conveys whispers from beyond the mortal realm."
+      "lore": "It is not a demon, but It indeed conveys whispers from beyond the mortal realm.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0388",
@@ -77,7 +83,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It is not a demon, but It indeed conveys whispers from beyond the mortal realm."
+      "lore": "It is not a demon, but It indeed conveys whispers from beyond the mortal realm.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0386",

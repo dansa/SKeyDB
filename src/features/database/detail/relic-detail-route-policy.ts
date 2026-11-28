@@ -33,6 +33,7 @@ export function resolveRelicDetailRoutePolicy({
     ? record.variants.find((variant) => variant.id === routeItem.variantId)
     : resolvePreferredRelicVariant(record, {
         category: browseState.categoryFilter === 'ALL' ? null : browseState.categoryFilter,
+        setId: browseState.setFilter,
         tier: browseState.tierFilter === 'ALL' ? null : getRelicTierValue(browseState.tierFilter),
       })
   const canonicalVariantId = selectedVariant?.id ?? record.defaultVariantId

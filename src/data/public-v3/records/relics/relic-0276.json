@@ -40,7 +40,13 @@
           "value": "1"
         }
       },
-      "lore": "Leap into the void."
+      "lore": "Leap into the void.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0485",
@@ -56,7 +62,13 @@
           "value": "2"
         }
       },
-      "lore": "Leap into the void."
+      "lore": "Leap into the void.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0483",

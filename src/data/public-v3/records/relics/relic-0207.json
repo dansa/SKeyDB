@@ -50,7 +50,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Born of pure evil, even though it was not its own will."
+      "lore": "Born of pure evil, even though it was not its own will.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0339",
@@ -71,7 +77,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Born of pure evil, even though it was not its own will."
+      "lore": "Born of pure evil, even though it was not its own will.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0337",

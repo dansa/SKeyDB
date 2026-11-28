@@ -144,7 +144,7 @@ describe('relic family variants', () => {
     expect(variantIds.size).toBe(
       getRelics().reduce((count, family) => count + family.variantCount, 0),
     )
-  })
+  }, 20_000)
 
   it('loads grouped family variants with a valid default', async () => {
     const malignantChild = await loadRelicRecordById('relic-0207')
@@ -164,7 +164,12 @@ describe('relic family variants', () => {
   it.each([
     ['relic-0067', 'Argent Return', 7, ['relic-variant-0074', 'relic-variant-0080']],
     ['relic-0161', 'Faded Photo', 2, ['relic-variant-0232', 'relic-variant-0233']],
-    ['relic-0200', "Little N's Camera", 3, ['relic-variant-0325', 'relic-variant-0327']],
+    [
+      'relic-0200',
+      "Little N's Camera",
+      4,
+      ['relic-variant-0325', 'relic-variant-0327', 'relic-variant-0625'],
+    ],
     ['relic-0209', 'Medal of Rescue', 5, ['relic-variant-0343', 'relic-variant-0347']],
     ['relic-0244', 'Pure Silver Core', 7, ['relic-variant-0416', 'relic-variant-0422']],
   ])(

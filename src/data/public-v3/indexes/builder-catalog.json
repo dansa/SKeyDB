@@ -242,7 +242,10 @@
       "covenant-0018",
       "covenant-0019",
       "covenant-0020",
-      "covenant-0021"
+      "covenant-0021",
+      "covenant-0022",
+      "covenant-0023",
+      "covenant-0024"
     ],
     "posses": [
       "posse-0001",
@@ -447,6 +450,9 @@
     "covenant-0019": "v",
     "covenant-0020": "w",
     "covenant-0021": "C",
+    "covenant-0022": "H",
+    "covenant-0023": "I",
+    "covenant-0024": "J",
     "posse-0001": "d",
     "posse-0002": "h",
     "posse-0003": "b",
@@ -823,7 +829,10 @@
         "covenant-0018",
         "covenant-0019",
         "covenant-0020",
-        "covenant-0021"
+        "covenant-0021",
+        "covenant-0022",
+        "covenant-0023",
+        "covenant-0024"
       ],
       "6": [
         "covenant-0001",
@@ -846,7 +855,10 @@
         "covenant-0018",
         "covenant-0019",
         "covenant-0020",
-        "covenant-0021"
+        "covenant-0021",
+        "covenant-0022",
+        "covenant-0023",
+        "covenant-0024"
       ]
     },
     "awakenerBuildsByAwakener": {

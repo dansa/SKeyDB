@@ -60,7 +60,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Dexter's mansion has many collections. Before it was broken, the little music box was Miss Dexter's favorite toy.\nAs time passed, when Miss Dexter found it again, its gears were loose, the music off-key, but it still kept spinning."
+      "lore": "Dexter's mansion has many collections. Before it was broken, the little music box was Miss Dexter's favorite toy.\nAs time passed, when Miss Dexter found it again, its gears were loose, the music off-key, but it still kept spinning.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0509",
@@ -86,7 +92,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Dexter's mansion has many collections. Before it was broken, the little music box was Miss Dexter's favorite toy.\nAs time passed, when Miss Dexter found it again, its gears were loose, the music off-key, but it still kept spinning."
+      "lore": "Dexter's mansion has many collections. Before it was broken, the little music box was Miss Dexter's favorite toy.\nAs time passed, when Miss Dexter found it again, its gears were loose, the music off-key, but it still kept spinning.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0507",

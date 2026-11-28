@@ -54,7 +54,13 @@
           "value": "100"
         }
       },
-      "lore": "To this day, he is still deeply loved by someone."
+      "lore": "To this day, he is still deeply loved by someone.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-potential",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0407",
@@ -77,7 +83,13 @@
           "value": "200"
         }
       },
-      "lore": "To this day, he is still deeply loved by someone."
+      "lore": "To this day, he is still deeply loved by someone.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-potential",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0405",

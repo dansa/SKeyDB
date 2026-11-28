@@ -42,7 +42,13 @@
           "suffix": "%"
         }
       },
-      "lore": "What you think and see are all illusions."
+      "lore": "What you think and see are all illusions.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0311",
@@ -59,7 +65,13 @@
           "suffix": "%"
         }
       },
-      "lore": "What you think and see are all illusions."
+      "lore": "What you think and see are all illusions.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0309",

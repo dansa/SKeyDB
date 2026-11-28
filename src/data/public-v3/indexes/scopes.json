@@ -23,7 +23,7 @@
       "idPrefix": "relic",
       "capabilities": ["catalog", "detailRecord", "search", "snapshot"],
       "searchable": true,
-      "recordCount": 310
+      "recordCount": 333
     },
     {
       "scope": "orisons",
@@ -39,7 +39,7 @@
       "idPrefix": "covenant",
       "capabilities": ["catalog", "detailRecord", "search", "snapshot"],
       "searchable": true,
-      "recordCount": 21
+      "recordCount": 24
     },
     {
       "scope": "posses",
@@ -63,7 +63,7 @@
       "idPrefix": "derived",
       "capabilities": ["catalog", "detailRecord", "snapshot"],
       "searchable": false,
-      "recordCount": 218
+      "recordCount": 219
     },
     {
       "scope": "talents",
@@ -87,7 +87,7 @@
       "idPrefix": "overlay",
       "capabilities": ["catalog", "detailRecord", "snapshot"],
       "searchable": false,
-      "recordCount": 169
+      "recordCount": 175
     },
     {
       "scope": "awakener-builds",
@@ -121,7 +121,7 @@
       "idPrefix": "relic",
       "capabilities": ["catalog", "detailRecord", "search", "snapshot"],
       "searchable": true,
-      "recordCount": 310
+      "recordCount": 333
     },
     "orisons": {
       "scope": "orisons",
@@ -137,7 +137,7 @@
       "idPrefix": "covenant",
       "capabilities": ["catalog", "detailRecord", "search", "snapshot"],
       "searchable": true,
-      "recordCount": 21
+      "recordCount": 24
     },
     "posses": {
       "scope": "posses",
@@ -161,7 +161,7 @@
       "idPrefix": "derived",
       "capabilities": ["catalog", "detailRecord", "snapshot"],
       "searchable": false,
-      "recordCount": 218
+      "recordCount": 219
     },
     "talents": {
       "scope": "talents",
@@ -185,7 +185,7 @@
       "idPrefix": "overlay",
       "capabilities": ["catalog", "detailRecord", "snapshot"],
       "searchable": false,
-      "recordCount": 169
+      "recordCount": 175
     },
     "awakener-builds": {
       "scope": "awakener-builds",

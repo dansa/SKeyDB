@@ -58,7 +58,13 @@
           "inputs": ["accountLevel"]
         }
       },
-      "lore": "Entwine, Symbiosis, Swarm; Fear, Unknown, Control."
+      "lore": "Entwine, Symbiosis, Swarm; Fear, Unknown, Control.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0495",

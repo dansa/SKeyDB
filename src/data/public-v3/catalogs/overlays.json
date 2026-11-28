@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "overlays",
   "kind": "overlay",
-  "recordCount": 169,
+  "recordCount": 175,
   "records": [
     {
       "kind": "overlay",
@@ -279,6 +279,18 @@
     },
     {
       "kind": "overlay",
+      "id": "overlay.global.abyss",
+      "name": "Abyss",
+      "route": {
+        "slug": "abyss",
+        "canonicalPath": "/database/overlays/abyss"
+      },
+      "overlayType": "mechanic",
+      "textColor": "affliction",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
       "id": "overlay.global.aequor",
       "name": "Aequor",
       "route": {
@@ -354,6 +366,17 @@
       },
       "overlayType": "mechanic",
       "textColor": "misc",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.ascension",
+      "name": "Ascension",
+      "route": {
+        "slug": "ascension",
+        "canonicalPath": "/database/overlays/ascension"
+      },
+      "overlayType": "mechanic",
       "aliases": []
     },
     {
@@ -514,6 +537,21 @@
       },
       "overlayType": "mechanic",
       "textColor": "shield",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.crimson-frenzy",
+      "name": "Crimson Frenzy",
+      "route": {
+        "slug": "crimson-frenzy",
+        "canonicalPath": "/database/overlays/crimson-frenzy"
+      },
+      "assets": {
+        "icon": "asset-overlay.global.crimson-frenzy-icon"
+      },
+      "overlayType": "mechanic",
+      "textColor": "damage",
       "aliases": []
     },
     {
@@ -1137,6 +1175,17 @@
     },
     {
       "kind": "overlay",
+      "id": "overlay.global.realm-charge",
+      "name": "Realm Charge",
+      "route": {
+        "slug": "realm-charge",
+        "canonicalPath": "/database/overlays/realm-charge"
+      },
+      "overlayType": "mechanic",
+      "aliases": ["Furnace Charge", "Annihilation Charge", "Raging Waves Charge"]
+    },
+    {
+      "kind": "overlay",
       "id": "overlay.global.resonance",
       "name": "Resonance",
       "route": {
@@ -1441,6 +1490,21 @@
     },
     {
       "kind": "overlay",
+      "id": "overlay.global.tentacle-gathering",
+      "name": "Tentacle Gathering",
+      "route": {
+        "slug": "tentacle-gathering",
+        "canonicalPath": "/database/overlays/tentacle-gathering"
+      },
+      "assets": {
+        "icon": "asset-overlay.global.tentacle-gathering-icon"
+      },
+      "overlayType": "mechanic",
+      "textColor": "misc",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
       "id": "overlay.global.tranquil-sea",
       "name": "Tranquil Sea",
       "route": {
@@ -1448,6 +1512,18 @@
         "canonicalPath": "/database/overlays/tranquil-sea"
       },
       "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.transcendence",
+      "name": "Transcendence",
+      "route": {
+        "slug": "transcendence",
+        "canonicalPath": "/database/overlays/transcendence"
+      },
+      "overlayType": "mechanic",
+      "textColor": "misc",
       "aliases": []
     },
     {

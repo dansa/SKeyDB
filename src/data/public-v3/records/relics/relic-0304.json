@@ -38,7 +38,13 @@
           "value": "100"
         }
       },
-      "lore": "Entwined around the neck."
+      "lore": "Entwined around the neck.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-caro",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0549",

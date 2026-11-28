@@ -40,7 +40,13 @@
           "value": "1"
         }
       },
-      "lore": "Wandering among the stars."
+      "lore": "Wandering among the stars.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0490",
@@ -56,7 +62,13 @@
           "value": "2"
         }
       },
-      "lore": "Wandering among the stars."
+      "lore": "Wandering among the stars.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0488",

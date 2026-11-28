@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.realm-charge",
+  "name": "Realm Charge",
+  "route": {
+    "slug": "realm-charge",
+    "canonicalPath": "/database/overlays/realm-charge"
+  },
+  "overlayType": "mechanic",
+  "aliases": ["Furnace Charge", "Annihilation Charge", "Raging Waves Charge"],
+  "descriptionTemplate": "Active Realm abilities spend their own Charge. Saving charges lets you use the same ability on consecutive turns. A relic effect marked for one of these abilities triggers when you spend Charge to use that ability.",
+  "descriptionArgs": {}
+}

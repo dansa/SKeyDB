@@ -42,7 +42,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Dreams are the stars and the sea!"
+      "lore": "Dreams are the stars and the sea!",
+      "setMemberships": [
+        {
+          "setId": "relic-set-aequor",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0493",
@@ -59,7 +65,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Dreams are the stars and the sea!"
+      "lore": "Dreams are the stars and the sea!",
+      "setMemberships": [
+        {
+          "setId": "relic-set-aequor",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0491",

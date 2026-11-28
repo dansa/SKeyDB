@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0343",
+  "name": "Cabin Chronometer",
+  "route": {
+    "slug": "cabin-chronometer",
+    "canonicalPath": "/database/relics/cabin-chronometer"
+  },
+  "assets": {
+    "icon": "asset-relic-0343-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0609",
+  "rarity": "N",
+  "aliases": ["Engine Room Telegraph+"],
+  "descriptionTemplate": "After playing {Ultra} Awakener Command Cards for the first 3 times each turn, add [Arg1] stack(s) of {Singularity Beacon} to all {Aequor} Awakener Command Cards in your Hand. If {overlay:Dimension Shuttle} is triggered, the {Singularity Beacon} gained is tripled.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "3"
+    }
+  },
+  "lore": "Who dares disobey it?",
+  "variants": [
+    {
+      "id": "relic-variant-0609",
+      "name": "Cabin Chronometer",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "After playing {Ultra} Awakener Command Cards for the first 3 times each turn, add [Arg1] stack(s) of {Singularity Beacon} to all {Aequor} Awakener Command Cards in your Hand. If {overlay:Dimension Shuttle} is triggered, the {Singularity Beacon} gained is tripled.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "3"
+        }
+      },
+      "lore": "Who dares disobey it?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-confluence",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0610",
+      "name": "Engine Room Telegraph+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "After playing {Ultra} Awakener Command Cards for the first 3 times each turn, add [Arg1] stack(s) of {Singularity Beacon} to all {Aequor} Awakener Command Cards in your Hand. If {overlay:Dimension Shuttle} is triggered, the {Singularity Beacon} gained is tripled.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "6"
+        }
+      },
+      "lore": "Who dares disobey it?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-confluence",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}
