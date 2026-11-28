@@ -7,11 +7,12 @@ import {
   MAX_SPRITE_LOOP_SECONDS,
   type SpriteExportFormat,
   type SpriteExportSize,
+  type SpriteExportState,
   type SpriteFrameRate,
   type SpriteRenderer,
 } from './sprite-rig'
 import {SpriteSelect} from './SpriteSelect'
-import {useSpriteExport} from './useSpriteExport'
+import {useSpriteExport, type SpriteExportRequest, type SpriteExportResult} from './useSpriteExport'
 
 const FORMATS = [
   {value: 'png', label: 'PNG snapshot'},
@@ -24,6 +25,57 @@ const SIZES = [256, 512, 1024, MAX_SPRITE_EXPORT_LONG_EDGE]
 const FRAME_RATES = [12, 24, 30] as const
 const ACTION_CLASS = 'ui-compact-control ui-compact-control--pressed'
 const subscribeInactive = () => () => undefined
+
+function resolveExportBackground(background: string | null, transparent: boolean) {
+  if (transparent) return null
+  const matte =
+    background ??
+    getComputedStyle(document.documentElement).getPropertyValue('--ui-art-well').trim()
+  return matte || '#0a0a10'
+}
+
+function getSpriteExportRequest({
+  background,
+  exportState,
+  filename,
+  format,
+  frameRate,
+  size,
+  transparent,
+}: {
+  background: string | null
+  exportState: SpriteExportState | undefined
+  filename: string
+  format: SpriteExportFormat
+  frameRate: SpriteFrameRate
+  size: number
+  transparent: boolean
+}): (SpriteExportRequest & {canSaveAgain: boolean}) | undefined {
+  if (!exportState) return
+  const isLoop = format !== 'png'
+  const dimensions = getSpriteExportDimensions(exportState.recommendedSize, size)
+  const options = {
+    longEdge: size,
+    background: resolveExportBackground(background, format !== 'webm' && transparent),
+  }
+  const key = JSON.stringify([
+    format,
+    options,
+    isLoop && frameRate,
+    filename,
+    exportState.sceneKey,
+    isLoop ? null : exportState.pausedTime,
+    dimensions,
+  ])
+  return {
+    format,
+    frameRate,
+    dimensions,
+    options,
+    key,
+    canSaveAgain: isLoop || exportState.pausedTime !== null,
+  }
+}
 
 function formatExportDimensions({width, height}: SpriteExportSize) {
   return `${String(width)} × ${String(height)} px`
@@ -42,6 +94,43 @@ function useWebpEncoding(active: boolean) {
     }
   }, [active])
   return supported
+}
+
+function SpriteExportFormatField({
+  canRecordWebm,
+  disabled,
+  onChange,
+  supportsWebp,
+  value,
+}: {
+  canRecordWebm: boolean
+  disabled: boolean
+  onChange: (format: SpriteExportFormat) => void
+  supportsWebp: boolean
+  value: SpriteExportFormat
+}) {
+  const formats = FORMATS.filter(
+    (item) => (item.value !== 'webp' || supportsWebp) && (item.value !== 'webm' || canRecordWebm),
+  )
+  return (
+    <label className='sprite-field'>
+      <span>Format</span>
+      <SpriteSelect
+        disabled={disabled}
+        value={value}
+        onChange={(event) => {
+          const selected = formats.find((item) => item.value === event.target.value)
+          if (selected) onChange(selected.value)
+        }}
+      >
+        {formats.map((item) => (
+          <option key={item.value} value={item.value}>
+            {item.label}
+          </option>
+        ))}
+      </SpriteSelect>
+    </label>
+  )
 }
 
 function SpriteExportSizeField({
@@ -68,7 +157,7 @@ function SpriteExportSizeField({
             onChange(Number(event.target.value))
           }}
         >
-          <option value={0}>Recommended</option>
+          <option value={0}>Native</option>
           {SIZES.map((limit) => (
             <option key={limit} value={limit}>
               {limit} px
@@ -86,14 +175,18 @@ function SpriteExportSizeField({
 }
 
 function SpriteExportActions({
+  canSaveAgain,
   disabled,
-  isLoop,
+  format,
   onStart,
-  task: {cancel, isExporting, progress, result, status},
+  result,
+  task: {cancel, isExporting, progress, status},
 }: {
+  canSaveAgain: boolean
   disabled: boolean
-  isLoop: boolean
+  format: SpriteExportFormat
   onStart: () => void
+  result: SpriteExportResult | undefined
   task: ReturnType<typeof useSpriteExport>
 }) {
   return (
@@ -105,7 +198,7 @@ function SpriteExportActions({
           onClick={onStart}
           type='button'
         >
-          {isLoop ? 'Export loop' : 'Export snapshot'}
+          {isExporting ? 'Exporting…' : `Download ${FORMAT_NAMES[format]}`}
         </button>
         {progress !== undefined ? (
           <progress
@@ -120,17 +213,21 @@ function SpriteExportActions({
             Cancel export
           </button>
         ) : null}
-        {result ? (
-          <a className={ACTION_CLASS} download={result.filename} href={result.url}>
-            Download {FORMAT_NAMES[result.format]}
-          </a>
-        ) : null}
       </div>
       <p className='sprite-muted sprite-hint' role='status'>
         {result
-          ? `${FORMAT_NAMES[result.format]} ready · ${formatExportDimensions(result.dimensions)}`
+          ? `${FORMAT_NAMES[result.format]} downloaded · ${formatExportDimensions(result.dimensions)}`
           : status}
       </p>
+      {result && canSaveAgain ? (
+        <a
+          className='sprite-hint sprite-hint-link sprite-export-again'
+          download={result.filename}
+          href={result.url}
+        >
+          Save again
+        </a>
+      ) : null}
     </>
   )
 }
@@ -154,57 +251,40 @@ export function SpriteExportPanel({
   const [transparent, setTransparent] = useState(true)
   const supportsWebp = useWebpEncoding(active)
   const spriteExport = useSpriteExport(renderer, filename)
-  const recommendedSize = useSyncExternalStore(
-    active ? renderer.subscribeExportSize : subscribeInactive,
-    renderer.readExportSize,
+  const exportState = useSyncExternalStore(
+    active ? renderer.subscribeExportState : subscribeInactive,
+    renderer.readExportState,
   )
-  const dimensions = recommendedSize ? getSpriteExportDimensions(recommendedSize, size) : undefined
   const isLoop = format !== 'png'
   const loopTooLong = isLoop && duration > MAX_SPRITE_LOOP_SECONDS
   const allowsTransparency = format !== 'webm'
+  const request = getSpriteExportRequest({
+    background,
+    exportState,
+    filename,
+    format,
+    frameRate,
+    size,
+    transparent,
+  })
+  const result = spriteExport.result?.key === request?.key ? spriteExport.result : undefined
 
   function startExport() {
-    if (!dimensions) return
-    const solidBackground =
-      background ??
-      getComputedStyle(document.documentElement).getPropertyValue('--ui-art-well').trim()
-    void spriteExport.run(
-      format,
-      {
-        longEdge: size,
-        background: transparent && allowsTransparency ? null : solidBackground || '#0a0a10',
-      },
-      frameRate,
-      dimensions,
-    )
+    if (request) void spriteExport.run(request)
   }
 
   return (
     <>
-      <label className='sprite-field'>
-        <span>Format</span>
-        <SpriteSelect
-          disabled={spriteExport.isExporting}
-          value={format}
-          onChange={(event) => {
-            const selected = FORMATS.find((item) => item.value === event.target.value)
-            if (selected) setFormat(selected.value)
-          }}
-        >
-          {FORMATS.filter(
-            (item) =>
-              (item.value !== 'webp' || supportsWebp) &&
-              (item.value !== 'webm' || renderer.canRecordWebm),
-          ).map((item) => (
-            <option key={item.value} value={item.value}>
-              {item.label}
-            </option>
-          ))}
-        </SpriteSelect>
-      </label>
+      <SpriteExportFormatField
+        canRecordWebm={renderer.canRecordWebm}
+        disabled={spriteExport.isExporting}
+        onChange={setFormat}
+        supportsWebp={supportsWebp}
+        value={format}
+      />
       <div className='sprite-export-settings' data-loop={isLoop || undefined}>
         <SpriteExportSizeField
-          dimensions={dimensions}
+          dimensions={request?.dimensions}
           disabled={spriteExport.isExporting}
           onChange={setSize}
           value={size}
@@ -243,9 +323,11 @@ export function SpriteExportPanel({
         </label>
       ) : null}
       <SpriteExportActions
-        disabled={!dimensions || loopTooLong || (isLoop && duration <= 0)}
-        isLoop={isLoop}
+        canSaveAgain={request?.canSaveAgain ?? false}
+        disabled={!request || loopTooLong || (isLoop && duration <= 0)}
+        format={format}
         onStart={startExport}
+        result={result}
         task={spriteExport}
       />
       {loopTooLong ? (
@@ -253,12 +335,6 @@ export function SpriteExportPanel({
           Loops support clips up to {MAX_SPRITE_LOOP_SECONDS} seconds.
         </p>
       ) : null}
-      <a
-        className='sprite-muted sprite-hint underline'
-        href={`${import.meta.env.BASE_URL}licenses/spine-runtimes-4.1.23.txt`}
-      >
-        Spine Runtimes license
-      </a>
     </>
   )
 }

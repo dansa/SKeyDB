@@ -8,11 +8,28 @@ import type {
   SpriteRenderer,
 } from './sprite-rig'
 
-interface SpriteExportResult {
+export interface SpriteExportResult {
   dimensions: SpriteExportSize
   format: SpriteExportFormat
+  /** Identifies the settings and scene the file was rendered from. */
+  key: string
   url: string
   filename: string
+}
+
+export interface SpriteExportRequest {
+  format: SpriteExportFormat
+  options: SpriteExportOptions
+  frameRate: SpriteFrameRate
+  dimensions: SpriteExportSize
+  key: string
+}
+
+function saveFile({url, filename}: SpriteExportResult) {
+  const link = document.createElement('a')
+  link.href = url
+  link.download = filename
+  link.click()
 }
 
 export function useSpriteExport(renderer: SpriteRenderer, filename: string) {
@@ -38,18 +55,13 @@ export function useSpriteExport(renderer: SpriteRenderer, filename: string) {
     [],
   )
 
-  async function run(
-    format: SpriteExportFormat,
-    options: SpriteExportOptions,
-    frameRate: SpriteFrameRate,
-    dimensions: SpriteExportSize,
-  ) {
+  async function run({format, options, frameRate, dimensions, key}: SpriteExportRequest) {
     if (active.current) return
     const controller = new AbortController()
     active.current = controller
     setIsExporting(true)
     setProgress(format === 'png' ? undefined : 0)
-    setStatus(format === 'png' ? 'Capturing frame…' : 'Preparing loop…')
+    setStatus(format === 'png' ? 'Capturing frame…' : 'Rendering loop…')
     revokeDownload()
     setResult(undefined)
     try {
@@ -64,12 +76,14 @@ export function useSpriteExport(renderer: SpriteRenderer, filename: string) {
       const next = {
         dimensions,
         format,
+        key,
         url: URL.createObjectURL(blob),
         filename: `${filename.replace(/[^a-zA-Z0-9_-]/g, '-')}.${format}`,
       }
       download.current = next
       setResult(next)
       setStatus('')
+      saveFile(next)
     } catch (error) {
       if (!controller.signal.aborted) {
         setStatus(

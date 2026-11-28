@@ -58,6 +58,30 @@ export interface SpriteExportSize {
   height: number
 }
 
+export interface SpriteExportState {
+  recommendedSize: SpriteExportSize
+  sceneKey: string
+  pausedTime: number | null
+}
+
+export function getSpriteExportSceneKey({
+  clip,
+  framing,
+  options,
+  battleSlot,
+  hiddenSlots,
+}: SpriteScene) {
+  return JSON.stringify([
+    clip.name,
+    framing,
+    options.effects,
+    options.sequence,
+    options.travel,
+    battleSlot,
+    [...hiddenSlots].sort(),
+  ])
+}
+
 export const MAX_SPRITE_EXPORT_LONG_EDGE = 2048
 
 export function getSpriteExportDimensions({width, height}: SpriteExportSize, longEdge = 0) {
@@ -89,8 +113,8 @@ export interface SpriteRenderer {
   togglePlaying: () => void
   seek: (time: number) => void
   setSpeed: (speed: number) => void
-  readExportSize: () => SpriteExportSize | undefined
-  subscribeExportSize: (listener: () => void) => () => void
+  readExportState: () => SpriteExportState | undefined
+  subscribeExportState: (listener: () => void) => () => void
   snapshot: (options: SpriteExportOptions) => Promise<Blob>
   record: (options: SpriteLoopExportOptions, signal: AbortSignal) => Promise<Blob>
   canRecordWebm: boolean

@@ -1,4 +1,14 @@
-import {useEffect, useId, useRef, useState, useSyncExternalStore, type CSSProperties} from 'react'
+import {
+  useEffect,
+  useId,
+  useRef,
+  useState,
+  useSyncExternalStore,
+  type CSSProperties,
+  type KeyboardEvent,
+  type ReactNode,
+  type Ref,
+} from 'react'
 
 import {FaPause, FaPlay, FaSliders} from 'react-icons/fa6'
 
@@ -23,12 +33,18 @@ import {
 import '@/features/database/detail/DetailIndexedReader.css'
 import './AwakenerDetailSprite.css'
 import {readSpriteSceneOptions, writeSpriteSceneOptions} from './sprite-scene-preferences'
+import {
+  readSpriteViewerMemory,
+  writeSpriteViewerMemory,
+  type SpriteRailMode,
+} from './sprite-viewer-memory'
 import {SpriteExportPanel} from './SpriteExportPanel'
 import {SpriteSelect} from './SpriteSelect'
 import {
-  SpritePanControl,
+  SpriteBackgroundControl,
   SpriteSkinControl,
   SpriteStageToolbar,
+  SpriteTouchMoveControl,
   type SpriteSkinControlProps,
 } from './SpriteStageControls'
 import {SpriteToolsSurface} from './SpriteToolsSurface'
@@ -36,26 +52,119 @@ import {useSpriteRenderer, type SpritePlaybackSource, type SpriteSession} from '
 import {useSpriteViewport} from './useSpriteViewport'
 
 const SPEEDS = [0.25, 0.5, 1, 1.5, 2] as const
-const BACKGROUNDS = [
-  {label: 'Default', value: null},
-  {label: 'Slate', value: '#30343b'},
-  {label: 'Black', value: '#000000'},
-  {label: 'Green', value: '#00b140'},
-] as const
+const PAN_STEP = 40
 const PRESSED_CONTROL_CLASS = 'ui-compact-control ui-compact-control--pressed'
 
-type RailMode = 'animations' | 'tools'
 type ClipOptionKey = keyof SpriteClipOptions
 
 const TOOL_SECTIONS = [
-  {value: 'scene', label: 'Scene'},
-  {value: 'parts', label: 'Parts'},
   {value: 'export', label: 'Export'},
+  {value: 'parts', label: 'Parts'},
 ] as const
 
 function getClipExtras(clip: SpriteClip): string[] {
   return [clip.hasEffects && 'Effects', clip.sequence && 'Sequence'].filter(
     (label): label is string => typeof label === 'string',
+  )
+}
+
+interface SpriteStageKeyHandlers {
+  fit: () => void
+  panBy: (x: number, y: number) => void
+  setZoom: (multiplier: number) => void
+  stepClip: (offset: number) => void
+  togglePlaying: (() => void) | undefined
+}
+
+function getStageKeyAction(
+  key: string,
+  largeStep: boolean,
+  {fit, panBy, setZoom, stepClip, togglePlaying}: SpriteStageKeyHandlers,
+): (() => void) | undefined {
+  const step = largeStep ? PAN_STEP * 3 : PAN_STEP
+  const pans: Partial<Record<string, [number, number]>> = {
+    ArrowLeft: [-step, 0],
+    ArrowRight: [step, 0],
+    ArrowUp: [0, -step],
+    ArrowDown: [0, step],
+  }
+  const offset = pans[key]
+  if (offset)
+    return () => {
+      panBy(...offset)
+    }
+  switch (key) {
+    case '+':
+    case '=':
+      return () => {
+        setZoom(1.25)
+      }
+    case '-':
+      return () => {
+        setZoom(1 / 1.25)
+      }
+    case '0':
+      return fit
+    case ' ':
+    case 'k':
+      return togglePlaying
+    case '[':
+      return () => {
+        stepClip(-1)
+      }
+    case ']':
+      return () => {
+        stepClip(1)
+      }
+    default:
+      return undefined
+  }
+}
+
+function stepClipName(
+  clips: readonly SpriteClip[] | undefined,
+  current: string | undefined,
+  offset: number,
+) {
+  if (!clips?.length) return undefined
+  const index = clips.findIndex((entry) => entry.name === current)
+  return clips.at((index + offset) % clips.length)?.name
+}
+
+function handleSpriteStageShortcut(
+  event: KeyboardEvent<HTMLDivElement>,
+  handlers: SpriteStageKeyHandlers,
+) {
+  if (event.target !== event.currentTarget || !handlers.togglePlaying) return
+  if (event.altKey || event.ctrlKey || event.metaKey) return
+  const action = getStageKeyAction(event.key, event.shiftKey, handlers)
+  if (!action) return
+  event.preventDefault()
+  event.stopPropagation()
+  action()
+}
+
+function SpriteStageKeysHint({id}: {id: string}) {
+  return (
+    <>
+      <p className='sr-only' id={id}>
+        Drag or use the arrow keys to pan. Plus and minus zoom, 0 resets the view, Space plays or
+        pauses, and the bracket keys switch animations.
+      </p>
+      <p aria-hidden='true' className='sprite-stage-keys'>
+        <kbd>←↑↓→</kbd> pan <kbd>+</kbd>
+        <kbd>−</kbd> zoom <kbd>0</kbd> reset <kbd>Space</kbd> play <kbd>[</kbd>
+        <kbd>]</kbd> animation
+      </p>
+    </>
+  )
+}
+
+function findClip(rig: SpriteRig | undefined, name: string | undefined) {
+  if (!rig) return undefined
+  return (
+    rig.clips.find((candidate) => candidate.name === name) ??
+    rig.clips.find((candidate) => candidate.name === rig.initialAnimation)
   )
 }
 
@@ -71,6 +180,7 @@ function SpriteLoader({awakener}: {awakener: Awakener}) {
   const [state, setState] = useState<SpriteLoadState>({status: 'loading'})
   const [attempt, setAttempt] = useState(0)
   const displayName = formatAwakenerNameForUi(awakener.name)
+  const realmAccent = getRealmAccent(awakener.realm)
   const {ingameId, unreleased} = awakener
 
   useEffect(() => {
@@ -90,47 +200,85 @@ function SpriteLoader({awakener}: {awakener: Awakener}) {
   }, [attempt, ingameId, unreleased])
 
   if (!ingameId || unreleased || state.status === 'missing') {
-    return <div className='sprite-empty'>No sprite is available for {displayName} yet.</div>
+    return (
+      <SpriteMessageStage realmAccent={realmAccent}>
+        <SpriteMessage
+          detail='Its battle sprite hasn’t been added to SKeyDB.'
+          title={`No sprite for ${displayName}`}
+        />
+      </SpriteMessageStage>
+    )
   }
   if (state.status === 'error') {
     return (
-      <SpriteLoadError
-        displayName={displayName}
-        onRetry={() => {
-          setState({status: 'loading'})
-          setAttempt((current) => current + 1)
-        }}
-      />
+      <SpriteMessageStage realmAccent={realmAccent}>
+        <SpriteMessage
+          detail='The sprite files didn’t load. Check your connection, then try again.'
+          title={`Couldn’t load the sprite for ${displayName}`}
+        >
+          <button
+            className={PRESSED_CONTROL_CLASS}
+            onClick={() => {
+              setState({status: 'loading'})
+              setAttempt((current) => current + 1)
+            }}
+            type='button'
+          >
+            Retry
+          </button>
+        </SpriteMessage>
+      </SpriteMessageStage>
     )
   }
   if (state.status !== 'ready') {
-    return <SpriteLoading />
+    return (
+      <SpriteMessageStage realmAccent={realmAccent}>
+        <SpriteMessage title='Loading sprite…' />
+      </SpriteMessageStage>
+    )
   }
 
   return (
     <SpriteViewer
       displayName={displayName}
-      realmAccent={getRealmAccent(awakener.realm)}
+      memoryKey={awakener.id}
+      realmAccent={realmAccent}
       source={state.source}
     />
   )
 }
 
-function SpriteLoading() {
+function SpriteMessageStage({children, realmAccent}: {children: ReactNode; realmAccent: string}) {
   return (
-    <div className='sprite-empty' role='status'>
-      Loading sprite…
+    <div className='sprite-viewer'>
+      <div className='sprite-viewer-layout'>
+        <div className='sprite-main'>
+          <div
+            className='sprite-stage sprite-stage--message'
+            style={{'--sprite-realm': realmAccent} as CSSProperties}
+          >
+            {children}
+          </div>
+        </div>
+      </div>
     </div>
   )
 }
 
-function SpriteLoadError({displayName, onRetry}: {displayName: string; onRetry: () => void}) {
+function SpriteMessage({
+  children,
+  detail,
+  title,
+}: {
+  children?: ReactNode
+  detail?: string
+  title: string
+}) {
   return (
-    <div className='sprite-empty sprite-load-error'>
-      <p role='status'>Couldn’t load the sprite for {displayName}.</p>
-      <button className={PRESSED_CONTROL_CLASS} onClick={onRetry} type='button'>
-        Retry
-      </button>
+    <div className='sprite-message' role='status'>
+      <p className='sprite-message-title'>{title}</p>
+      {detail ? <p className='sprite-message-detail'>{detail}</p> : null}
+      {children ? <div className='sprite-message-actions'>{children}</div> : null}
     </div>
   )
 }
@@ -143,8 +291,10 @@ type SpriteAppearanceResult = {selection: SpriteAppearanceSelection} & (
   | {failed: true}
 )
 
-function useSpriteAppearance(base: SpriteModelSource) {
-  const [selection, setSelection] = useState<SpriteAppearanceSelection>({id: ''})
+function useSpriteAppearance(base: SpriteModelSource, initialSkinId: string) {
+  const [selection, setSelection] = useState<SpriteAppearanceSelection>(() => ({
+    id: base.skins?.[initialSkinId] ? initialSkinId : '',
+  }))
   const [result, setResult] = useState<SpriteAppearanceResult>()
   const skin = base.skins?.[selection.id]
 
@@ -181,42 +331,124 @@ function useSpriteAppearance(base: SpriteModelSource) {
   }
 }
 
+interface SpriteStageError {
+  title: string
+  onRetry: () => void
+  onUseDefault?: () => void
+}
+
+function getStageError(
+  appearance: ReturnType<typeof useSpriteAppearance>,
+  displayName: string,
+  selectSkin: (id: string) => void,
+): SpriteStageError | undefined {
+  if (!appearance.failed) return undefined
+  const {skin} = appearance
+  return {
+    title: skin
+      ? `Couldn’t load the ${skin.label} skin`
+      : `Couldn’t load the sprite for ${displayName}`,
+    onRetry: () => {
+      selectSkin(appearance.selection.id)
+    },
+    onUseDefault: skin
+      ? () => {
+          selectSkin('')
+        }
+      : undefined,
+  }
+}
+
+function SpriteAnimationList({
+  clips,
+  current,
+  onSelect,
+}: {
+  clips: readonly SpriteClip[]
+  current: string
+  onSelect: (name: string) => void
+}) {
+  return (
+    <>
+      <p className='sprite-label sprite-rail-heading'>{clips.length} animations</p>
+      <ul>
+        {clips.map((entry) => {
+          const extras = getClipExtras(entry)
+          return (
+            <li key={entry.name}>
+              <button
+                aria-current={entry.name === current ? 'true' : undefined}
+                className='detail-reader-index-entry sprite-clip-entry'
+                onClick={() => {
+                  onSelect(entry.name)
+                }}
+                type='button'
+              >
+                <span className='sprite-clip-name'>{entry.name}</span>
+                <span className='sprite-clip-duration'>{formatSpriteSeconds(entry.duration)}s</span>
+                {extras.length > 0 ? (
+                  <span className='sprite-clip-extras'>{extras.join(' · ')}</span>
+                ) : null}
+              </button>
+            </li>
+          )
+        })}
+      </ul>
+    </>
+  )
+}
+
 function SpriteViewer({
   displayName,
+  memoryKey,
   realmAccent,
   source: baseSource,
 }: {
   displayName: string
+  memoryKey: string
   realmAccent: string
   source: SpriteModelSource
 }) {
-  const appearance = useSpriteAppearance(baseSource)
+  const [remembered] = useState(() => readSpriteViewerMemory(memoryKey))
+  const appearance = useSpriteAppearance(baseSource, remembered.skinId)
   const {source} = appearance
   const previewName = appearance.skin ? `${displayName} · ${appearance.skin.label}` : displayName
   const [session, setSession] = useState<SpriteSession>()
-  const [clipName, setClipName] = useState<string>()
+  const [clipName, setClipName] = useState(remembered.clipName)
   const [battleSlots, setBattleSlots] = useState<Record<string, string>>({})
   const [options, setOptions] = useState(readSpriteSceneOptions)
   const [background, setBackground] = useState<string | null>(null)
   const [hiddenSlots, setHiddenSlots] = useState<ReadonlySet<string>>(() => new Set())
-  const [railMode, setRailMode] = useState<RailMode>('animations')
+  const [railMode, setRailMode] = useState<SpriteRailMode>(remembered.railMode)
   const [isToolsDrawerOpen, setToolsDrawerOpen] = useState(false)
   const viewerRef = useRef<HTMLDivElement>(null)
   const toolsId = useId()
   const rig = session?.rig
-  const clip = rig?.clips.find((candidate) => candidate.name === (clipName ?? rig.initialAnimation))
+  const clip = findClip(rig, clipName)
   const battleSlot = clip ? battleSlots[clip.name] : undefined
+  const selectedBattleSlot = clip
+    ? (battleSlot ?? source?.model.effects[clip.name]?.defaultBattleSlot ?? '1')
+    : undefined
+
+  function selectClip(name: string) {
+    setClipName(name)
+    writeSpriteViewerMemory(memoryKey, {clipName: name})
+  }
+
+  function selectRailMode(mode: SpriteRailMode) {
+    setRailMode(mode)
+    writeSpriteViewerMemory(memoryKey, {railMode: mode})
+  }
 
   function selectSkin(id: string) {
     setSession(undefined)
-    setClipName(undefined)
-    setBattleSlots({})
-    setHiddenSlots(new Set())
+    if (id !== appearance.selection.id) {
+      setClipName(undefined)
+      setBattleSlots({})
+      setHiddenSlots(new Set())
+      writeSpriteViewerMemory(memoryKey, {skinId: id, clipName: undefined})
+    }
     appearance.select(id)
-  }
-
-  function retrySkin() {
-    selectSkin(appearance.selection.id)
   }
 
   function toggleOption(key: ClipOptionKey) {
@@ -224,6 +456,8 @@ function SpriteViewer({
     setOptions(next)
     writeSpriteSceneOptions(next)
   }
+
+  const stageError = getStageError(appearance, displayName, selectSkin)
 
   return (
     <div className='sprite-viewer' data-detail-result-navigation-boundary='' ref={viewerRef}>
@@ -235,21 +469,25 @@ function SpriteViewer({
           clip={clip}
           displayName={previewName}
           hiddenSlots={hiddenSlots}
+          onBackgroundChange={setBackground}
+          onBattleSlotChange={(nextSlot) => {
+            if (clip) setBattleSlots((previous) => ({...previous, [clip.name]: nextSlot}))
+          }}
           onError={() => {
             setSession(undefined)
             setToolsDrawerOpen(false)
             appearance.fail()
           }}
-          onRetry={appearance.failed ? retrySkin : undefined}
           onReady={setSession}
-          onSelectClip={setClipName}
+          onSelectClip={selectClip}
           onOpenTools={() => {
-            setRailMode('tools')
+            selectRailMode('tools')
             setToolsDrawerOpen(true)
           }}
           onToggleOption={toggleOption}
           options={options}
           realmAccent={realmAccent}
+          selectedBattleSlot={selectedBattleSlot}
           session={session}
           skinSelect={
             baseSource.skins && Object.keys(baseSource.skins).length > 0
@@ -257,6 +495,7 @@ function SpriteViewer({
               : undefined
           }
           source={source}
+          stageError={stageError}
           toolsId={toolsId}
         />
         {source && rig && clip ? (
@@ -268,7 +507,7 @@ function SpriteViewer({
                   className={`${PRESSED_CONTROL_CLASS} ui-compact-control--dense`}
                   key={mode}
                   onClick={() => {
-                    setRailMode(mode)
+                    selectRailMode(mode)
                   }}
                   type='button'
                 >
@@ -280,32 +519,7 @@ function SpriteViewer({
               className='sprite-rail-panel ui-scrollbar'
               data-active={railMode === 'animations' || undefined}
             >
-              <p className='sprite-label sprite-rail-heading'>{rig.clips.length} animations</p>
-              <ul>
-                {rig.clips.map((entry) => {
-                  const extras = getClipExtras(entry)
-                  return (
-                    <li key={entry.name}>
-                      <button
-                        aria-current={entry.name === clip.name ? 'true' : undefined}
-                        className='detail-reader-index-entry sprite-clip-entry'
-                        onClick={() => {
-                          setClipName(entry.name)
-                        }}
-                        type='button'
-                      >
-                        <span className='sprite-clip-name'>{entry.name}</span>
-                        <span className='sprite-clip-duration'>
-                          {formatSpriteSeconds(entry.duration)}s
-                        </span>
-                        {extras.length > 0 ? (
-                          <span className='sprite-clip-extras'>{extras.join(' · ')}</span>
-                        ) : null}
-                      </button>
-                    </li>
-                  )
-                })}
-              </ul>
+              <SpriteAnimationList clips={rig.clips} current={clip.name} onSelect={selectClip} />
             </div>
             <SpriteToolsSurface
               active={railMode === 'tools'}
@@ -318,23 +532,23 @@ function SpriteViewer({
             >
               <SpriteTools
                 background={background}
-                battleSlot={battleSlot ?? source.model.effects[clip.name]?.defaultBattleSlot ?? '1'}
                 clip={clip}
                 displayName={previewName}
                 hiddenSlots={hiddenSlots}
-                onBackgroundChange={setBackground}
-                onBattleSlotChange={(nextSlot) => {
-                  setBattleSlots((previous) => ({...previous, [clip.name]: nextSlot}))
-                }}
                 onHiddenSlotsChange={setHiddenSlots}
-                onToggleOption={toggleOption}
                 options={options}
                 renderer={session.renderer}
                 rig={rig}
               />
             </SpriteToolsSurface>
           </aside>
-        ) : null}
+        ) : stageError ? null : (
+          <aside aria-hidden='true' className='sprite-rail sprite-rail--pending'>
+            <div className='sprite-rail-panel' data-active=''>
+              <p className='sprite-label sprite-rail-heading'>Loading animations…</p>
+            </div>
+          </aside>
+        )}
       </div>
     </div>
   )
@@ -347,17 +561,20 @@ interface SpritePlayerProps {
   clip: SpriteClip | undefined
   displayName: string
   hiddenSlots: ReadonlySet<string>
+  onBackgroundChange: (background: string | null) => void
+  onBattleSlotChange: (slot: string) => void
   onError: () => void
   onReady: (session: SpriteSession) => void
-  onRetry: (() => void) | undefined
   onSelectClip: (name: string) => void
   onToggleOption: (key: ClipOptionKey) => void
   onOpenTools: () => void
   options: SpriteClipOptions
   realmAccent: string
+  selectedBattleSlot: string | undefined
   session: SpriteSession | undefined
   skinSelect: SpriteSkinControlProps | undefined
   source: SpriteModelSource | undefined
+  stageError: SpriteStageError | undefined
   toolsId: string
 }
 
@@ -368,17 +585,20 @@ function SpritePlayer({
   clip,
   displayName,
   hiddenSlots,
+  onBackgroundChange,
+  onBattleSlotChange,
   onError,
   onReady,
-  onRetry,
   onSelectClip,
   onToggleOption,
   onOpenTools,
   options,
   realmAccent,
+  selectedBattleSlot,
   session,
   skinSelect,
   source,
+  stageError,
   toolsId,
 }: SpritePlayerProps) {
   const mainRef = useRef<HTMLDivElement>(null)
@@ -386,15 +606,42 @@ function SpritePlayer({
   const canFitScene = supportsSpriteSceneFit(clip, options)
   const framing: SpriteFraming = canFitScene && fitScene ? 'scene' : 'character'
   const renderer = session?.renderer
-  const {canvasRef, endPan, fit, fitOnDoubleClick, pan, panBy, setZoom, stageRef, startPan, view} =
-    useSpriteViewport(Boolean(renderer))
+  const {
+    canvasRef,
+    canPanWithTouch,
+    endPan,
+    fit,
+    fitOnDoubleClick,
+    isMoveMode,
+    pan,
+    panBy,
+    setZoom,
+    stageRef,
+    startPan,
+    toggleMoveMode,
+    view,
+  } = useSpriteViewport(Boolean(renderer))
   const {playback, effectsStatus} = useSpriteRenderer(canvasRef, source, onReady, onError)
-  const clipSelectId = useId()
+  const keysHintId = useId()
+  const clips = session?.rig.clips
 
   useEffect(() => {
     if (renderer && clip)
       renderer.configure({clip, options, battleSlot, hiddenSlots, view, framing})
   }, [battleSlot, clip, framing, hiddenSlots, options, renderer, view])
+
+  function handleStageKey(event: KeyboardEvent<HTMLDivElement>) {
+    handleSpriteStageShortcut(event, {
+      fit,
+      panBy,
+      setZoom,
+      stepClip: (offset) => {
+        const next = stepClipName(clips, clip?.name, offset)
+        if (next) onSelectClip(next)
+      },
+      togglePlaying: renderer?.togglePlaying,
+    })
+  }
 
   const stageStyle = {
     '--sprite-realm': realmAccent,
@@ -405,33 +652,32 @@ function SpritePlayer({
     <div className='sprite-main' ref={mainRef}>
       <div className='sprite-player-view'>
         <div
+          aria-describedby={renderer ? keysHintId : undefined}
+          aria-label='Sprite stage'
           className='sprite-stage'
           data-custom-background={background ? '' : undefined}
           data-has-skins={skinSelect ? '' : undefined}
-          data-zoomed={view.zoom > 1 || undefined}
+          data-touch-pan={canPanWithTouch || undefined}
           onDoubleClick={fitOnDoubleClick}
+          onKeyDown={handleStageKey}
           onLostPointerCapture={endPan}
           onPointerCancel={endPan}
           onPointerDown={startPan}
           onPointerMove={pan}
           onPointerUp={endPan}
           ref={stageRef}
+          role='group'
           style={stageStyle}
+          tabIndex={renderer ? 0 : undefined}
         >
-          {source ? (
-            <canvas
-              aria-label={`${displayName} sprite`}
-              className='sprite-stage-figure'
-              key={skinSelect?.value}
-              ref={canvasRef}
-              role='img'
-            />
-          ) : null}
-          <SpriteStageStatus
+          <SpriteStageArtwork
+            canvasRef={canvasRef}
             clip={clip}
             displayName={displayName}
             effectsStatus={effectsStatus}
-            onRetry={onRetry}
+            error={stageError}
+            showCanvas={Boolean(source)}
+            skinId={skinSelect?.value}
           />
           <SpriteStageToolbar
             fullscreenTarget={mainRef}
@@ -450,89 +696,170 @@ function SpritePlayer({
                 }}
               />
             ) : null}
+            <SpriteBackgroundControl onChange={onBackgroundChange} value={background} />
           </SpriteStageToolbar>
-          {renderer ? <SpritePanControl onPan={panBy} /> : null}
+          {renderer ? <SpriteStageKeysHint id={keysHintId} /> : null}
         </div>
         {clip ? (
           <SpriteClipOptionGroup
+            battleSlot={selectedBattleSlot}
             clip={clip}
-            options={options}
+            onBattleSlotChange={onBattleSlotChange}
             onToggle={onToggleOption}
-            sceneFit={canFitScene ? fitScene : undefined}
             onToggleSceneFit={() => {
               setFitScene((current) => !current)
               fit()
             }}
+            options={options}
+            sceneFit={canFitScene ? fitScene : undefined}
           />
         ) : null}
       </div>
 
-      <SpriteTransport playback={playback} renderer={renderer} />
-
-      <div className='sprite-clip-picker'>
-        <label className='sr-only' htmlFor={clipSelectId}>
-          Animation
-        </label>
-        <SpriteSelect
-          disabled={!clip}
-          id={clipSelectId}
-          onChange={(event) => {
-            onSelectClip(event.target.value)
-          }}
-          value={clip?.name ?? ''}
-        >
-          {session?.rig.clips.map((entry) => {
-            const extras = getClipExtras(entry)
-            const hint = extras.length > 1 ? `${extras[0]} +` : extras[0]
-            return (
-              <option key={entry.name} value={entry.name}>
-                {hint ? `${entry.name} · ${hint}` : entry.name}
-              </option>
-            )
-          })}
-        </SpriteSelect>
-        <button
-          aria-controls={toolsId}
-          aria-expanded={isToolsDrawerOpen}
-          aria-haspopup='dialog'
-          className={`${PRESSED_CONTROL_CLASS} sprite-tools-disclosure`}
-          disabled={!renderer}
-          onClick={(event) => {
-            event.currentTarget.focus({preventScroll: true})
-            onOpenTools()
-          }}
-          type='button'
-        >
-          <FaSliders aria-hidden='true' /> Tools
-        </button>
+      <div className='sprite-player-controls'>
+        <SpriteTransport playback={playback} renderer={renderer} />
+        <SpriteTouchMoveControl
+          active={isMoveMode}
+          onToggle={toggleMoveMode}
+          ready={Boolean(renderer)}
+          zoom={view.zoom}
+        />
       </div>
+
+      <SpriteClipPicker
+        clip={clip}
+        clips={clips}
+        isToolsDrawerOpen={isToolsDrawerOpen}
+        onOpenTools={onOpenTools}
+        onSelectClip={onSelectClip}
+        ready={Boolean(renderer)}
+        toolsId={toolsId}
+      />
+    </div>
+  )
+}
+
+function SpriteStageArtwork({
+  canvasRef,
+  clip,
+  displayName,
+  effectsStatus,
+  error,
+  showCanvas,
+  skinId,
+}: {
+  canvasRef: Ref<HTMLCanvasElement>
+  clip: SpriteClip | undefined
+  displayName: string
+  effectsStatus: SpriteEffectsStatus
+  error: SpriteStageError | undefined
+  showCanvas: boolean
+  skinId: string | undefined
+}) {
+  return (
+    <>
+      {showCanvas ? (
+        <canvas
+          aria-label={clip ? `${displayName} sprite, ${clip.name}` : `${displayName} sprite`}
+          className='sprite-stage-figure'
+          key={skinId}
+          ref={canvasRef}
+          role='img'
+        />
+      ) : null}
+      <SpriteStageStatus clip={clip} effectsStatus={effectsStatus} error={error} />
+    </>
+  )
+}
+
+function SpriteClipPicker({
+  clip,
+  clips,
+  isToolsDrawerOpen,
+  onOpenTools,
+  onSelectClip,
+  ready,
+  toolsId,
+}: {
+  clip: SpriteClip | undefined
+  clips: readonly SpriteClip[] | undefined
+  isToolsDrawerOpen: boolean
+  onOpenTools: () => void
+  onSelectClip: (name: string) => void
+  ready: boolean
+  toolsId: string
+}) {
+  const clipSelectId = useId()
+  return (
+    <div className='sprite-clip-picker'>
+      <label className='sr-only' htmlFor={clipSelectId}>
+        Animation
+      </label>
+      <SpriteSelect
+        disabled={!clip}
+        id={clipSelectId}
+        onChange={(event) => {
+          onSelectClip(event.target.value)
+        }}
+        value={clip?.name ?? ''}
+      >
+        {clips?.map((entry) => {
+          const extras = getClipExtras(entry)
+          return (
+            <option key={entry.name} value={entry.name}>
+              {extras.length > 0 ? `${entry.name} (${extras.join(', ')})` : entry.name}
+            </option>
+          )
+        })}
+      </SpriteSelect>
+      <button
+        aria-controls={toolsId}
+        aria-expanded={isToolsDrawerOpen}
+        aria-haspopup='dialog'
+        className={`${PRESSED_CONTROL_CLASS} sprite-tools-disclosure`}
+        disabled={!ready}
+        onClick={(event) => {
+          event.currentTarget.focus({preventScroll: true})
+          onOpenTools()
+        }}
+        type='button'
+      >
+        <FaSliders aria-hidden='true' /> Tools
+      </button>
     </div>
   )
 }
 
 function SpriteStageStatus({
   clip,
-  displayName,
   effectsStatus,
-  onRetry,
+  error,
 }: {
   clip: SpriteClip | undefined
-  displayName: string
   effectsStatus: SpriteEffectsStatus
-  onRetry: (() => void) | undefined
+  error: SpriteStageError | undefined
 }) {
-  if (onRetry) {
+  if (error) {
     return (
-      <div className='sprite-preview-unavailable sprite-stage-error'>
-        <SpriteLoadError displayName={displayName} onRetry={onRetry} />
+      <div className='sprite-stage-overlay'>
+        <SpriteMessage detail='Check your connection, then try again.' title={error.title}>
+          <button className={PRESSED_CONTROL_CLASS} onClick={error.onRetry} type='button'>
+            Retry
+          </button>
+          {error.onUseDefault ? (
+            <button className={PRESSED_CONTROL_CLASS} onClick={error.onUseDefault} type='button'>
+              Use default skin
+            </button>
+          ) : null}
+        </SpriteMessage>
       </div>
     )
   }
   if (!clip) {
     return (
-      <p className='sprite-preview-unavailable' role='status'>
-        Loading sprite…
-      </p>
+      <div className='sprite-stage-overlay sprite-stage-overlay--passive'>
+        <SpriteMessage title='Loading sprite…' />
+      </div>
     )
   }
   return (
@@ -592,7 +919,9 @@ function SpriteTransport({
         value={clock.time}
       />
       <span className='sprite-clock'>
-        {formatSpriteSeconds(clock.time)} / {formatSpriteSeconds(duration)} s
+        {duration
+          ? `${formatSpriteSeconds(clock.time)} / ${formatSpriteSeconds(duration)} s`
+          : '– / – s'}
       </span>
       <label className='sr-only' htmlFor={speedSelectId}>
         Playback speed
@@ -617,19 +946,25 @@ function SpriteTransport({
 }
 
 function SpriteClipOptionGroup({
+  battleSlot,
   clip,
-  options,
+  onBattleSlotChange,
   onToggle,
-  sceneFit,
   onToggleSceneFit,
+  options,
+  sceneFit,
 }: {
+  battleSlot: string | undefined
   clip: SpriteClip
-  options: SpriteClipOptions
+  onBattleSlotChange: (slot: string) => void
   onToggle: (key: ClipOptionKey) => void
-  sceneFit: boolean | undefined
   onToggleSceneFit: () => void
+  options: SpriteClipOptions
+  sceneFit: boolean | undefined
 }) {
+  const battleSlotId = useId()
   if (getClipExtras(clip).length === 0) return null
+  const battleSlots = options.effects ? clip.battleSlots : undefined
   return (
     <div aria-label={`${clip.name} scene options`} className='sprite-clip-options' role='group'>
       {clip.hasEffects ? (
@@ -648,6 +983,15 @@ function SpriteClipOptionGroup({
           options={options}
         />
       ) : null}
+      {clip.sequence?.travelSupported && options.sequence ? (
+        <ClipOptionToggle
+          label='Preview travel'
+          onToggle={onToggle}
+          optionKey='travel'
+          options={options}
+          title='Illustrative movement to and from the target'
+        />
+      ) : null}
       {sceneFit !== undefined ? (
         <button
           aria-pressed={sceneFit}
@@ -659,6 +1003,27 @@ function SpriteClipOptionGroup({
           Fit whole scene
         </button>
       ) : null}
+      {battleSlots && battleSlots.length > 1 ? (
+        <span className='sprite-option-select'>
+          <label className='sr-only' htmlFor={battleSlotId}>
+            Battle position
+          </label>
+          <SpriteSelect
+            id={battleSlotId}
+            onChange={(event) => {
+              onBattleSlotChange(event.target.value)
+            }}
+            title='Battle position'
+            value={battleSlot}
+          >
+            {battleSlots.map((slot) => (
+              <option key={slot.id} value={slot.id}>
+                {slot.label}
+              </option>
+            ))}
+          </SpriteSelect>
+        </span>
+      ) : null}
     </div>
   )
 }
@@ -668,9 +1033,10 @@ interface ClipOptionToggleProps {
   onToggle: (key: ClipOptionKey) => void
   optionKey: ClipOptionKey
   options: SpriteClipOptions
+  title?: string
 }
 
-function ClipOptionToggle({label, onToggle, optionKey, options}: ClipOptionToggleProps) {
+function ClipOptionToggle({label, onToggle, optionKey, options, title}: ClipOptionToggleProps) {
   return (
     <button
       aria-pressed={options[optionKey]}
@@ -678,6 +1044,7 @@ function ClipOptionToggle({label, onToggle, optionKey, options}: ClipOptionToggl
       onClick={() => {
         onToggle(optionKey)
       }}
+      title={title}
       type='button'
     >
       {label}
@@ -687,14 +1054,10 @@ function ClipOptionToggle({label, onToggle, optionKey, options}: ClipOptionToggl
 
 interface SpriteToolsProps {
   background: string | null
-  battleSlot: string
   displayName: string
   clip: SpriteClip
   hiddenSlots: ReadonlySet<string>
-  onBattleSlotChange: (slot: string) => void
-  onBackgroundChange: (background: string | null) => void
   onHiddenSlotsChange: (hiddenSlots: ReadonlySet<string>) => void
-  onToggleOption: (key: ClipOptionKey) => void
   options: SpriteClipOptions
   renderer: SpriteRenderer
   rig: SpriteRig
@@ -702,20 +1065,16 @@ interface SpriteToolsProps {
 
 function SpriteTools({
   background,
-  battleSlot,
   clip,
   displayName,
   hiddenSlots,
-  onBackgroundChange,
-  onBattleSlotChange,
   onHiddenSlotsChange,
-  onToggleOption,
   options,
   renderer,
   rig,
 }: SpriteToolsProps) {
   const [activeSection, setActiveSection] =
-    useState<(typeof TOOL_SECTIONS)[number]['value']>('scene')
+    useState<(typeof TOOL_SECTIONS)[number]['value']>('export')
   const contentRef = useRef<HTMLDivElement>(null)
   const [slotFilter, setSlotFilter] = useState('')
   const idPrefix = useId()
@@ -754,68 +1113,20 @@ function SpriteTools({
         ))}
       </div>
       <div className='sprite-tools-content ui-scrollbar' ref={contentRef}>
-        <section aria-label='Scene' hidden={activeSection !== 'scene'} id={`${idPrefix}-scene`}>
-          <div aria-label='Background' className='sprite-backgrounds' role='group'>
-            {BACKGROUNDS.map((entry) => (
-              <button
-                aria-label={`${entry.label} background`}
-                aria-pressed={background === entry.value}
-                className='sprite-swatch'
-                key={entry.label}
-                onClick={() => {
-                  onBackgroundChange(entry.value)
-                }}
-                style={entry.value ? {background: entry.value} : undefined}
-                title={entry.label}
-                type='button'
-              />
-            ))}
-            <label className='sprite-swatch sprite-swatch--custom' title='Custom background'>
-              <span className='sr-only'>Custom background</span>
-              <input
-                onChange={(event) => {
-                  onBackgroundChange(event.target.value)
-                }}
-                type='color'
-                value={background ?? '#30343b'}
-              />
-            </label>
-          </div>
-          {options.effects && clip.battleSlots?.length ? (
-            <label className='sprite-field'>
-              <span>Battle position</span>
-              <SpriteSelect
-                onChange={(event) => {
-                  onBattleSlotChange(event.target.value)
-                }}
-                value={battleSlot}
-              >
-                {clip.battleSlots.map((slot) => (
-                  <option key={slot.id} value={slot.id}>
-                    {slot.label}
-                  </option>
-                ))}
-              </SpriteSelect>
-            </label>
-          ) : null}
-          {clip.sequence?.travelSupported ? (
-            <label className='sprite-check'>
-              <input
-                checked={options.sequence && options.travel}
-                disabled={!options.sequence}
-                onChange={() => {
-                  onToggleOption('travel')
-                }}
-                type='checkbox'
-              />
-              <span>
-                Preview travel <span className='sprite-muted'>(illustrative)</span>
-              </span>
-            </label>
-          ) : null}
+        <section aria-label='Export' hidden={activeSection !== 'export'} id={`${idPrefix}-export`}>
+          <SpriteExportPanel
+            active={activeSection === 'export'}
+            background={background}
+            duration={getSpriteClipDuration(clip, options)}
+            filename={`${displayName}-${clip.name}`}
+            renderer={renderer}
+          />
         </section>
 
         <section aria-label='Parts' hidden={activeSection !== 'parts'} id={`${idPrefix}-parts`}>
+          <p className='sprite-muted sprite-hint'>
+            Hide individual rig slots. Names come straight from the game files.
+          </p>
           <input
             aria-label='Filter slot names'
             className='ui-compact-control ui-compact-control--field sprite-filter'
@@ -870,17 +1181,15 @@ function SpriteTools({
             <p className='sprite-muted sprite-hint'>No slot matches “{slotFilter.trim()}”.</p>
           )}
         </section>
-
-        <section aria-label='Export' hidden={activeSection !== 'export'} id={`${idPrefix}-export`}>
-          <SpriteExportPanel
-            active={activeSection === 'export'}
-            background={background}
-            duration={getSpriteClipDuration(clip, options)}
-            filename={`${displayName}-${clip.name}`}
-            renderer={renderer}
-          />
-        </section>
       </div>
+      <p className='sprite-tools-credit'>
+        <a
+          className='sprite-hint-link'
+          href={`${import.meta.env.BASE_URL}licenses/spine-runtimes-4.1.23.txt`}
+        >
+          Spine Runtimes license
+        </a>
+      </p>
     </div>
   )
 }

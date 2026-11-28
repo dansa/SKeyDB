@@ -6,8 +6,17 @@ import {makeTestAwakener} from '@/features/database/internal/database-test-fixtu
 import {AwakenerDetailSprite} from './AwakenerDetailSprite'
 import {createSpriteRenderer} from './runtime/create-sprite-renderer'
 import {loadSpriteModel, loadSpriteSkin, type SpriteModelSource} from './sprite-assets'
-import {DEFAULT_SPRITE_CLIP_OPTIONS, getSpriteClipDuration, type SpriteRig} from './sprite-rig'
+import {
+  DEFAULT_SPRITE_CLIP_OPTIONS,
+  getSpriteClipDuration,
+  getSpriteExportSceneKey,
+  type SpriteExportState,
+  type SpritePlayback,
+  type SpriteRig,
+  type SpriteScene,
+} from './sprite-rig'
 import {writeSpriteSceneOptions} from './sprite-scene-preferences'
+import {clearSpriteViewerMemory, writeSpriteViewerMemory} from './sprite-viewer-memory'
 
 vi.mock('./sprite-assets', () => ({loadSpriteModel: vi.fn(), loadSpriteSkin: vi.fn()}))
 vi.mock('./runtime/create-sprite-renderer', () => ({createSpriteRenderer: vi.fn()}))
@@ -43,33 +52,63 @@ const rig: SpriteRig = {
 const configure = vi.fn()
 const dispose = vi.fn()
 const exportSize = {width: 720, height: 480}
+const snapshot = vi.fn(async () => new Blob(['png']))
 
 beforeEach(() => {
   vi.clearAllMocks()
   vi.mocked(loadSpriteSkin).mockReset()
   writeSpriteSceneOptions(DEFAULT_SPRITE_CLIP_OPTIONS)
+  clearSpriteViewerMemory()
   vi.mocked(loadSpriteModel).mockImplementation(async (id) => (id === 'B01' ? spriteSource : null))
-  vi.mocked(createSpriteRenderer).mockImplementation((_canvas, _source, events) => ({
-    ready: Promise.resolve(rig),
-    configure: (scene) => {
-      configure(scene)
-      events.onPlayback({
-        time: 0,
-        duration: getSpriteClipDuration(scene.clip, scene.options),
-        isPlaying: false,
-        speed: 1,
-      })
-    },
-    togglePlaying: vi.fn(),
-    seek: vi.fn(),
-    setSpeed: vi.fn(),
-    readExportSize: () => exportSize,
-    subscribeExportSize: () => () => undefined,
-    snapshot: vi.fn(),
-    record: vi.fn(),
-    canRecordWebm: true,
-    dispose,
-  }))
+  vi.mocked(createSpriteRenderer).mockImplementation((_canvas, _source, events) => {
+    let playback: SpritePlayback = {time: 0, duration: 0, isPlaying: false, speed: 1}
+    let scene: SpriteScene | undefined
+    let exportState: SpriteExportState | undefined
+    const exportListeners = new Set<() => void>()
+    function report(next: Partial<SpritePlayback>) {
+      playback = {...playback, ...next}
+      if (scene) {
+        exportState = {
+          recommendedSize: exportSize,
+          sceneKey: getSpriteExportSceneKey(scene),
+          pausedTime: playback.isPlaying ? null : playback.time,
+        }
+        for (const listener of exportListeners) listener()
+      }
+      events.onPlayback(playback)
+    }
+    return {
+      ready: Promise.resolve(rig),
+      configure: (nextScene) => {
+        scene = nextScene
+        configure(nextScene)
+        report({
+          time: 0,
+          duration: getSpriteClipDuration(nextScene.clip, nextScene.options),
+          isPlaying: false,
+          speed: 1,
+        })
+      },
+      togglePlaying: vi.fn(() => {
+        report({isPlaying: !playback.isPlaying})
+      }),
+      seek: vi.fn((time) => {
+        report({time, isPlaying: false})
+      }),
+      setSpeed: vi.fn(),
+      readExportState: () => exportState,
+      subscribeExportState: (listener) => {
+        exportListeners.add(listener)
+        return () => {
+          exportListeners.delete(listener)
+        }
+      },
+      snapshot: snapshot,
+      record: vi.fn(),
+      canRecordWebm: true,
+      dispose,
+    }
+  })
 })
 
 afterEach(() => {
@@ -77,6 +116,39 @@ afterEach(() => {
 })
 
 describe('AwakenerDetailSprite', () => {
+  it('updates the background from the in-menu hex field and sliders', async () => {
+    render(<AwakenerDetailSprite awakener={awakener} />)
+    const trigger = await screen.findByLabelText('Background (Default)')
+    fireEvent.click(trigger)
+    fireEvent.click(screen.getByRole('button', {name: 'Custom color'}))
+    const hex = screen.getByRole('textbox', {name: 'Hex color'})
+    const hue = screen.getByRole('slider', {name: 'Hue'})
+    const saturation = screen.getByRole('slider', {name: 'Saturation'})
+    const brightness = screen.getByRole('slider', {name: 'Brightness'})
+    fireEvent.change(hex, {target: {value: '5D4289'}})
+    expect(hue).toHaveValue('263')
+    expect(saturation).toHaveValue('52')
+    expect(brightness).toHaveValue('54')
+    expect(screen.getByLabelText('Background (Custom)').closest('details')).toHaveAttribute('open')
+
+    fireEvent.change(hue, {target: {value: '120'}})
+    expect(hex).toHaveValue('#428942')
+    fireEvent.change(saturation, {target: {value: '100'}})
+    expect(hex).toHaveValue('#008900')
+    fireEvent.change(brightness, {target: {value: '0'}})
+    expect(hex).toHaveValue('#000000')
+    fireEvent.change(hue, {target: {value: '240'}})
+    fireEvent.change(brightness, {target: {value: '100'}})
+    expect(hex).toHaveValue('#0000ff')
+    fireEvent.change(hex, {target: {value: 'invalid'}})
+    fireEvent.blur(hex)
+    expect(hex).toHaveValue('#0000ff')
+
+    fireEvent.click(screen.getByRole('button', {name: 'Back to presets'}))
+    expect(screen.queryByRole('textbox', {name: 'Hex color'})).toBeNull()
+    expect(screen.getByRole('button', {name: 'Green screen'})).toBeVisible()
+  })
+
   it('keeps drawer Escape inside the sprite viewer and restores focus on dismissal', async () => {
     vi.stubGlobal(
       'ResizeObserver',
@@ -107,7 +179,7 @@ describe('AwakenerDetailSprite', () => {
     }
   })
 
-  it('shows actual output dimensions for presets below and above the recommendation', async () => {
+  it('shows actual output dimensions for presets below and above the native size', async () => {
     render(<AwakenerDetailSprite awakener={awakener} />)
     const rail = within(await screen.findByRole('complementary', {name: 'Sprite options'}))
     fireEvent.click(rail.getByRole('button', {name: /^Tools$/}))
@@ -134,7 +206,7 @@ describe('AwakenerDetailSprite', () => {
     )
     expect(screen.getByRole('button', {name: /^PVPDefence/})).toBeInTheDocument()
     expect(screen.getByRole('button', {name: /ExSkill.*Effects · Sequence/})).toBeVisible()
-    expect(screen.getByRole('option', {name: 'ExSkill · Effects +'})).toHaveValue('ExSkill')
+    expect(screen.getByRole('option', {name: 'ExSkill (Effects, Sequence)'})).toHaveValue('ExSkill')
     expect(screen.getByRole('option', {name: 'Exalt'})).toHaveValue('Exalt')
     expect(screen.queryByRole('button', {name: 'Full sequence'})).toBeNull()
     expect(screen.queryByLabelText(/^Skin \(/)).toBeNull()
@@ -161,14 +233,18 @@ describe('AwakenerDetailSprite', () => {
     expect(loadSpriteSkin).not.toHaveBeenCalled()
     await screen.findByRole('button', {name: /^Idle_1/})
 
-    const defaultCanvas = screen.getByRole('img', {name: 'Thais sprite'})
+    const defaultCanvas = screen.getByRole('img', {name: 'Thais sprite, Idle_1'})
     fireEvent.click(picker)
     fireEvent.click(screen.getByRole('button', {name: 'Reviewed outfit'}))
     const retry = await screen.findByRole('button', {name: 'Retry'})
+    expect(screen.getByText('Couldn’t load the Reviewed outfit skin')).toBeInTheDocument()
+    expect(screen.getByRole('button', {name: 'Use default skin'})).toBeInTheDocument()
     expect(picker).toHaveTextContent('Reviewed outfit')
     expect(picker).toHaveFocus()
     fireEvent.click(retry)
-    expect(await screen.findByRole('img', {name: 'Thais · Reviewed outfit sprite'})).toBeVisible()
+    expect(
+      await screen.findByRole('img', {name: 'Thais · Reviewed outfit sprite, Idle_1'}),
+    ).toBeVisible()
     await waitFor(() => {
       expect(createSpriteRenderer).toHaveBeenLastCalledWith(
         expect.any(HTMLCanvasElement),
@@ -184,7 +260,7 @@ describe('AwakenerDetailSprite', () => {
 
     fireEvent.click(picker)
     fireEvent.click(screen.getByRole('button', {name: 'Default skin'}))
-    const restoredCanvas = await screen.findByRole('img', {name: 'Thais sprite'})
+    const restoredCanvas = await screen.findByRole('img', {name: 'Thais sprite, Idle_1'})
     expect(restoredCanvas).toBeVisible()
     expect(restoredCanvas).not.toBe(defaultCanvas)
     expect(screen.getByLabelText('Skin (Default skin)')).toBe(picker)
@@ -235,10 +311,10 @@ describe('AwakenerDetailSprite', () => {
   it('resets zoom and pan directly and offers scene fit while effects are enabled', async () => {
     render(<AwakenerDetailSprite awakener={awakener} />)
 
-    const pan = await screen.findByLabelText('Pan sprite')
+    const stage = await screen.findByRole('group', {name: 'Sprite stage'})
+    await screen.findByRole('button', {name: /^Idle_1/})
     fireEvent.click(screen.getByRole('button', {name: 'Zoom in'}))
-    fireEvent.click(pan)
-    fireEvent.click(screen.getByRole('button', {name: 'Pan right'}))
+    fireEvent.keyDown(stage, {key: 'ArrowRight'})
     const reset = screen.getByRole('button', {name: 'Reset view to 100%'})
     expect(reset).toHaveTextContent('125%')
     expect(configure).toHaveBeenLastCalledWith(
@@ -259,25 +335,205 @@ describe('AwakenerDetailSprite', () => {
     expect(configure).toHaveBeenLastCalledWith(expect.objectContaining({framing: 'character'}))
   })
 
-  it('pans the live viewport with directional buttons and arrow keys', async () => {
+  it('pans, zooms, resets, plays, and switches clips from the focused stage', async () => {
     render(<AwakenerDetailSprite awakener={awakener} />)
+    await screen.findByRole('button', {name: /^Idle_1/})
+    const stage = screen.getByRole('group', {name: 'Sprite stage'})
+    expect(stage).toHaveAttribute('tabindex', '0')
+    expect(stage).toHaveAccessibleDescription(/arrow keys to pan/)
 
-    const trigger = await screen.findByLabelText('Pan sprite')
-    fireEvent.click(trigger)
-    const right = screen.getByRole('button', {name: 'Pan right'})
-    fireEvent.click(right)
+    const outsideKeydown = vi.fn()
+    window.addEventListener('keydown', outsideKeydown)
+    try {
+      fireEvent.keyDown(stage, {key: 'ArrowRight'})
+      fireEvent.keyDown(stage, {key: 'ArrowUp', shiftKey: true})
+      expect(outsideKeydown).not.toHaveBeenCalled()
+    } finally {
+      window.removeEventListener('keydown', outsideKeydown)
+    }
     expect(configure).toHaveBeenLastCalledWith(
-      expect.objectContaining({view: {zoom: 1, x: 40, y: 0}}),
+      expect.objectContaining({view: {zoom: 1, x: 40, y: -120}}),
+    )
+    fireEvent.keyDown(stage, {key: '+'})
+    expect(screen.getByRole('button', {name: 'Reset view to 100%'})).toHaveTextContent('125%')
+    fireEvent.keyDown(stage, {key: '0'})
+    expect(configure).toHaveBeenLastCalledWith(
+      expect.objectContaining({view: {zoom: 1, x: 0, y: 0}}),
     )
 
-    right.focus()
-    fireEvent.keyDown(right, {key: 'ArrowUp'})
-    expect(configure).toHaveBeenLastCalledWith(
-      expect.objectContaining({view: {zoom: 1, x: 40, y: -40}}),
+    const renderer = vi.mocked(createSpriteRenderer).mock.results.at(-1)?.value
+    fireEvent.keyDown(stage, {key: ' '})
+    expect(renderer?.togglePlaying).toHaveBeenCalledOnce()
+
+    fireEvent.keyDown(stage, {key: ']'})
+    expect(screen.getByRole('button', {name: /^PVPDefence/})).toHaveAttribute(
+      'aria-current',
+      'true',
     )
-    fireEvent.keyDown(right, {key: 'Escape'})
-    expect(trigger).toHaveFocus()
-    expect(trigger.closest('details')).not.toHaveAttribute('open')
+    fireEvent.keyDown(stage, {key: ']'})
+    expect(screen.getByRole('button', {name: /^Exalt/})).toHaveAttribute('aria-current', 'true')
+    fireEvent.keyDown(stage, {key: '['})
+    expect(screen.getByRole('button', {name: /^PVPDefence/})).toHaveAttribute(
+      'aria-current',
+      'true',
+    )
+  })
+
+  it('restores the clip, rail view, and skin after leaving and reopening the tab', async () => {
+    const skin = {label: 'Reviewed outfit', manifest: 'skins/B01/B01S01/manifest.json'}
+    vi.mocked(loadSpriteModel).mockResolvedValue({...spriteSource, skins: {B01S01: skin}})
+    vi.mocked(loadSpriteSkin).mockResolvedValue(spriteSource)
+    const first = render(<AwakenerDetailSprite awakener={awakener} />)
+    fireEvent.click(await first.findByRole('button', {name: /^Exalt/}))
+    fireEvent.click(first.getByLabelText('Skin (Default skin)'))
+    fireEvent.click(first.getByRole('button', {name: 'Reviewed outfit'}))
+    fireEvent.click(await first.findByRole('button', {name: /^Exalt/}))
+    fireEvent.click(first.getByRole('button', {name: /^Tools$/, pressed: false}))
+    first.unmount()
+
+    render(<AwakenerDetailSprite awakener={awakener} />)
+    expect(await screen.findByLabelText('Skin (Reviewed outfit)')).toBeInTheDocument()
+    expect(await screen.findByRole('button', {name: /^Exalt/})).toHaveAttribute(
+      'aria-current',
+      'true',
+    )
+    expect(screen.getByRole('button', {name: /^Tools$/, pressed: true})).toBeInTheDocument()
+  })
+
+  it('keeps the remembered clip when retrying a failed skin on reopen', async () => {
+    const skin = {label: 'Reviewed outfit', manifest: 'skins/B01/B01S01/manifest.json'}
+    vi.mocked(loadSpriteModel).mockResolvedValue({...spriteSource, skins: {B01S01: skin}})
+    vi.mocked(loadSpriteSkin)
+      .mockRejectedValueOnce(new Error('Unavailable'))
+      .mockResolvedValue(spriteSource)
+    writeSpriteViewerMemory(awakener.id, {skinId: 'B01S01', clipName: 'Exalt'})
+
+    render(<AwakenerDetailSprite awakener={awakener} />)
+    fireEvent.click(await screen.findByRole('button', {name: 'Retry'}))
+    expect(await screen.findByRole('button', {name: /^Exalt/})).toHaveAttribute(
+      'aria-current',
+      'true',
+    )
+  })
+
+  it('ignores wheel events over the toolbar while keeping wheel zoom on the focused stage', async () => {
+    render(<AwakenerDetailSprite awakener={awakener} />)
+    await screen.findByRole('button', {name: /^Idle_1/})
+    const stage = screen.getByRole('group', {name: 'Sprite stage'})
+    const background = screen.getByLabelText('Background (Default)')
+
+    background.focus()
+    expect(fireEvent.wheel(background, {deltaY: -120})).toBe(true)
+    expect(screen.getByRole('button', {name: 'Reset view to 100%'})).toHaveTextContent('100%')
+    stage.focus()
+    expect(fireEvent.wheel(stage, {deltaY: -120})).toBe(false)
+    expect(screen.getByRole('button', {name: 'Reset view to 100%'})).toHaveTextContent('120%')
+  })
+
+  it('toggles one-finger panning at fit and clears Move when resetting the view', async () => {
+    render(<AwakenerDetailSprite awakener={awakener} />)
+    await screen.findByRole('button', {name: /^Idle_1/})
+    const stage = screen.getByRole('group', {name: 'Sprite stage'})
+    const move = screen.getByRole('button', {name: 'Move'})
+    const reset = screen.getByRole('button', {name: 'Reset view to 100%'})
+    const touches = (clientX: number, clientY: number) => [
+      {identifier: 1, target: stage, clientX, clientY},
+    ]
+
+    fireEvent.touchStart(stage, {touches: touches(50, 50)})
+    expect(fireEvent.touchMove(stage, {touches: touches(70, 80)})).toBe(true)
+    fireEvent.touchEnd(stage, {touches: []})
+    expect(configure).toHaveBeenLastCalledWith(
+      expect.objectContaining({view: {zoom: 1, x: 0, y: 0}}),
+    )
+
+    fireEvent.click(move)
+    expect(move).toHaveAttribute('aria-pressed', 'true')
+    expect(stage).toHaveAttribute('data-touch-pan')
+    fireEvent.touchStart(stage, {touches: touches(50, 50)})
+    expect(fireEvent.touchMove(stage, {touches: touches(70, 80)})).toBe(false)
+    fireEvent.touchEnd(stage, {touches: []})
+    expect(configure).toHaveBeenLastCalledWith(
+      expect.objectContaining({view: {zoom: 1, x: 20, y: 30}}),
+    )
+
+    fireEvent.click(move)
+    expect(stage).not.toHaveAttribute('data-touch-pan')
+    expect(configure).toHaveBeenLastCalledWith(
+      expect.objectContaining({view: {zoom: 1, x: 20, y: 30}}),
+    )
+    fireEvent.click(move)
+    fireEvent.click(reset)
+    expect(move).toHaveAttribute('aria-pressed', 'false')
+    expect(configure).toHaveBeenLastCalledWith(
+      expect.objectContaining({view: {zoom: 1, x: 0, y: 0}}),
+    )
+
+    fireEvent.click(screen.getByRole('button', {name: 'Zoom in'}))
+    expect(stage).toHaveAttribute('data-touch-pan')
+    expect(move).toHaveAttribute('hidden')
+  })
+
+  it('offers Save again for matching export settings, framing, and paused poses', async () => {
+    const urlDescriptors = Object.getOwnPropertyDescriptors(URL)
+    URL.createObjectURL = () => 'blob:sprite'
+    URL.revokeObjectURL = () => undefined
+    const click = vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(() => undefined)
+    try {
+      render(<AwakenerDetailSprite awakener={awakener} />)
+      const rail = within(await screen.findByRole('complementary', {name: 'Sprite options'}))
+      fireEvent.click(rail.getByRole('button', {name: /^Tools$/}))
+      fireEvent.click(rail.getByRole('button', {name: 'Download PNG'}))
+
+      const again = await rail.findByRole('link', {name: 'Save again'})
+      expect(click).toHaveBeenCalledOnce()
+      expect(again).toHaveAttribute('download', 'Thais-Idle_1.png')
+      expect(rail.getByText(/PNG downloaded · 720 × 480 px/)).toBeInTheDocument()
+
+      const transparent = rail.getByRole('checkbox', {name: 'Transparent background'})
+      fireEvent.click(transparent)
+      expect(rail.queryByRole('link', {name: 'Save again'})).toBeNull()
+      fireEvent.click(transparent)
+      expect(rail.getByRole('link', {name: 'Save again'})).toBeInTheDocument()
+
+      const time = screen.getByRole('slider', {name: 'Animation time'})
+      fireEvent.change(time, {target: {value: '1'}})
+      expect(rail.queryByRole('link', {name: 'Save again'})).toBeNull()
+      fireEvent.change(time, {target: {value: '0'}})
+      expect(rail.getByRole('link', {name: 'Save again'})).toBeInTheDocument()
+
+      fireEvent.click(screen.getByRole('button', {name: 'Play animation'}))
+      expect(rail.queryByRole('link', {name: 'Save again'})).toBeNull()
+      fireEvent.click(screen.getByRole('button', {name: 'Pause animation'}))
+      expect(rail.getByRole('link', {name: 'Save again'})).toBeInTheDocument()
+
+      fireEvent.click(rail.getByRole('button', {name: /^Exalt/}))
+      expect(rail.queryByRole('link', {name: 'Save again'})).toBeNull()
+      fireEvent.click(rail.getByRole('button', {name: /^Idle_1/}))
+      expect(rail.getByRole('link', {name: 'Save again'})).toBeInTheDocument()
+
+      fireEvent.change(rail.getByRole('combobox', {name: 'Long edge'}), {target: {value: '256'}})
+      expect(rail.queryByRole('link', {name: 'Save again'})).toBeNull()
+
+      fireEvent.click(rail.getByRole('button', {name: /^ExSkill/}))
+      fireEvent.click(screen.getByRole('button', {name: 'Skill effects'}))
+      fireEvent.click(rail.getByRole('button', {name: 'Download PNG'}))
+      expect(await rail.findByRole('link', {name: 'Save again'})).toHaveAttribute(
+        'download',
+        'Thais-ExSkill.png',
+      )
+      fireEvent.click(screen.getByRole('button', {name: 'Fit whole scene'}))
+      expect(rail.queryByRole('link', {name: 'Save again'})).toBeNull()
+    } finally {
+      click.mockRestore()
+      for (const key of ['createObjectURL', 'revokeObjectURL'] as const) {
+        if (Object.hasOwn(urlDescriptors, key)) {
+          Object.defineProperty(URL, key, urlDescriptors[key])
+        } else {
+          Reflect.deleteProperty(URL, key)
+        }
+      }
+    }
   })
 
   it('keeps scene choices when opening a different awakener', async () => {
@@ -303,7 +559,7 @@ describe('AwakenerDetailSprite', () => {
       />,
     )
 
-    expect(await screen.findByText('No sprite is available for Vivian yet.')).toBeInTheDocument()
+    expect(await screen.findByText('No sprite for Vivian')).toBeInTheDocument()
     expect(createSpriteRenderer).not.toHaveBeenCalled()
   })
 

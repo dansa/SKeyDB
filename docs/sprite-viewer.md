@@ -33,11 +33,19 @@ and contains no editor activation key.
 
 Fullscreen keeps animation selection beside the playback controls. Select the
 zoom percentage or double-click the stage to reset zoom and pan. Pinch to zoom
-on a touchscreen. At 100%, a one-finger swipe scrolls the tab. The stage toolbar
-includes a skin picker for rigs with reviewed alternatives.
+on a touchscreen. At 100%, a one-finger swipe scrolls the tab. Toggle **Move**
+to drag the artwork at that zoom. Turning Move off keeps the artwork in its
+new position, and resetting the view also turns Move off. Above 100%, one
+finger pans the artwork. On narrow layouts, click or focus the stage before
+using the mouse wheel to zoom.
 
-Open Pan to move the artwork with directional buttons. Arrow keys also pan
-while focus is on those buttons, and Escape closes the controls.
+The stage toolbar includes a skin picker for rigs with reviewed alternatives
+and a background picker with named presets and a custom color. The current clip
+and skin are remembered when leaving and reopening the tab during the page
+session. The stage is keyboard-focusable: arrow keys pan (Shift pans faster),
+`+` and `-` zoom, `0` resets the view, Space or `K` toggles playback, and
+`[` and `]` switch animations. Escape closes an open stage menu before it
+closes the parent dialog.
 
 The default framing follows the character. Enable **Fit whole scene** when
 skill effects or sequence movement are active to frame their combined footprint.
@@ -50,7 +58,12 @@ flat extra-rig compositions and their authored timings. Unity materials,
 cinematic camera tracks, and unverified follow/target bindings are outside the
 preview.
 
-PNG snapshots use the current pose and distinguish transparent output from the
-selected background color. WebM is available in browsers that support recording
+The Tools surface contains Export and Parts. Export downloads the finished file
+automatically and only offers **Save again** while the current settings and
+scene still match that file. The default **Native** size is estimated from the
+rig’s atlas detail and framed bounds, not from the browser viewport. PNG
+snapshots use the current pose and distinguish transparent output from the
+selected background color. For PNG, **Save again** is available while playback
+is paused on the exported pose. WebM is available in browsers that support recording
 a canvas to that format. It records one loop at 1× independently of the
 preview’s playback speed.

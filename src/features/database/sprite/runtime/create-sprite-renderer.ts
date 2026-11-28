@@ -10,8 +10,9 @@ import type {SpriteModelSource} from '../sprite-assets'
 import {
   getSpriteClipDuration,
   getSpriteExportDimensions,
+  getSpriteExportSceneKey,
   type SpriteEffectsStatus,
-  type SpriteExportSize,
+  type SpriteExportState,
   type SpritePlayback,
   type SpriteRenderer,
   type SpriteScene,
@@ -55,7 +56,7 @@ export function createSpriteRenderer(
   const extraAssets = new Map<string, ReturnType<typeof loadExtraRigs>>()
   const settledExtras = new Map<string, Awaited<ReturnType<typeof loadExtraRigs>>>()
   const boundsCache = new Map<string, ReturnType<typeof measure>>()
-  const exportSizeListeners = new Set<() => void>()
+  const exportStateListeners = new Set<() => void>()
   const mime = getWebmMime()
   // A parked mouth attachment sits far outside Doll: Inferno’s body.
   const ignoredFitSlot = ingameId === 'C02EX' ? 'Bu_zui_a2' : undefined
@@ -66,7 +67,7 @@ export function createSpriteRenderer(
   let fitBody: Skeleton | undefined
   let scene: SpriteScene | undefined
   let fit: ReturnType<typeof measure> | undefined
-  let exportSize: SpriteExportSize | undefined
+  let exportState: SpriteExportState | undefined
   let frame = 0
   let lastFrameTime: number | undefined
   let lastReported = 0
@@ -82,6 +83,10 @@ export function createSpriteRenderer(
       isPlaying,
       speed,
     })
+    const pausedTime = isPlaying ? null : time
+    if (exportState && exportState.pausedTime !== pausedTime) {
+      publishExportState({...exportState, pausedTime})
+    }
   }
 
   function fail() {
@@ -261,7 +266,7 @@ export function createSpriteRenderer(
         settledExtras.set(name, result)
         if (scene?.clip.name === name && scene.options.effects) {
           fitScene()
-          invalidateExportSize()
+          invalidateExportState()
           events.onEffectsStatus('ready')
           schedule()
         }
@@ -333,13 +338,28 @@ export function createSpriteRenderer(
     })
   }
 
-  function invalidateExportSize() {
-    exportSize = exportSizeListeners.size ? measureExportSize() : undefined
-    for (const listener of exportSizeListeners) listener()
+  function measureExportState(): SpriteExportState | undefined {
+    if (!scene) return
+    const recommendedSize = measureExportSize()
+    if (!recommendedSize) return
+    return {
+      recommendedSize,
+      sceneKey: getSpriteExportSceneKey(scene),
+      pausedTime: isPlaying ? null : time,
+    }
+  }
+
+  function publishExportState(next: SpriteExportState | undefined) {
+    exportState = next
+    for (const listener of exportStateListeners) listener()
+  }
+
+  function invalidateExportState() {
+    publishExportState(exportStateListeners.size ? measureExportState() : undefined)
   }
 
   function initialiseExport(options: Parameters<SpriteRenderer['snapshot']>[0]) {
-    const size = exportSize ?? measureExportSize()
+    const size = exportState?.recommendedSize ?? measureExportSize()
     if (!size || disposed || failed) throw new Error('The sprite is unavailable for export')
     const {width, height} = getSpriteExportDimensions(size, options.longEdge)
     const output = createOutput(gl, {width, height}, options.background)
@@ -385,7 +405,7 @@ export function createSpriteRenderer(
       try {
         if (changedBounds) fitScene()
         if (changedEffects) refreshEffects(next.options.effects ? name : undefined)
-        if (changedExport) invalidateExportSize()
+        if (changedExport) invalidateExportState()
         report()
         schedule()
       } catch {
@@ -409,12 +429,12 @@ export function createSpriteRenderer(
       speed = next
       report()
     },
-    readExportSize: () => exportSize,
-    subscribeExportSize(listener) {
-      exportSizeListeners.add(listener)
-      exportSize ??= measureExportSize()
+    readExportState: () => exportState,
+    subscribeExportState(listener) {
+      exportStateListeners.add(listener)
+      exportState ??= measureExportState()
       return () => {
-        exportSizeListeners.delete(listener)
+        exportStateListeners.delete(listener)
       }
     },
     async snapshot(options) {

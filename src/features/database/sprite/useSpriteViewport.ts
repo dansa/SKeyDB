@@ -63,13 +63,20 @@ export function useSpriteViewport(ready: boolean) {
   const mouseDrag = useRef<(Point & {pointerId: number}) | undefined>(undefined)
   const touchDrag = useRef<TouchGesture>(undefined)
   const [view, setView] = useState(FITTED_VIEW)
+  const [isMoveMode, setIsMoveMode] = useState(false)
+  const canPanWithTouch = isMoveMode || view.zoom > 1
 
   function setZoom(multiplier: number) {
     setView((previous) => ({...previous, zoom: clampZoom(previous.zoom * multiplier)}))
   }
 
   function fit() {
+    setIsMoveMode(false)
     setView(FITTED_VIEW)
+  }
+
+  function toggleMoveMode() {
+    setIsMoveMode((previous) => !previous)
   }
 
   function panBy(x: number, y: number) {
@@ -108,7 +115,15 @@ export function useSpriteViewport(ready: boolean) {
 
   const zoomWithWheel = useEffectEvent((event: WheelEvent, stage: HTMLDivElement) => {
     if (!ready || event.ctrlKey || event.metaKey || event.shiftKey) return
-    if (getComputedStyle(stage).getPropertyValue('--sprite-wheel-zoom').trim() !== 'enabled') return
+    if (!isStageSurface(event.target, stage)) return
+    // In the stacked layout the wheel scrolls the tab until the stage is clicked or focused.
+    const engaged = document.activeElement === stage
+    if (
+      !engaged &&
+      getComputedStyle(stage).getPropertyValue('--sprite-wheel-zoom').trim() !== 'enabled'
+    ) {
+      return
+    }
     const deltaMode = event.deltaMode
     const deltaY = event.deltaY
     if (deltaY === 0 || Math.abs(event.deltaX) > Math.abs(deltaY)) return
@@ -132,7 +147,7 @@ export function useSpriteViewport(ready: boolean) {
     if (!ready || !previous || !next || previous.ids !== next.ids || !event.cancelable) return
 
     const pinch = previous.distance > 0 && next.distance > 0
-    if (!pinch && view.zoom <= 1) return
+    if (!pinch && !canPanWithTouch) return
     event.preventDefault()
     const bounds = canvasRef.current?.getBoundingClientRect() ?? stage.getBoundingClientRect()
     const centerX = bounds.left + bounds.width / 2
@@ -157,7 +172,7 @@ export function useSpriteViewport(ready: boolean) {
       moveTouch(event, stage)
     }
 
-    // One finger can scroll the page at Fit. Two fingers take over the sprite viewport.
+    // One finger scrolls at Fit outside Move mode. Two fingers control the sprite viewport.
     stage.addEventListener('wheel', handleWheel, {passive: false})
     stage.addEventListener('touchstart', trackTouches, {passive: true})
     stage.addEventListener('touchend', trackTouches, {passive: true})
@@ -174,14 +189,17 @@ export function useSpriteViewport(ready: boolean) {
 
   return {
     canvasRef,
+    canPanWithTouch,
     endPan,
     fit,
     fitOnDoubleClick,
+    isMoveMode,
     pan,
     panBy,
     setZoom,
     stageRef,
     startPan,
+    toggleMoveMode,
     view,
   }
 }
