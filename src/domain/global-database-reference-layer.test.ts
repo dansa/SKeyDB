@@ -73,7 +73,7 @@ describe('hydrateGlobalDatabaseReferenceInfo', () => {
     })
     expect(
       resolveDatabaseReferenceInfoById(layer, 'theophany-surge-extra-hits')?.description,
-    ).toContain('3–15 hits')
+    ).toContain('3-15 hits')
   })
 
   it.each([

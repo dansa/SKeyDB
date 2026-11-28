@@ -124,7 +124,7 @@ export interface DatabaseDetailRecordByKind {
   wheel: WheelFullRecord
   posse: PosseFullRecord & {ownerFormSkills?: DerivedSkillRecord[]}
   covenant: CovenantFullRecord
-  relic: PublicRelicRecord
+  relic: PublicRelicRecord & {ownerFormSkills?: DerivedSkillRecord[]}
   orison: PublicOrisonRecord
 }
 
@@ -327,7 +327,13 @@ async function loadCovenantDetailRecord(id: string) {
 
 async function loadRelicDetailRecord(id: string) {
   const {loadRelicRecordById} = await import('@/domain/relics')
-  return loadRelicRecordById(id)
+  const record = await loadRelicRecordById(id)
+  if (!record?.ownerAwakenerId) return record
+  const {loadPublicAwakenerFormSkillsById} = await import('@/domain/public-detail-record-adapters')
+  const ownerFormSkills = await loadPublicAwakenerFormSkillsById(record.ownerAwakenerId).catch(
+    () => [],
+  )
+  return ownerFormSkills.length ? {...record, ownerFormSkills} : record
 }
 
 async function loadOrisonDetailRecord(id: string) {
@@ -538,6 +544,7 @@ export const dbDetailRegistry: DatabaseDetailRegistry = {
         onSelectAwakener={(awakener) => {
           selectReference('awakener', lookup, navigationPort, awakener)
         }}
+        ownerFormSkills={record.ownerFormSkills}
         selectedVariantId={item.variantId}
       />
     ),

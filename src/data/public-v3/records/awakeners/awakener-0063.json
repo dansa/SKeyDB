@@ -68,6 +68,11 @@
           {
             "key": "rebirth",
             "title": "Rebirth",
+            "intro": "Base values use the selected stats, before rebirth bonuses.",
+            "reference": {
+              "name": "Theophany",
+              "aliases": ["Tulu: Theophany"]
+            },
             "entries": [
               {
                 "key": "dei-gratia",
@@ -78,90 +83,89 @@
               {
                 "key": "rebirth-bonuses",
                 "title": "Rebirth bonuses",
-                "descriptionTemplate": "Each {Erosion} stack removed at rebirth grants +80% Max HP.\nEach permanent Silver Relic grants +15% ATK and +3% DEF; other permanent Relics count as two.\nEach {Etched Memory} at rebirth independently increases {Fixed DMG} multipliers by 2.5%, and {Temporary STR} reduction, {Tentacle DMG}, and Shield multipliers by 0.5% each.\nFor every six skill levels gained on Godking, all Theophany abilities gain one level.",
+                "descriptionTemplate": "Each {Erosion} stack cleared at rebirth grants +80% Max HP.\nEach permanent Silver Relic grants +15% ATK and +3% DEF; other permanent Relics count as two.\nEach {Etched Memory} at rebirth independently increases {Fixed DMG} multipliers by 2.5%, and {Temporary STR} reduction, {Tentacle DMG}, and Shield multipliers by 0.5% each.\nFor every six skill levels gained on Godking, all Theophany abilities gain one level.",
                 "descriptionArgs": {}
               }
-            ],
-            "intro": "Base values use the selected stats, before combat bonuses from Relics, {Erosion}, or {Etched Memory}.",
-            "reference": {
-              "name": "Theophany",
-              "aliases": ["Tulu: Theophany"]
-            }
+            ]
           },
           {
             "key": "asterisms",
             "title": "Asterisms & Orbits",
+            "intro": "Your deck is replaced by 45 Asterisms: three copies of each type (Antares, Scutum, and Pleiades) at every Brilliance rank from I to V. Draw four at turn start. Play them in order into three slots called Orbits. Cards in slots 1, 2, and 3 resolve one, two, and three times respectively. Filling all three triggers {Stars Surge} and ends your turn.",
+            "reference": {
+              "name": "Asterisms",
+              "aliases": ["Asterism", "Asterism Dominion", "Orbits"]
+            },
             "entries": [
               {
                 "key": "brilliance",
                 "title": "Brilliance",
-                "descriptionTemplate": "The number on an Asterism, I to V. Scutum III is a Scutum with Brilliance 3. Match three numbers or make a run of three to give {Stars Surge} extra hits. Runs work in any play order.",
+                "descriptionTemplate": "An Asterism's rank, I to V. Scutum III has Brilliance 3. Match three ranks or make a run of three to give {Stars Surge} extra hits. Runs work in any play order.",
                 "descriptionArgs": {}
               },
               {
                 "key": "antares",
+                "cost": "0",
                 "title": "Antares",
-                "descriptionTemplate": "Deals [FixedDamage:Arg1] {Fixed DMG}.",
+                "descriptionTemplate": "Deal [FixedDamage:Arg3] {Fixed DMG}.",
                 "descriptionArgs": {
-                  "Arg1": {
+                  "Arg3": {
                     "kind": "scaling",
                     "values": ["480", "576", "672", "768", "864", "960"],
                     "stat": "ATK",
                     "suffix": "%"
                   }
-                },
-                "cost": "0"
+                }
               },
               {
                 "key": "scutum",
+                "cost": "0",
                 "title": "Scutum",
-                "descriptionTemplate": "Deals [FixedDamage:Arg1] {Fixed DMG} and temporarily reduces all enemies' {STR} by [Exhaustion:Arg2].",
+                "descriptionTemplate": "Deal [FixedDamage:Arg3] {Fixed DMG}, and temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg4].",
                 "descriptionArgs": {
-                  "Arg1": {
+                  "Arg3": {
                     "kind": "scaling",
                     "values": ["360", "432", "504", "576", "648", "720"],
                     "stat": "ATK",
                     "suffix": "%"
                   },
-                  "Arg2": {
+                  "Arg4": {
                     "kind": "scaling",
                     "values": ["9", "10.8", "12.6", "14.4", "16.2", "18"],
                     "stat": "DEF",
                     "suffix": "%"
                   }
-                },
-                "cost": "0"
+                }
               },
               {
                 "key": "pleiades",
+                "cost": "0",
                 "title": "Pleiades",
-                "descriptionTemplate": "Deals [FixedDamage:Arg1] {Fixed DMG} and adds [TentaclePower:Arg2] to the team's {Tentacle DMG} stat.",
+                "descriptionTemplate": "Deal [FixedDamage:Arg3] {Fixed DMG}, {Tentacle DMG} +[TentaclePower:Arg4].",
                 "descriptionArgs": {
-                  "Arg1": {
+                  "Arg3": {
                     "kind": "scaling",
                     "values": ["240", "288", "336", "384", "432", "480"],
                     "stat": "ATK",
                     "suffix": "%"
                   },
-                  "Arg2": {
+                  "Arg4": {
                     "kind": "scaling",
                     "values": ["1.5", "1.8", "2.1", "2.4", "2.7", "3"],
                     "stat": "DEF",
                     "suffix": "%"
                   }
-                },
-                "cost": "0"
+                }
               }
-            ],
-            "intro": "Your deck is replaced by 45 Asterisms: three copies of each type at each {Brilliance}. Draw four at the start of each turn. Play them for free into three slots called Orbits. Cards in slots 1, 2, and 3 resolve one, two, and three times respectively. Filling all three slots triggers {Stars Surge} and ends your turn.",
-            "reference": {
-              "name": "Asterisms",
-              "aliases": ["Asterism", "Asterism Dominion", "Orbits"]
-            }
+            ]
           },
           {
             "key": "surge",
             "title": "Stars Surge",
+            "intro": "As Theophany: fill all three {Orbits} to trigger this {Pursuit} and end your turn. After {Morimens}: a random six-hit Surge fires at turn start without ending your turn.",
+            "reference": {
+              "name": "Stars Surge"
+            },
             "entries": [
               {
                 "key": "pursuit",
@@ -179,13 +183,13 @@
               {
                 "key": "extra-hits",
                 "title": "Extra hits",
-                "descriptionTemplate": "Numbers ({Brilliance}): three in a row (I, II, III in any order) add 3 hits; three of the same number add 6.\nTypes: three different types add 3 hits; three of the same type add 6.\nNumber and type bonuses stack, for 3–15 hits from the three cards. Antares III, Scutum I, and Pleiades II give 9 hits: 3 base, 3 for the run, and 3 for different types.",
+                "descriptionTemplate": "Ranks ({Brilliance}): three in a row (I, II, III in any order) add 3 hits; three of the same rank add 6.\nTypes: three different types add 3 hits; three of the same type add 6.\nRank and type bonuses stack, for 3-15 hits before outside bonuses. Antares III, Scutum I, and Pleiades II give 9 hits: 3 base, 3 for the run, and 3 for different types.",
                 "descriptionArgs": {}
               },
               {
                 "key": "per-hit",
                 "title": "Per-hit effects",
-                "descriptionTemplate": "{Antares}: add [FixedDamage:Arg1] {Fixed DMG} to the hit.\n{Scutum}: temporarily reduce all enemies' {STR} by [Exhaustion:Arg2].\n{Pleiades}: add [TentaclePower:Arg3] to the team's {Tentacle DMG} stat. This bonus stacks across hits and lasts for the rest of the battle.",
+                "descriptionTemplate": "Each {Antares} adds [FixedDamage:Arg1] {Fixed DMG} to the hit. Each {Scutum} temporarily reduces all enemies' {STR} by [Exhaustion:Arg3]. Each {Pleiades} adds [TentaclePower:Arg4] to the team's {Tentacle DMG} stat for the rest of the battle.",
                 "descriptionArgs": {
                   "Arg1": {
                     "kind": "scaling",
@@ -193,13 +197,13 @@
                     "stat": "ATK",
                     "suffix": "%"
                   },
-                  "Arg2": {
+                  "Arg3": {
                     "kind": "scaling",
                     "values": ["3", "3.6", "4.2", "4.8", "5.4", "6"],
                     "stat": "DEF",
                     "suffix": "%"
                   },
-                  "Arg3": {
+                  "Arg4": {
                     "kind": "scaling",
                     "values": ["0.5", "0.6", "0.7", "0.8", "0.9", "1"],
                     "stat": "DEF",
@@ -210,13 +214,14 @@
               {
                 "key": "matching-types",
                 "title": "Same-type effects",
-                "descriptionTemplate": "Three Antares add [Arg1]% of the team's {Tentacle DMG} to each hit as {Fixed DMG}. Three Scutum grant [Block:Arg2] Shield; three Pleiades independently increase Stars Surge's {Fixed DMG} by 2%.",
+                "descriptionTemplate": "Three Antares add [Arg5]% of the team's {Tentacle DMG} to each hit as {Fixed DMG}. Three Scutum grant [Block:Arg6] Shield per hit. With three Pleiades, each hit increases the Fixed DMG multiplier of subsequent Stars Surge hits by 2 percentage points for the rest of the battle.",
                 "descriptionArgs": {
-                  "Arg1": {
+                  "Arg5": {
                     "kind": "scaling",
-                    "values": ["150", "180", "210", "240", "270", "300"]
+                    "values": ["150", "180", "210", "240", "270", "300"],
+                    "suffix": "%"
                   },
-                  "Arg2": {
+                  "Arg6": {
                     "kind": "scaling",
                     "values": ["9", "10.8", "12.6", "14.4", "16.2", "18"],
                     "stat": "DEF",
@@ -224,64 +229,60 @@
                   }
                 }
               }
-            ],
-            "intro": "As Theophany: fill all three {Orbits} to trigger this {Pursuit} and end your turn. After {Morimens}: a random six-hit Surge fires at the start of each turn. It does not end your turn.",
-            "reference": {
-              "name": "Stars Surge"
-            }
+            ]
           },
           {
             "key": "runes",
             "title": "Runes",
+            "intro": "At turn start, add two random Runes to your hand. Generated Buff Cards and Buff Card options become random Runes added directly to your hand. Runes do not enter the draw or discard pile. Each costs 5 {Etched Memory} and has {Aftershock}: gain 1 {Etched Memory}.",
+            "reference": {
+              "name": "Runes",
+              "aliases": ["Rune", "Set in Stone"]
+            },
             "entries": [
               {
                 "key": "alter",
                 "title": "Alter",
-                "descriptionTemplate": "This turn, change each Asterism in hand to a random different type without changing its {Brilliance}.",
+                "descriptionTemplate": "All {Asterisms} in hand randomly change into other {Asterisms} of the same {Brilliance} this turn.",
                 "descriptionArgs": {}
               },
               {
                 "key": "gleam",
                 "title": "Gleam",
-                "descriptionTemplate": "Raise the {Brilliance} of Asterisms in hand by one this turn.",
+                "descriptionTemplate": "All {Asterisms} in hand gain +1 {Brilliance} this turn.",
                 "descriptionArgs": {}
               },
               {
                 "key": "dim",
                 "title": "Dim",
-                "descriptionTemplate": "Lower the {Brilliance} of Asterisms in hand by one this turn.",
+                "descriptionTemplate": "All {Asterisms} in hand gain -1 {Brilliance} this turn.",
                 "descriptionArgs": {}
               },
               {
                 "key": "herald",
                 "title": "Herald",
-                "descriptionTemplate": "Discover three Runes. Add one to your hand and set its cost to 0.",
+                "descriptionTemplate": "{Discover} 3 {Runes}, choose 1 to add to your hand and set its cost to 0.",
                 "descriptionArgs": {}
               },
               {
                 "key": "beckon",
                 "title": "Beckon",
-                "descriptionTemplate": "Draw two {Asterisms}.",
+                "descriptionTemplate": "Draw 2 {Asterisms}.",
                 "descriptionArgs": {}
               },
               {
                 "key": "expand",
                 "title": "Expand",
-                "descriptionTemplate": "Gain three different random Runes.",
+                "descriptionTemplate": "Gain 3 different random {Runes}.",
                 "descriptionArgs": {}
               },
               {
                 "key": "recast",
                 "title": "Recast",
-                "descriptionTemplate": "Clear the {Orbits}, discard your hand, draw four Asterisms, and gain two different random Runes.",
+                "descriptionTemplate": "Clear the Orbit, discard your entire hand, draw 4 {Asterisms}, and randomly obtain 2 different {Runes}.",
                 "descriptionArgs": {}
               }
-            ],
-            "intro": "Add two random Runes to your hand at the start of each turn. Generated Buff Cards and Buff Card options become random Runes added directly to your hand. Runes do not enter the draw or discard pile. Each costs 5 {Etched Memory} and has {Aftershock}: gain 1 {Etched Memory}.",
-            "reference": {
-              "name": "Runes",
-              "aliases": ["Rune", "Set in Stone"]
-            }
+            ]
           },
           {
             "key": "departure",
@@ -289,8 +290,8 @@
             "entries": [
               {
                 "key": "morimens",
+                "descriptionTemplate": "When Theophany reaches 0 HP or his six-turn countdown ends, deal [FixedDamage:Arg1] {Fixed DMG} to all enemies.\nThe other Awakeners return and Tulu leaves the battle. Restore the original deck, fully heal the team, and restore Relics, Arithmetica, Keyflare, and temporarily disabled buffs and Realm effects.",
                 "title": "Morimens",
-                "descriptionTemplate": "When Theophany reaches 0 HP or at the start of the turn after six turns elapse, deal [FixedDamage:Arg1] {Fixed DMG} to all enemies.\nThe other Awakeners return and Tulu leaves the battle. Restore the original deck, fully heal the team, and restore Relics, Arithmetica, Keyflare, and temporarily disabled buffs and Realm effects.",
                 "descriptionArgs": {
                   "Arg1": {
                     "kind": "scaling",
@@ -301,7 +302,7 @@
                 },
                 "upgrade": {
                   "slot": "E3",
-                  "descriptionTemplate": "When Theophany reaches 0 HP or at the start of the turn after six turns elapse, deal [FixedDamage:Arg1] {Fixed DMG} and inflict {Fainted} on all enemies.\nThe other Awakeners return and Tulu leaves the battle. Restore the original deck, fully heal the team, and restore Relics, Arithmetica, Keyflare, and temporarily disabled buffs and Realm effects.",
+                  "descriptionTemplate": "When Theophany reaches 0 HP or his six-turn countdown ends, deal [FixedDamage:Arg1] {Fixed DMG} and inflict {Fainted} on all enemies.\nThe other Awakeners return and Tulu leaves the battle. Restore the original deck, fully heal the team, and restore Relics, Arithmetica, Keyflare, and temporarily disabled buffs and Realm effects.",
                   "descriptionArgs": {
                     "Arg1": {
                       "kind": "scaling",
@@ -315,7 +316,7 @@
               {
                 "key": "after-departure",
                 "title": "After Departure",
-                "descriptionTemplate": "A random {Stars Surge} fires automatically at the start of each turn after {Morimens}. It gets the 3 base hits and 3 extra for consecutive {Brilliance}, with no bonus hits from Asterism types. It does not end your turn.",
+                "descriptionTemplate": "At turn start after {Morimens}, a random {Stars Surge} triggers automatically. It has 3 base hits and 3 extra for consecutive {Brilliance}, without a type combo. It does not end your turn. The {Dimensional Image: Tulu: Godking} replaces that combination with equal ranks of three different types.",
                 "descriptionArgs": {}
               }
             ]
@@ -325,27 +326,27 @@
           {
             "key": "enlightens",
             "title": "Enlightens",
+            "intro": "Theophany's E1-E3 unlock with Godking's corresponding Enlightens.",
             "entries": [
               {
                 "key": "e1",
                 "title": "E1 · By This Flesh, I Endure",
-                "descriptionTemplate": "{Fixed DMG} multiplier +30%, plus 2% per point of Aliemus Regen from Godking, his Wheel, and his Covenant.",
+                "descriptionTemplate": "Tulu: Theophany's {Fixed DMG} multiplier increases by 30%, plus 2% per Aliemus Regen Lv. from Godking, his Wheel of Destiny, and his Covenant.",
                 "descriptionArgs": {}
               },
               {
                 "key": "e2",
                 "title": "E2 · By These Stars, I Kindle",
-                "descriptionTemplate": "{Turn Unique}: After playing two {Asterisms}, the next {Rune} that turn costs 2 less {Etched Memory}.",
+                "descriptionTemplate": "{Turn Unique}: After playing 2 {Asterisms}, the next {Rune} played this turn costs 2 fewer {Etched Memory} stacks.",
                 "descriptionArgs": {}
               },
               {
                 "key": "e3",
                 "title": "E3 · By This Stele, I Ordain",
-                "descriptionTemplate": "{Morimens} deals triple damage and inflicts {Fainted} on all enemies.",
+                "descriptionTemplate": "{Morimens} deals triple DMG and inflicts {Fainted} on all enemies.",
                 "descriptionArgs": {}
               }
-            ],
-            "intro": "Theophany's E1–E3 unlock with Godking's corresponding Enlightens."
+            ]
           },
           {
             "key": "talents",
@@ -353,8 +354,8 @@
             "entries": [
               {
                 "key": "soulforge-aptitude",
+                "descriptionTemplate": "Only active in {Astral Reign} stages.\nCON, ATK, and DEF +[Arg1]%. Gain [Arg2] Keyflare after playing {Gnosis Rouse} for the first time.\nIncreases the bonuses per {Etched Memory} stack by [Arg3]%. With 1/2/3 other Lemurian Awakeners, each Awakener gains [Arg6]/[Arg7]/[Arg8] Aliemus whenever {Stars Surge} triggers after Tulu leaves the battle.",
                 "title": "Soulforge Aptitude",
-                "descriptionTemplate": "Only active in {Astral Reign} stages.\nCON, ATK, and DEF +[Arg1]%. Gain [Arg2] Keyflare after playing {Gnosis Rouse} for the first time.\nIncreases the bonuses per {Etched Memory} stack by [Arg3]%. With 1/2/3 other Lemuria Awakeners, each Awakener gains [Arg6]/[Arg7]/[Arg8] Aliemus whenever {Stars Surge} triggers after Tulu leaves the battle.",
                 "descriptionArgs": {
                   "Arg1": {
                     "kind": "linear",

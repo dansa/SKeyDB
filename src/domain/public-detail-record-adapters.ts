@@ -638,6 +638,8 @@ export async function loadPublicAwakenerDetailById(
 export async function loadPublicAwakenerFormSkillsById(awakenerId: string) {
   const publicId = resolvePublicAwakenerId(awakenerId)
   if (!publicId) return []
+  const owner = getPublicAwakenerCatalogRecords().find((record) => record.id === publicId)
+  if (owner?.hasAlternateForms !== true) return []
   const record = await loadPublicRecord('awakeners', publicId)
   if (!record) return []
   const {forms, numericId} = parsePublicDetailRecord('awakeners', record)

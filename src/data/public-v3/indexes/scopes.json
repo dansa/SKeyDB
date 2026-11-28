@@ -71,7 +71,7 @@
       "idPrefix": "talent",
       "capabilities": ["catalog", "detailRecord", "snapshot"],
       "searchable": false,
-      "recordCount": 237
+      "recordCount": 239
     },
     {
       "scope": "enlightens",
@@ -169,7 +169,7 @@
       "idPrefix": "talent",
       "capabilities": ["catalog", "detailRecord", "snapshot"],
       "searchable": false,
-      "recordCount": 237
+      "recordCount": 239
     },
     "enlightens": {
       "scope": "enlightens",

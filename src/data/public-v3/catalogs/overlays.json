@@ -2205,6 +2205,9 @@
         "slug": "erosion",
         "canonicalPath": "/database/awakeners/tulu-godking/overlays/erosion"
       },
+      "assets": {
+        "icon": "asset-overlay.tulu-godking.erosion-icon"
+      },
       "ownerAwakenerId": "awakener-0063",
       "ownerAwakenerName": "Tulu: Godking",
       "overlayType": "mechanic",

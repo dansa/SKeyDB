@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "talents",
   "kind": "talent",
-  "recordCount": 237,
+  "recordCount": 239,
   "records": [
     {
       "kind": "talent",
@@ -3068,6 +3068,33 @@
       "ownerAwakenerName": "Tulu: Godking",
       "family": "soulforge_aptitude",
       "maxLevel": 10
+    },
+    {
+      "kind": "talent",
+      "id": "talent.tulu-godking.gnostic-potential",
+      "name": "Gnostic Potential",
+      "route": {
+        "slug": "gnostic-potential",
+        "canonicalPath": "/database/awakeners/tulu-godking/talents/gnostic-potential"
+      },
+      "ownerAwakenerId": "awakener-0063",
+      "ownerAwakenerName": "Tulu: Godking",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "defaultMaxed": true
+    },
+    {
+      "kind": "talent",
+      "id": "talent.tulu-godking.madness-omen",
+      "name": "Madness Omen",
+      "route": {
+        "slug": "madness-omen",
+        "canonicalPath": "/database/awakeners/tulu-godking/talents/madness-omen"
+      },
+      "ownerAwakenerId": "awakener-0063",
+      "ownerAwakenerName": "Tulu: Godking",
+      "family": "madness_omen",
+      "maxLevel": 12
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 3,
   "gameDataVersion": "compiled-sha256-66bca2ac948abe8b",
-  "generatedAt": "2026-11-28T14:01:10Z",
-  "buildId": "public-v3-sha256-2ff9d4cdfc1b585e",
+  "generatedAt": "2026-11-28T15:20:43Z",
+  "buildId": "public-v3-sha256-801a1e9b65de21b7",
   "build": {
     "gameDataVersion": "compiled-sha256-66bca2ac948abe8b",
-    "recordCount": 2105,
+    "recordCount": 2107,
     "scopes": [
       "awakeners",
       "wheels",
@@ -74,7 +74,7 @@
       "kind": "talent",
       "catalog": "catalogs/talents.json",
       "recordPattern": "records/talents/{id}.json",
-      "count": 237
+      "count": 239
     },
     "enlightens": {
       "kind": "enlighten",
@@ -123,8 +123,8 @@
       "sha256": "051415f92022be9fab49efffc436c7dc280a8875cec68f7d9c96b42e24a84d53"
     },
     "catalogs/awakeners.json": {
-      "bytes": 89954,
-      "sha256": "6b9a30cef08a8285c76df337d0ff36cf8f8f9989a5692bf1bfa58e6366b61e4b"
+      "bytes": 90029,
+      "sha256": "e5b4303ddb8457e254eda2b5fbcfc0357f64177643b0be352f06e35e3108573a"
     },
     "catalogs/covenants.json": {
       "bytes": 8433,
@@ -143,8 +143,8 @@
       "sha256": "cf4f0c75196f0cb8a7965ada9a2da9f5b4fec602792cb81ee15110d27503a341"
     },
     "catalogs/overlays.json": {
-      "bytes": 66280,
-      "sha256": "b5f03d369cd16e7b77b07cab80e2cd0706e38e92768bb3bca0afc03585b4044f"
+      "bytes": 66365,
+      "sha256": "5d927239d59eb31af2deb5d612adc51fd61d98a5d3b85cad8b6fad13cb1f3e2c"
     },
     "catalogs/posses.json": {
       "bytes": 35522,
@@ -159,16 +159,16 @@
       "sha256": "221a20cb8b4338a46f9d39dd8b8d1bc7f450028a9d736d20129370bf436440c1"
     },
     "catalogs/talents.json": {
-      "bytes": 93132,
-      "sha256": "c0f0a76099e4ff958fc98c8addf0742113203947b289a7a684f170205a88ad75"
+      "bytes": 93970,
+      "sha256": "decc4af66a50af9f5527663771dc056856ea830f3a0f3b4e65f4b2014db34b64"
     },
     "catalogs/wheels.json": {
       "bytes": 85554,
       "sha256": "fe1d391072a93dba421ae6039e7924313356a5089b48ef844c69078931396853"
     },
     "indexes/assets.json": {
-      "bytes": 513513,
-      "sha256": "e5c1aaef9cf12c540ac636e68957453837fcb769b9cb6e0613deb92f4f9f3fff"
+      "bytes": 514077,
+      "sha256": "521f304a1c5a07b71c02a30dcba8361e855579abec1e6883559f73f5d5de3bd2"
     },
     "indexes/builder-catalog.json": {
       "bytes": 24990,
@@ -179,32 +179,32 @@
       "sha256": "c42c746f7857676a01575e3a29ced654553ff882e56a3737a6d73decf435128c"
     },
     "indexes/entities.json": {
-      "bytes": 893921,
-      "sha256": "a07685716b9d15f0b7d8c81d0238fc6b81cdcd394ea6f9758ac6b38118e411d3"
+      "bytes": 895010,
+      "sha256": "d2812236cd5780e6639e28ec1029b09349f83c87c7d4920811058a908cf7757f"
     },
     "indexes/facets.json": {
       "bytes": 66021,
       "sha256": "23c9f64bf74632c160193c4a8fc837ab62c988f42d1db60114d15775ab988d5c"
     },
     "indexes/references.json": {
-      "bytes": 255605,
-      "sha256": "a41546a37cd0a1b3a835349d7499de4d1d95b5d786b0edbe7cc7ff28d32a4a9a"
+      "bytes": 255794,
+      "sha256": "84c4149794586310bd43350f51dbb45a2ebc7b02e12571c0bd63ed1baeda9018"
     },
     "indexes/relationships.json": {
-      "bytes": 284730,
-      "sha256": "b5288f77fb4a8fda426c2df9eccf17c10b846b10c40129d8bf88ece5bd5f3c35"
+      "bytes": 285133,
+      "sha256": "bf6e413f08a4ef4ebcfedd6ae262e76105327e489ec7639dec9c2eca4261fa5e"
     },
     "indexes/relic-sets.json": {
       "bytes": 8388,
       "sha256": "0164b0512ec10dbcea627ad4fa4a027fc1ba7251aac1ad502d6a9f58f83d8997"
     },
     "indexes/routes.json": {
-      "bytes": 481922,
-      "sha256": "820df5fc2871481b7f71aff78dca71054cda1d241ee4b1010ef0e6e8e1a14073"
+      "bytes": 482430,
+      "sha256": "3bf5c3a0e7c4fdb13cad00bc29a8ef6509efa0523da57e4548ae25bf5ea5556b"
     },
     "indexes/scopes.json": {
       "bytes": 5354,
-      "sha256": "f04f493e6b3ab1d5dc27cc1f42c2eb968d25453aec5f3811eb9b50c53f26e30f"
+      "sha256": "db015892fec4a7d4f7480fe7b1452305efce5c20f7b761a46c2f15c6d7bc4002"
     },
     "indexes/search-awakeners.json": {
       "bytes": 90682,
@@ -711,8 +711,8 @@
       "sha256": "4b9c54ea52960407793a0e94591c3c9aa039bab21d62891c2d479652ddd8e0f3"
     },
     "records/awakeners/awakener-0063.json": {
-      "bytes": 16567,
-      "sha256": "92097daf4510819427d42e27bd1cca0790b427104ed2ec32cf4f90ee847fd5c2"
+      "bytes": 16645,
+      "sha256": "acefb9037b1a26b3b9635452639c09508a625ba86dc9e984be48521d3d3b8e2b"
     },
     "records/covenants/covenant-0001.json": {
       "bytes": 926,
@@ -2787,24 +2787,24 @@
       "sha256": "18145b17564d63d02fe033d2d257026d814ecb50b93351d7a210c4414fdba61b"
     },
     "records/enlightens/enlighten.tulu-godking.all-ye-stars-bow-down.json": {
-      "bytes": 588,
-      "sha256": "270be95443a5ebc3095c26ca470550ae091e541d58769b0e7b209f411533447c"
+      "bytes": 627,
+      "sha256": "b0ee263c2b1f585eaf810fa1bac43537f30b916aa7783da6ffca4435491893b1"
     },
     "records/enlightens/enlighten.tulu-godking.by-these-stars-i-kindle.json": {
-      "bytes": 693,
-      "sha256": "dddf422201dd3aa04c3410267c8d9669fb786cf0f47354e36bda4ca1622f5fc4"
+      "bytes": 673,
+      "sha256": "552bfa9132515a8a29a3ba23d07ffc240bf7eac0209121e995cff49522ae8097"
     },
     "records/enlightens/enlighten.tulu-godking.by-this-flesh-i-endure.json": {
-      "bytes": 706,
-      "sha256": "983cc69fa8d568b528a1ef6f1a9da96706c183613f457c3e81cddf629437e3ad"
+      "bytes": 735,
+      "sha256": "59724ad0519b1b6a712ed83db4be30041d33487a4b40fb317b38b6d7601e2466"
     },
     "records/enlightens/enlighten.tulu-godking.by-this-stele-i-ordain.json": {
-      "bytes": 641,
-      "sha256": "29422a8f7a07095d77ea165e28083a428f8f3b2e8d4b27bb309c8beab4169055"
+      "bytes": 605,
+      "sha256": "d2b0cd6a2c4768d3ca47520532a5e977be7a3329c742a380173b404450eefdbc"
     },
     "records/enlightens/enlighten.tulu-godking.lex-divina.json": {
-      "bytes": 535,
-      "sha256": "f2589dbd5fa860ffb4d1f0904296f3c7ab1cdbbb43b086d3d5fe8bf5f9f55b3d"
+      "bytes": 484,
+      "sha256": "1b8dd648e2192b45a0172c32e0c96ceec705f039cffa062459a94484ab6abeac"
     },
     "records/enlightens/enlighten.tulu.lone-king.json": {
       "bytes": 498,
@@ -3687,8 +3687,8 @@
       "sha256": "c0514a9a4662cc993e136e26356086e484f72c79ce5f5723eb12b706f3b492c6"
     },
     "records/overlays/overlay.tulu-godking.erosion.json": {
-      "bytes": 616,
-      "sha256": "7a08398c5aeade3317ae0d79cc8a318313f781ccb4da3d37efd6547e6f500d95"
+      "bytes": 719,
+      "sha256": "60ddd8f3ac3ef1f71fba98a55430406af2469ef03dccd10d878d581885d5b17c"
     },
     "records/overlays/overlay.tulu-godking.etched-memory.json": {
       "bytes": 697,
@@ -3999,8 +3999,8 @@
       "sha256": "47516e58f812ed1ddd1ce8a2be0cb2538ad8f01edbdbf1b76c99240061bd1087"
     },
     "records/posses/posse-0065.json": {
-      "bytes": 1072,
-      "sha256": "cce8f0c6d9be08902cbb7e58526472c510578ebd1ca307149e613c80f5a0d90b"
+      "bytes": 1161,
+      "sha256": "977bda416a973f2a4a89b7fb71d8c6be391fbbef9b7fc78d7f589c45c0316a26"
     },
     "records/relics/relic-0001.json": {
       "bytes": 1834,
@@ -5331,8 +5331,8 @@
       "sha256": "354f6aa9a76ae21d788170e27990bf35cbb08a3ea9ce7779cf910ca77bd31eaf"
     },
     "records/relics/relic-0352.json": {
-      "bytes": 2258,
-      "sha256": "10d8aad1073e3cd75cb1df3c96083165bb0c158dc9c3cfd2914de3464d4b6fd9"
+      "bytes": 2242,
+      "sha256": "467a9a851bfae0d6ecdbd38011102ad0f7693f8286ab4675745b2bb68630c6e9"
     },
     "records/skills/skill.24.aberrant-vivisection.json": {
       "bytes": 552,
@@ -6875,20 +6875,20 @@
       "sha256": "edb2626169c4f7659f7eab527635a80bd66de46733f5524dcd2c13bdc87b44b6"
     },
     "records/skills/skill.tulu-godking.axis-mundi.json": {
-      "bytes": 1842,
-      "sha256": "24a563b8fdbbfa0e09daafe9968d395e32a087cea6d2767ede904a80f2bbdce6"
+      "bytes": 1925,
+      "sha256": "a191e0b390d90d109d21cc31e1f56e1555f9167809c07087ece44b3e1557bc64"
     },
     "records/skills/skill.tulu-godking.defense.json": {
       "bytes": 1063,
       "sha256": "a260167fa9bed9b68cc23798a2e6d2d901e36d46fd206ec3b0ac6fb1a7c91e30"
     },
     "records/skills/skill.tulu-godking.great-old-decree.json": {
-      "bytes": 1815,
-      "sha256": "3727d3e6a011a6bdd8bd5bdf6e8dbcec4311a6020beed5224ef77ab95016af5d"
+      "bytes": 1867,
+      "sha256": "1984d9816f88d0bac74de4c6b179b81203aab4c094c87c171dd5ddc17c2e1d51"
     },
     "records/skills/skill.tulu-godking.lex-divina.json": {
-      "bytes": 601,
-      "sha256": "0f720e6a135a10f0ce37a25e306a1656a572c06a789a2a0873f698e7dc2642d0"
+      "bytes": 550,
+      "sha256": "7901b790fd34d59b46691a6bf0a269597c1f434291a309def1640a074100b5e4"
     },
     "records/skills/skill.tulu-godking.strike.json": {
       "bytes": 1057,
@@ -6899,8 +6899,8 @@
       "sha256": "86a4a85df6df054175da9cf28f324fbf2a597c5f68152156f7738402a09d7357"
     },
     "records/skills/skill.tulu-godking.world-drowning-tide.json": {
-      "bytes": 1718,
-      "sha256": "48195b8696c8e6a06a02056fac342ff9cd5044f3c1b202e333c2e5df3f40d9c0"
+      "bytes": 1995,
+      "sha256": "7aa575d5304882da82122a464072ab2711cebb907759fafda87cd058ca12e2e3"
     },
     "records/skills/skill.tulu.abyss-order.json": {
       "bytes": 2356,
@@ -7938,13 +7938,21 @@
       "bytes": 798,
       "sha256": "87aa0fb477dbc2b8f9fcbd9dd4a0ba8f0c1ef407c0046a75586dc650834ba050"
     },
+    "records/talents/talent.tulu-godking.gnostic-potential.json": {
+      "bytes": 1020,
+      "sha256": "ef89270ac7a47dd422fdda919ddf6c0ba2f4010fe4f9c95295c6d098bef924cf"
+    },
     "records/talents/talent.tulu-godking.lightless-bottom.json": {
-      "bytes": 1439,
-      "sha256": "c7a08ac3acb7cc826b38be4d83553913f5eec0e97115e956bdc2d7dee2565694"
+      "bytes": 1438,
+      "sha256": "79583b59a8e3dccc3ac5f93357bc2fdbd391b18ffbc128c4c2b7095942ab33b7"
+    },
+    "records/talents/talent.tulu-godking.madness-omen.json": {
+      "bytes": 561,
+      "sha256": "08fb5ead7b670069f5cdec610cadeddca90d38a6541d7cfbfe3a0a0b1ab4beb4"
     },
     "records/talents/talent.tulu-godking.soulforge-aptitude.json": {
-      "bytes": 1395,
-      "sha256": "ca4ccaedecdb10354d884e9b4f7e63a32e6ab33a523d1c0321a7894d30f8e00b"
+      "bytes": 1490,
+      "sha256": "7b7d1a540f01ae2d27d0b15aacbdf816ac2cdb73bb6927c91ef582d9dbcfe42b"
     },
     "records/talents/talent.tulu.divine-kings-power.json": {
       "bytes": 589,

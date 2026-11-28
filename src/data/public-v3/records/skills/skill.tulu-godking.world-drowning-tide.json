@@ -11,11 +11,11 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "Temporary Crit. Rate and Crit. DMG +[Arg4]%. Deal damage equal to [Arg2]% {Tentacle DMG} bonus to the enemy with the highest HP 3 times. The {ordinal:3rd} hit deals [Arg6] times the damage.",
+  "descriptionTemplate": "Temporary Crit. Rate and Crit. DMG +[Arg4]%. Deal DMG equal to [Arg2]% {Tentacle DMG} bonus to the Highest HP Enemy 3 times. The {ordinal:3rd} hit deals [Arg6]× DMG.",
   "descriptionArgs": {
     "Arg2": {
       "kind": "scaling",
-      "values": ["360", "408", "456", "504", "552", "600"],
+      "values": ["300", "360", "420", "480", "540", "600"],
       "suffix": "%"
     },
     "Arg4": {
@@ -32,15 +32,26 @@
   "cost": "150",
   "upgrades": [
     {
-      "id": "enlighten.tulu-godking.by-this-stele-i-ordain:skill.tulu-godking.world-drowning-tide",
+      "id": "upgrade.enlighten.tulu-godking.by-this-stele-i-ordain.skill.tulu-godking.world-drowning-tide",
       "operation": "mixed",
       "upgraderId": "enlighten.tulu-godking.by-this-stele-i-ordain",
       "upgraderType": "enlighten",
       "upgraderSlot": "E3",
       "ownerAwakenerId": "awakener-0063",
+      "ownerAwakenerName": "Tulu: Godking",
       "patch": {
-        "descriptionTemplate": "Temporary Crit. Rate and Crit. DMG +[Arg4]%. Deal damage equal to [Arg2]% {Tentacle DMG} bonus to the enemy with the highest HP 3 times. The {ordinal:3rd} hit deals [Arg6] times the damage. Trigger {Prepare} on all cards in hand.",
+        "descriptionTemplate": "Temporary Crit. Rate and Crit. DMG +[Arg4]%. Deal DMG equal to [Arg2]% {Tentacle DMG} bonus to the Highest HP Enemy 3 times. The {ordinal:3rd} hit deals [Arg6]× DMG. Trigger {Prepare} on all cards in hand.",
         "descriptionArgs": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": ["300", "360", "420", "480", "540", "600"],
+            "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "25",
+            "suffix": "%"
+          },
           "Arg6": {
             "kind": "fixed",
             "value": "3"

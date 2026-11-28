@@ -2,6 +2,7 @@ import {Fragment, useMemo} from 'react'
 
 import {useStore} from 'zustand'
 
+import type {DerivedSkillRecord} from '@/domain/awakener-source-schema'
 import type {DatabaseAwakenerTab} from '@/domain/database-paths'
 import type {RelicDatabaseDescriptionRecord} from '@/domain/description-records'
 import {buildGlobalDatabaseReferenceLayer} from '@/domain/global-database-reference-layer'
@@ -55,6 +56,7 @@ interface RelicDetailModalProps {
   onClose: () => void
   onRelicVariantChange?: (variantId?: string) => void
   onSelectAwakener?: (awakener: {id: string; name: string}, tab?: DatabaseAwakenerTab) => void
+  ownerFormSkills?: DerivedSkillRecord[]
   selectedVariantId?: string
 }
 
@@ -65,6 +67,7 @@ export function RelicDetailModal({
   onClose,
   onRelicVariantChange,
   onSelectAwakener,
+  ownerFormSkills,
   selectedVariantId,
 }: RelicDetailModalProps) {
   const {preferences, updateSharedPreferences} = useDatabaseDetailPreferences()
@@ -105,8 +108,9 @@ export function RelicDetailModal({
       buildGlobalDatabaseReferenceLayer({
         extraReferences: [{label: 'Relic', record: effectRecord}],
         formulaContext,
+        ownerFormSkills,
       }),
-    [effectRecord, formulaContext],
+    [effectRecord, formulaContext, ownerFormSkills],
   )
   const popoverController = useDatabasePopoverController({
     formulaContext,

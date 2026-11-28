@@ -3024,6 +3024,18 @@
         "candidates": ["src/assets/icons/IconS_Buff_087.webp", "src/assets/icons/IconS_Buff_087.png"]
       }
     },
+    "asset-overlay.tulu-godking.erosion-icon": {
+      "id": "asset-overlay.tulu-godking.erosion-icon",
+      "slot": "icon",
+      "kind": "overlay",
+      "ownerId": "overlay.tulu-godking.erosion",
+      "assetId": "IconS_Buff_100",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/IconS_Buff_100.webp",
+        "candidates": ["src/assets/icons/IconS_Buff_100.webp", "src/assets/icons/IconS_Buff_100.png"]
+      }
+    },
     "asset-overlay.tulu-godking.etched-memory-icon": {
       "id": "asset-overlay.tulu-godking.etched-memory-icon",
       "slot": "icon",
@@ -13510,6 +13522,9 @@
     },
     "overlay.saya.gynoecium": {
       "icon": "asset-overlay.saya.gynoecium-icon"
+    },
+    "overlay.tulu-godking.erosion": {
+      "icon": "asset-overlay.tulu-godking.erosion-icon"
     },
     "overlay.tulu-godking.etched-memory": {
       "icon": "asset-overlay.tulu-godking.etched-memory-icon"

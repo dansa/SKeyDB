@@ -11,7 +11,7 @@
   "slot": "OverExalt",
   "cardFamily": "exalt",
   "cardTypes": ["over_exalt"],
-  "descriptionTemplate": "Triple the Temporary Crit. Rate and Crit. DMG granted by {World-Drowning Tide}. Tulu also gains permanent +25% Crit. Rate and +25% Crit. DMG.",
+  "descriptionTemplate": "Triple Temporary Crit. Rate and Crit. DMG gained. Also gain +25% Crit. Rate and Crit. DMG.",
   "descriptionArgs": {},
   "cardKeywords": [],
   "ownerAwakenerName": "Tulu: Godking"

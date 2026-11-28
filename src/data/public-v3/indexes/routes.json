@@ -9210,11 +9210,23 @@
         "canonicalSlug": "dei-gratia",
         "canonicalPath": "/database/awakeners/tulu-godking/talents/dei-gratia"
       },
+      "tulu-godking/gnostic-potential": {
+        "kind": "talent",
+        "id": "talent.tulu-godking.gnostic-potential",
+        "canonicalSlug": "gnostic-potential",
+        "canonicalPath": "/database/awakeners/tulu-godking/talents/gnostic-potential"
+      },
       "tulu-godking/lightless-bottom": {
         "kind": "talent",
         "id": "talent.tulu-godking.lightless-bottom",
         "canonicalSlug": "lightless-bottom",
         "canonicalPath": "/database/awakeners/tulu-godking/talents/lightless-bottom"
+      },
+      "tulu-godking/madness-omen": {
+        "kind": "talent",
+        "id": "talent.tulu-godking.madness-omen",
+        "canonicalSlug": "madness-omen",
+        "canonicalPath": "/database/awakeners/tulu-godking/talents/madness-omen"
       },
       "tulu-godking/soulforge-aptitude": {
         "kind": "talent",

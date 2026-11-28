@@ -1675,7 +1675,13 @@
         "skill.tulu-godking.undying-epitaph",
         "skill.tulu-godking.world-drowning-tide"
       ],
-      "ownedTalents": ["talent.tulu-godking.lightless-bottom", "talent.tulu-godking.dei-gratia", "talent.tulu-godking.soulforge-aptitude"],
+      "ownedTalents": [
+        "talent.tulu-godking.lightless-bottom",
+        "talent.tulu-godking.dei-gratia",
+        "talent.tulu-godking.soulforge-aptitude",
+        "talent.tulu-godking.gnostic-potential",
+        "talent.tulu-godking.madness-omen"
+      ],
       "ownedEnlightens": [
         "enlighten.tulu-godking.all-ye-stars-bow-down",
         "enlighten.tulu-godking.by-these-stars-i-kindle",
@@ -3551,7 +3557,9 @@
     "talent.tinct.planetary-traveler": {},
     "talent.tinct.soulforge-aptitude": {},
     "talent.tulu-godking.dei-gratia": {},
+    "talent.tulu-godking.gnostic-potential": {},
     "talent.tulu-godking.lightless-bottom": {},
+    "talent.tulu-godking.madness-omen": {},
     "talent.tulu-godking.soulforge-aptitude": {},
     "talent.tulu.divine-kings-power": {},
     "talent.tulu.gnostic-potential": {},
@@ -8332,7 +8340,13 @@
     "talent.tulu-godking.dei-gratia": {
       "ownerAwakenerId": "awakener-0063"
     },
+    "talent.tulu-godking.gnostic-potential": {
+      "ownerAwakenerId": "awakener-0063"
+    },
     "talent.tulu-godking.lightless-bottom": {
+      "ownerAwakenerId": "awakener-0063"
+    },
+    "talent.tulu-godking.madness-omen": {
       "ownerAwakenerId": "awakener-0063"
     },
     "talent.tulu-godking.soulforge-aptitude": {
