@@ -62,6 +62,7 @@ function getSpriteExportRequest({
     format,
     options,
     isLoop && frameRate,
+    isLoop && exportState.speed,
     filename,
     exportState.sceneKey,
     isLoop ? null : exportState.pausedTime,
@@ -70,6 +71,7 @@ function getSpriteExportRequest({
   return {
     format,
     frameRate,
+    speed: exportState.speed,
     dimensions,
     options,
     key,
@@ -256,7 +258,9 @@ export function SpriteExportPanel({
     renderer.readExportState,
   )
   const isLoop = format !== 'png'
-  const loopTooLong = isLoop && duration > MAX_SPRITE_LOOP_SECONDS
+  const speed = exportState?.speed ?? 1
+  const loopDuration = duration / speed
+  const loopTooLong = isLoop && loopDuration > MAX_SPRITE_LOOP_SECONDS
   const allowsTransparency = format !== 'webm'
   const request = getSpriteExportRequest({
     background,
@@ -309,6 +313,9 @@ export function SpriteExportPanel({
           </label>
         ) : null}
       </div>
+      {isLoop ? (
+        <p className='sprite-muted sprite-hint'>Uses the selected playback speed ({speed}×).</p>
+      ) : null}
       {allowsTransparency ? (
         <label className='sprite-check'>
           <input
@@ -324,7 +331,7 @@ export function SpriteExportPanel({
       ) : null}
       <SpriteExportActions
         canSaveAgain={request?.canSaveAgain ?? false}
-        disabled={!request || loopTooLong || (isLoop && duration <= 0)}
+        disabled={!request || loopTooLong || (isLoop && loopDuration <= 0)}
         format={format}
         onStart={startExport}
         result={result}
@@ -332,7 +339,7 @@ export function SpriteExportPanel({
       />
       {loopTooLong ? (
         <p className='sprite-muted sprite-hint'>
-          Loops support clips up to {MAX_SPRITE_LOOP_SECONDS} seconds.
+          Loops can be up to {MAX_SPRITE_LOOP_SECONDS} seconds at the selected speed.
         </p>
       ) : null}
     </>

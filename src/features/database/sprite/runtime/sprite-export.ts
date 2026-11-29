@@ -127,7 +127,7 @@ export function checkWebpEncoding() {
   return webpSupport
 }
 
-/** Record a deterministic pose from the same scene at 1×, independent of playback controls. */
+/** Sample output time at the requested frame rate for the recorder. */
 export async function recordWebm(
   canvas: HTMLCanvasElement,
   mime: string,
