@@ -24,6 +24,7 @@ dist-ssr
 *.sln
 *.sw?
 untracked/*
+.codex-smoke/sprite-shape/
 .mcp_data/*
 .worktrees/
 

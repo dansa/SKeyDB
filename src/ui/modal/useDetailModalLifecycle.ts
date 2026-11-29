@@ -79,9 +79,12 @@ export function useDetailModalLifecycle({
 
   useEffect(() => {
     function handleWindowEscape(event: KeyboardEvent) {
-      if (event.key === 'Escape') {
-        handleEscapeDismissal(event)
+      if (event.key !== 'Escape') return
+      // A nested modal owns Escape even while a disabled control has left focus on the page.
+      if (document.querySelector('[data-detail-modal-overlay] dialog[open][aria-modal="true"]')) {
+        return
       }
+      handleEscapeDismissal(event)
     }
 
     window.addEventListener('keydown', handleWindowEscape)

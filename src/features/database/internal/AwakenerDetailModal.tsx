@@ -70,6 +70,7 @@ const DATABASE_AWAKENER_TAB_LABELS: Record<DatabaseAwakenerVisibleTab, string> =
   skills: 'Skills',
   builds: 'Builds',
   lore: 'Lore',
+  sprite: 'Sprite',
 }
 
 const TAB_CONTENT_LOADING_FALLBACK = <div className='py-3 text-sm text-slate-300'>Loading tab…</div>
@@ -77,6 +78,15 @@ const TAB_CONTENT_LOADING_FALLBACK = <div className='py-3 text-sm text-slate-300
 const AwakenerDetailCards = lazy(() =>
   import('./AwakenerDetailCards').then((module) => ({default: module.AwakenerDetailCards})),
 )
+// Keep the build-time check inline so unconfigured builds drop the Sprite chunk.
+const AwakenerDetailSprite =
+  import.meta.env.DEV || import.meta.env.VITE_SPRITE_ASSET_BASE_URL?.trim()
+    ? lazy(() =>
+        import('@/features/database/sprite/AwakenerDetailSprite').then((module) => ({
+          default: module.AwakenerDetailSprite,
+        })),
+      )
+    : null
 const AwakenerBuildsTab = lazy(() =>
   import('./AwakenerBuildsTab').then((module) => ({default: module.AwakenerBuildsTab})),
 )
@@ -550,6 +560,13 @@ function AwakenerDetailTabPanelContent({
         <AwakenerDetailLore awakener={awakener} fullData={fullData} navigation={loreNavigation} />
       )
 
+    case 'sprite':
+      return AwakenerDetailSprite ? (
+        <Suspense fallback={TAB_CONTENT_LOADING_FALLBACK}>
+          <AwakenerDetailSprite awakener={awakener} form={form} />
+        </Suspense>
+      ) : null
+
     case 'teams':
       return null
   }
@@ -582,11 +599,13 @@ interface AwakenerDetailBodyProps {
 }
 
 function getDetailBodyLayout(activeTab: DatabaseAwakenerTab) {
-  const usesProfileSidebar = activeTab === 'overview' || activeTab === 'lore'
+  const usesProfileSidebar =
+    activeTab === 'overview' || activeTab === 'lore' || activeTab === 'sprite'
   const usesIndexedReader =
     activeTab === 'lore' || activeTab === 'skills' || activeTab === 'upgrades'
+  const ownsPanelScroll = usesIndexedReader || activeTab === 'sprite'
   let overflowClass = 'overflow-y-auto p-5 pr-8 lg:pr-16'
-  if (usesIndexedReader) overflowClass = 'overflow-hidden'
+  if (ownsPanelScroll) overflowClass = 'overflow-hidden'
   else if (activeTab === 'overview')
     overflowClass = 'overflow-y-auto px-5 pt-0 pb-5 md:overflow-hidden md:p-5 md:pr-5 lg:pr-5'
   return {
@@ -594,7 +613,7 @@ function getDetailBodyLayout(activeTab: DatabaseAwakenerTab) {
     usesIndexedReader,
     contentClassName: `database-scrollbar min-h-0 flex-1 ${overflowClass}`,
     panelClassName:
-      usesIndexedReader || activeTab === 'overview' ? 'h-full min-h-0 max-w-none' : 'max-w-2xl',
+      ownsPanelScroll || activeTab === 'overview' ? 'h-full min-h-0 max-w-none' : 'max-w-2xl',
   }
 }
 
@@ -648,7 +667,7 @@ function AwakenerDetailBody({
     ) : null
 
   return (
-    <div className='flex min-h-0 flex-1'>
+    <div className='flex min-h-0 min-w-0 flex-1'>
       {!isMobileHeader ? (
         <aside className='database-scrollbar w-56 shrink-0 overflow-y-auto border-r border-slate-700/40 p-4 lg:w-64'>
           <AwakenerDetailSidebar
@@ -869,7 +888,11 @@ export function AwakenerDetailModal({
                   selectedKey={form?.key ?? null}
                   onSelect={(key) => {
                     setFormSelection({ownerId: awakener.id, key})
-                    if (activeTab !== 'skills' && activeTab !== 'upgrades') {
+                    if (
+                      activeTab !== 'skills' &&
+                      activeTab !== 'upgrades' &&
+                      activeTab !== 'sprite'
+                    ) {
                       setActiveTab('skills')
                     }
                   }}
