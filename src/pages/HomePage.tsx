@@ -1,23 +1,42 @@
-import {useState} from 'react'
+import {useMemo} from 'react'
 
-import {FaApple, FaDiscord, FaGithub, FaGlobe, FaGooglePlay, FaSteam} from 'react-icons/fa6'
-import type {IconType} from 'react-icons/lib'
+import {
+  FaApple,
+  FaDiscord,
+  FaGithub,
+  FaGlobe,
+  FaGooglePlay,
+  FaSteam,
+  FaXTwitter,
+} from 'react-icons/fa6'
+import {LuArrowUpRight, LuBookOpen} from 'react-icons/lu'
+import {Link} from 'react-router'
 
-import emojiAel from '@/assets/emoji/Emoji_AEL_E_05.webp'
-import emojiRose from '@/assets/emoji/Emoji_AEL_K_08.webp'
+import {getTimelineStatus} from '@/domain/timeline'
+import {timelineBanners, timelineEvents, timelinePatches} from '@/domain/timeline-data'
+import {
+  selectHomepageBanners,
+  selectHomepageEvents,
+  selectHomepagePatch,
+} from '@/domain/timeline-homepage'
+import {DomainMigrationNotice} from '@/features/migration/DomainMigrationNotice'
 
-import {changelogItems} from './home/changelog'
+import {homeCommunityLinks, skeydbDiscordContactUrl} from './home/communityLinks'
+import {HomeEntryStrip} from './home/HomeEntryStrip'
+import {HomeResetStrip} from './home/HomeResetStrip'
+import {useTimelineNow} from './timeline/useTimelineNow'
 
-interface PlayLinkItem {
-  label: string
-  href: string
-  icon: IconType
-}
+import './timeline/timeline.css'
+import './home/home.css'
 
-const morimensPlayLinks: PlayLinkItem[] = [
-  {label: 'Official Site', href: 'https://morimens.qookkagames.com/', icon: FaGlobe},
+const morimensLinks = [
+  {label: 'Official site', href: 'https://morimens.qookkagames.com/', icon: FaGlobe},
   {label: 'Steam', href: 'https://store.steampowered.com/app/3052450', icon: FaSteam},
-  {label: 'App Store', href: 'https://apps.apple.com/us/app/morimens/id6447354150', icon: FaApple},
+  {
+    label: 'App Store',
+    href: 'https://apps.apple.com/us/app/morimens/id6447354150',
+    icon: FaApple,
+  },
   {
     label: 'Google Play',
     href: 'https://play.google.com/store/apps/details?id=com.qookkagames.z1.gp.hk',
@@ -25,236 +44,211 @@ const morimensPlayLinks: PlayLinkItem[] = [
   },
 ]
 
+const communityIcons = {discord: FaDiscord, site: LuBookOpen, x: FaXTwitter}
+
+function getTimelineLiveCounts(now: Date) {
+  const counts = {live: 0, upcoming: 0}
+  for (const entry of [...timelineEvents, ...timelineBanners]) {
+    const status = getTimelineStatus(entry.startDate, entry.endDate, now)
+    if (status === 'active') counts.live += 1
+    if (status === 'upcoming') counts.upcoming += 1
+  }
+  return counts
+}
+
 export function HomePage() {
-  const [showAllChangelog, setShowAllChangelog] = useState(false)
-  const visibleChangelogItems = showAllChangelog ? changelogItems : changelogItems.slice(0, 5)
+  const now = useTimelineNow()
+  const homepagePatch = useMemo(() => selectHomepagePatch(timelinePatches, now), [now])
+  const banners = useMemo(() => selectHomepageBanners(timelineBanners, now), [now])
+  const events = useMemo(() => selectHomepageEvents(timelineEvents, now), [now])
+  const counts = useMemo(() => getTimelineLiveCounts(now), [now])
+  const copySide = homepagePatch?.patch.homeArt.copySide ?? 'left'
 
   return (
-    <section className='space-y-4'>
-      <header className='flex flex-wrap items-center gap-3 border border-amber-200/35 bg-slate-900/40 p-4 shadow-[0_0_0_1px_rgba(251,191,36,0.08)]'>
-        <img alt='Morimens emoji' className='size-12 self-start object-cover' src={emojiAel} />
-        <div className='min-w-0'>
-          <div className='space-y-1 text-sm text-slate-300'>
-            <h3 className='ui-title text-lg text-amber-100'>
-              Community project for Morimens data and team planning tools.
-            </h3>
-            <p>
-              Hello friends, I am just a guy.. and old.. and running out of codex credits.. but I
-              have a lot of free time ~
-            </p>
-            <p>
-              I am trying to make something useful for the community with the help of a few people
-              over in Mythag Library!
-            </p>
-            <a
-              className='text-link inline-flex items-center gap-1.5'
-              href='https://discord.gg/NHWAtU4RUh'
-            >
-              <FaDiscord aria-hidden className='text-base text-slate-300' />
-              <span>Join Mythag Library!</span>
-            </a>
-            <ul className='space-y-1 pt-1'>
-              <li className='flex items-center gap-1.5'>
-                <FaGithub aria-hidden className='text-base text-slate-300' />
-                <span>GitHub:</span>
-                <a className='text-link' href='https://github.com/dansa/SKeyDB'>
-                  @SKeyDB
-                </a>
-              </li>
-              <li className='flex items-center gap-1.5'>
-                <FaDiscord aria-hidden className='text-base text-slate-300' />
-                <span>Project contact:</span>
-                <a className='text-link' href='https://discord.com/users/fjantsa'>
-                  @Fjant (fjantsa)
-                </a>
-              </li>
-              <li className='text-slate-400'>
-                DMs open for questions, issues, angry messages, and mild existential debugging.
-              </li>
-            </ul>
-            <div className='mt-2'>
-              <p className='text-xs tracking-wide text-slate-400 uppercase'>Download Morimens!!:</p>
-              <div className='mt-1.5 flex flex-wrap gap-2'>
-                {morimensPlayLinks.map((link) => {
-                  const LinkIcon = link.icon
-                  return (
-                    <a
-                      className='inline-flex items-center gap-1.5 border border-slate-500/45 bg-slate-900/65 px-2.5 py-1 text-xs text-slate-100 transition-colors hover:border-amber-200/50 hover:text-amber-100'
-                      href={link.href}
-                      key={link.label}
-                    >
-                      <LinkIcon aria-hidden className='text-sm' />
-                      <span>{link.label}</span>
-                    </a>
-                  )
-                })}
-              </div>
-            </div>
-          </div>
-        </div>
-      </header>
-
-      <div className='grid gap-4 md:grid-cols-2'>
-        <InfoCard
-          description='The database now covers Awakeners, Wheels, Posses, and Covenants with search, filters, detail pages, and related-entry links. Some data is still being filled in and corrected, but it is the main place to browse game info now.'
-          title='Database'
-        />
-        <InfoCard
-          description='Interactive Team Planner / Builder with drag and drop, team rules, quick lineup, import/export, and multi-team planning. Your builder and collection data stay local to your browser.'
-          title='Team Builder (Stable Beta)'
-        />
-      </div>
-
-      <div className='grid gap-4 lg:grid-cols-3'>
-        <InfoCard
-          description='Current work is mostly polish, data corrections, and making searches/details feel more dependable across every database section.'
-          title='Current Focus'
-        />
-        <InfoCard
-          description='The builder and collection pages are usable for normal planning and tracking. Mobile layout and smaller comfort fixes are still on the long list.'
-          title='Planning Tools'
-        />
-        <InfoCard
-          description='A proper resources page is still planned. For now, the most useful external links are kept here on the overview page.'
-          title='Resources'
-        />
-      </div>
-
-      <article className='border border-slate-500/45 bg-slate-900/55 p-4'>
-        <h3 className='ui-title text-lg text-amber-100'>Recent Changelog</h3>
-        <p className='mt-1 text-xs text-slate-400'>
-          Showing {visibleChangelogItems.length} of {changelogItems.length} entries
-        </p>
-        <ul className='mt-2 space-y-2 text-sm text-slate-200'>
-          {visibleChangelogItems.map((item, index) => (
-            <li
-              className='grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-2 gap-y-1'
-              key={`${item.date}-${item.summary}`}
-            >
-              <span className='rounded border border-amber-200/35 bg-slate-900/70 px-2 py-0.5 text-xs text-amber-100'>
-                {item.date}
-              </span>
-              <span className='min-w-0'>{item.summary}</span>
-              {index < visibleChangelogItems.length - 1 ? (
-                <span
-                  aria-hidden
-                  className='col-span-2 mt-1.5 block h-px w-full bg-linear-to-r from-amber-200/25 via-slate-300/15 to-transparent'
-                />
-              ) : null}
-            </li>
-          ))}
-        </ul>
-        {changelogItems.length > 5 ? (
-          <button
-            className='mt-3 border border-slate-500/45 bg-slate-900/65 px-3 py-1.5 text-xs text-slate-200 transition-colors hover:border-amber-200/50 hover:text-amber-100'
-            onClick={() => {
-              setShowAllChangelog((current) => !current)
-            }}
-            type='button'
-          >
-            {showAllChangelog ? 'Show Recent Only' : 'Show Full Timeline'}
-          </button>
-        ) : null}
-      </article>
-
-      <article className='border border-slate-500/45 bg-slate-900/55 p-4'>
-        <h3 className='ui-title text-lg text-amber-100'>Project Contributors</h3>
-        <ul className='mt-2 space-y-2 text-sm text-slate-200'>
-          <li>
+    <>
+      <section className={`home-hero home-hero--copy-${copySide} -mt-4 md:-mt-5`}>
+        {homepagePatch ? (
+          <div className='home-hero-media'>
             <img
               alt=''
-              aria-hidden
-              className='mr-2 ml-1 inline! size-12 -scale-x-100 object-contain'
-              src={emojiRose}
+              className='home-hero-art'
+              decoding='async'
+              fetchPriority='high'
+              src={homepagePatch.patch.homeArt.src}
+              style={{objectPosition: homepagePatch.patch.homeArt.focus}}
             />
-            Special omega-thanks to the contributors who have helped make this project possible.
-            <span
-              aria-hidden
-              className='col-span-2 mt-1.5 block h-px w-full bg-linear-to-r from-amber-200/25 via-slate-300/15 to-transparent'
-            />
-          </li>
-          {[
-            {
-              name: 'DZ-David',
-              desc: 'Original database and team builder, which some of our data originates from.',
-            },
-            {
-              name: 'V',
-              desc: 'Project management, data help/cleanup and a whole lot of other things.',
-            },
-            {name: 'Zekiel', desc: 'Data collection/help, anti-tawil propaganda in my DMs + more.'},
-            {
-              name: 'Ansu',
-              desc: 'Migration and restructuring of awakener json db, plus a lot of work on the codebase.',
-            },
-            {name: 'Juno', desc: 'Made the website icon and is working on our logo.'},
-            {name: 'Happy', desc: 'Working on our logo.'},
-            {
-              name: 'Jynn',
-              desc: 'Invaluable help with awakener scaling mathematics, and is the actual source of most our database text content.',
-            },
-            {
-              name: 'Fish',
-              desc: 'Collected and mapped out every covenant slice (and more) in the game, so that our export codes actually work as they should.',
-            },
-            {
-              name: 'Frosthief',
-              desc: 'Also helped out a lot with collecting wheel mappings and more for the export codes.',
-            },
-            {
-              name: 'Everyone else',
-              desc: 'who has, or will, provide feedback, suggestions, or other contributions to the project.',
-            },
-          ].map((contributor) => (
-            <li key={contributor.name} className='leading-relaxed'>
-              <span className='font-bold tracking-wide text-amber-200/90'>{contributor.name}</span>
+          </div>
+        ) : null}
+        <div aria-hidden className='home-hero-scrim' />
+        <div aria-hidden className='home-hero-mobile-scrim' />
+        <div className='home-hero-inner mx-auto w-full max-w-[1240px] px-4 sm:px-5 lg:px-8'>
+          <div className='home-hero-copy'>
+            <h1 className='ui-title text-[clamp(1.625rem,7.8vw,1.9rem)] leading-[1.04] text-balance text-amber-50 md:text-[2.6rem]'>
+              Morimens database and team builder
+            </h1>
+            <p className='mt-4 max-w-[34rem] text-[clamp(0.9rem,4.1vw,1rem)] leading-relaxed text-slate-300'>
+              Look up awakener skills and exact stats, browse wheels and relics, and check banners
+              and events. Track your collection and share teams with in-game codes.
+            </p>
+          </div>
+        </div>
+      </section>
 
-              <span className='mx-2 text-slate-600'>—</span>
+      <nav aria-label='Site sections' className='home-rail'>
+        <Link className='home-rail-cell' to='/database'>
+          <span className='home-rail-name'>Database</span>
+          <span className='home-rail-detail'>Awakeners, wheels &amp; relics</span>
+        </Link>
+        <Link className='home-rail-cell' to='/timeline'>
+          <span className='home-rail-name'>Events</span>
+          <span className='home-rail-detail'>
+            {counts.live} live · {counts.upcoming} upcoming
+          </span>
+        </Link>
+        <Link className='home-rail-cell' to='/d-zone'>
+          <span className='home-rail-name'>D-Zone</span>
+          <span className='home-rail-detail'>Season, enemies &amp; alerts</span>
+        </Link>
+        <Link className='home-rail-cell' to='/builder'>
+          <span className='home-rail-name'>Builder</span>
+          <span className='home-rail-detail'>Teams and in-game codes</span>
+        </Link>
+        <Link className='home-rail-cell' to='/collection'>
+          <span className='home-rail-name'>Collection</span>
+          <span className='home-rail-detail'>Your box, saved locally</span>
+        </Link>
+        <Link className='home-rail-cell' to='/about'>
+          <span className='home-rail-name'>About</span>
+          <span className='home-rail-detail'>Credits, contact and Discord</span>
+        </Link>
+      </nav>
 
-              <span>{contributor.desc}</span>
-            </li>
-          ))}
-        </ul>
-      </article>
+      <HomeResetStrip now={now} />
 
-      <article className='border border-slate-500/45 bg-slate-900/55 p-4'>
-        <h3 className='ui-title text-lg text-amber-100'>Attribution and Legal</h3>
-        <ul className='mt-2 space-y-2 text-sm text-slate-200'>
-          <li>
-            Posse images are currently - and Awakener avatars/cards were previously - sourced from{' '}
-            <a className='text-link' href='https://morimens.huijiwiki.com/p/1'>
-              Morimens HuijiWiki
+      <DomainMigrationNotice placement='inline' routePathname='/' />
+
+      {banners.length > 0 ? (
+        <section aria-labelledby='home-banners-title' className='home-section'>
+          <HomeSectionHeader
+            allHref='/timeline?view=banners'
+            allLabel='All banners'
+            headingId='home-banners-title'
+            title='Banners'
+          />
+          <div className='home-entry-grid home-entry-grid--banners'>
+            {banners.map((banner) => (
+              <HomeEntryStrip entry={banner} key={banner.id} now={now} />
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      {events.length > 0 ? (
+        <section aria-labelledby='home-events-title' className='home-section'>
+          <HomeSectionHeader
+            allHref='/timeline?view=events'
+            allLabel='All events'
+            headingId='home-events-title'
+            title='Events'
+          />
+          <div className='home-entry-grid home-entry-grid--events'>
+            {events.map((event) => (
+              <HomeEntryStrip entry={event} key={event.id} now={now} />
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      <footer className='home-footer'>
+        <nav aria-labelledby='home-community-title' className='home-footer-group'>
+          <h2 className='ui-title home-footer-heading' id='home-community-title'>
+            Community
+          </h2>
+          <ul className='home-community-links' role='list'>
+            {homeCommunityLinks.map((link) => {
+              const LinkIcon = communityIcons[link.kind]
+              return (
+                <li key={link.href}>
+                  <a className='home-community-link' href={link.href}>
+                    <LinkIcon aria-hidden className='home-community-icon' />
+                    <span>
+                      <span className='home-community-name'>
+                        <span>{link.name}</span>
+                        <LuArrowUpRight aria-hidden className='home-community-arrow' />
+                      </span>
+                      <span className='home-community-description'>{link.description}</span>
+                    </span>
+                  </a>
+                </li>
+              )
+            })}
+          </ul>
+        </nav>
+
+        <nav aria-labelledby='home-morimens-title' className='home-footer-group home-morimens'>
+          <h2 className='ui-title home-footer-heading' id='home-morimens-title'>
+            Get Morimens
+          </h2>
+          <ul className='home-morimens-links' role='list'>
+            {morimensLinks.map((link) => {
+              const LinkIcon = link.icon
+              return (
+                <li key={link.href}>
+                  <a className='home-morimens-link' href={link.href}>
+                    <LinkIcon aria-hidden className='text-base' />
+                    <span>{link.label}</span>
+                  </a>
+                </li>
+              )
+            })}
+          </ul>
+        </nav>
+
+        <div className='home-footer-details'>
+          <div className='flex flex-wrap items-center gap-x-5 gap-y-2 text-sm'>
+            <Link className='home-footer-link' to='/about'>
+              About &amp; credits
+            </Link>
+            <a className='home-footer-link gap-1.5' href='https://github.com/dansa/SKeyDB'>
+              <FaGithub aria-hidden />
+              GitHub
             </a>
-            .
-          </li>
-          <li>
-            Big thanks to the Huiji contributors for putting those resources, and a lot of other
-            information together.
-            <br />
-            It has helped us get going a lot quicker than we would have otherwise.
-          </li>
-          <li aria-hidden className='py-1'>
-            <span className='block h-px w-48 bg-linear-to-r from-amber-200/45 via-slate-300/35 to-transparent' />
-          </li>
-          <li>SKeyDB is an unofficial fan project and is not affiliated with Qookka Games.</li>
-          <li>
-            Morimens names, images, icons, and related game assets belong to Qookka Games and/or
-            their licensors.
-          </li>
-          <li>
-            If you are a rights holder and want anything adjusted or removed, please reach out.
-          </li>
-        </ul>
-      </article>
-    </section>
+            <a className='home-footer-link gap-1.5' href={skeydbDiscordContactUrl}>
+              <FaDiscord aria-hidden />
+              Contact @Fjant
+            </a>
+          </div>
+          <p className='mt-4 max-w-[70ch] text-[0.8125rem] leading-relaxed text-slate-400'>
+            SKeyDB is an unofficial fan project and is not affiliated with Qookka Games. Morimens
+            names, images, icons, and related game assets belong to Qookka Games and/or their
+            licensors. If you are a rights holder and want anything adjusted or removed, please
+            reach out.
+          </p>
+        </div>
+      </footer>
+    </>
   )
 }
 
-function InfoCard({title, description}: {title: string; description: string}) {
+function HomeSectionHeader({
+  allHref,
+  allLabel,
+  headingId,
+  title,
+}: {
+  allHref: string
+  allLabel: string
+  headingId: string
+  title: string
+}) {
   return (
-    <article className='border border-amber-200/35 bg-slate-900/40 p-4 shadow-[0_0_0_1px_rgba(251,191,36,0.08)]'>
-      <h3 className='ui-title text-lg text-amber-100'>{title}</h3>
-      <p className='mt-2 text-sm text-slate-200'>{description}</p>
-    </article>
+    <div className='home-section-header'>
+      <h2 className='ui-title text-[1.15rem] text-amber-50' id={headingId}>
+        {title}
+      </h2>
+      <Link className='home-section-all' to={allHref}>
+        {allLabel} <span aria-hidden>→</span>
+      </Link>
+    </div>
   )
 }

@@ -14,7 +14,12 @@ import {BannerArtwork} from '../BannerArtwork'
 import {BannerMetadataList} from '../bannerMetadata'
 import {CATEGORY_TONE, resolveEventArt} from '../timelineEventHelpers'
 import {TimelineRichText} from '../TimelineRichText'
-import {getBannerArtworkSlots, getDisplayBanner, type TimelineEntry} from './timelinePageModel'
+import {
+  getBannerArtworkSlots,
+  getDisplayBanner,
+  getTimelineCountdownValue,
+  type TimelineEntry,
+} from './timelinePageModel'
 
 export function EventArt({
   className = '',
@@ -149,11 +154,7 @@ export function Countdown({
   if (!countdown || !display) return null
   const ended = countdown.label === 'Ended'
   const urgent = countdown.label === 'Ends in' && countdown.totalMs <= 72 * 60 * 60 * 1000
-  const value = !ended
-    ? countdown.days > 0
-      ? `${String(countdown.days)}d ${String(countdown.hours)}h`
-      : `${String(countdown.hours)}h ${String(countdown.minutes)}m`
-    : display.text.replace(/^Ended\s*/, '') || 'today'
+  const value = getTimelineCountdownValue(countdown, display)
   return (
     <div title={display.title}>
       <div className='text-xs leading-tight font-semibold text-slate-400'>{countdown.label}</div>

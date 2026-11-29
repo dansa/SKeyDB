@@ -146,21 +146,43 @@ function ArtworkPanel({
   )
 }
 
-function FeaturedArtwork({assets, loading}: {assets: SliceAsset[]; loading: 'eager' | 'lazy'}) {
+function FeaturedArtwork({
+  assets,
+  emphasizeAwakener,
+  loading,
+}: {
+  assets: SliceAsset[]
+  emphasizeAwakener: boolean
+  loading: 'eager' | 'lazy'
+}) {
   if (assets.length === 0) {
     return <BannerPlaceholderArt />
   }
 
+  const [first, second] = assets
+  // The homepage strip fades toward the title on the left. Put the wheel on that side.
+  const isMixedPair =
+    emphasizeAwakener &&
+    assets.length === 2 &&
+    first.url &&
+    second.url &&
+    first.isWheel !== second.isWheel
+  const panels = isMixedPair && !first.isWheel ? [second, first] : assets
+
   return (
     <div
       className='absolute inset-0 grid bg-slate-950'
-      style={{gridTemplateColumns: getFeaturedGridTemplate(assets)}}
+      style={{
+        gridTemplateColumns: isMixedPair
+          ? 'minmax(0, 44fr) minmax(0, 56fr)'
+          : getFeaturedGridTemplate(panels),
+      }}
     >
-      {assets.slice(0, 4).map((asset, index, splitAssets) => (
+      {panels.slice(0, 4).map((asset, index, splitAssets) => (
         <ArtworkPanel
           alignWithNarrowCrop={splitAssets.length === 2}
           asset={asset}
-          emphasis={index === 0}
+          emphasis={isMixedPair ? !asset.isWheel : index === 0}
           key={`${asset.label}:${asset.url ?? 'no-art'}`}
           loading={loading}
           showSeparator={index < splitAssets.length - 1}
@@ -519,6 +541,7 @@ function FullCardArtwork({
 
 interface BannerArtworkProps {
   customArt?: string
+  emphasizeAwakener?: boolean
   featured?: BannerFeaturedUnit[]
   loading?: 'eager' | 'lazy'
   linkedPresentation?: BannerLinkedPresentation
@@ -528,6 +551,7 @@ interface BannerArtworkProps {
 
 export function BannerArtwork({
   customArt,
+  emphasizeAwakener = false,
   featured,
   loading = 'lazy',
   linkedPresentation = 'expanded',
@@ -561,5 +585,11 @@ export function BannerArtwork({
     )
   }
 
-  return <FeaturedArtwork assets={displayAssets} loading={loading} />
+  return (
+    <FeaturedArtwork
+      assets={displayAssets}
+      emphasizeAwakener={emphasizeAwakener}
+      loading={loading}
+    />
+  )
 }

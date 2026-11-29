@@ -146,7 +146,9 @@ describe('DomainMigrationNotice', () => {
   it('stores dismissal on the current origin', () => {
     const storage = renderNotice({locationLike: NEW_LOCATION})
 
-    fireEvent.click(screen.getByRole('button', {name: /dismiss domain move notice/i}))
+    const dismiss = screen.getByRole('button', {name: /dismiss domain move notice/i})
+    expect(dismiss).toHaveTextContent('Dismiss')
+    fireEvent.click(dismiss)
 
     expect(screen.queryByRole('region', {name: /domain move/i})).not.toBeInTheDocument()
     expect(storage?.getItem('skeydb.domainMoveNotice.target.dismissed.v1')).toBe('1')
