@@ -766,8 +766,9 @@ describe('BuilderV2Page', () => {
     render(<BuilderV2Page />)
 
     const mobileManagement = screen.getByRole('region', {name: /builder v2 team management/i})
-    fireEvent.click(within(mobileManagement).getByRole('button', {name: /add team/i}))
     expect(screen.getByRole('heading', {level: 2, name: /^team 2$/i})).toBeInTheDocument()
+    fireEvent.click(within(mobileManagement).getByRole('button', {name: /add team/i}))
+    expect(screen.getByRole('heading', {level: 2, name: /^team 3$/i})).toBeInTheDocument()
     expect(screen.getByRole('region', {name: /mobile team builder/i})).toBeInTheDocument()
   })
 
@@ -1879,22 +1880,38 @@ describe('BuilderV2Page', () => {
     expect(screen.queryByText(/step 1 \/ 17/i)).not.toBeInTheDocument()
   })
 
-  it('is reachable through /builder-v2 from the compact nav chip', async () => {
+  it('keeps pending draft edits when switching Builder versions', async () => {
     render(
-      <MemoryRouter initialEntries={['/builder-v2']}>
+      <MemoryRouter initialEntries={['/builder?classic=1']}>
         <App />
       </MemoryRouter>,
     )
 
+    await screen.findByRole('heading', {level: 1, name: 'Team Builder'})
+    const versions = screen.getByRole('navigation', {name: 'Builder version'})
+    const classicDraft = makeImportTeam('Edited in Classic', 'goliath')
+    const v2Link = within(versions).getByRole('link', {name: 'Builder V2'})
+    act(() => {
+      builderDraftStore.setState({teams: [classicDraft], activeTeamId: classicDraft.id})
+      fireEvent.click(v2Link)
+    })
+
     expect(await screen.findByRole('heading', {level: 1, name: /builder v2/i})).toBeInTheDocument()
+    expect(builderDraftStore.getState().teams[0]?.name).toBe('Edited in Classic')
     const desktopNav = screen.getByRole('navigation', {name: /primary navigation desktop/i})
     expect(within(desktopNav).getByRole('link', {name: /^builder$/i})).toHaveAttribute(
-      'href',
-      '/builder',
+      'aria-current',
+      'page',
     )
-    expect(within(desktopNav).getByRole('link', {name: /builder v2 beta/i})).toHaveAttribute(
-      'href',
-      '/builder-v2',
-    )
+
+    const v2Draft = makeImportTeam('Edited in V2', 'ramona')
+    const classicLink = within(versions).getByRole('link', {name: 'Classic Builder'})
+    act(() => {
+      builderDraftStore.setState({teams: [v2Draft], activeTeamId: v2Draft.id})
+      fireEvent.click(classicLink)
+    })
+
+    await screen.findByRole('heading', {level: 1, name: 'Team Builder'})
+    expect(builderDraftStore.getState().teams[0]?.name).toBe('Edited in V2')
   })
 })
