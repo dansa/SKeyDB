@@ -22,11 +22,17 @@ function canvasWithFrame(encoded: string, type: string) {
 }
 
 describe('animated Sprite exports', () => {
-  it('writes a looping APNG with ordered frames and the actual clip duration', async () => {
+  it('keeps APNG frames ordered and bounded when encodes complete out of order', async () => {
     const paint = vi.fn()
     const progress = vi.fn()
-    const blob = await exportAnimatedImage(
-      canvasWithFrame(png, 'image/png'),
+    const canvas = canvasWithFrame(png, 'image/png')
+    const encode = canvas.toBlob.bind(canvas)
+    const pending: BlobCallback[] = []
+    canvas.toBlob = (callback) => {
+      pending.push(callback)
+    }
+    const result = exportAnimatedImage(
+      canvas,
       'apng',
       0.22,
       12,
@@ -34,6 +40,17 @@ describe('animated Sprite exports', () => {
       new AbortController().signal,
       progress,
     )
+
+    expect(paint.mock.calls).toEqual([[0], [1 / 12]])
+    encode(pending[1])
+    expect(paint).toHaveBeenCalledTimes(2)
+    encode(pending[0])
+    await vi.waitFor(() => {
+      expect(pending).toHaveLength(3)
+    })
+    encode(pending[2])
+
+    const blob = await result
     const bytes = Buffer.from(await blob.arrayBuffer())
     const control = bytes.indexOf('acTL') + 4
     const frames = Array.from(
@@ -71,6 +88,26 @@ describe('animated Sprite exports', () => {
     expect(bytes[20]).toBe(0x12)
     expect(frames.map((offset) => bytes.readUIntLE(offset + 12, 3))).toEqual([42, 28])
     expect(frames.map((offset) => bytes[offset + 15])).toEqual([2, 2])
+  })
+
+  it('keeps only one encode in flight for a large canvas and stops after cancellation', async () => {
+    const canvas = canvasWithFrame(png, 'image/png')
+    canvas.width = 2048
+    canvas.height = 2048
+    const encode = canvas.toBlob.bind(canvas)
+    const pending: BlobCallback[] = []
+    canvas.toBlob = (callback) => {
+      pending.push(callback)
+    }
+    const controller = new AbortController()
+    const paint = vi.fn()
+    const result = exportAnimatedImage(canvas, 'apng', 0.22, 12, paint, controller.signal, vi.fn())
+
+    expect(pending).toHaveLength(1)
+    controller.abort()
+    encode(pending[0])
+    await expect(result).rejects.toMatchObject({name: 'AbortError'})
+    expect(paint).toHaveBeenCalledOnce()
   })
 
   it('rejects a browser that silently encodes PNG for WebP', async () => {

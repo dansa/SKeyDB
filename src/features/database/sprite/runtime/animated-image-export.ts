@@ -10,6 +10,7 @@ interface Frame {
 }
 
 const MAX_ENCODED_BYTES = 96 * 1024 * 1024
+const MAX_PENDING_BITMAP_BYTES = 16 * 1024 * 1024
 const pngSignature = Uint8Array.of(137, 80, 78, 71, 13, 10, 26, 10)
 const colorChunks = new Set(['cHRM', 'gAMA', 'iCCP', 'sRGB', 'cICP'])
 const crcTable = Uint32Array.from({length: 256}, (_, index) => {
@@ -180,12 +181,14 @@ export async function exportAnimatedImage(
   // Using the nearest frame count avoids a final sub-frame delay that decoders can clamp.
   const count = Math.max(1, Math.round(duration * frameRate))
   const type = format === 'apng' ? 'image/png' : 'image/webp'
+  const {width, height} = canvas
+  const batchSize = width * height * 4 * 2 <= MAX_PENDING_BITMAP_BYTES ? 2 : 1
   let totalBytes = 0
-  for (let i = 0; i < count; i++) {
+
+  async function captureFrame(i: number): Promise<Frame> {
     signal.throwIfAborted()
     const start = i / frameRate
     paint(start)
-    // Encode one pose at a time to limit memory and reuse the same output canvas.
     const blob = await encodeCanvas(canvas, type)
     signal.throwIfAborted()
     totalBytes += blob.size
@@ -193,10 +196,25 @@ export async function exportAnimatedImage(
       throw new Error('Export is too large. Choose a smaller size or lower frame rate.')
     const end = i === count - 1 ? duration : (i + 1) / frameRate
     const delay = Math.max(1, Math.round(end * 1000) - Math.round(start * 1000))
-    frames.push({bytes: new Uint8Array(await blob.arrayBuffer()), delay})
-    onProgress((i + 1) / count)
+    return {bytes: new Uint8Array(await blob.arrayBuffer()), delay}
+  }
+
+  async function* captureBatches() {
+    for (let first = 0; first < count; first += batchSize) {
+      // toBlob snapshots the canvas before encoding, so the next pose can reuse it.
+      yield Promise.all(
+        Array.from({length: Math.min(batchSize, count - first)}, (_, offset) =>
+          captureFrame(first + offset),
+        ),
+      )
+    }
+  }
+
+  for await (const batch of captureBatches()) {
+    signal.throwIfAborted()
+    frames.push(...batch)
+    onProgress(frames.length / count)
   }
   signal.throwIfAborted()
-  const {width, height} = canvas
   return format === 'apng' ? buildApng(frames, width, height) : buildWebp(frames, width, height)
 }
