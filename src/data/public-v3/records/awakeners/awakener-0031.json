@@ -18,7 +18,7 @@
   "type": "ASSAULT",
   "availabilityType": "WELFARE",
   "releaseDate": "2023-11-29",
-  "faction": "Out of the Aeons",
+  "faction": "Out of the Aeon",
   "aliases": ["lotan"],
   "searchTags": ["STR Up", "Dispel", "Max HP DMG", "Strike"],
   "primaryScalingBase": 20,
@@ -60,6 +60,7 @@
     "height": "5'6''",
     "weight": "25ton",
     "gnosticIndex": "21",
+    "faction": "Out of the Aeon",
     "storySections": [
       {
         "kind": "introduction",

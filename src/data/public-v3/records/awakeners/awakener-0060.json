@@ -18,7 +18,7 @@
   "type": "WARDEN",
   "availabilityType": "LIMITED_ASTRAL_REIGN",
   "releaseDate": "2026-08-24",
-  "faction": "TBD",
+  "faction": "Hybrid",
   "aliases": ["caraboo"],
   "searchTags": ["Weakness", "STR Up", "STR Down", "Fixed DMG", "Dispel", "Corrosion", "Divine Realm"],
   "primaryScalingBase": 20,
@@ -60,6 +60,7 @@
     "height": "4' 7.6''",
     "weight": "73.16 lbs",
     "gnosticIndex": "21",
+    "faction": "Hybrid",
     "storySections": [
       {
         "kind": "introduction",

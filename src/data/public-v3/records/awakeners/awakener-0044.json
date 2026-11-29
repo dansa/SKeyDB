@@ -18,7 +18,7 @@
   "type": "WARDEN",
   "availabilityType": "LIMITED_FADED_LEGACY",
   "releaseDate": "2024-04-04",
-  "faction": "Out of the Aeons",
+  "faction": "Out of the Aeon",
   "aliases": ["salvador"],
   "searchTags": ["Weakness", "Vulnerable", "Barrier", "STR Up", "Heal", "Self-Damage"],
   "primaryScalingBase": 20,
@@ -60,6 +60,7 @@
     "height": "6'1.6''",
     "weight": "165lbs",
     "gnosticIndex": "45",
+    "faction": "Out of the Aeon",
     "storySections": [
       {
         "kind": "introduction",

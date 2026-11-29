@@ -18,7 +18,7 @@
   "type": "ASSAULT",
   "availabilityType": "LIMITED_ASTRAL_REIGN",
   "releaseDate": "2026-07-27",
-  "faction": "TBD",
+  "faction": "Out of the Aeon",
   "aliases": ["lotan cetarchon", "cetarchon", "glotan", "rotan"],
   "searchTags": ["STR Up", "Pursuit", "Divine Realm"],
   "primaryScalingBase": 20,
@@ -60,6 +60,7 @@
     "height": "5'6''",
     "weight": "30 tons",
     "gnosticIndex": "39.03",
+    "faction": "Out of the Aeon",
     "storySections": [
       {
         "kind": "introduction",

@@ -18,7 +18,7 @@
   "type": "ASSAULT",
   "availabilityType": "LIMITED_FADED_LEGACY",
   "releaseDate": "2023-11-29",
-  "faction": "Out of the Aeons",
+  "faction": "Out of the Aeon",
   "aliases": ["tulu"],
   "searchTags": ["STR Up", "STR Down", "Tentacle DMG", "Pierce DMG", "Aftershock", "Dispel", "Lemurian", "Tentacle Generation"],
   "primaryScalingBase": 20,
@@ -60,7 +60,7 @@
     "height": "8'3''",
     "weight": "70.5lbs",
     "gnosticIndex": "49.51",
-    "faction": "Lemuria",
+    "faction": "Out of the Aeon",
     "storySections": [
       {
         "kind": "introduction",

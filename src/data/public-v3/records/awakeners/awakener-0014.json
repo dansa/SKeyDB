@@ -18,7 +18,7 @@
   "type": "ASSAULT",
   "availabilityType": "LIMITED_ASTRAL_REIGN",
   "releaseDate": "2025-07-21",
-  "faction": "Out of the Aeons",
+  "faction": "Out of the Aeon",
   "aliases": ["doresain"],
   "searchTags": ["Vulnerable", "STR Up", "Pierce DMG", "Self-Damage"],
   "primaryScalingBase": 20,
@@ -60,6 +60,7 @@
     "height": "6'1.7''",
     "weight": "137lbs",
     "gnosticIndex": "37.58",
+    "faction": "Out of the Aeon",
     "storySections": [
       {
         "kind": "introduction",

@@ -18,7 +18,7 @@
   "type": "CHORUS",
   "availabilityType": "LIMITED_FADED_LEGACY",
   "releaseDate": "2024-05-18",
-  "faction": "Out of the Aeons",
+  "faction": "Out of the Aeon",
   "aliases": ["thais"],
   "searchTags": ["Weakness", "Vulnerable", "Poison", "Bleed", "Counter", "STR Up", "Arithmetica", "Keyflare"],
   "primaryScalingBase": 20,
@@ -60,6 +60,7 @@
     "height": "5'9''",
     "weight": "149lbs",
     "gnosticIndex": "28.4",
+    "faction": "Out of the Aeon",
     "storySections": [
       {
         "kind": "introduction",

@@ -18,7 +18,7 @@
   "type": "ASSAULT",
   "availabilityType": "LIMITED_ASTRAL_REIGN",
   "releaseDate": "2026-11-30",
-  "faction": "Lemuria",
+  "faction": "Out of the Aeon",
   "aliases": ["gtulu", "g-tulu"],
   "searchTags": ["Weakness", "Vulnerable", "STR Down", "Tentacle DMG", "Stun", "Fixed DMG", "Divine Realm", "Self-Damage", "Lemurian", "Tentacle Generation"],
   "primaryScalingBase": 20,
@@ -60,7 +60,7 @@
     "height": "8'2.6''/10'8.3''",
     "weight": "66.1 lbs/154 lbs",
     "gnosticIndex": "92.06",
-    "faction": "Lemuria",
+    "faction": "Out of the Aeon",
     "storySections": [
       {
         "kind": "introduction",
