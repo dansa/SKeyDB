@@ -21,7 +21,7 @@ import {
 } from '@/domain/timeline-homepage'
 import {DomainMigrationNotice} from '@/features/migration/DomainMigrationNotice'
 
-import {homeCommunityLinks} from './home/communityLinks'
+import {homeCommunityLinks, skeydbDiscordContactUrl} from './home/communityLinks'
 import {HomeEntryStrip} from './home/HomeEntryStrip'
 import {HomeResetStrip} from './home/HomeResetStrip'
 import {useTimelineNow} from './timeline/useTimelineNow'
@@ -209,17 +209,11 @@ export function HomePage() {
             <Link className='home-footer-link' to='/about'>
               About &amp; credits
             </Link>
-            <a
-              className='home-footer-link inline-flex items-center gap-1.5'
-              href='https://github.com/dansa/SKeyDB'
-            >
+            <a className='home-footer-link gap-1.5' href='https://github.com/dansa/SKeyDB'>
               <FaGithub aria-hidden />
               GitHub
             </a>
-            <a
-              className='home-footer-link inline-flex items-center gap-1.5'
-              href='https://discord.com/users/fjantsa'
-            >
+            <a className='home-footer-link gap-1.5' href={skeydbDiscordContactUrl}>
               <FaDiscord aria-hidden />
               Contact @Fjant
             </a>

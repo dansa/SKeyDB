@@ -5,6 +5,8 @@ interface CommunityLink {
   kind: 'discord' | 'site' | 'x'
 }
 
+export const skeydbDiscordContactUrl = 'https://discord.com/users/1280181546527096993'
+
 const mythagLibrary = {
   name: 'Mythag Library',
   href: 'https://discord.gg/NHWAtU4RUh',

@@ -109,6 +109,7 @@ export function DatabasePage() {
 
   return (
     <DatabaseLayout>
+      <h1 className='sr-only'>Morimens Database</h1>
       <Suspense fallback={null}>
         <EntityBrowseLoader
           controller={browseController}

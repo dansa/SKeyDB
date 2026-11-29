@@ -96,6 +96,10 @@ describe('HomePage', () => {
       'https://x.com/skeydb',
     )
     expect(screen.queryByRole('link', {name: /Morimens HuijiWiki/})).not.toBeInTheDocument()
+    expect(screen.getByRole('link', {name: 'Contact @Fjant'})).toHaveAttribute(
+      'href',
+      'https://discord.com/users/1280181546527096993',
+    )
     expect(screen.queryByText(/update ·/)).not.toBeInTheDocument()
     expect(screen.queryByText(/^Art:/)).not.toBeInTheDocument()
 
@@ -105,7 +109,7 @@ describe('HomePage', () => {
 
   it('previews the featured raid in the anniversary lineup and leaves the login event to Timeline', () => {
     vi.useFakeTimers()
-    vi.setSystemTime(new Date('2026-11-30T01:00:00Z'))
+    vi.setSystemTime(new Date('2026-11-29T17:00:00Z'))
     renderPage()
 
     const events = within(screen.getByRole('region', {name: 'Events'}))

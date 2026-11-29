@@ -86,6 +86,10 @@ export interface BannerRateUpGroup {
   sharedOffBanner?: string[]
 }
 
+export const HOMEPAGE_CURATION_MODES = ['featured', 'excluded'] as const
+/** Unset entries follow the homepage's automatic selection rules. */
+type HomepageCuration = (typeof HOMEPAGE_CURATION_MODES)[number]
+
 export const BANNER_RULE_PROFILES = [
   'myriad-self-select',
   'oathbound-oracle',
@@ -123,7 +127,7 @@ export interface BannerEntry {
   related?: string[]
   startDate: string
   endDate: string
-  homepage?: boolean
+  homepage?: HomepageCuration
 }
 
 export const EVENT_CATEGORIES = [
@@ -195,7 +199,7 @@ export interface EventEntry {
   missions?: TimelineMissionReward[]
   keyDates?: {label: string; date: string}[]
   related?: string[]
-  homepage?: boolean
+  homepage?: HomepageCuration
 }
 
 const eventCategorySet = new Set<EventCategory>(EVENT_CATEGORIES)

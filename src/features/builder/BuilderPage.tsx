@@ -572,6 +572,7 @@ export function BuilderPage() {
       sensors={sensors}
     >
       <section className='space-y-4' ref={builderSectionRef}>
+        <h1 className='sr-only'>Team Builder</h1>
         <BuilderToolbar
           hasTeams={teams.length > 0}
           hasActiveTeam={Boolean(activeTeam)}

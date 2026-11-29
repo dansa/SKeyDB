@@ -10,6 +10,7 @@ import {
   BANNER_TAGS,
   BANNER_TYPES,
   EVENT_CATEGORIES,
+  HOMEPAGE_CURATION_MODES,
   normalizeEventCategory,
   parseGameDate,
   TIMELINE_PATCH_KINDS,
@@ -51,7 +52,7 @@ interface BannerInput {
   preliminary?: boolean
   linkedPresentation?: BannerEntry['linkedPresentation']
   related?: string[]
-  homepage?: boolean
+  homepage?: BannerEntry['homepage']
 }
 
 interface DailyScheduleInput {
@@ -63,6 +64,7 @@ interface DailyScheduleInput {
 
 const nonEmptyStringSchema = z.string().trim().min(1)
 const gameDateSchema = z.string().regex(/^\d{4}\/\d{2}\/\d{2}\s+\d{2}:\d{2}$/)
+const homepageCurationSchema = z.enum(HOMEPAGE_CURATION_MODES).optional()
 const TIMELINE_DAY_MS = 24 * 60 * 60 * 1000
 
 const featuredInputSchema: z.ZodType<FeaturedInput> = z.union([
@@ -234,7 +236,7 @@ const bannerInputSchema: z.ZodType<BannerInput> = z
     preliminary: z.boolean().optional(),
     linkedPresentation: z.enum(['expanded', 'alternating', 'paired']).optional(),
     related: z.array(nonEmptyStringSchema).optional(),
-    homepage: z.boolean().optional(),
+    homepage: homepageCurationSchema,
   })
   .superRefine((banner, ctx) => {
     const poolFields = (['poolSlots', 'derivedPool', 'realmPools'] as const).filter(
@@ -396,7 +398,7 @@ const eventInputSchema: z.ZodType<EventInput> = z.object({
     )
     .optional(),
   related: z.array(nonEmptyStringSchema).optional(),
-  homepage: z.boolean().optional(),
+  homepage: homepageCurationSchema,
 })
 
 interface EventInput {
@@ -417,55 +419,33 @@ interface EventInput {
   missions?: EventEntry['missions']
   keyDates?: EventEntry['keyDates']
   related?: string[]
-  homepage?: boolean
+  homepage?: EventEntry['homepage']
 }
 
-const timelineEventAssets = import.meta.glob<string>('../assets/events/*', {
-  eager: true,
-  import: 'default',
-})
-
-const timelineBannerAssets = import.meta.glob<string>('../assets/banners/*', {
-  eager: true,
-  import: 'default',
-})
-
-const timelineHomeAssets = import.meta.glob<string>('../assets/home/*', {
-  eager: true,
-  import: 'default',
-})
+const timelineAssets = import.meta.glob<string>(
+  ['../assets/events/*', '../assets/banners/*', '../assets/home/*'],
+  {eager: true, import: 'default'},
+)
 
 function cleanDescription(desc: string | undefined): string | undefined {
   if (!desc) return desc
   return desc.replace(/ *\n */g, '\n').trim()
 }
 
-function resolveBundledEventAsset(value: string): string | undefined {
+function resolveBundledTimelineAsset(
+  value: string,
+  folder: 'events' | 'banners' | 'home',
+): string | undefined {
   const normalized = value.replace(/^\/+/, '')
-  if (!normalized.startsWith('events/')) return undefined
-  const fileName = normalized.slice('events/'.length)
-  return timelineEventAssets[`../assets/events/${fileName}`]
-}
-
-function resolveBundledBannerAsset(value: string): string | undefined {
-  const normalized = value.replace(/^\/+/, '')
-  if (!normalized.startsWith('banners/')) return undefined
-  const fileName = normalized.slice('banners/'.length)
-  return timelineBannerAssets[`../assets/banners/${fileName}`]
-}
-
-function resolveBundledHomeAsset(value: string): string | undefined {
-  const normalized = value.replace(/^\/+/, '')
-  if (!normalized.startsWith('home/')) return undefined
-  const fileName = normalized.slice('home/'.length)
-  return timelineHomeAssets[`../assets/home/${fileName}`]
+  if (!normalized.startsWith(`${folder}/`)) return undefined
+  return timelineAssets[`../assets/${normalized}`]
 }
 
 function resolveCustomArt(value: string | undefined): string | undefined {
   if (!value) return undefined
   if (value.startsWith('http://') || value.startsWith('https://')) return value
-  if (value.startsWith('/events/')) return resolveBundledEventAsset(value)
-  if (value.startsWith('/banners/')) return resolveBundledBannerAsset(value)
+  if (value.startsWith('/events/')) return resolveBundledTimelineAsset(value, 'events')
+  if (value.startsWith('/banners/')) return resolveBundledTimelineAsset(value, 'banners')
   if (value.startsWith('/')) return value
   return undefined
 }
@@ -559,8 +539,8 @@ function loadBanner(raw: BannerInput): BannerEntry {
 function loadEvent(raw: EventInput): EventEntry {
   const artVariants = raw.artVariants
     ? {
-        card: resolveBundledEventAsset(raw.artVariants.card),
-        detail: resolveBundledEventAsset(raw.artVariants.detail),
+        card: resolveBundledTimelineAsset(raw.artVariants.card, 'events'),
+        detail: resolveBundledTimelineAsset(raw.artVariants.detail, 'events'),
       }
     : undefined
   if (artVariants && (!artVariants.card || !artVariants.detail)) {
@@ -626,7 +606,7 @@ export function loadTimelinePatches(input: unknown): TimelinePatch[] {
     .array(patchInputSchema)
     .parse(input)
     .map(({date, endDate, homeArt, ...patch}) => {
-      const resolvedHomeArt = homeArt ? resolveBundledHomeAsset(homeArt.src) : undefined
+      const resolvedHomeArt = homeArt ? resolveBundledTimelineAsset(homeArt.src, 'home') : undefined
       if (homeArt && !resolvedHomeArt) {
         throw new Error(`Timeline patch "${patch.id}" has missing bundled home art`)
       }

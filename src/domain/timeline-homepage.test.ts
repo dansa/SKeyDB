@@ -38,13 +38,13 @@ function event(id: string, startDate: string, endDate: string, extra: Partial<Ev
 describe('selectHomepageBanners', () => {
   it('orders flagged active entries by end date, then flagged upcoming entries by start date', () => {
     const activeLate = banner('active-late', '2026-01-01T00:00:00Z', '2026-01-15T00:00:00Z', {
-      homepage: true,
+      homepage: 'featured',
     })
     const activeEarly = banner('active-early', '2026-01-01T00:00:00Z', '2026-01-12T00:00:00Z', {
-      homepage: true,
+      homepage: 'featured',
     })
     const upcoming = banner('upcoming', '2026-01-16T00:00:00Z', '2026-01-20T00:00:00Z', {
-      homepage: true,
+      homepage: 'featured',
     })
 
     expect(selectHomepageBanners([activeLate, upcoming, activeEarly], now)).toEqual([
@@ -56,13 +56,13 @@ describe('selectHomepageBanners', () => {
 
   it('includes flagged upcoming entries within seven days and excludes later or ended entries', () => {
     const withinWindow = banner('within', '2026-01-17T12:00:00Z', '2026-01-20T00:00:00Z', {
-      homepage: true,
+      homepage: 'featured',
     })
     const beyondWindow = banner('beyond', '2026-01-17T12:00:01Z', '2026-01-20T00:00:00Z', {
-      homepage: true,
+      homepage: 'featured',
     })
     const ended = banner('ended', '2026-01-01T00:00:00Z', '2026-01-09T00:00:00Z', {
-      homepage: true,
+      homepage: 'featured',
     })
 
     expect(selectHomepageBanners([beyondWindow, withinWindow, ended], now)).toEqual([withinWindow])
@@ -70,10 +70,10 @@ describe('selectHomepageBanners', () => {
 
   it('uses the eligible featured lineup and leaves both cash-only variants out', () => {
     const flagged = banner('flagged', '2026-01-01T00:00:00Z', '2026-01-12T00:00:00Z', {
-      homepage: true,
+      homepage: 'featured',
     })
     const paid = banner('paid', '2026-01-01T00:00:00Z', '2026-01-11T00:00:00Z', {
-      homepage: true,
+      homepage: 'featured',
       type: 'premium',
     })
     const otherPaid = {...paid, id: 'other-paid', homepage: undefined}
@@ -88,7 +88,7 @@ describe('selectHomepageBanners', () => {
       banner(`banner-${String(day)}`, '2026-01-01T00:00:00Z', `2026-01-${String(day)}T00:00:00Z`),
     )
     const excluded = banner('excluded', '2026-01-01T00:00:00Z', '2026-01-11T00:00:00Z', {
-      homepage: false,
+      homepage: 'excluded',
     })
     const upcoming = banner('upcoming', '2026-01-12T00:00:00Z', '2026-01-15T00:00:00Z')
 
@@ -104,7 +104,7 @@ describe('selectHomepageEvents', () => {
       event(`ending-${String(index)}`, '2026-01-01T00:00:00Z', '2026-01-11T00:00:00Z'),
     )
     const pinnedEnding = event('pinned-ending', '2026-01-01T00:00:00Z', '2026-01-13T12:00:00Z', {
-      homepage: true,
+      homepage: 'featured',
     })
     const ongoing = event('ongoing', '2026-01-01T00:00:00Z', '2026-01-13T12:00:01Z')
     const upcoming = event('upcoming', '2026-01-17T12:00:00Z', '2026-01-20T00:00:00Z')
@@ -117,18 +117,42 @@ describe('selectHomepageEvents', () => {
     ])
   })
 
-  it('ignores ended, distant, and excluded events and allows a curated entry outside the default categories', () => {
-    const curated = event('curated', '2026-01-01T00:00:00Z', '2026-01-20T00:00:00Z', {
-      homepage: true,
+  it('previews a curated raid past the automatic window and leaves routine events to Timeline', () => {
+    const raid = event('raid', '2026-01-24T12:00:00Z', '2026-01-26T00:00:00Z', {
+      homepage: 'featured',
+      category: 'raid',
+    })
+    const login = event('login', '2026-01-01T00:00:00Z', '2026-01-20T00:00:00Z', {
+      homepage: 'featured',
       category: 'login',
     })
-    const excluded = {...curated, id: 'excluded', category: 'raid' as const, homepage: false}
-    const distant = event('distant', '2026-01-17T12:00:01Z', '2026-01-20T00:00:00Z', {
-      homepage: true,
+    const curriculum = {...login, id: 'curriculum', category: 'curriculum' as const}
+    const excluded = {...raid, id: 'excluded', homepage: 'excluded' as const}
+    const automatic = {...raid, id: 'automatic', homepage: undefined}
+    const distant = {...raid, id: 'distant', startDate: '2026-01-24T12:00:01Z'}
+    const ended = event('ended', '2026-01-01T00:00:00Z', '2026-01-09T00:00:00Z', {
+      homepage: 'featured',
     })
-    const ended = event('ended', '2026-01-01T00:00:00Z', '2026-01-09T00:00:00Z', {homepage: true})
 
-    expect(selectHomepageEvents([excluded, distant, ended, curated], now)).toEqual([curated])
+    expect(
+      selectHomepageEvents([excluded, automatic, distant, ended, login, curriculum, raid], now),
+    ).toEqual([raid])
+  })
+
+  it('keeps other curated events ahead of automatic entries once the timing groups are represented', () => {
+    const ending = Array.from({length: 6}, (_, index) =>
+      event(`ending-${String(index)}`, '2026-01-01T00:00:00Z', '2026-01-11T00:00:00Z'),
+    )
+    const featuredRaids = ['2026-01-14T00:00:00Z', '2026-01-15T00:00:00Z'].map((endDate) =>
+      event(endDate, '2026-01-01T00:00:00Z', endDate, {category: 'raid', homepage: 'featured'}),
+    )
+    const upcoming = event('upcoming', '2026-01-17T12:00:00Z', '2026-01-20T00:00:00Z')
+
+    expect(selectHomepageEvents([...ending, ...featuredRaids, upcoming], now)).toEqual([
+      ...ending.slice(0, 3),
+      ...featuredRaids,
+      upcoming,
+    ])
   })
 })
 

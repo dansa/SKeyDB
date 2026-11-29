@@ -196,7 +196,12 @@ describe('App shell', () => {
       </MemoryRouter>,
     )
 
-    expect(screen.getByRole('heading', {level: 1, name: /skeydb/i})).toBeInTheDocument()
+    expect(screen.getByRole('link', {name: 'SKeyDB home'})).toHaveAttribute('href', '/')
+    const primaryHeading = screen.getByRole('heading', {
+      level: 1,
+      name: 'Morimens database and team builder',
+    })
+    expect(screen.getAllByRole('heading', {level: 1})).toEqual([primaryHeading])
     const desktopNav = screen.getByRole('navigation', {name: /primary navigation desktop/i})
     expect(within(desktopNav).getByRole('link', {name: /database/i})).toBeInTheDocument()
     expect(within(desktopNav).getByRole('link', {name: /d-zone/i})).toBeInTheDocument()

@@ -4,6 +4,7 @@ export const HOMEPAGE_ENDING_SOON_MS = 72 * 60 * 60 * 1000
 const HOMEPAGE_BANNER_LIMIT = 3
 const HOMEPAGE_EVENT_LIMIT = 6
 const HOMEPAGE_UPCOMING_WINDOW_MS = 7 * 24 * 60 * 60 * 1000
+const HOMEPAGE_FEATURED_EVENT_WINDOW_MS = 2 * HOMEPAGE_UPCOMING_WINDOW_MS
 
 function compareHomepageEntries<T extends BannerEntry | EventEntry>(a: T, b: T, now: Date) {
   const statusA = getTimelineStatus(a.startDate, a.endDate, now)
@@ -15,19 +16,23 @@ function compareHomepageEntries<T extends BannerEntry | EventEntry>(a: T, b: T, 
   return new Date(a.startDate).getTime() - new Date(b.startDate).getTime()
 }
 
-function isHomepageEligible(entry: BannerEntry | EventEntry, now: Date) {
+function isHomepageEligible(
+  entry: BannerEntry | EventEntry,
+  now: Date,
+  upcomingWindow = HOMEPAGE_UPCOMING_WINDOW_MS,
+) {
   const status = getTimelineStatus(entry.startDate, entry.endDate, now)
   if (status === 'active') return true
   if (status !== 'upcoming') return false
-  return new Date(entry.startDate).getTime() - now.getTime() <= HOMEPAGE_UPCOMING_WINDOW_MS
+  return new Date(entry.startDate).getTime() - now.getTime() <= upcomingWindow
 }
 
 export function selectHomepageBanners(entries: BannerEntry[], now: Date): BannerEntry[] {
   const eligible = entries.filter(
     (entry) =>
-      entry.type !== 'premium' && entry.homepage !== false && isHomepageEligible(entry, now),
+      entry.type !== 'premium' && entry.homepage !== 'excluded' && isHomepageEligible(entry, now),
   )
-  const featured = eligible.filter((entry) => entry.homepage === true)
+  const featured = eligible.filter((entry) => entry.homepage === 'featured')
   const banners = featured.length
     ? featured
     : eligible.filter(
@@ -41,15 +46,22 @@ export function selectHomepageBanners(entries: BannerEntry[], now: Date): Banner
 
 export function selectHomepageEvents(entries: EventEntry[], now: Date): EventEntry[] {
   const candidates = entries
-    .filter(
-      (entry) =>
-        entry.homepage !== false &&
-        isHomepageEligible(entry, now) &&
-        (entry.homepage === true || isHomepageEventCandidate(entry)),
-    )
+    .filter((entry) => {
+      if (
+        entry.homepage === 'excluded' ||
+        entry.category === 'login' ||
+        entry.category === 'curriculum'
+      ) {
+        return false
+      }
+      if (entry.homepage === 'featured') {
+        return isHomepageEligible(entry, now, HOMEPAGE_FEATURED_EVENT_WINDOW_MS)
+      }
+      return isHomepageEventCandidate(entry) && isHomepageEligible(entry, now)
+    })
     .sort(
       (a, b) =>
-        Number(b.homepage === true) - Number(a.homepage === true) ||
+        Number(b.homepage === 'featured') - Number(a.homepage === 'featured') ||
         compareHomepageEntries(a, b, now),
     )
 
@@ -67,16 +79,13 @@ export function selectHomepageEvents(entries: EventEntry[], now: Date): EventEnt
   }
 
   const groups = [ending, ongoing, upcoming]
-  const ordered = groups.flat()
   // Keep each timing window represented even during busy patch weeks.
-  const firstInEachGroup = groups.flatMap((group) => group.slice(0, 1))
-  const selected = new Set(
-    [...firstInEachGroup, ...ordered.filter((entry) => !firstInEachGroup.includes(entry))].slice(
-      0,
-      HOMEPAGE_EVENT_LIMIT,
-    ),
-  )
-  return ordered.filter((entry) => selected.has(entry))
+  const selected = new Set(groups.flatMap((group) => group.slice(0, 1)))
+  for (const entry of candidates) {
+    if (selected.size >= HOMEPAGE_EVENT_LIMIT) break
+    selected.add(entry)
+  }
+  return groups.flat().filter((entry) => selected.has(entry))
 }
 
 export function selectHomepagePatch(

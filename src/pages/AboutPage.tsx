@@ -2,7 +2,7 @@ import type {IconType} from 'react-icons'
 import {FaDiscord, FaGithub, FaGlobe, FaRightLeft, FaXTwitter} from 'react-icons/fa6'
 import {Link} from 'react-router'
 
-import {communityLinks, skeydbUpdates} from './home/communityLinks'
+import {communityLinks, skeydbDiscordContactUrl, skeydbUpdates} from './home/communityLinks'
 
 type AboutLink = {
   name: string
@@ -20,7 +20,7 @@ const projectLinks: AboutLink[] = [
   {...skeydbUpdates, icon: FaXTwitter},
   {
     name: 'Contact Fjant',
-    href: 'https://discord.com/users/1280181546527096993',
+    href: skeydbDiscordContactUrl,
     description: 'Message the maintainer on Discord.',
     icon: FaDiscord,
   },
@@ -39,6 +39,8 @@ const communityResources = communityLinks.map((link) => ({
 }))
 
 const sectionTitleClass = 'ui-title text-[1.15rem] text-amber-50'
+const resourceLinkClass =
+  'text-link inline-flex min-h-10 items-center text-sm font-semibold sm:min-h-0'
 
 export function AboutPage() {
   return (
@@ -91,11 +93,11 @@ function AboutLinkGroup({links, title}: {links: AboutLink[]; title: string}) {
             <LinkIcon aria-hidden className='mt-0.5 shrink-0 text-base text-slate-400' />
             <div className='min-w-0'>
               {to ? (
-                <Link className='text-link text-sm font-semibold' to={to}>
+                <Link className={resourceLinkClass} to={to}>
                   {name}
                 </Link>
               ) : (
-                <a className='text-link text-sm font-semibold' href={href}>
+                <a className={resourceLinkClass} href={href}>
                   {name}
                 </a>
               )}

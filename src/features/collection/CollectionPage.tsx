@@ -167,6 +167,7 @@ export function CollectionPage() {
 
   return (
     <section className='space-y-3'>
+      <h1 className='sr-only'>Collection</h1>
       <CollectionPageToolbar
         importFileInputRef={importFileInputRef}
         model={model}
