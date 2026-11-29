@@ -1,6 +1,6 @@
 import {createRef} from 'react'
 
-import {act, renderHook} from '@testing-library/react'
+import {act, fireEvent, render, renderHook} from '@testing-library/react'
 import {describe, expect, it, vi} from 'vitest'
 
 import {useDetailModalLifecycle} from './useDetailModalLifecycle'
@@ -13,6 +13,37 @@ function createDismissEvent() {
 }
 
 describe('useDetailModalLifecycle', () => {
+  it('defers Escape to an open nested modal when focus is outside its controls', () => {
+    const onClose = vi.fn()
+    const {rerender} = render(
+      <dialog data-detail-modal-overlay='' open>
+        <dialog aria-modal='true' open />
+      </dialog>,
+    )
+    renderHook(() =>
+      useDetailModalLifecycle({
+        clearSearch: vi.fn(),
+        closeAllPopovers: vi.fn(),
+        closeSearch: vi.fn(),
+        hasOpenPopovers: false,
+        onClose,
+        searchInputRef: createRef<HTMLInputElement>(),
+        searchQuery: '',
+      }),
+    )
+
+    fireEvent.keyDown(document.body, {key: 'Escape'})
+    expect(onClose).not.toHaveBeenCalled()
+
+    rerender(
+      <dialog data-detail-modal-overlay='' open>
+        <dialog aria-modal='true' />
+      </dialog>,
+    )
+    fireEvent.keyDown(document.body, {key: 'Escape'})
+    expect(onClose).toHaveBeenCalledOnce()
+  })
+
   it('clears search before dismissing settings, then popovers, then closes the modal', () => {
     const clearSearch = vi.fn()
     const closeSearch = vi.fn()

@@ -12,6 +12,10 @@ Reusers must obtain their own permission or legal basis before using game-owned 
 
 Timeline gallery crops and extracted reward sprites added under `src/assets/events/` come from the Morimens Windows client (event and Gallery art, item textures, and avatar portraits). The square card and wide detail crops are adaptations of those game-owned assets, not separately licensed by SKeyDB. This attribution does not assert additional reuse permission.
 
+## Sprite Viewer Assets
+
+The skeletons, atlases, textures, and source-derived animation timings used by the Sprite viewer come from Morimens client assets and remain game-owned material. SKeyDB sources refer to a separate asset origin and the website repository does not include the extracted rig packages.
+
 ## HuijiWiki-Sourced Material
 
 Some asset/source material has been sourced from Morimens HuijiWiki community pages:

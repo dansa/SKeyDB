@@ -2,10 +2,11 @@
 
 Unofficial, non-commercial Morimens fan database and team planner web app.
 
-Live site:
-- https://dansa.github.io/SKeyDB/
+Live sites:
+- [SKeyDB](https://skeydb.com/)
+- [GitHub Pages mirror](https://dansa.github.io/SKeyDB/)
 
-SKeyDB's source code is open source, while original SKeyDB data/content is available for non-commercial community reuse. Game assets and other game-owned material are not licensed by SKeyDB. See [Licensing](#licensing).
+SKeyDB's own source code is open source, while original SKeyDB data/content is available for non-commercial community reuse. The optional Sprite viewer uses the separately licensed Spine Runtimes. Game assets and other game-owned material are not licensed by SKeyDB. See [Licensing](#licensing).
 
 ## Tech Stack
 - React 19 + TypeScript
@@ -55,7 +56,8 @@ Tracked data artifacts are committed to the repo and consumed directly by the ap
 
 SKeyDB uses separate licenses for separate parts of the project:
 
-- Source code is licensed under the MIT License.
+- SKeyDB's own source code is licensed under the MIT License.
+- Esoteric Software's Spine Runtimes are governed by their own license. Cloning or forking SKeyDB does not grant a Spine Editor license. You can build the site with Sprite disabled by leaving `VITE_SPRITE_ASSET_BASE_URL` unset. See [Optional Spine integration](LICENSE.md#optional-spine-integration).
 - SKeyDB-original data compilations, normalized datasets, calculations, annotations, documentation, guide text, notes, and other original written content are licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
 - Morimens, Qookka Games, game logos, character art, portraits, card art, screenshots, in-game assets, exact game-owned text, and other third-party material are not licensed by SKeyDB.
 
@@ -106,6 +108,7 @@ Reference legal pages:
 ## Current App Surfaces
 - `Overview` - project status, recent changelog, contributor acknowledgements, and public resource links
 - `Database` - awakener filters, ranked search, deep-linked detail routes, exact level 1-90 stat scaling, cards/guide/build tabs, and interactive reference popovers
+- `Sprite` - an optional Awakener detail tab for previewing animations, skill effects, and available skins, with still and loop exports
 - `Timeline` - current and upcoming event/banner tracking
 - `Builder` - multi-team planning with drag/drop, realm rules, quick-lineup helpers, compact `t1.` / `mt1.` codes, and in-game `@@...@@` codec support
 - `Collection` - owned/unowned tracking, dupe/enlighten progress, collection sorting, and snapshot export/import

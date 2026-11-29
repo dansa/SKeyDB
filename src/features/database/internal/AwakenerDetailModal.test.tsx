@@ -306,6 +306,12 @@ vi.mock('./AwakenerDetailSidebar', () => ({
 
 vi.mock('./AwakenerDetailLore', () => ({AwakenerDetailLore: () => <div>Lore Tab</div>}))
 
+vi.mock('@/features/database/sprite/AwakenerDetailSprite', () => ({
+  AwakenerDetailSprite: ({form}: {form?: {key: string}}) => (
+    <div data-form={form?.key}>Sprite Tab</div>
+  ),
+}))
+
 vi.mock('./AwakenerDetailOverview', () => ({
   AwakenerDetailOverview: ({stats}: {stats: {CON: string; CritRate: string} | null}) => (
     <div>
@@ -378,15 +384,18 @@ function makeAwakener(id: number, name: string): Awakener {
 }
 
 interface TestAwakenerDetailModalOptions {
-  activeTab?: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore'
+  activeTab?: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore' | 'sprite'
   awakeners?: Awakener[]
+  fullData?: AwakenerFullRecord
   key?: string
   onClose?: () => void
   onSelectAwakener?: (
     awakener: Awakener,
-    tab: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore',
+    tab: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore' | 'sprite',
   ) => void
-  onTabChange?: (tab: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore') => void
+  onTabChange?: (
+    tab: 'overview' | 'upgrades' | 'skills' | 'builds' | 'teams' | 'lore' | 'sprite',
+  ) => void
 }
 
 function getTestFullData(id: string | number): AwakenerFullRecord {
@@ -403,6 +412,7 @@ function createAwakenerDetailModalElement(
   {
     activeTab = 'overview',
     awakeners = [makeAwakener(1, 'thais'), makeAwakener(2, 'beta')],
+    fullData = getTestFullData(awakener.id),
     key,
     onClose = vi.fn(),
     onSelectAwakener,
@@ -417,7 +427,7 @@ function createAwakenerDetailModalElement(
         activeTab={currentTab}
         awakener={awakener}
         awakeners={awakeners}
-        fullData={getTestFullData(awakener.id)}
+        fullData={fullData}
         key={key}
         onClose={onClose}
         onSelectAwakener={onSelectAwakener}
@@ -560,17 +570,17 @@ describe('AwakenerDetailModal', () => {
     )
 
     fireEvent.keyDown(screen.getByRole('tab', {name: 'Skills'}), {key: 'End'})
-    expect(screen.getByRole('tab', {name: 'Lore'})).toHaveFocus()
-    expect(screen.getByRole('tab', {name: 'Lore'})).toHaveAttribute('aria-selected', 'true')
-    expect(await screen.findByText('Lore Tab')).toBeInTheDocument()
+    expect(screen.getByRole('tab', {name: 'Sprite'})).toHaveFocus()
+    expect(screen.getByRole('tab', {name: 'Sprite'})).toHaveAttribute('aria-selected', 'true')
+    expect(await screen.findByText('Sprite Tab')).toBeInTheDocument()
 
-    fireEvent.keyDown(screen.getByRole('tab', {name: 'Lore'}), {key: 'Home'})
+    fireEvent.keyDown(screen.getByRole('tab', {name: 'Sprite'}), {key: 'Home'})
     expect(screen.getByRole('tab', {name: 'Upgrades'})).toHaveFocus()
     expect(screen.getByRole('tab', {name: 'Upgrades'})).toHaveAttribute('aria-selected', 'true')
 
     fireEvent.keyDown(screen.getByRole('tab', {name: 'Upgrades'}), {key: 'ArrowLeft'})
-    expect(screen.getByRole('tab', {name: 'Lore'})).toHaveFocus()
-    expect(screen.getByRole('tab', {name: 'Lore'})).toHaveAttribute('aria-selected', 'true')
+    expect(screen.getByRole('tab', {name: 'Sprite'})).toHaveFocus()
+    expect(screen.getByRole('tab', {name: 'Sprite'})).toHaveAttribute('aria-selected', 'true')
   })
 
   it('uses the profile sidebar on the lore tab', async () => {
@@ -578,6 +588,37 @@ describe('AwakenerDetailModal', () => {
 
     expect(await screen.findByText('Lore Tab')).toBeInTheDocument()
     expect(screen.getByText('Sidebar variant profile')).toBeInTheDocument()
+  })
+
+  it('keeps the Sprite tab selected when switching awakener forms', async () => {
+    const awakener = makeAwakener(63, 'Tulu: Godking')
+    const form = {
+      key: 'theophany',
+      label: 'Theophany',
+      name: 'Tulu: Theophany',
+      assetKey: 'tulu-theophany',
+      skillGroups: [],
+      upgradeGroups: [],
+    }
+    const fullData = makeTestAwakenerFullRecord({
+      id: 63,
+      displayName: awakener.name,
+      forms: {baseLabel: 'Godking', alternatives: [form]},
+    })
+    const onTabChange = vi.fn()
+    renderAwakenerDetailModal(awakener, {activeTab: 'sprite', fullData, onTabChange})
+    const panel = await screen.findByText('Sprite Tab')
+    const formSwitch = within(screen.getByRole('group', {name: 'Awakener form'}))
+    const theophany = formSwitch.getByRole('button', {name: 'Theophany'})
+
+    fireEvent.click(theophany)
+    expect(theophany).toHaveAttribute('aria-pressed', 'true')
+    expect(panel).toHaveAttribute('data-form', 'theophany')
+    expect(screen.getByRole('tab', {name: 'Sprite'})).toHaveAttribute('aria-selected', 'true')
+
+    fireEvent.click(formSwitch.getByRole('button', {name: 'Godking'}))
+    expect(panel).not.toHaveAttribute('data-form')
+    expect(onTabChange).not.toHaveBeenCalled()
   })
 
   it('mounts only the sidebar for the active viewport layout', () => {

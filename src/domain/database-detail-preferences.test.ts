@@ -159,6 +159,20 @@ describe('database-detail-preferences', () => {
     expect(adapter.write(DEFAULT_DATABASE_DETAIL_PREFERENCES)).toBe(false)
   })
 
+  it('falls back to Upgrades for a saved Sprite default while preserving other preferences', () => {
+    const storage = createStorage({
+      'database-detail-preferences': JSON.stringify({
+        awakener: {defaultTab: 'sprite', showVisibleScaling: false},
+      }),
+    })
+
+    expect(readDatabaseDetailPreferences(storage).awakener).toMatchObject({
+      defaultTab: null,
+      showVisibleScaling: false,
+    })
+    expect(resolveDatabaseDetailDefaultAwakenerTab(undefined, storage)).toBe('upgrades')
+  })
+
   it('writes normalized preferences for later sessions', () => {
     const storage = createStorage()
 

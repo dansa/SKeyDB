@@ -84,5 +84,9 @@
   },
   "simple-git-hooks": {
     "pre-commit": "npm run verify:pre-commit"
+  },
+  "optionalDependencies": {
+    "@esotericsoftware/spine-core": "4.1.23",
+    "@esotericsoftware/spine-webgl": "4.1.23"
   }
 }

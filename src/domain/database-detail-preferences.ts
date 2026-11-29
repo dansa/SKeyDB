@@ -7,11 +7,7 @@ import {
   type AwakenerDatabaseSelection,
 } from './awakener-database-state'
 import {type AwakenerFullRecord} from './awakeners-full'
-import {
-  DATABASE_AWAKENER_VISIBLE_TABS,
-  DEFAULT_DATABASE_AWAKENER_TAB,
-  type DatabaseAwakenerVisibleTab,
-} from './database-paths'
+import {DEFAULT_DATABASE_AWAKENER_TAB, type DatabaseAwakenerVisibleTab} from './database-paths'
 import {clampAccountLevel} from './gameplay-math-metadata'
 import {
   getBrowserLocalStorage,
@@ -25,7 +21,17 @@ const STORAGE_KEY = 'database-detail-preferences'
 const DEFAULT_PERSISTENCE_DELAY_MS = 150
 
 const fontScaleSchema = z.enum(['small', 'medium', 'large'])
-const defaultAwakenerDetailTabSchema = z.enum(DATABASE_AWAKENER_VISIBLE_TABS).nullable().catch(null)
+export const DATABASE_AWAKENER_DEFAULT_TAB_CHOICES = [
+  'upgrades',
+  'skills',
+  'builds',
+  'lore',
+] as const satisfies readonly DatabaseAwakenerVisibleTab[]
+
+const defaultAwakenerDetailTabSchema = z
+  .enum(DATABASE_AWAKENER_DEFAULT_TAB_CHOICES)
+  .nullable()
+  .catch(null)
 export type DatabaseDetailFontScale = z.infer<typeof fontScaleSchema>
 
 export interface DatabaseDetailSharedPreferences {
@@ -37,7 +43,7 @@ export interface DatabaseDetailSharedPreferences {
 
 export interface DatabaseAwakenerDetailPreferences {
   showVisibleScaling: boolean
-  defaultTab: DatabaseAwakenerVisibleTab | null
+  defaultTab: z.infer<typeof defaultAwakenerDetailTabSchema>
   defaultSelection: AwakenerDatabaseSelection
 }
 

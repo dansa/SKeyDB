@@ -61,4 +61,12 @@ describe('search-capture', () => {
       }),
     ).toBeNull()
   })
+
+  it.each(['button', 'summary'])('leaves Space activation to a focused %s', (tag) => {
+    const control = document.createElement(tag)
+    const space = createKeyboardEvent(' ')
+    Object.defineProperty(space, 'target', {value: control})
+
+    expect(getSearchCaptureAction({currentSearchValue: '', event: space})).toBeNull()
+  })
 })

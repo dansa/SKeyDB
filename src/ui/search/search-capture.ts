@@ -48,6 +48,13 @@ export function getSearchCaptureAction({
   if (isTypingTarget(event.target)) {
     return null
   }
+  if (
+    event.key === ' ' &&
+    event.target instanceof Element &&
+    event.target.closest('button, summary, [role="button"], [role="tab"]')
+  ) {
+    return null
+  }
   if (isSearchDeletionKey(event.key) && currentSearchValue.length > 0) {
     return {kind: 'delete'}
   }
