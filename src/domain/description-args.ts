@@ -277,6 +277,14 @@ function formatLiteralValue(rawValue: string, suffix: string, stat: string | nul
   return `${rawValue}${suffix}${statSuffix}`
 }
 
+function formatSubstatBonusTerm(
+  bonus: NonNullable<ReturnType<typeof getSubstatBonus>>,
+  suffix: string,
+  stat: string | null,
+): string {
+  return `${formatSubstatLabel(bonus.substat)} × ${formatLiteralValue(bonus.multiplier, suffix, stat)}`
+}
+
 function formatHoverFormulaNumber(value: number): string {
   if (Math.abs(value) >= 100) {
     return HOVER_NUMBER_FORMATTER.format(Math.round(value))
@@ -729,27 +737,35 @@ export function resolveDescriptionArg(
   const parsedBaseValue = tryParseNumericValue(rawBaseValue)
   const hasLiteralBaseValue = rawBaseValue.trim().length > 0
   const baseValue = hasLiteralBaseValue ? parsedBaseValue : null
+  const substatBonus = getSubstatBonus(arg)
   const resolvedSubstatBonus = resolveSubstatBonusValue(arg, baseValue, context.stats)
+  const unresolvedSubstatOnly =
+    arg.kind === 'fixed' &&
+    substatBonus &&
+    (substatBonus.mode ?? 'additive') === 'additive' &&
+    (baseValue === null || baseValue === 0) &&
+    resolvedSubstatBonus.sourceValue === null
   const substatBonusValue = resolvedSubstatBonus.value
-  const totalValue =
-    baseValue === null
-      ? getSubstatBonus(arg)
-        ? substatBonusValue
-        : null
-      : baseValue + substatBonusValue
+  let totalValue: number | null = null
+  if (!unresolvedSubstatOnly) {
+    totalValue =
+      baseValue === null ? (substatBonus ? substatBonusValue : null) : baseValue + substatBonusValue
+  }
   const suffix = inferSuffix(arg)
   const stat = inferStat(arg, suffix)
   const formattedBaseValue =
     baseValue === null ? '' : formatResolvedValue(baseValue, suffix, stat, arg.channel)
-  const formattedTotalValue = formatDescriptionArgTotalValue(
-    arg,
-    rawBaseValue,
-    baseValue,
-    totalValue,
-    suffix,
-    stat,
-    context.formulaContext,
-  )
+  const formattedTotalValue = unresolvedSubstatOnly
+    ? formatSubstatBonusTerm(substatBonus, suffix, stat)
+    : formatDescriptionArgTotalValue(
+        arg,
+        rawBaseValue,
+        baseValue,
+        totalValue,
+        suffix,
+        stat,
+        context.formulaContext,
+      )
 
   return {
     input: arg,
@@ -943,7 +959,7 @@ function buildDescriptionArgFormula(
   }
 
   const substatTerm = formatHoverDisplayText(
-    `${formatSubstatLabel(arg.substatBonus.substat)} × ${formatLiteralValue(arg.substatBonus.multiplier, resolved.suffix, resolved.stat)}`,
+    formatSubstatBonusTerm(arg.substatBonus, resolved.suffix, resolved.stat),
   )
 
   if (resolved.baseValue === null || resolved.baseValue === 0) {

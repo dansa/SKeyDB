@@ -185,6 +185,36 @@ describe('description-args', () => {
     ).toContain('dealing 60% {Tentacle DMG}.')
   })
 
+  it.each([
+    ['skill.tulu.strike', 'Arg4', 10, 24],
+    ['skill.tulu.abyss-order', 'Arg3', 30, 72],
+  ] as const)(
+    'uses a formula for %s when the preview has no Aliemus Regen',
+    async (id, key, rate, total) => {
+      const {descriptionArgs, descriptionTemplate} = await loadResolvedSkill(50, id)
+      const formula = `Aliemus Regen × ${String(rate)}%`
+
+      expect(resolveDescriptionArg(descriptionArgs[key], {stats: {ATK: '100'}})).toMatchObject({
+        totalValue: null,
+        formattedTotalValue: formula,
+      })
+      expect(resolveDescriptionTemplate(descriptionTemplate, descriptionArgs)).toContain(
+        `additional ${formula} {Tentacle DMG}`,
+      )
+      expect(
+        resolveDescriptionArg(descriptionArgs[key], {stats: {AliemusRegen: '2.4'}}),
+      ).toMatchObject({
+        formattedTotalValue: `${String(total)}%`,
+      })
+      expect(
+        resolveDescriptionArg(descriptionArgs[key], {stats: {AliemusRegen: '0'}}),
+      ).toMatchObject({
+        totalValue: 0,
+        formattedTotalValue: '0%',
+      })
+    },
+  )
+
   it('defaults ladder-backed percent effects to base scaling when substats enhance the base effect', async () => {
     const skill = await loadResolvedSkill(52, 'skill.wanda.necropolis-of-dreams')
 
