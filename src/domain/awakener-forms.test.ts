@@ -8,7 +8,11 @@ import {
   resolveAwakenerDatabaseState,
 } from './awakener-database-state'
 import {resolveAwakenerFormSkillGroups} from './awakeners-database-view'
-import {resolveDatabaseOverlay, resolveDatabaseReferenceInfo} from './database-reference-info'
+import {
+  resolveDatabaseOverlay,
+  resolveDatabaseReferenceInfo,
+  resolveDatabaseReferenceInfoById,
+} from './database-reference-info'
 import {parseDatabaseRichDescription} from './database-rich-text'
 import {getPosseBadgeAssetById, getPosseFullArtAssetById} from './posse-assets'
 import {loadPublicAwakenerDetailById} from './public-detail-record-adapters'
@@ -76,6 +80,20 @@ it('uses the selected stats and shared upgrades for both form kits', async () =>
   )
 
   const groups = resolveAwakenerFormSkillGroups(form, shellView)
+  const departure = groups
+    .flatMap(({entries}) => entries)
+    .find(({label}) => label === 'After Departure')
+  expect(
+    parseDatabaseRichDescription({text: departure?.resolved.description ?? '', referenceLayer}),
+  ).toContainEqual({
+    type: 'skill',
+    name: 'Dimensional Image: Tulu: Godking',
+    referenceKind: 'relic',
+    referenceId: 'relic-0352',
+    referenceVariantId: 'relic-variant-0624',
+  })
+  expect(resolveDatabaseReferenceInfoById(referenceLayer, 'relic-0352')?.kind).toBe('relic')
+
   const scutum = groups.flatMap(({entries}) => entries).find(({label}) => label === 'Scutum')
   expect(scutum?.resolved.resolvedArgs.Arg3.absoluteValue).toBeGreaterThan(0)
   expect(scutum?.resolved.resolvedArgs.Arg4.absoluteValue).toBeGreaterThan(0)

@@ -10680,6 +10680,12 @@
         "kind": "enlighten",
         "id": "enlighten.pandia.youre-being-naughty"
       }
+    ],
+    "seal": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.sealed"
+      }
     ]
   },
   "ambiguous": {

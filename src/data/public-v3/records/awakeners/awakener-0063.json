@@ -736,7 +736,7 @@
               {
                 "key": "after-departure",
                 "title": "After Departure",
-                "descriptionTemplate": "At turn start after {Morimens}, a random {Stars Surge} triggers automatically. It has 3 base hits and 3 extra for consecutive {Brilliance}, without a type combo. It does not end your turn. The {Dimensional Image: Tulu: Godking} replaces that combination with equal ranks of three different types.",
+                "descriptionTemplate": "At turn start after {Morimens}, a random {Stars Surge} triggers automatically. It has 3 base hits and 3 extra for consecutive {Brilliance}, without a type combo. It does not end your turn. The {relic:0352@v-0624|Dimensional Image: Tulu: Godking} replaces that combination with equal ranks of three different types.",
                 "descriptionArgs": {}
               }
             ]

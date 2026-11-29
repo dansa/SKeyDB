@@ -6,6 +6,7 @@ import {
   resolveDatabaseReferenceInfo,
   resolveDatabaseReferenceInfoById,
   resolveDatabaseReferenceInfoByKindAndName,
+  resolveDatabaseOverlay,
 } from './database-reference-info'
 import {
   buildDatabaseDerivedSkillReferenceInfo,
@@ -43,6 +44,15 @@ function getSegmentText(segment: RichSegment): string {
 }
 
 describe('hydrateGlobalDatabaseReferenceInfo', () => {
+  it('links Spiral’s Seal action to the Sealed status without renaming the action', async () => {
+    const spiral = await loadPublicRecord('derived-skills', 'derived.global.spiral')
+    const referenceLayer = buildGlobalDatabaseReferenceLayer()
+    expect(
+      parseDatabaseRichDescription({text: spiral.descriptionTemplate, referenceLayer}),
+    ).toContainEqual({type: 'mechanic', name: 'Seal'})
+    expect(resolveDatabaseOverlay(referenceLayer, 'Seal')?.id).toBe('overlay.global.sealed')
+  })
+
   it("resolves the Unfallen Throne reference to its owner's Stars Surge group", async () => {
     const posse = await publicDetailRecordAdapters.loadPublicPosseDetailById('posse-0065')
     if (!posse?.ownerAwakenerId) throw new Error('Missing The Unfallen Throne owner')

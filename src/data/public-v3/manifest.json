@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
-  "gameDataVersion": "compiled-sha256-f26f86c9448c0145",
-  "generatedAt": "2026-11-28T23:21:43Z",
-  "buildId": "public-v3-sha256-cdc219a8857a463a",
+  "gameDataVersion": "compiled-sha256-51b96da7faf7e5aa",
+  "generatedAt": "2026-11-29T00:54:36Z",
+  "buildId": "public-v3-sha256-40a3e204ba1d874a",
   "build": {
-    "gameDataVersion": "compiled-sha256-f26f86c9448c0145",
+    "gameDataVersion": "compiled-sha256-51b96da7faf7e5aa",
     "recordCount": 2121,
     "scopes": [
       "awakeners",
@@ -143,8 +143,8 @@
       "sha256": "cf4f0c75196f0cb8a7965ada9a2da9f5b4fec602792cb81ee15110d27503a341"
     },
     "catalogs/overlays.json": {
-      "bytes": 70152,
-      "sha256": "f9a4d6acdd2dc7b734d92132e7cc84dd350d5ef6fbf74153ed1eb77c1bd6bdc7"
+      "bytes": 70158,
+      "sha256": "25cfd190fa76c532dfa3e2106a35731e9ec9f070016f0f216fe1450ff6723409"
     },
     "catalogs/posses.json": {
       "bytes": 35836,
@@ -187,8 +187,8 @@
       "sha256": "6c63f995e33d6657759f92d779f39279db4b808fbebc07646f18ec886435a55b"
     },
     "indexes/references.json": {
-      "bytes": 258612,
-      "sha256": "f683c1b32f3155bf9bed7c28505bbf69fdf927edd712423100a80ea7a6645c81"
+      "bytes": 258714,
+      "sha256": "55c7b5f2cb1d7b0550adb3406859632b2d32bf0c97035ee1f0b2f00d6f244fb5"
     },
     "indexes/relationships.json": {
       "bytes": 286898,
@@ -711,8 +711,8 @@
       "sha256": "f21e28c6dbff7aa80e71bdcc6f40cb687c8abb703f418cb5b9fa938a0849fd08"
     },
     "records/awakeners/awakener-0063.json": {
-      "bytes": 40043,
-      "sha256": "99c9efe9599fc1622dbe40076c46c3ae192ec2f999f863451892beb2a0359936"
+      "bytes": 40061,
+      "sha256": "f7b198f7e278b776751111f53baa7224921ae1fd12d561e173671d260d6bca88"
     },
     "records/covenants/covenant-0001.json": {
       "bytes": 926,
@@ -3463,8 +3463,8 @@
       "sha256": "8fc0327165700e18005c2434e598dc5269cc5b568733c5cf6b37d7c62862f8a6"
     },
     "records/overlays/overlay.global.sealed.json": {
-      "bytes": 463,
-      "sha256": "9061cf90041cc10d4620a3f219b05203ecb93bce02b2674dc9686e4e2b99d38f"
+      "bytes": 469,
+      "sha256": "d4988f1eee33c40fdab829d48c8366a32bf61ce50ec322acc283359848dad22e"
     },
     "records/overlays/overlay.global.singularity-annihilation.json": {
       "bytes": 470,
@@ -3919,8 +3919,8 @@
       "sha256": "09906052eb0b083374490b8186f2e60dacd6f41f697581b516ae784cf37b2920"
     },
     "records/posses/posse-0031.json": {
-      "bytes": 1037,
-      "sha256": "cb5f5fe60c691241be0be6ff46fed27d036b9e8def7404216fe3c8fba2d0062e"
+      "bytes": 1080,
+      "sha256": "f44575188596cc1519c73c4f7035efcc20a30f51f5f0cc44db2119a3729ae3ef"
     },
     "records/posses/posse-0032.json": {
       "bytes": 1514,
