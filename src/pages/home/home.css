@@ -41,22 +41,22 @@
   mask-image: linear-gradient(#000 52%, transparent);
 }
 
-.home-hero--copy-left .home-hero-scrim {
+.home-hero-scrim {
+  --home-hero-scrim-edge: max(29rem, calc(50% - 9rem));
+
   background: linear-gradient(
-    90deg,
-    color-mix(in oklch, var(--ui-app-night) 85%, transparent) 0%,
-    color-mix(in oklch, var(--ui-app-night) 52%, transparent) 27%,
-    transparent 62%
+    var(--home-hero-scrim-direction, 90deg),
+    color-mix(in oklch, var(--ui-app-night) 86%, transparent),
+    color-mix(in oklch, var(--ui-app-night) 66%, transparent) var(--home-hero-scrim-edge),
+    color-mix(in oklch, var(--ui-app-night) 25%, transparent)
+      calc(var(--home-hero-scrim-edge) + 9rem),
+    transparent calc(var(--home-hero-scrim-edge) + 18rem)
   );
+  mask-image: linear-gradient(#000 63%, transparent);
 }
 
 .home-hero--copy-right .home-hero-scrim {
-  background: linear-gradient(
-    270deg,
-    color-mix(in oklch, var(--ui-app-night) 85%, transparent) 0%,
-    color-mix(in oklch, var(--ui-app-night) 52%, transparent) 27%,
-    transparent 62%
-  );
+  --home-hero-scrim-direction: 270deg;
 }
 
 .home-hero-mobile-scrim {
@@ -557,24 +557,6 @@
   .home-hero-inner {
     align-items: center;
     padding-block: 2rem 3rem;
-  }
-
-  .home-hero-copy {
-    position: relative;
-    isolation: isolate;
-  }
-
-  .home-hero-copy::before {
-    position: absolute;
-    z-index: -1;
-    inset: -2.5rem -3.5rem;
-    background: color-mix(in oklch, var(--ui-app-night) 62%, transparent);
-    content: '';
-    mask-image:
-      linear-gradient(90deg, transparent, #000 3.5rem, #000 calc(100% - 3.5rem), transparent),
-      linear-gradient(180deg, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent);
-    mask-composite: intersect;
-    pointer-events: none;
   }
 
   .home-hero--copy-right .home-hero-copy {
