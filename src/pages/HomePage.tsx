@@ -19,6 +19,7 @@ import {
   selectHomepageEvents,
   selectHomepagePatch,
 } from '@/domain/timeline-homepage'
+import {DomainMigrationNotice} from '@/features/migration/DomainMigrationNotice'
 
 import {homeCommunityLinks} from './home/communityLinks'
 import {HomeEntryStrip} from './home/HomeEntryStrip'
@@ -123,6 +124,8 @@ export function HomePage() {
       </nav>
 
       <HomeResetStrip now={now} />
+
+      <DomainMigrationNotice placement='inline' routePathname='/' />
 
       {banners.length > 0 ? (
         <section aria-labelledby='home-banners-title' className='home-section'>

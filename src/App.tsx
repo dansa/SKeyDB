@@ -334,7 +334,7 @@ function App() {
         </div>
       </header>
 
-      <DomainMigrationNotice routePathname={pathname} />
+      {pathname !== '/' ? <DomainMigrationNotice routePathname={pathname} /> : null}
       {appUpdateNotice.available && (
         <AppUpdateNotice onDismiss={appUpdateNotice.dismiss} onRefresh={appUpdateNotice.refresh} />
       )}

@@ -17,6 +17,7 @@ interface DomainMigrationNoticeProps {
   routePathname: string
   allowLocalOrigins?: boolean
   enabled?: boolean
+  placement?: 'shell' | 'inline'
 }
 
 const SOURCE_NOTICE_DISMISS_KEY = 'skeydb.domainMoveNotice.source.dismissed.v1'
@@ -47,6 +48,7 @@ export function DomainMigrationNotice({
   routePathname,
   allowLocalOrigins = import.meta.env.DEV,
   enabled = isDomainMigrationNoticeLaunchEnabled(),
+  placement = 'shell',
 }: DomainMigrationNoticeProps) {
   const [dismissedKeys, setDismissedKeys] = useState<Set<string>>(() => new Set())
   const notice = enabled
@@ -70,11 +72,13 @@ export function DomainMigrationNotice({
     safeStorageWrite(storage, notice.dismissKey, '1')
     setDismissedKeys((current) => new Set(current).add(notice.dismissKey))
   }
+  const layout =
+    placement === 'inline' ? 'mt-4 w-full' : 'mx-auto mt-3 w-[calc(100%-2rem)] max-w-[1240px]'
 
   return (
     <section
       aria-label='Domain move notice'
-      className='mx-auto mt-3 flex w-[calc(100%-2rem)] max-w-[1240px] flex-col gap-2 border border-cyan-300/25 bg-slate-950/80 px-3 py-2 text-sm text-slate-200 shadow-lg shadow-slate-950/30 sm:flex-row sm:items-center sm:justify-between sm:gap-3 sm:px-4 sm:py-3'
+      className={`${layout} flex flex-col gap-2 border border-cyan-300/25 bg-slate-950/80 px-3 py-2 text-sm text-slate-200 shadow-lg shadow-slate-950/30 sm:flex-row sm:items-center sm:justify-between sm:gap-3 sm:px-4 sm:py-3`}
     >
       <DomainMigrationNoticeCopy notice={notice} />
       <div className='flex flex-wrap items-center gap-2'>
