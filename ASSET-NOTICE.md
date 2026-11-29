@@ -16,6 +16,10 @@ Timeline gallery crops and extracted reward sprites added under `src/assets/even
 
 The skeletons, atlases, textures, and source-derived animation timings used by the Sprite viewer come from Morimens client assets and remain game-owned material. SKeyDB sources refer to a separate asset origin and the website repository does not include the extracted rig packages.
 
+## Homepage Art
+
+The Godking key art under `src/assets/home/` is Morimens anniversary artwork from Qookka Games.
+
 ## HuijiWiki-Sourced Material
 
 Some asset/source material has been sourced from Morimens HuijiWiki community pages:

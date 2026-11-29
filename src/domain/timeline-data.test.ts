@@ -1359,4 +1359,23 @@ describe('timeline data loading', () => {
       kind: 'posse',
     })
   })
+
+  it('resolves patch home art with defaults and rejects unknown bundled art', () => {
+    const patch = {
+      id: 'home-art-test',
+      title: 'Home art test',
+      kind: 'anniversary' as const,
+      date: '2026/11/30 09:00',
+      homeArt: {src: '/home/godking-key.webp'},
+    }
+
+    expect(loadTimelinePatches([patch])[0].homeArt).toEqual({
+      src: expect.stringContaining('godking-key.webp'),
+      focus: '50% 50%',
+      copySide: 'left',
+    })
+    expect(() =>
+      loadTimelinePatches([{...patch, homeArt: {...patch.homeArt, src: '/home/not-present.webp'}}]),
+    ).toThrow(/missing bundled home art/)
+  })
 })

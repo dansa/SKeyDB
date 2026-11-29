@@ -1,6 +1,7 @@
 [
   {
     "id": "galaxy-shines-261130",
+    "homepage": true,
     "title": "When the Galaxy Shines",
     "type": "daily",
     "rulesProfile": "split-daily",
@@ -736,6 +737,7 @@
   },
   {
     "id": "godking-duo-261130",
+    "homepage": true,
     "title": "The Long Vigil / Celestial Diadem",
     "type": "awaken",
     "description": "Separate rate-up Awakenings for Tulu: Godking and A Sleepless Wish.",

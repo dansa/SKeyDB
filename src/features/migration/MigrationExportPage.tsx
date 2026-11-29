@@ -107,9 +107,9 @@ export function MigrationExportPage({
   return (
     <section className='mx-auto max-w-2xl space-y-4 px-2 py-8 text-slate-100'>
       <div className='space-y-2'>
-        <h2 className='text-xl font-semibold'>
+        <h1 className='text-xl font-semibold'>
           {status === 'manual' ? 'Copy your transfer code' : 'SKeyDB domain transfer'}
-        </h2>
+        </h1>
         <p className='text-sm text-slate-300'>
           {status === 'sent'
             ? 'Transfer sent. Return to the skeydb.com tab to review it.'

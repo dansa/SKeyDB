@@ -74,18 +74,18 @@ export function DomainMigrationNotice({
   return (
     <section
       aria-label='Domain move notice'
-      className='mx-auto mt-3 flex w-[calc(100%-2rem)] max-w-[1240px] flex-col gap-3 border border-cyan-300/25 bg-slate-950/80 px-3 py-3 text-sm text-slate-200 shadow-lg shadow-slate-950/30 sm:flex-row sm:items-center sm:justify-between sm:px-4'
+      className='mx-auto mt-3 flex w-[calc(100%-2rem)] max-w-[1240px] flex-col gap-2 border border-cyan-300/25 bg-slate-950/80 px-3 py-2 text-sm text-slate-200 shadow-lg shadow-slate-950/30 sm:flex-row sm:items-center sm:justify-between sm:gap-3 sm:px-4 sm:py-3'
     >
       <DomainMigrationNoticeCopy notice={notice} />
       <div className='flex flex-wrap items-center gap-2'>
         <DomainMigrationNoticeAction notice={notice} />
         <button
           aria-label='Dismiss domain move notice'
-          className='rounded border border-slate-600 bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 hover:border-slate-400 hover:text-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-200'
+          className='min-h-10 rounded border border-slate-600 bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 hover:border-slate-400 hover:text-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-200 sm:min-h-0'
           onClick={dismissNotice}
           type='button'
         >
-          Not now
+          Dismiss
         </button>
       </div>
     </section>
@@ -113,15 +113,15 @@ function DomainMigrationNoticeCopy({notice}: {notice: DomainMigrationNoticeModel
 
   return (
     <p className='m-0 max-w-3xl text-left leading-5'>
-      <strong className='text-cyan-100'>Used SKeyDB before on GitHub Pages?</strong> You can bring
-      over saved builder and collection data from that browser.
+      <strong className='text-cyan-100'>Used SKeyDB before on GitHub Pages?</strong> Transfer your
+      saved teams and collection.
     </p>
   )
 }
 
 function DomainMigrationNoticeAction({notice}: {notice: DomainMigrationNoticeModel}) {
   const actionClassName =
-    'rounded border border-cyan-300/45 bg-cyan-300/15 px-3 py-1.5 text-xs font-semibold text-cyan-50 hover:bg-cyan-300/25 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-200'
+    'inline-flex min-h-10 items-center rounded border border-cyan-300/45 bg-cyan-300/15 px-3 py-1.5 text-xs font-semibold text-cyan-50 hover:bg-cyan-300/25 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-200 sm:min-h-0'
 
   if (notice.kind === 'source-transfer') {
     return (

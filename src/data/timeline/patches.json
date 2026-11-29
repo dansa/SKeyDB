@@ -5,6 +5,11 @@
     "kind": "anniversary",
     "date": "2026/11/30 09:00",
     "endDate": "2027/01/04 09:00",
-    "launchNote": "The first top-up bonus resets for each Prime Extraction tier, matching the base Silver Prime on your first purchase."
+    "launchNote": "The first top-up bonus resets for each Prime Extraction tier, matching the base Silver Prime on your first purchase.",
+    "homeArt": {
+      "src": "/home/godking-key.webp",
+      "focus": "55% 0%",
+      "copySide": "left"
+    }
   }
 ]

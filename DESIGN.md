@@ -258,6 +258,16 @@ Timeline event rows and banner tiles show art, serif names, taxonomy, and countd
 
 Text over artwork needs a dedicated legibility treatment. Use a dark overlay or the least blur needed to separate text from the art. On Timeline, keep titles and body copy on the solid surfaces below the artwork.
 
+### Homepage
+
+The homepage leads with rotating patch key art and a short description of SKeyDB. Art and copy scrims fade before the section rail begins. Database and Events come first in the rail, which uses shared label baselines, readable descriptions, and an amber top stroke on hover and focus.
+
+Next resets sits below the rail. It shows the daily, weekly, and D-Zone countdowns with the next reset in the visitor's local time. The D-Zone timer includes the current realm when the season is known.
+
+Banners and Events occupy separate sections so each can fit its own entry count. Banner artwork widens with the strip and fades beneath the title. In an Awakener and Wheel pair, the homepage gives the Awakener the wider, clearer panel on the right. Event strips use wide art with a dedicated text scrim. Both allow two title lines and show text countdowns, with an Ending soon label and a red value for entries ending within 72 hours. The homepage shows up to three selected banners and six events, with room for ending, ongoing, and upcoming events when those groups are available. Cash-only banners, routine login rewards, and curriculum entries are listed on Timeline.
+
+Community is the first tier of the homepage footer. It uses plain links with small icons and descriptions. Get Morimens groups the official site and store links in a quiet row above the project links and legal notice.
+
 ### D-zone Inspector
 
 The D-zone inspector is the current reference for complex product panels: one bordered tool surface, alert switcher, wave rows, relic buttons, monster tiles, realm-tinted header, and compact disclosure. It is dense but navigable.

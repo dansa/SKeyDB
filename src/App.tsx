@@ -38,6 +38,9 @@ const CollectionPage = lazy(() =>
 const TimelinePage = lazy(() =>
   import('./pages/TimelinePage').then((module) => ({default: module.TimelinePage})),
 )
+const AboutPage = lazy(() =>
+  import('./pages/AboutPage').then((module) => ({default: module.AboutPage})),
+)
 const DZonePage = lazy(() =>
   import('./pages/DZonePage').then((module) => ({default: module.DZonePage})),
 )
@@ -227,7 +230,7 @@ function App() {
               }}
               to='/'
             >
-              <h1 className='site-brand-title ui-title'>SKeyDB</h1>
+              <span className='site-brand-title ui-title'>SKeyDB</span>
               <span className='site-brand-subtitle'>Morimens Database</span>
             </NavLink>
 
@@ -369,6 +372,7 @@ function App() {
               <Route element={<HomePage />} path='/' />
               {DatabaseRouteElements}
               <Route element={<TimelinePage />} path='/timeline' />
+              <Route element={<AboutPage />} path='/about' />
               <Route element={<DZonePage />} path='/d-zone' />
               <Route element={<DZoneHistoryPage />} path='/d-zone/history' />
               <Route

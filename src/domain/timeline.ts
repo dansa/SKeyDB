@@ -73,6 +73,11 @@ export interface TimelinePatch {
   /** Optional ISO timestamp when the featured campaign ends. */
   endDate?: string
   launchNote?: string
+  homeArt?: {
+    src: string
+    focus: string
+    copySide: 'left' | 'right'
+  }
 }
 
 export interface BannerRateUpGroup {
@@ -118,6 +123,7 @@ export interface BannerEntry {
   related?: string[]
   startDate: string
   endDate: string
+  homepage?: boolean
 }
 
 export const EVENT_CATEGORIES = [
@@ -189,6 +195,7 @@ export interface EventEntry {
   missions?: TimelineMissionReward[]
   keyDates?: {label: string; date: string}[]
   related?: string[]
+  homepage?: boolean
 }
 
 const eventCategorySet = new Set<EventCategory>(EVENT_CATEGORIES)
