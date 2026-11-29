@@ -34,8 +34,10 @@ files at the same URL. [R2 public buckets](https://developers.cloudflare.com/r2/
 and [R2 CORS](https://developers.cloudflare.com/r2/buckets/cors/) describe the
 hosting configuration.
 
-Production builds without an asset base URL omit the Sprite renderer and its
-Spine code. The pinned package notice remains available at
+Production builds without an asset base URL hide the Sprite tab and omit the
+renderer and its Spine code. The GitHub Pages build reads the asset base URL
+from the `VITE_SPRITE_ASSET_BASE_URL` repository variable. The pinned package
+notice remains available at
 `/licenses/spine-runtimes-4.1.23.txt`. See [SKeyDB licensing](../LICENSE.md) and the
 [asset notice](../ASSET-NOTICE.md). The asset pack belongs on the separate origin
 and contains no editor activation key.
@@ -51,8 +53,9 @@ finger pans the artwork. On narrow layouts, click or focus the stage before
 using the mouse wheel to zoom.
 
 The stage toolbar includes a skin picker for rigs with reviewed alternatives
-and a background picker with named presets and a custom color. The current clip
-and skin are remembered when leaving and reopening the tab during the page
+and a background picker with named presets and a custom color. The background
+choice is saved across Awakeners. The current clip and skin are remembered
+when leaving and reopening the tab during the page
 session. The stage is keyboard-focusable: arrow keys pan (Shift pans faster),
 `+` and `-` zoom, `0` resets the view, Space or `K` toggles playback, and
 `[` and `]` switch animations. Escape closes an open stage menu before it
@@ -75,6 +78,6 @@ scene still match that file. The default **Native** size is estimated from the
 rig’s atlas detail and framed bounds, not from the browser viewport. PNG
 snapshots use the current pose and distinguish transparent output from the
 selected background color. For PNG, **Save again** is available while playback
-is paused on the exported pose. WebM is available in browsers that support recording
-a canvas to that format. It records one loop at 1× independently of the
-preview’s playback speed.
+is paused on the exported pose. APNG and animated WebP can export transparent
+loops. WebP and WebM appear when the browser supports their encoders. Loop
+exports run at 1× independently of the preview’s playback speed.

@@ -9,13 +9,13 @@ import {
 const regionTriangles = [0, 1, 2, 2, 3, 0]
 const DENSITY_BINS_PER_OCTAVE = 16
 
-/** Estimate how densely the visible body artwork can be sampled in rig units. */
+/** Estimate how densely the visible artwork can be sampled in rig units. */
 export function createSpriteDensityEstimator() {
   const bins = new Map<number, number>()
   const vertices: number[] = []
   let totalWeight = 0
 
-  function sample(skeleton: Skeleton, hiddenSlots: ReadonlySet<string>, ignoredSlot?: string) {
+  function sample(skeleton: Skeleton, hiddenSlots?: ReadonlySet<string>, ignoredSlot?: string) {
     for (const slot of skeleton.drawOrder) {
       const attachment = slot.attachment
       if (
@@ -23,7 +23,7 @@ export function createSpriteDensityEstimator() {
         slot.color.a <= 0 ||
         slot.data.blendMode !== BlendMode.Normal ||
         slot.data.name === ignoredSlot ||
-        hiddenSlots.has(slot.data.name)
+        hiddenSlots?.has(slot.data.name)
       )
         continue
 

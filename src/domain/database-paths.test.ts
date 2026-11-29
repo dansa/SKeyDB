@@ -1,4 +1,4 @@
-import {describe, expect, it} from 'vitest'
+import {describe, expect, it, vi} from 'vitest'
 
 import type {Awakener} from './awakeners'
 import {
@@ -48,6 +48,25 @@ function makeWheel(overrides: Partial<Wheel>): Wheel {
 }
 
 describe('database paths', () => {
+  it.each([undefined, '', '   '])(
+    'hides Sprite in production with asset setting %j',
+    async (url) => {
+      vi.stubEnv('DEV', false)
+      vi.stubEnv('VITE_SPRITE_ASSET_BASE_URL', url)
+      vi.resetModules()
+      try {
+        const paths = await import('./database-paths')
+        expect(paths.DATABASE_AWAKENER_VISIBLE_TABS).not.toContain('sprite')
+        expect(paths.buildDatabaseAwakenerPath({name: 'jenkin'}, 'sprite')).toBe(
+          '/database/awakeners/jenkin',
+        )
+      } finally {
+        vi.unstubAllEnvs()
+        vi.resetModules()
+      }
+    },
+  )
+
   it('builds a stable awakener detail path from canonical name', () => {
     expect(
       buildDatabaseAwakenerPath(makeAwakener({id: 'awakener-0019', name: 'helot: catena'})),

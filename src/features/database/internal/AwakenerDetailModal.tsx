@@ -78,8 +78,9 @@ const TAB_CONTENT_LOADING_FALLBACK = <div className='py-3 text-sm text-slate-300
 const AwakenerDetailCards = lazy(() =>
   import('./AwakenerDetailCards').then((module) => ({default: module.AwakenerDetailCards})),
 )
+// Keep the build-time check inline so unconfigured builds drop the Sprite chunk.
 const AwakenerDetailSprite =
-  import.meta.env.DEV || import.meta.env.VITE_SPRITE_ASSET_BASE_URL
+  import.meta.env.DEV || import.meta.env.VITE_SPRITE_ASSET_BASE_URL?.trim()
     ? lazy(() =>
         import('@/features/database/sprite/AwakenerDetailSprite').then((module) => ({
           default: module.AwakenerDetailSprite,
@@ -564,11 +565,7 @@ function AwakenerDetailTabPanelContent({
         <Suspense fallback={TAB_CONTENT_LOADING_FALLBACK}>
           <AwakenerDetailSprite awakener={awakener} form={form} />
         </Suspense>
-      ) : (
-        <div className='grid h-full place-items-center p-5 text-center text-sm text-slate-300'>
-          No sprite is available for {formatAwakenerNameForUi(form?.name ?? awakener.name)} yet.
-        </div>
-      )
+      ) : null
 
     case 'teams':
       return null

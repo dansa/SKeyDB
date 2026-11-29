@@ -33,7 +33,12 @@ import {
 
 import '@/features/database/detail/DetailIndexedReader.css'
 import './AwakenerDetailSprite.css'
-import {readSpriteSceneOptions, writeSpriteSceneOptions} from './sprite-scene-preferences'
+import {
+  readSpriteBackground,
+  readSpriteSceneOptions,
+  writeSpriteBackground,
+  writeSpriteSceneOptions,
+} from './sprite-scene-preferences'
 import {
   readSpriteViewerMemory,
   writeSpriteViewerMemory,
@@ -442,7 +447,7 @@ function SpriteViewer({
   const [clipName, setClipName] = useState(remembered.clipName)
   const [battleSlots, setBattleSlots] = useState<Record<string, string>>({})
   const [options, setOptions] = useState(readSpriteSceneOptions)
-  const [background, setBackground] = useState<string | null>(null)
+  const [background, setBackground] = useState(readSpriteBackground)
   const [hiddenSlots, setHiddenSlots] = useState<ReadonlySet<string>>(() => new Set())
   const [railMode, setRailMode] = useState<SpriteRailMode>(remembered.railMode)
   const [isToolsDrawerOpen, setToolsDrawerOpen] = useState(false)
@@ -494,7 +499,10 @@ function SpriteViewer({
           clip={clip}
           displayName={previewName}
           hiddenSlots={hiddenSlots}
-          onBackgroundChange={setBackground}
+          onBackgroundChange={(next) => {
+            setBackground(next)
+            writeSpriteBackground(next)
+          }}
           onBattleSlotChange={(nextSlot) => {
             if (clip) setBattleSlots((previous) => ({...previous, [clip.name]: nextSlot}))
           }}

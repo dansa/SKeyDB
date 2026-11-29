@@ -29,7 +29,9 @@ export const DATABASE_AWAKENER_TABS = [
   'sprite',
 ] as const
 export const DEFAULT_DATABASE_AWAKENER_TAB = 'upgrades' satisfies DatabaseAwakenerTab
-export const DATABASE_AWAKENER_VISIBLE_TABS = [
+const spriteViewerEnabled =
+  import.meta.env.DEV || Boolean(import.meta.env.VITE_SPRITE_ASSET_BASE_URL?.trim())
+const ALL_DATABASE_AWAKENER_VISIBLE_TABS = [
   'upgrades',
   'skills',
   'builds',
@@ -38,7 +40,9 @@ export const DATABASE_AWAKENER_VISIBLE_TABS = [
 ] as const
 
 export type DatabaseAwakenerTab = (typeof DATABASE_AWAKENER_TABS)[number]
-export type DatabaseAwakenerVisibleTab = (typeof DATABASE_AWAKENER_VISIBLE_TABS)[number]
+export type DatabaseAwakenerVisibleTab = (typeof ALL_DATABASE_AWAKENER_VISIBLE_TABS)[number]
+export const DATABASE_AWAKENER_VISIBLE_TABS: readonly DatabaseAwakenerVisibleTab[] =
+  ALL_DATABASE_AWAKENER_VISIBLE_TABS.filter((tab) => spriteViewerEnabled || tab !== 'sprite')
 
 const DATABASE_AWAKENER_TAB_SET = new Set<string>(DATABASE_AWAKENER_TABS)
 const DATABASE_AWAKENER_VISIBLE_TAB_SET = new Set<string>(DATABASE_AWAKENER_VISIBLE_TABS)

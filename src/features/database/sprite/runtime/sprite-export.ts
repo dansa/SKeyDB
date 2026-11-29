@@ -1,10 +1,12 @@
 import {MAX_SPRITE_LOOP_SECONDS, type SpriteExportSize, type SpriteFrameRate} from '../sprite-rig'
 
+const WEBM_START_TIMEOUT_MS = 8_000
+
 export function getWebmMime() {
   if (typeof MediaRecorder === 'undefined' || !('captureStream' in HTMLCanvasElement.prototype)) {
     return undefined
   }
-  return ['video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm'].find((type) =>
+  return ['video/webm;codecs=vp8', 'video/webm;codecs=vp9', 'video/webm'].find((type) =>
     MediaRecorder.isTypeSupported(type),
   )
 }
@@ -126,7 +128,7 @@ export function checkWebpEncoding() {
 }
 
 /** Record a deterministic pose from the same scene at 1×, independent of playback controls. */
-export function recordWebm(
+export async function recordWebm(
   canvas: HTMLCanvasElement,
   mime: string,
   duration: number,
@@ -135,82 +137,112 @@ export function recordWebm(
   signal: AbortSignal,
   onProgress: (progress: number) => void,
 ): Promise<Blob> {
-  return new Promise((resolve, reject) => {
-    signal.throwIfAborted()
-    if (!(duration > 0 && duration <= MAX_SPRITE_LOOP_SECONDS))
-      throw new Error('Video exports support clips up to 30 seconds')
-    paint(0)
-    const stream = canvas.captureStream(frameRate)
-    let recorder: MediaRecorder
-    try {
-      recorder = new MediaRecorder(stream, {mimeType: mime, videoBitsPerSecond: 5_000_000})
-    } catch (error) {
-      for (const track of stream.getTracks()) track.stop()
-      throw error
-    }
+  if (!(duration > 0 && duration <= MAX_SPRITE_LOOP_SECONDS))
+    throw new Error('Video exports support clips up to 30 seconds')
 
-    const chunks: Blob[] = []
-    let frame = 0
-    let cancelled = false
-    let finished = false
-    function finish(error?: Error) {
-      if (finished) return
-      finished = true
-      cancelAnimationFrame(frame)
-      signal.removeEventListener('abort', cancel)
-      document.removeEventListener('visibilitychange', onVisibilityChange)
-      if (recorder.state !== 'inactive') recorder.stop()
-      for (const track of stream.getTracks()) track.stop()
-      const blob = new Blob(chunks, {type: recorder.mimeType || mime})
-      if (error) reject(error)
-      else if (blob.size === 0) reject(new Error('The recording was empty'))
-      else resolve(blob)
-    }
-    function cancel() {
-      cancelled = true
-      finish(new DOMException('Export cancelled', 'AbortError'))
-    }
-    function onVisibilityChange() {
-      if (document.hidden) cancel()
-    }
+  const first = await capture()
+  if (first) return first
+  onProgress(0)
+  const retry = await capture()
+  if (!retry) throw new Error('Video recorder started after the clip')
+  return retry
 
-    recorder.ondataavailable = ({data}) => {
-      if (!cancelled && data.size) chunks.push(data)
-    }
-    recorder.onstop = () => {
-      finish()
-    }
-    recorder.onerror = () => {
-      finish(new Error('Video recording failed'))
-    }
-    signal.addEventListener('abort', cancel)
-    document.addEventListener('visibilitychange', onVisibilityChange)
-    try {
-      recorder.start()
-    } catch (error) {
-      finish(error instanceof Error ? error : new Error('Couldn’t start the recorder'))
-      return
-    }
-    const start = performance.now()
-    let lastFrame = -1
-    function tick(now: number) {
-      const time = (now - start) / 1000
-      if (time >= duration) {
-        recorder.stop()
+  function capture(): Promise<Blob | undefined> {
+    return new Promise((resolve, reject) => {
+      signal.throwIfAborted()
+      paint(0)
+      const stream = canvas.captureStream(frameRate)
+      let recorder: MediaRecorder
+      try {
+        recorder = new MediaRecorder(stream, {mimeType: mime, videoBitsPerSecond: 5_000_000})
+      } catch (error) {
+        for (const track of stream.getTracks()) track.stop()
+        throw error
+      }
+
+      const chunks: Blob[] = []
+      let frame = 0
+      let finished = false
+      let completed = false
+      let recorderStarted = false
+      let startedAfterClip = false
+      let startedAt: number | undefined
+      let lastFrame = -1
+      const startupTimer = window.setTimeout(() => {
+        finish(new Error('Video recorder did not start'))
+      }, WEBM_START_TIMEOUT_MS)
+      function finish(error?: Error) {
+        if (finished) return
+        finished = true
+        window.clearTimeout(startupTimer)
+        cancelAnimationFrame(frame)
+        signal.removeEventListener('abort', cancel)
+        document.removeEventListener('visibilitychange', onVisibilityChange)
+        if (recorder.state !== 'inactive') recorder.stop()
+        for (const track of stream.getTracks()) track.stop()
+        const blob = new Blob(chunks, {type: recorder.mimeType || mime})
+        if (error) reject(error)
+        else if (startedAfterClip) resolve(undefined)
+        else if (!completed || !recorderStarted || blob.size === 0)
+          reject(new Error('The recording did not complete'))
+        else resolve(blob)
+      }
+      function cancel() {
+        finish(new DOMException('Export cancelled', 'AbortError'))
+      }
+      function onVisibilityChange() {
+        if (document.hidden) cancel()
+      }
+
+      recorder.onstart = () => {
+        if (finished) return
+        window.clearTimeout(startupTimer)
+        recorderStarted = true
+        if (completed) {
+          // Finish warming the encoder, then capture a fresh loop without a frozen lead-in.
+          startedAfterClip = true
+          recorder.stop()
+        }
+      }
+      recorder.ondataavailable = ({data}) => {
+        if (!finished && data.size) chunks.push(data)
+      }
+      recorder.onstop = () => {
+        finish()
+      }
+      recorder.onerror = () => {
+        finish(new Error('Video recording failed'))
+      }
+      signal.addEventListener('abort', cancel)
+      document.addEventListener('visibilitychange', onVisibilityChange)
+      try {
+        recorder.start()
+      } catch (error) {
+        finish(error instanceof Error ? error : new Error('Couldn’t start the recorder'))
         return
       }
-      try {
-        const sample = Math.floor(time * frameRate)
-        if (sample !== lastFrame) {
-          lastFrame = sample
-          paint(sample / frameRate)
-          onProgress(time / duration)
+      function tick(now: number) {
+        startedAt ??= now
+        const time = (now - startedAt) / 1000
+        try {
+          if (time >= duration) {
+            completed = true
+            // A cold encoder can still be processing the frames of a short clip.
+            if (recorderStarted) recorder.stop()
+            return
+          }
+          const sample = Math.floor(time * frameRate)
+          if (sample !== lastFrame) {
+            lastFrame = sample
+            paint(sample / frameRate)
+            onProgress(time / duration)
+          }
+          frame = requestAnimationFrame(tick)
+        } catch (error) {
+          finish(error instanceof Error ? error : new Error('Couldn’t record a frame'))
         }
-        frame = requestAnimationFrame(tick)
-      } catch (error) {
-        finish(error instanceof Error ? error : new Error('Couldn’t record a frame'))
       }
-    }
-    frame = requestAnimationFrame(tick)
-  })
+      frame = requestAnimationFrame(tick)
+    })
+  }
 }

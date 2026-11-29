@@ -327,12 +327,18 @@ export function createSpriteRenderer(
     if (scene.options.effects && scene.clip.hasEffects && !settledExtras.has(scene.clip.name)) {
       return
     }
-    const {animation, sequence} = getSceneData(scene)
+    const data = getSceneData(scene)
     const duration = getSpriteClipDuration(scene.clip, scene.options)
     const samples = Math.max(1, Math.min(24, Math.ceil(duration * 12)))
     const density = createSpriteDensityEstimator()
     for (let i = 0; i < samples; i++) {
-      poseBody(fitBody, animation, (duration * i) / samples, sequence)
+      const sampleTime = (duration * i) / samples
+      if (scene.framing === 'scene' && data.extras.length > 0) {
+        const {visibleExtras} = pose(data, fitBody, sampleTime)
+        for (const layer of visibleExtras) density.sample(layer.skeleton)
+      } else {
+        poseBody(fitBody, data.animation, sampleTime, data.sequence)
+      }
       density.sample(fitBody, scene.hiddenSlots, ignoredFitSlot)
     }
     const scale = density.read() * FIT_PADDING

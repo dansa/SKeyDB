@@ -15,7 +15,7 @@ import {
   type SpriteRig,
   type SpriteScene,
 } from './sprite-rig'
-import {writeSpriteSceneOptions} from './sprite-scene-preferences'
+import {writeSpriteBackground, writeSpriteSceneOptions} from './sprite-scene-preferences'
 import {clearSpriteViewerMemory, writeSpriteViewerMemory} from './sprite-viewer-memory'
 
 vi.mock('./sprite-assets', () => ({loadSpriteModel: vi.fn(), loadSpriteSkin: vi.fn()}))
@@ -58,6 +58,7 @@ beforeEach(() => {
   vi.clearAllMocks()
   vi.mocked(loadSpriteSkin).mockReset()
   writeSpriteSceneOptions(DEFAULT_SPRITE_CLIP_OPTIONS)
+  writeSpriteBackground(null)
   clearSpriteViewerMemory()
   vi.mocked(loadSpriteModel).mockImplementation(async (id) => (id === 'B01' ? spriteSource : null))
   vi.mocked(createSpriteRenderer).mockImplementation((_canvas, _source, events) => {
@@ -585,6 +586,8 @@ describe('AwakenerDetailSprite', () => {
     const {rerender} = render(<AwakenerDetailSprite awakener={awakener} />)
     fireEvent.click(await screen.findByRole('button', {name: /^ExSkill/}))
     fireEvent.click(screen.getByRole('button', {name: 'Skill effects'}))
+    fireEvent.click(screen.getByLabelText('Background (Default)'))
+    fireEvent.click(screen.getByRole('button', {name: 'Green screen'}))
 
     rerender(
       <AwakenerDetailSprite awakener={makeTestAwakener({id: 2, ingameId: 'D03', name: 'tinct'})} />,
@@ -594,6 +597,7 @@ describe('AwakenerDetailSprite', () => {
       'aria-pressed',
       'true',
     )
+    expect(screen.getByLabelText('Background (Green screen)')).toBeVisible()
   })
 
   it('shows an empty state without loading the runtime for an unmapped awakener', async () => {
