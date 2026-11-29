@@ -1,5 +1,6 @@
 import type {CollectionOwnershipState} from './collection-ownership'
 import {clampAccountLevel} from './gameplay-math-metadata'
+import type {PossePreviewSettings} from './posse-preview'
 import {getCollectiblePosses} from './posses'
 import {resolveWheelDescriptionFormulaLevel} from './wheel-enhance'
 
@@ -9,6 +10,7 @@ export interface PublicFormulaContext {
   wheelRefinementLevel?: number
   realmMasteryFinal?: number
   primordiaAllChaosTeam?: boolean
+  possePreview?: PossePreviewSettings
 }
 
 export interface PublicFormulaContextInput {
@@ -19,6 +21,7 @@ export interface PublicFormulaContextInput {
   wheelRefinementLevel?: number | null
   realmMasteryFinal?: number | null
   primordiaAllChaosTeam?: boolean | null
+  possePreview?: PossePreviewSettings
 }
 
 const CURRENT_PUBLIC_POSSE_IDS = new Set(getCollectiblePosses().map((posse) => posse.id))
@@ -72,6 +75,10 @@ export function buildPublicFormulaContext(
       : normalizeOwnedPosseCount(input.ownedPosseCount),
     realmMasteryFinal: normalizeRealmMasteryFinal(input.realmMasteryFinal),
     primordiaAllChaosTeam: input.primordiaAllChaosTeam === true,
+  }
+
+  if (input.possePreview) {
+    context.possePreview = input.possePreview
   }
 
   if (typeof input.wheelEnhanceLevel === 'number') {

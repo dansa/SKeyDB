@@ -1,4 +1,5 @@
 import {archiveMarkCurve, resolveAccountLevelCurveEntry} from './gameplay-math-metadata'
+import {normalizePossePreviewRealmMastery, PURE_PRIMORDIA_MASTERY_BONUS} from './posse-preview'
 import type {
   PublicComputedDescriptionArg,
   PublicPrimordiaPosseScaledComputedDescriptionArg,
@@ -211,16 +212,29 @@ export function resolvePublicScaledFormulaValue(
   return Number.isFinite(value) ? value : null
 }
 
+export function getPrimordiaPosseScaling(
+  bucket: PublicPrimordiaPosseScaledComputedDescriptionArg['scalingBucket'],
+  context: PublicFormulaContext = {},
+) {
+  const preview = context.possePreview
+  const enabled = preview?.primordiaChaos ?? true
+  const pure = enabled && (preview?.pureRealm ?? context.primordiaAllChaosTeam ?? false)
+  const masteryBonus = preview && pure ? PURE_PRIMORDIA_MASTERY_BONUS : 0
+  const realmMastery = preview
+    ? normalizePossePreviewRealmMastery(preview.realmMastery) + masteryBonus
+    : (context.realmMasteryFinal ?? 0)
+  const rate = bucket === 'offensive' ? 0.001 : 0.0005
+  const bonus = enabled ? realmMastery * rate * (pure ? 2 : 1) : 0
+  return {enabled, masteryBonus, realmMastery, rate, bonus}
+}
+
 export function resolvePrimordiaPosseScaledValue(
   arg: PublicPrimordiaPosseScaledComputedDescriptionArg,
   baseValue: number,
   context: PublicFormulaContext = {},
 ): number {
-  const resolvedContext = {...buildPublicFormulaContext(), ...context}
-  const realmMastery = resolvedContext.realmMasteryFinal ?? 0
-  const bucketRate = arg.scalingBucket === 'offensive' ? 0.001 : 0.0005
-  const teamMultiplier = resolvedContext.primordiaAllChaosTeam ? 2 : 1
-  return Math.ceil(baseValue * (1 + realmMastery * bucketRate * teamMultiplier) - 1e-9)
+  const {bonus} = getPrimordiaPosseScaling(arg.scalingBucket, context)
+  return Math.ceil(baseValue * (1 + bonus) - 1e-9)
 }
 
 export function evaluatePublicFormulaExpression(

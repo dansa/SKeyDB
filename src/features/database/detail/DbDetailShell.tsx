@@ -36,6 +36,7 @@ interface DbDetailShellProps {
   onClose: () => void
   popoverController: DatabasePopoverController
   preferences: DatabaseDetailPreferences
+  settingsContent?: ReactNode
   preserveSideArtIntrinsicSize?: boolean
   sideArtContainerClassName?: string
   sideArtClassName?: string
@@ -59,6 +60,7 @@ export function DbDetailShell({
   onClose,
   popoverController,
   preferences,
+  settingsContent,
   preserveSideArtIntrinsicSize = false,
   sideArtContainerClassName = '',
   sideArtClassName = 'object-contain p-2',
@@ -161,7 +163,9 @@ export function DbDetailShell({
                 updateSharedPreferences({showTagIcons: nextShowTagIcons})
               }}
               showTagIcons={preferences.shared.showTagIcons}
-            />
+            >
+              {settingsContent}
+            </DetailSettingsPanel>
           ) : null}
         </div>
 

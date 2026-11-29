@@ -8,6 +8,7 @@ import {
 } from './description-token-grammar'
 import {
   evaluatePublicFormulaExpression,
+  getPrimordiaPosseScaling,
   getPublicScaledFormulaBreakdown,
   resolveScaledBaseFormula,
   resolvePrimordiaPosseScaledValue,
@@ -522,11 +523,12 @@ function buildPrimordiaPosseFormulaHover(
   formulaContext: PublicFormulaContext = {},
 ): string {
   const context = buildPublicFormulaContext(formulaContext)
-  const realmMastery = context.realmMasteryFinal ?? 0
-  const perPointPercent = arg.scalingBucket === 'offensive' ? 0.1 : 0.05
-  const teamMultiplier = context.primordiaAllChaosTeam ? 2 : 1
-  const effectivePerPointPercent = perPointPercent * teamMultiplier
-  const currentBonusPercent = realmMastery * effectivePerPointPercent
+  const {enabled, masteryBonus, realmMastery, rate, bonus} = getPrimordiaPosseScaling(
+    arg.scalingBucket,
+    context,
+  )
+  const perPointPercent = rate * 100
+  const currentBonusPercent = bonus * 100
   const baseValue =
     arg.baseFormula === 'fixed'
       ? (arg.baseValue ?? 0)
@@ -534,6 +536,11 @@ function buildPrimordiaPosseFormulaHover(
   const baseText = formatHoverComputedValue(baseValue, inferSuffix(arg))
   const bucketLabel = arg.scalingBucket === 'offensive' ? 'Offensive' : 'Utility'
   const allChaosPerPointPercent = perPointPercent * 2
+  const currentMastery = masteryBonus
+    ? `${formatHoverFormulaNumber(realmMastery)} Realm Mastery (includes +${String(masteryBonus)} Pure Chaos)`
+    : `${formatHoverFormulaNumber(realmMastery)} Realm Mastery`
+  const effectiveBonus = enabled ? `+${formatHoverFormulaFactor(currentBonusPercent)}%` : 'Inactive'
+  const currentSummary = `Current Primordia bonus: ${effectiveBonus}${masteryBonus ? ` from ${currentMastery}` : ''}`
 
   if (arg.baseFormula !== 'fixed') {
     const baseArg = buildPrimordiaNormalPosseArg(arg)
@@ -564,14 +571,14 @@ function buildPrimordiaPosseFormulaHover(
         `Archive Mark: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.archiveMarkBonusPercent)}% to Research → ${formatScaledFormulaResultText(astralBase, resolved.suffix)}`,
         '',
         `${bucketLabel} Primordia: +${formatHoverFormulaFactor(perPointPercent)}% per Realm Mastery (+${formatHoverFormulaFactor(allChaosPerPointPercent)}% with an all-Chaos lineup)`,
-        `Current Primordia bonus: +${formatHoverFormulaFactor(currentBonusPercent)}%`,
+        currentSummary,
         `Final effect: ${formatHoverComputedValue(normalFinal, resolved.suffix)} (with Archive Mark: ${formatHoverComputedValue(astralFinal, resolved.suffix)})`,
       )
     } else {
       rows.push(
         '',
         `${bucketLabel} Primordia: +${formatHoverFormulaFactor(perPointPercent)}% per Realm Mastery (+${formatHoverFormulaFactor(allChaosPerPointPercent)}% with an all-Chaos lineup)`,
-        `Current Primordia bonus: +${formatHoverFormulaFactor(currentBonusPercent)}%`,
+        currentSummary,
         `Final effect: ${formatHoverComputedValue(normalFinal, resolved.suffix)}`,
       )
     }
@@ -584,7 +591,7 @@ function buildPrimordiaPosseFormulaHover(
       'Primordia Scaling',
       `${bucketLabel}: +${formatHoverFormulaFactor(perPointPercent)}% per Realm Mastery (+${formatHoverFormulaFactor(allChaosPerPointPercent)}% with an all-Chaos lineup)`,
       `Base effect: ${baseText}`,
-      `Current bonus: +${formatHoverFormulaFactor(currentBonusPercent)}% from ${formatHoverFormulaNumber(realmMastery)} Realm Mastery`,
+      `Current bonus: ${enabled ? `${effectiveBonus} from ${currentMastery}` : effectiveBonus}`,
       '',
       `ceil(${baseText} x (1 + ${formatHoverFormulaFactor(currentBonusPercent)}%)) = ${resolved.formattedTotalValue}`,
     ].join('\n'),

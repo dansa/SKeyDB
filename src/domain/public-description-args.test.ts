@@ -456,6 +456,31 @@ describe('public-description-args', () => {
     )
   })
 
+  it.each([
+    {primordiaChaos: false, pureRealm: false, offensive: 100, utility: 100},
+    {primordiaChaos: false, pureRealm: true, offensive: 100, utility: 100},
+    {primordiaChaos: true, pureRealm: false, offensive: 110, utility: 105},
+    {primordiaChaos: true, pureRealm: true, offensive: 170, utility: 135},
+  ])('previews both Posse rates with %o', ({primordiaChaos, pureRealm, offensive, utility}) => {
+    const context = {
+      possePreview: {primordiaChaos, pureRealm, realmMastery: 100},
+    }
+    for (const scalingBucket of ['offensive', 'utility'] as const) {
+      const arg: PublicDescriptionArg = {
+        kind: 'computed',
+        formulaKey: 'primordiaPosseScaled',
+        baseFormula: 'fixed',
+        baseValue: 100,
+        scalingBucket,
+        rounding: 'ceil',
+        inputs: ['realmMasteryFinal', 'primordiaAllChaosTeam'],
+      }
+      expect(evaluatePublicFormulaExpression(arg, context).value).toBe(
+        scalingBucket === 'offensive' ? offensive : utility,
+      )
+    }
+  })
+
   it('preserves Forbidden Lore and Archive Mark values under Primordia scaling', () => {
     const arg: PublicDescriptionArg = {
       kind: 'computed',
@@ -487,6 +512,16 @@ describe('public-description-args', () => {
         'Current Primordia bonus: +1%',
         'Final effect: 37 (with Archive Mark: 47)',
       ].join('\n'),
+    )
+    const purePreview = {
+      formulaContext: {
+        ...context.formulaContext,
+        possePreview: {primordiaChaos: true, pureRealm: true, realmMastery: 100},
+      },
+    }
+    expect(resolveDescriptionTemplate('[Arg1]', {Arg1: arg}, purePreview)).toBe('62 (79)')
+    expect(buildDescriptionArgHover(arg, purePreview)).toContain(
+      'Current Primordia bonus: +70% from 350 Realm Mastery (includes +250 Pure Chaos)',
     )
   })
 
