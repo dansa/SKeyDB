@@ -2,7 +2,7 @@
 
 SKeyDB’s Sprite tab is an optional Spine 4.1 integration. The database controls
 drive a WebGL canvas using the official Spine core and WebGL packages pinned to
-`4.1.23`. The viewer reads clips and slot names from the loaded skeleton.
+`4.1.56`. The viewer reads clips and slot names from the loaded skeleton.
 Common clips use player-facing labels, such as Rouse for `Exalt` and Exalt for
 `ExSkill`. Variants use generic numbers, such as Rouse 2 or Skill 1-2.
 Saved selections and export filenames keep the original clip IDs.
