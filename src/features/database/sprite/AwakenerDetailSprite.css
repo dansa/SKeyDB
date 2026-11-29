@@ -901,15 +901,24 @@
 
 .sprite-slot-actions {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
+}
+
+.sprite-slot-actions button {
+  min-width: 2.75rem;
+  flex-shrink: 0;
+  padding-inline: 0.375rem;
 }
 
 .sprite-slot-actions output {
-  margin-left: auto;
+  min-width: 0;
+  overflow: hidden;
+  margin-inline-start: auto;
   font-size: var(--ui-text-control);
   font-variant-numeric: tabular-nums;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .sprite-slot-list {
