@@ -215,7 +215,8 @@ body {
   padding: 0.28rem 0.48rem;
 }
 
-.ui-compact-control--pressed[aria-pressed='true'] {
+.ui-compact-control--pressed[aria-pressed='true'],
+.builder-version-current {
   border-color: oklch(84% 0.11 84 / 0.62);
   background:
     linear-gradient(180deg, var(--ui-active-surface), var(--ui-active-surface-strong)),
@@ -290,63 +291,6 @@ body {
 
   .ui-modal-panel {
     padding: 1.25rem;
-  }
-}
-
-.builder-v2-beta-notice {
-  display: flex;
-  width: 100%;
-  flex-direction: column;
-  gap: 0.75rem;
-  border-block: 1px solid var(--ui-border-muted);
-  background:
-    radial-gradient(circle at 88% 0%, oklch(38% 0.08 205 / 0.1), transparent 18rem),
-    linear-gradient(90deg, oklch(14% 0.03 246 / 0.24), transparent 58%), var(--ui-panel-strong);
-  box-shadow: 0 0.9rem 1.7rem oklch(0% 0 0 / 0.24);
-  padding: 1rem;
-  color: var(--ui-text-main);
-}
-
-.builder-v2-beta-notice__copy {
-  max-width: 44rem;
-  margin: 0;
-  font-size: 0.875rem;
-  line-height: 1.42;
-}
-
-.builder-v2-beta-notice__actions {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
-  gap: 0.5rem;
-}
-
-.builder-v2-beta-notice__actions > a,
-.builder-v2-beta-notice__actions > button {
-  width: 100%;
-}
-
-@media (min-width: 40rem) {
-  .builder-v2-beta-notice {
-    width: calc(100% - 2rem);
-    max-width: 1240px;
-    margin: 0.75rem auto 0;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    border: 1px solid var(--ui-border-muted);
-    padding: 0.75rem 1rem;
-  }
-
-  .builder-v2-beta-notice__actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: flex-end;
-  }
-
-  .builder-v2-beta-notice__actions > a,
-  .builder-v2-beta-notice__actions > button {
-    width: auto;
   }
 }
 
@@ -878,184 +822,6 @@ dialog[data-detail-modal-overlay]::backdrop {
   transform: scaleX(1);
 }
 
-.site-builder-nav-cluster {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 0;
-}
-
-.site-builder-v2-mark {
-  position: relative;
-  display: inline-flex;
-  min-height: 3.8rem;
-  align-items: center;
-  justify-content: center;
-  margin-left: -0.42rem;
-  padding-inline: 0.18rem 0.54rem;
-  color: oklch(78% 0.07 84 / 0.82);
-  font-size: 0.64rem;
-  font-weight: 850;
-  letter-spacing: 0.02em;
-  line-height: 1;
-  text-decoration: none;
-  transition: color 150ms ease;
-}
-
-.site-builder-v2-mark::after {
-  content: '';
-  position: absolute;
-  right: 0.42rem;
-  bottom: 0.86rem;
-  left: 0.05rem;
-  height: 2px;
-  background: oklch(82% 0.12 86 / 0.78);
-  opacity: 0;
-  transform: scaleX(0.45);
-  transition:
-    opacity 150ms ease,
-    transform 150ms ease;
-}
-
-.site-builder-v2-mark--active,
-.site-builder-v2-mark:hover,
-.site-builder-v2-mark:focus-visible {
-  color: oklch(96% 0.036 84);
-}
-
-.site-builder-v2-mark--active::after,
-.site-builder-v2-mark:hover::after,
-.site-builder-v2-mark:focus-visible::after {
-  opacity: 1;
-  transform: scaleX(1);
-}
-
-.site-builder-v2-mark:focus-visible {
-  outline: 2px solid oklch(84% 0.1 84 / 0.72);
-  outline-offset: -0.7rem;
-  box-shadow: 0 0 0 0.2rem oklch(82% 0.12 86 / 0.14);
-}
-
-.site-feedback-button {
-  position: relative;
-  display: inline-flex;
-  min-height: 3.8rem;
-  align-items: center;
-  justify-content: center;
-  border: 0;
-  background: transparent;
-  padding-inline: 0.74rem;
-  color: oklch(77% 0.026 254 / 0.82);
-  font-size: 0.82rem;
-  font-weight: 750;
-  line-height: 1;
-  cursor: pointer;
-  transition: color 150ms ease;
-}
-
-.site-feedback-button::after {
-  content: '';
-  position: absolute;
-  right: 0.52rem;
-  bottom: 0.86rem;
-  left: 0.52rem;
-  height: 2px;
-  background: oklch(82% 0.12 86 / 0.8);
-  opacity: 0;
-  transform: scaleX(0.38);
-  transition:
-    opacity 150ms ease,
-    transform 150ms ease;
-}
-
-.site-feedback-button:hover,
-.site-feedback-button[aria-expanded='true'] {
-  color: oklch(92% 0.035 84);
-}
-
-.site-feedback-button:hover::after,
-.site-feedback-button[aria-expanded='true']::after,
-.site-feedback-button:focus-visible::after {
-  opacity: 1;
-  transform: scaleX(1);
-}
-
-.site-feedback-button:focus-visible {
-  outline: 2px solid oklch(84% 0.1 84 / 0.72);
-  outline-offset: -0.7rem;
-  box-shadow: 0 0 0 0.2rem oklch(82% 0.12 86 / 0.14);
-}
-
-.site-feedback-mobile-trigger {
-  width: 100%;
-  border: 0;
-  background: transparent;
-  font-family: inherit;
-  text-align: left;
-  cursor: pointer;
-}
-
-.site-feedback-menu {
-  position: fixed;
-  top: calc(var(--site-header-height) + 0.4rem);
-  right: max(1rem, calc((100vw - 1240px) / 2 + 1rem));
-  z-index: 55;
-  width: min(18rem, calc(100vw - 2rem));
-  border: 1px solid oklch(58% 0.04 232 / 0.38);
-  border-radius: var(--ui-radius-sm);
-  background:
-    linear-gradient(90deg, oklch(14% 0.03 246 / 0.38), transparent 58%), oklch(7% 0.024 252 / 0.98);
-  padding: 0.55rem;
-  box-shadow:
-    0 1.1rem 2.5rem oklch(0% 0 0 / 0.34),
-    var(--ui-surface-hairline);
-}
-
-.site-feedback-menu-title {
-  margin: 0;
-  padding: 0.2rem 0.28rem 0;
-  color: var(--ui-accent-gold-soft);
-  font-size: 0.78rem;
-  font-weight: 800;
-  line-height: 1.2;
-}
-
-.site-feedback-menu-copy {
-  margin: 0;
-  padding: 0.25rem 0.28rem 0.45rem;
-  color: var(--ui-text-muted);
-  font-size: 0.78rem;
-  line-height: 1.35;
-}
-
-.site-feedback-menu-item {
-  display: flex;
-  min-height: 2.25rem;
-  align-items: center;
-  gap: 0.48rem;
-  border: 1px solid transparent;
-  border-radius: var(--ui-radius-xs);
-  padding-inline: 0.5rem;
-  color: oklch(84% 0.03 254 / 0.94);
-  font-size: 0.82rem;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.site-feedback-menu-item:hover,
-.site-feedback-menu-item:focus-visible {
-  border-color: oklch(72% 0.07 84 / 0.28);
-  background: oklch(82% 0.12 86 / 0.08);
-  color: oklch(96% 0.036 84);
-  outline: none;
-}
-
-.site-feedback-menu-item-icon {
-  width: 0.88rem;
-  height: 0.88rem;
-  color: oklch(78% 0.07 84 / 0.82);
-}
-
 .site-mobile-menu-button:focus-visible {
   background: oklch(82% 0.12 86 / 0.08);
   color: oklch(95% 0.035 84);
@@ -1169,30 +935,35 @@ dialog[data-detail-modal-overlay]::backdrop {
   left: 0;
   z-index: 1;
   display: grid;
-  max-height: 0;
+  max-height: calc(100vh - var(--site-header-height));
+  max-height: calc(100dvh - var(--site-header-height));
+  align-content: start;
   border-top: 1px solid transparent;
   background:
     radial-gradient(circle at 50% 0%, oklch(62% 0.06 210 / 0.08), transparent 24rem),
-    linear-gradient(180deg, oklch(9.5% 0.028 252 / 0.98), oklch(7.5% 0.026 252 / 0.96));
-  backdrop-filter: blur(14px);
-  overflow: hidden;
+    var(--ui-shell-night);
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  padding-block: 0.25rem max(0.5rem, env(safe-area-inset-bottom, 0px));
+  visibility: hidden;
+  opacity: 0;
   transition:
-    max-height 180ms cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 180ms ease,
-    padding 180ms ease;
+    opacity var(--ui-motion-duration-base) var(--ui-motion-ease),
+    visibility var(--ui-motion-duration-base),
+    border-color var(--ui-motion-duration-base) ease;
 }
 
 .mobile-site-nav-open {
-  max-height: 9rem;
   border-top-color: oklch(72% 0.07 83 / 0.18);
-  padding-block: 0.25rem 0.5rem;
   box-shadow: 0 18px 32px oklch(3% 0.02 252 / 0.42);
+  visibility: visible;
+  opacity: 1;
 }
 
 .site-mobile-overflow-link {
   position: relative;
   display: flex;
-  min-height: 2.35rem;
+  min-height: 2.5rem;
   align-items: center;
   padding-inline: 1.1rem 0.4rem;
   color: oklch(75% 0.028 254 / 0.88);
@@ -1234,6 +1005,11 @@ dialog[data-detail-modal-overlay]::backdrop {
   color: oklch(88% 0.022 254 / 0.95);
 }
 
+.site-mobile-overflow-link--separated {
+  margin-top: 0.25rem;
+  border-top: 1px solid var(--ui-border-subtle);
+}
+
 @media (max-width: 29.999rem) {
   .site-brand-title {
     font-size: 1.28rem;
@@ -1246,13 +1022,6 @@ dialog[data-detail-modal-overlay]::backdrop {
   .site-mobile-quick-link {
     padding-inline: 0.28rem;
     font-size: 0.74rem;
-  }
-}
-
-@media (min-width: 40rem) {
-  .site-mobile-menu-button,
-  .mobile-site-nav {
-    display: none;
   }
 }
 
@@ -1284,10 +1053,6 @@ dialog[data-detail-modal-overlay]::backdrop {
   .site-brand-subtitle,
   .site-nav-link,
   .site-nav-link::after,
-  .site-builder-v2-mark,
-  .site-builder-v2-mark::after,
-  .site-feedback-button,
-  .site-feedback-button::after,
   .site-menu-mark,
   .site-menu-mark > span,
   .site-mobile-menu-button,

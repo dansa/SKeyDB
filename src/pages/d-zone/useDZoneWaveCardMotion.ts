@@ -66,7 +66,8 @@ export function useDZoneWaveCardMotion(cardRef: RefObject<HTMLElement | null>, e
     cardElement.style.overflow = 'hidden'
     cardElement.style.transition = 'none'
     cardElement.style.height = `${startHeight.toString()}px`
-    void cardElement.offsetHeight
+    // Flush the starting height before enabling the transition.
+    cardElement.getBoundingClientRect()
     cardElement.style.transition = `height ${duration.toString()}ms ${WAVE_MOTION_EASING}`
     cardElement.style.height = `${targetHeight.toString()}px`
     cardElement.addEventListener('transitionend', handleTransitionEnd)

@@ -2,7 +2,10 @@
 
 SKeyDB’s Sprite tab is an optional Spine 4.1 integration. The database controls
 drive a WebGL canvas using the official Spine core and WebGL packages pinned to
-`4.1.23`. Animation and slot names come from the loaded skeleton.
+`4.1.56`. The viewer reads clips and slot names from the loaded skeleton.
+Common clips use player-facing labels, such as Rouse for `Exalt` and Exalt for
+`ExSkill`. Variants use generic numbers, such as Rouse 2 or Skill 1-2.
+Saved selections and export filenames keep the original clip IDs.
 
 ## Hosting contract
 
@@ -72,12 +75,16 @@ flat extra-rig compositions and their authored timings. Unity materials,
 cinematic camera tracks, and unverified follow/target bindings are outside the
 preview.
 
-The Tools surface contains Export and Parts. Export downloads the finished file
-automatically and only offers **Save again** while the current settings and
-scene still match that file. The default **Native** size is estimated from the
-rig’s atlas detail and framed bounds, not from the browser viewport. PNG
+The Tools surface contains Export and Parts. Parts puts slots used by the active
+clip first, sorts each group by name, and dims unused slots while keeping their
+visibility controls available. Full sequence includes the sequence clips, and
+the Skill effects toggle leaves the part ordering alone. Export downloads the
+finished file automatically and only offers **Save again** while the current
+settings and scene still match that file. The default **Native** size is
+estimated from the rig’s atlas detail and framed bounds, not from the browser viewport. PNG
 snapshots use the current pose and distinguish transparent output from the
 selected background color. For PNG, **Save again** is available while playback
 is paused on the exported pose. APNG and animated WebP can export transparent
 loops. WebP and WebM appear when the browser supports their encoders. Loop
-exports run at 1× independently of the preview’s playback speed.
+exports use the selected playback speed. The frame rate sets how many frames
+are captured per second of the exported loop.

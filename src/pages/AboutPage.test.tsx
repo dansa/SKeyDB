@@ -13,6 +13,18 @@ describe('AboutPage', () => {
     )
 
     expect(screen.getByRole('heading', {level: 1, name: 'About SKeyDB'})).toBeInTheDocument()
+    expect(screen.getByRole('link', {name: 'Email SKeyDB'})).toHaveAttribute(
+      'href',
+      'mailto:skeydb@dansa.dev?subject=SKeyDB%20feedback',
+    )
+    expect(screen.getByRole('link', {name: 'Contact Fjant'})).toHaveAttribute(
+      'href',
+      'https://discord.com/users/1280181546527096993',
+    )
+    expect(screen.getByRole('link', {name: 'GitHub'})).toHaveAttribute(
+      'href',
+      'https://github.com/dansa/SKeyDB',
+    )
     expect(screen.getAllByRole('link', {name: /Mythag Library/})).toHaveLength(1)
     expect(screen.getByRole('link', {name: 'Mythag Library'})).toHaveAttribute(
       'href',

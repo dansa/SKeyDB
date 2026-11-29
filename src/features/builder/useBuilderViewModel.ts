@@ -1,4 +1,4 @@
-import {useEffect, useMemo, useState, type RefObject} from 'react'
+import {useMemo, type RefObject} from 'react'
 
 import {useStore} from 'zustand'
 
@@ -23,7 +23,7 @@ import {builderDraftStore, type BuilderDraftFocus} from '@/stores/builderDraftSt
 import {collectionOwnershipStore} from '@/stores/collectionOwnershipStore'
 
 import {createBuilderOwnershipProjection} from './builder-ownership-projection'
-import {loadBuilderDraft, saveBuilderDraft, type BuilderDraftPayload} from './builder-persistence'
+import {saveBuilderDraft, type BuilderDraftPayload} from './builder-persistence'
 import {allAwakeners} from './constants'
 import {orderBuilderPickerItems} from './picker-priority'
 import {getPublicQuickLineupSession} from './quick-lineup'
@@ -44,6 +44,7 @@ import {
 } from './team-state'
 import type {ActiveSelection, QuickLineupSession, Team, TeamSlot, WheelUsageLocation} from './types'
 import {useAwakenerBuildRecommendations} from './useAwakenerBuildRecommendations'
+import {useBuilderDraftPersistence} from './useBuilderDraftPersistence'
 import {useBuilderPreferences} from './useBuilderPreferences'
 import {matchesWheelMainstat} from './wheel-mainstats'
 import {getWheelSlotIndex, toWheelSlotIndex} from './wheel-slot-index'
@@ -51,8 +52,6 @@ import {getWheelSlotIndex, toWheelSlotIndex} from './wheel-slot-index'
 interface UseBuilderViewModelOptions {
   searchInputRef: RefObject<HTMLInputElement | null>
 }
-
-const BUILDER_AUTOSAVE_DEBOUNCE_MS = 300
 
 function createDefaultBuilderState() {
   const teams = createInitialTeams()
@@ -91,16 +90,7 @@ function buildUsedWheelByTeamOrder(teams: Team[]): Map<string, WheelUsageLocatio
 
 export function useBuilderViewModel({searchInputRef}: UseBuilderViewModelOptions) {
   const storage = useMemo(() => getBrowserLocalStorage(), [])
-  const [canAutosaveBuilderDraft, setCanAutosaveBuilderDraft] = useState(() => {
-    const persisted = loadBuilderDraft(storage)
-    const initialBuilderState =
-      persisted.status === 'loaded' || persisted.status === 'loaded-legacy'
-        ? persisted.draft
-        : createDefaultBuilderState()
-    builderDraftStore.getState().hydrateBuilderDraft(initialBuilderState)
-    collectionOwnershipStore.getState().hydrate()
-    return persisted.status !== 'invalid-current'
-  })
+  const enableDraftAutosave = useBuilderDraftPersistence(storage, createDefaultBuilderState)
   const teams = useStore(builderDraftStore, (state) => state.teams)
   const activeTeamId = useStore(builderDraftStore, (state) => state.activeTeamId)
   const setTeams = useStore(builderDraftStore, (state) => state.setTeams)
@@ -450,20 +440,6 @@ export function useBuilderViewModel({searchInputRef}: UseBuilderViewModelOptions
     [teams],
   )
 
-  useEffect(() => {
-    if (!canAutosaveBuilderDraft) {
-      return
-    }
-
-    const timeoutId = window.setTimeout(() => {
-      saveBuilderDraft(storage, {teams, activeTeamId: effectiveActiveTeamId})
-    }, BUILDER_AUTOSAVE_DEBOUNCE_MS)
-
-    return () => {
-      window.clearTimeout(timeoutId)
-    }
-  }, [canAutosaveBuilderDraft, storage, teams, effectiveActiveTeamId])
-
   const resolvedActiveSelection = useMemo(() => {
     if (!activeSelection) {
       return null
@@ -522,13 +498,13 @@ export function useBuilderViewModel({searchInputRef}: UseBuilderViewModelOptions
 
   function replaceBuilderDraft(nextDraft: BuilderDraftPayload) {
     storeReplaceBuilderDraft(nextDraft)
-    setCanAutosaveBuilderDraft(true)
+    enableDraftAutosave()
     saveBuilderDraft(storage, nextDraft)
   }
 
   function resetBuilderDraft() {
     const nextDraft = storeResetBuilderDraft()
-    setCanAutosaveBuilderDraft(true)
+    enableDraftAutosave()
     saveBuilderDraft(storage, nextDraft)
     return nextDraft
   }

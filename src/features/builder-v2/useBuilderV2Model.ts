@@ -1,4 +1,4 @@
-import {startTransition, useCallback, useDeferredValue, useEffect, useMemo, useState} from 'react'
+import {startTransition, useCallback, useDeferredValue, useMemo, useState} from 'react'
 
 import {useStore} from 'zustand'
 
@@ -15,15 +15,10 @@ import {getWheelAssetById, getWheelMiniAssetById} from '@/domain/wheel-assets'
 import type {WheelMainstatFilter} from '@/domain/wheel-mainstat-filters'
 import {compareWheelsForUi} from '@/domain/wheel-sort'
 import {getWheels, type Wheel} from '@/domain/wheels'
-import {
-  builderDraftStore,
-  createDefaultBuilderDraft,
-  type BuilderDraftFocus,
-} from '@/stores/builderDraftStore'
+import {builderDraftStore, type BuilderDraftFocus} from '@/stores/builderDraftStore'
 import {collectionOwnershipStore} from '@/stores/collectionOwnershipStore'
 
 import {createBuilderOwnershipProjection} from '../builder/builder-ownership-projection'
-import {loadBuilderDraft, saveBuilderDraft} from '../builder/builder-persistence'
 import {allAwakeners, awakenerById} from '../builder/constants'
 import {getPublicQuickLineupSession} from '../builder/quick-lineup'
 import {isTeamEmpty, MAX_TEAMS} from '../builder/team-collection'
@@ -55,6 +50,7 @@ import type {
   WheelSlotIndex,
 } from '../builder/types'
 import {useAwakenerBuildRecommendations} from '../builder/useAwakenerBuildRecommendations'
+import {useBuilderDraftPersistence} from '../builder/useBuilderDraftPersistence'
 import {useTransferConfirm, type PendingTransfer} from '../builder/useTransferConfirm'
 import {getWheelSlotIndex} from '../builder/wheel-slot-index'
 import {
@@ -111,8 +107,6 @@ import {useBuilderV2ImportExportAdapter} from './useBuilderV2ImportExportAdapter
 import {useBuilderV2Preferences} from './useBuilderV2Preferences'
 import {useBuilderV2TeamManagementCommands} from './useBuilderV2TeamManagementCommands'
 
-const BUILDER_V2_AUTOSAVE_DEBOUNCE_MS = 300
-
 const defaultShowToast = () => undefined
 
 interface UseBuilderV2ModelOptions {
@@ -123,6 +117,7 @@ export function useBuilderV2Model({
   showToast = defaultShowToast,
 }: UseBuilderV2ModelOptions = {}): BuilderV2Model {
   const storage = useMemo(() => getBrowserLocalStorage(), [])
+  useBuilderDraftPersistence(storage)
   const {
     allowDuplicateAwakenerIdentities,
     setAllowDuplicateAwakenerIdentities,
@@ -153,16 +148,6 @@ export function useBuilderV2Model({
   const [posseFilter, setPosseFilter] = useState<BuilderV2PosseFilter>('ALL')
   const [wheelRarityFilter, setWheelRarityFilter] = useState<BuilderV2WheelRarityFilter>('ALL')
   const [wheelMainstatFilter, setWheelMainstatFilter] = useState<WheelMainstatFilter>('ALL')
-  const [canAutosaveBuilderDraft] = useState(() => {
-    const persisted = loadBuilderDraft(storage)
-    const initialBuilderState =
-      persisted.status === 'loaded' || persisted.status === 'loaded-legacy'
-        ? persisted.draft
-        : createDefaultBuilderDraft()
-    builderDraftStore.getState().hydrateBuilderDraft(initialBuilderState)
-    collectionOwnershipStore.getState().hydrate()
-    return persisted.status !== 'invalid-current'
-  })
   const [pickerTab, setPickerTab] = useState<BuilderV2PickerTab>('awakeners')
   const [searchQueryByTab, setSearchQueryByTab] = useState<Record<BuilderV2PickerTab, string>>({
     awakeners: '',
@@ -253,23 +238,6 @@ export function useBuilderV2Model({
     [allPosses, allWheels, collectionOwnership],
   )
   const searchQuery = searchQueryByTab[pickerTab]
-
-  useEffect(() => {
-    if (!canAutosaveBuilderDraft) {
-      return
-    }
-
-    const timeoutId = window.setTimeout(() => {
-      saveBuilderDraft(storage, {
-        activeTeamId: effectiveActiveTeamId,
-        teams,
-      })
-    }, BUILDER_V2_AUTOSAVE_DEBOUNCE_MS)
-
-    return () => {
-      window.clearTimeout(timeoutId)
-    }
-  }, [canAutosaveBuilderDraft, effectiveActiveTeamId, storage, teams])
 
   const usageIndex = useMemo(() => buildBuilderV2UsageIndex(teams), [teams])
   const usedAwakenerIdentityKeys = useMemo(

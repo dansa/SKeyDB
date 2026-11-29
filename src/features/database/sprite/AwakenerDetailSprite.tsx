@@ -1,6 +1,7 @@
 import {
   useEffect,
   useId,
+  useMemo,
   useRef,
   useState,
   useSyncExternalStore,
@@ -412,9 +413,10 @@ function SpriteAnimationList({
                 onClick={() => {
                   onSelect(entry.name)
                 }}
+                title={entry.label === entry.name ? undefined : entry.name}
                 type='button'
               >
-                <span className='sprite-clip-name'>{entry.name}</span>
+                <span className='sprite-clip-name'>{entry.label}</span>
                 <span className='sprite-clip-duration'>{formatSpriteSeconds(entry.duration)}s</span>
                 {extras.length > 0 ? (
                   <span className='sprite-clip-extras'>{extras.join(' · ')}</span>
@@ -793,7 +795,7 @@ function SpriteStageArtwork({
     <>
       {showCanvas ? (
         <canvas
-          aria-label={clip ? `${displayName} sprite, ${clip.name}` : `${displayName} sprite`}
+          aria-label={clip ? `${displayName} sprite, ${clip.label}` : `${displayName} sprite`}
           className='sprite-stage-figure'
           key={skinId}
           ref={canvasRef}
@@ -840,7 +842,7 @@ function SpriteClipPicker({
           const extras = getClipExtras(entry)
           return (
             <option key={entry.name} value={entry.name}>
-              {extras.length > 0 ? `${entry.name} (${extras.join(', ')})` : entry.name}
+              {extras.length > 0 ? `${entry.label} (${extras.join(', ')})` : entry.label}
             </option>
           )
         })}
@@ -897,7 +899,9 @@ function SpriteStageStatus({
   }
   return (
     <>
-      <p className='sprite-stage-clip'>{clip.name}</p>
+      <p className='sprite-stage-clip' title={clip.name}>
+        {clip.label}
+      </p>
       {effectsStatus === 'loading' || effectsStatus === 'error' ? (
         <p className='sprite-stage-notice' role='status'>
           {effectsStatus === 'loading' ? 'Loading skill effects…' : 'Couldn’t load skill effects.'}
@@ -999,7 +1003,7 @@ function SpriteClipOptionGroup({
   if (getClipExtras(clip).length === 0) return null
   const battleSlots = options.effects ? clip.battleSlots : undefined
   return (
-    <div aria-label={`${clip.name} scene options`} className='sprite-clip-options' role='group'>
+    <div aria-label={`${clip.label} scene options`} className='sprite-clip-options' role='group'>
       {clip.hasEffects ? (
         <ClipOptionToggle
           label='Skill effects'
@@ -1096,6 +1100,8 @@ interface SpriteToolsProps {
   rig: SpriteRig
 }
 
+const slotNameOrder = new Intl.Collator('en', {numeric: true})
+
 function SpriteTools({
   background,
   clip,
@@ -1111,10 +1117,26 @@ function SpriteTools({
   const contentRef = useRef<HTMLDivElement>(null)
   const [slotFilter, setSlotFilter] = useState('')
   const idPrefix = useId()
+  const showParts = activeSection === 'parts'
+  const clipName = clip.name
+  const fullSequence = options.sequence && clip.sequence !== undefined
+  const usedSlots = useMemo(
+    () => (showParts ? renderer.getVisibleSlots(clipName, fullSequence) : undefined),
+    [clipName, fullSequence, renderer, showParts],
+  )
+  const orderedSlots = useMemo(
+    () =>
+      rig.slots.toSorted(
+        (a, b) =>
+          Number(usedSlots?.has(b) ?? false) - Number(usedSlots?.has(a) ?? false) ||
+          slotNameOrder.compare(a, b),
+      ),
+    [rig.slots, usedSlots],
+  )
   const normalizedFilter = slotFilter.trim().toLowerCase()
   const visibleSlots = normalizedFilter
-    ? rig.slots.filter((slot) => slot.toLowerCase().includes(normalizedFilter))
-    : rig.slots
+    ? orderedSlots.filter((slot) => slot.toLowerCase().includes(normalizedFilter))
+    : orderedSlots
 
   function setSlotHidden(slot: string, isHidden: boolean) {
     const next = new Set(hiddenSlots)
@@ -1156,10 +1178,13 @@ function SpriteTools({
           />
         </section>
 
-        <section aria-label='Parts' hidden={activeSection !== 'parts'} id={`${idPrefix}-parts`}>
+        <section aria-label='Parts' hidden={!showParts} id={`${idPrefix}-parts`}>
           <p className='sprite-muted sprite-hint'>
-            Hide individual rig slots. Names come straight from the game files.
+            Dimmed parts don’t appear in this animation. You can still toggle them.
           </p>
+          <span hidden id={`${idPrefix}-unused-part`}>
+            Unused in this animation
+          </span>
           <input
             aria-label='Filter slot names'
             className='ui-compact-control ui-compact-control--field sprite-filter'
@@ -1195,20 +1220,24 @@ function SpriteTools({
           </div>
           {visibleSlots.length > 0 ? (
             <ul className='sprite-slot-list'>
-              {visibleSlots.map((slot) => (
-                <li key={slot}>
-                  <label className='sprite-check'>
-                    <input
-                      checked={!hiddenSlots.has(slot)}
-                      onChange={(event) => {
-                        setSlotHidden(slot, !event.target.checked)
-                      }}
-                      type='checkbox'
-                    />
-                    <span>{slot}</span>
-                  </label>
-                </li>
-              ))}
+              {visibleSlots.map((slot) => {
+                const unused = usedSlots?.has(slot) === false
+                return (
+                  <li data-unused={unused || undefined} key={slot}>
+                    <label className='sprite-check'>
+                      <input
+                        aria-describedby={unused ? `${idPrefix}-unused-part` : undefined}
+                        checked={!hiddenSlots.has(slot)}
+                        onChange={(event) => {
+                          setSlotHidden(slot, !event.target.checked)
+                        }}
+                        type='checkbox'
+                      />
+                      <span>{slot}</span>
+                    </label>
+                  </li>
+                )
+              })}
             </ul>
           ) : (
             <p className='sprite-muted sprite-hint'>No slot matches “{slotFilter.trim()}”.</p>
