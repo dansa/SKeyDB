@@ -10,6 +10,7 @@ import {
   BANNER_TAGS,
   BANNER_TYPES,
   EVENT_CATEGORIES,
+  HOMEPAGE_CURATION_MODES,
   normalizeEventCategory,
   parseGameDate,
   TIMELINE_PATCH_KINDS,
@@ -51,6 +52,7 @@ interface BannerInput {
   preliminary?: boolean
   linkedPresentation?: BannerEntry['linkedPresentation']
   related?: string[]
+  homepage?: BannerEntry['homepage']
 }
 
 interface DailyScheduleInput {
@@ -62,6 +64,7 @@ interface DailyScheduleInput {
 
 const nonEmptyStringSchema = z.string().trim().min(1)
 const gameDateSchema = z.string().regex(/^\d{4}\/\d{2}\/\d{2}\s+\d{2}:\d{2}$/)
+const homepageCurationSchema = z.enum(HOMEPAGE_CURATION_MODES).optional()
 const TIMELINE_DAY_MS = 24 * 60 * 60 * 1000
 
 const featuredInputSchema: z.ZodType<FeaturedInput> = z.union([
@@ -233,6 +236,7 @@ const bannerInputSchema: z.ZodType<BannerInput> = z
     preliminary: z.boolean().optional(),
     linkedPresentation: z.enum(['expanded', 'alternating', 'paired']).optional(),
     related: z.array(nonEmptyStringSchema).optional(),
+    homepage: homepageCurationSchema,
   })
   .superRefine((banner, ctx) => {
     const poolFields = (['poolSlots', 'derivedPool', 'realmPools'] as const).filter(
@@ -394,6 +398,7 @@ const eventInputSchema: z.ZodType<EventInput> = z.object({
     )
     .optional(),
   related: z.array(nonEmptyStringSchema).optional(),
+  homepage: homepageCurationSchema,
 })
 
 interface EventInput {
@@ -414,42 +419,33 @@ interface EventInput {
   missions?: EventEntry['missions']
   keyDates?: EventEntry['keyDates']
   related?: string[]
+  homepage?: EventEntry['homepage']
 }
 
-const timelineEventAssets = import.meta.glob<string>('../assets/events/*', {
-  eager: true,
-  import: 'default',
-})
-
-const timelineBannerAssets = import.meta.glob<string>('../assets/banners/*', {
-  eager: true,
-  import: 'default',
-})
+const timelineAssets = import.meta.glob<string>(
+  ['../assets/events/*', '../assets/banners/*', '../assets/home/*'],
+  {eager: true, import: 'default'},
+)
 
 function cleanDescription(desc: string | undefined): string | undefined {
   if (!desc) return desc
   return desc.replace(/ *\n */g, '\n').trim()
 }
 
-function resolveBundledEventAsset(value: string): string | undefined {
+function resolveBundledTimelineAsset(
+  value: string,
+  folder: 'events' | 'banners' | 'home',
+): string | undefined {
   const normalized = value.replace(/^\/+/, '')
-  if (!normalized.startsWith('events/')) return undefined
-  const fileName = normalized.slice('events/'.length)
-  return timelineEventAssets[`../assets/events/${fileName}`]
-}
-
-function resolveBundledBannerAsset(value: string): string | undefined {
-  const normalized = value.replace(/^\/+/, '')
-  if (!normalized.startsWith('banners/')) return undefined
-  const fileName = normalized.slice('banners/'.length)
-  return timelineBannerAssets[`../assets/banners/${fileName}`]
+  if (!normalized.startsWith(`${folder}/`)) return undefined
+  return timelineAssets[`../assets/${normalized}`]
 }
 
 function resolveCustomArt(value: string | undefined): string | undefined {
   if (!value) return undefined
   if (value.startsWith('http://') || value.startsWith('https://')) return value
-  if (value.startsWith('/events/')) return resolveBundledEventAsset(value)
-  if (value.startsWith('/banners/')) return resolveBundledBannerAsset(value)
+  if (value.startsWith('/events/')) return resolveBundledTimelineAsset(value, 'events')
+  if (value.startsWith('/banners/')) return resolveBundledTimelineAsset(value, 'banners')
   if (value.startsWith('/')) return value
   return undefined
 }
@@ -495,6 +491,7 @@ function loadBanner(raw: BannerInput): BannerEntry {
     rulesProfile: raw.rulesProfile,
     linkedPresentation: raw.linkedPresentation,
     related: raw.related,
+    homepage: raw.homepage,
     startDate: parseGameDate(raw.startDate),
     endDate: parseGameDate(raw.endDate),
   }
@@ -542,8 +539,8 @@ function loadBanner(raw: BannerInput): BannerEntry {
 function loadEvent(raw: EventInput): EventEntry {
   const artVariants = raw.artVariants
     ? {
-        card: resolveBundledEventAsset(raw.artVariants.card),
-        detail: resolveBundledEventAsset(raw.artVariants.detail),
+        card: resolveBundledTimelineAsset(raw.artVariants.card, 'events'),
+        detail: resolveBundledTimelineAsset(raw.artVariants.detail, 'events'),
       }
     : undefined
   if (artVariants && (!artVariants.card || !artVariants.detail)) {
@@ -567,6 +564,7 @@ function loadEvent(raw: EventInput): EventEntry {
     missions: raw.missions,
     keyDates: raw.keyDates?.map((keyDate) => ({...keyDate, date: parseGameDate(keyDate.date)})),
     related: raw.related,
+    homepage: raw.homepage,
   }
   if (raw.featured) {
     entry.featured = resolveFeaturedList(raw.featured)
@@ -582,6 +580,12 @@ export function loadTimelineEvents(input: unknown): EventEntry[] {
   return z.array(eventInputSchema).parse(input).map(loadEvent)
 }
 
+const patchHomeArtInputSchema = z.object({
+  src: nonEmptyStringSchema,
+  focus: nonEmptyStringSchema.optional(),
+  copySide: z.enum(['left', 'right']).optional(),
+})
+
 const patchInputSchema = z
   .object({
     id: nonEmptyStringSchema,
@@ -590,6 +594,7 @@ const patchInputSchema = z
     date: gameDateSchema,
     endDate: gameDateSchema.optional(),
     launchNote: nonEmptyStringSchema.optional(),
+    homeArt: patchHomeArtInputSchema.optional(),
   })
   .refine(({date, endDate}) => !endDate || parseGameDate(endDate) > parseGameDate(date), {
     path: ['endDate'],
@@ -600,11 +605,26 @@ export function loadTimelinePatches(input: unknown): TimelinePatch[] {
   return z
     .array(patchInputSchema)
     .parse(input)
-    .map(({date, endDate, ...patch}) => ({
-      ...patch,
-      date: parseGameDate(date),
-      ...(endDate ? {endDate: parseGameDate(endDate)} : {}),
-    }))
+    .map(({date, endDate, homeArt, ...patch}) => {
+      const resolvedHomeArt = homeArt ? resolveBundledTimelineAsset(homeArt.src, 'home') : undefined
+      if (homeArt && !resolvedHomeArt) {
+        throw new Error(`Timeline patch "${patch.id}" has missing bundled home art`)
+      }
+      return {
+        ...patch,
+        date: parseGameDate(date),
+        ...(endDate ? {endDate: parseGameDate(endDate)} : {}),
+        ...(homeArt && resolvedHomeArt
+          ? {
+              homeArt: {
+                src: resolvedHomeArt,
+                focus: homeArt.focus ?? '50% 50%',
+                copySide: homeArt.copySide ?? 'left',
+              },
+            }
+          : {}),
+      }
+    })
 }
 
 export function validateTimelineLinks(entries: Pick<EventEntry, 'id' | 'related'>[]): void {

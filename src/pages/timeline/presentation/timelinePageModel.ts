@@ -5,6 +5,8 @@ import {
   type BannerFeaturedUnit,
   type BannerPoolSlot,
   type EventEntry,
+  type TimelineCountdown,
+  type TimelineCountdownDisplay,
   type TimelinePatch,
 } from '@/domain/timeline'
 import type {TimelineContentFilter} from '@/domain/timeline-routing'
@@ -12,6 +14,18 @@ import type {TimelineContentFilter} from '@/domain/timeline-routing'
 import {resolveTimelineFeaturedAsset} from '../timelineDetailResolution'
 
 export type TimelineEntry = EventEntry | BannerEntry
+
+export function getTimelineCountdownValue(
+  countdown: TimelineCountdown,
+  display: TimelineCountdownDisplay,
+): string {
+  if (countdown.label === 'Ended') {
+    return display.text.replace(/^Ended\s*/, '') || 'today'
+  }
+  return countdown.days > 0
+    ? `${String(countdown.days)}d ${String(countdown.hours)}h`
+    : `${String(countdown.hours)}h ${String(countdown.minutes)}m`
+}
 
 export interface TimelineAgendaMoment {
   at: string

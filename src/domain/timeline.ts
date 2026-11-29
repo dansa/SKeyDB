@@ -73,6 +73,11 @@ export interface TimelinePatch {
   /** Optional ISO timestamp when the featured campaign ends. */
   endDate?: string
   launchNote?: string
+  homeArt?: {
+    src: string
+    focus: string
+    copySide: 'left' | 'right'
+  }
 }
 
 export interface BannerRateUpGroup {
@@ -80,6 +85,10 @@ export interface BannerRateUpGroup {
   options: {title: string; rateUp: string; offBanner?: string[]}[]
   sharedOffBanner?: string[]
 }
+
+export const HOMEPAGE_CURATION_MODES = ['featured', 'excluded'] as const
+/** Unset entries follow the homepage's automatic selection rules. */
+type HomepageCuration = (typeof HOMEPAGE_CURATION_MODES)[number]
 
 export const BANNER_RULE_PROFILES = [
   'myriad-self-select',
@@ -118,6 +127,7 @@ export interface BannerEntry {
   related?: string[]
   startDate: string
   endDate: string
+  homepage?: HomepageCuration
 }
 
 export const EVENT_CATEGORIES = [
@@ -189,6 +199,7 @@ export interface EventEntry {
   missions?: TimelineMissionReward[]
   keyDates?: {label: string; date: string}[]
   related?: string[]
+  homepage?: HomepageCuration
 }
 
 const eventCategorySet = new Set<EventCategory>(EVENT_CATEGORIES)

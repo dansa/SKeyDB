@@ -106,7 +106,8 @@ Reference legal pages:
 - https://agreement.qookkagames.com/qookka/webshop-user-agreement/en/agreement.html
 
 ## Current App Surfaces
-- `Overview` - project status, recent changelog, contributor acknowledgements, and public resource links
+- `Home` - section shortcuts, reset countdowns, featured banners and events, and community links
+- `About` - project links, community resources, acknowledgements, and legal notice
 - `Database` - awakener filters, ranked search, deep-linked detail routes, exact level 1-90 stat scaling, cards/guide/build tabs, and interactive reference popovers
 - `Sprite` - an optional Awakener detail tab for previewing animations, skill effects, and available skins, with still and loop exports
 - `Timeline` - current and upcoming event/banner tracking

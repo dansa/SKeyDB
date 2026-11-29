@@ -219,7 +219,7 @@ export function MigrationReceivePage({
     return (
       <section className='mx-auto max-w-3xl space-y-5 px-2 py-8 text-slate-100'>
         <div className='space-y-2'>
-          <h2 className='text-xl font-semibold'>Manual transfer from GitHub Pages</h2>
+          <h1 className='text-xl font-semibold'>Manual transfer from GitHub Pages</h1>
           <p className='text-sm text-slate-300'>
             You are on the old GitHub Pages site. Copy the code below, open skeydb.com, and paste it
             into the transfer box.
@@ -251,7 +251,7 @@ export function MigrationReceivePage({
   return (
     <section className='mx-auto max-w-3xl space-y-5 px-2 py-8 text-slate-100'>
       <div className='space-y-2'>
-        <h2 className='text-xl font-semibold'>Move your SKeyDB saves</h2>
+        <h1 className='text-xl font-semibold'>Move your SKeyDB saves</h1>
         <p className='text-sm text-slate-300'>
           Copy your Builder teams, Collection, and settings from GitHub Pages to skeydb.com. Nothing
           is deleted from GitHub Pages.
@@ -276,7 +276,7 @@ export function MigrationReceivePage({
 
       <div className='space-y-3 rounded border border-slate-700 bg-slate-950/25 p-3 text-sm text-slate-200'>
         <div className='space-y-1'>
-          <h3 className='text-base font-semibold text-slate-100'>Paste a transfer code</h3>
+          <h2 className='text-base font-semibold text-slate-100'>Paste a transfer code</h2>
           <p className='text-slate-300'>
             If the automatic transfer does not work, open GitHub Pages on the same browser, copy the
             code it shows, and paste it here.
@@ -344,7 +344,7 @@ export function MigrationReceivePage({
       {plan && status === 'ready' ? (
         <div className='space-y-4'>
           <div className='space-y-1'>
-            <h3 className='text-base font-semibold text-slate-100'>Review your transfer</h3>
+            <h2 className='text-base font-semibold text-slate-100'>Review your transfer</h2>
             <p className='text-sm text-slate-300'>
               These saves will be copied into this browser on skeydb.com.
             </p>
