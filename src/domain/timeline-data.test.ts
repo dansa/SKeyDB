@@ -305,7 +305,7 @@ describe('timeline data loading', () => {
     const premium = curriculum?.rewards?.[2].items ?? []
     expect(premium.filter(({cosmetic}) => cosmetic === 'avatar')).toHaveLength(3)
     expect(premium.filter(({cosmetic}) => cosmetic === 'emote')).toHaveLength(3)
-    expect(premium.map(({name}) => name)).not.toContain('Origin of Time')
+    expect(premium).toContainEqual({name: 'Origin of Time', amount: '×1', itemId: 34703})
   })
 
   it('keeps legacy artwork only on entries without dedicated crops', () => {
@@ -737,6 +737,13 @@ describe('timeline data loading', () => {
     ).toContain('Helot: Catena')
   })
 
+  it('lists the Godking trial on his banner without adding an event', () => {
+    const banner = timelineBanners.find(({id}) => id === 'godking-duo-261130')
+    expect(banner?.description).toContain('Lord of the Stars')
+    expect(banner?.description).toContain('40 Silver and 1 Luminous Core')
+    expect(timelineEvents.some(({title}) => title === 'Lord of the Stars')).toBe(false)
+  })
+
   it('loads two anniversary paid banners with four independent realm pools each', () => {
     const banners = timelineBanners.filter(({id}) => /^stars-bloom-.+-261130$/.test(id))
     expect(banners).toHaveLength(2)
@@ -748,6 +755,7 @@ describe('timeline data loading', () => {
       expect(banner).toMatchObject({
         type: 'premium',
         pricing: 'USD 29.99',
+        description: expect.stringContaining('Awakeners below max Psyche Surge'),
         startDate: '2026-11-30T01:00:00.000Z',
         endDate: '2027-01-04T01:00:00.000Z',
       })

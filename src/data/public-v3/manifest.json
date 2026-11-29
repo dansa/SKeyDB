@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
-  "gameDataVersion": "compiled-sha256-51b96da7faf7e5aa",
-  "generatedAt": "2026-11-29T00:54:36Z",
-  "buildId": "public-v3-sha256-40a3e204ba1d874a",
+  "gameDataVersion": "compiled-sha256-0ee1f12a1464498a",
+  "generatedAt": "2026-11-29T10:58:45Z",
+  "buildId": "public-v3-sha256-147d50ac56f59057",
   "build": {
-    "gameDataVersion": "compiled-sha256-51b96da7faf7e5aa",
+    "gameDataVersion": "compiled-sha256-0ee1f12a1464498a",
     "recordCount": 2121,
     "scopes": [
       "awakeners",
@@ -3171,8 +3171,8 @@
       "sha256": "b9eb50b7ea9d899d30d31e377dc4cb2860d79317c3d1f380bddd46a6479a6644"
     },
     "records/overlays/overlay.global.astral-reign.json": {
-      "bytes": 3284,
-      "sha256": "48bdf51b4b2e91dae94e77383ecec3740ff84a848cba14f1bedecf0d612cb4e7"
+      "bytes": 3533,
+      "sha256": "9e55766ced8dd93cbbff295e428bc1495953845d11a2e0898b9a52829bb40abf"
     },
     "records/overlays/overlay.global.barrier.json": {
       "bytes": 485,
@@ -3683,8 +3683,8 @@
       "sha256": "989348ac594da1b2e3632819126f9d1d207b59fa108189e648b5bce960ec7e0b"
     },
     "records/overlays/overlay.pickman.constructed-imagery.json": {
-      "bytes": 548,
-      "sha256": "ad8b644b22f245fa8ffe503616e0dea47d38e6a0af503b1e7f71906731f1b2c1"
+      "bytes": 874,
+      "sha256": "18b7dcd9a509ca0ee51d30fb43aa281a18b9fb0278cf1841534ca77b24911ab1"
     },
     "records/overlays/overlay.pickman.creativity.json": {
       "bytes": 768,

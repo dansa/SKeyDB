@@ -182,6 +182,7 @@ const definitions = new Map<string, RewardArtDefinition>([
   ['Fate Rewind Core', {file: 'anniversary-fate-rewind-core-icon.webp'}],
   ['Gnosis Fragment', {file: 'anniversary-gnosis-fragment-icon.webp'}],
   ['Refined Gnosis Fragment', {file: 'anniversary-refined-gnosis-fragment-icon.webp'}],
+  ['Origin of Time', {file: 'origin-of-time.webp'}],
   ['Special Potion Supply', {file: 'special-potion-supply.webp'}],
   ['Synaptic Enzyme', {file: 'synaptic-enzyme.webp'}],
   ['Aetheric Shard', {file: 'aetheric-shard.webp'}],

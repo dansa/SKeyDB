@@ -12,11 +12,17 @@ describe('timeline reward art', () => {
     expect(art?.highlight).toBeFalsy()
   })
 
-  it('resolves every Curriculum cosmetic by item ID regardless of localized name', () => {
+  it('uses the Origin of Time icon without treating it as a cosmetic', () => {
+    const art = getRewardArt({name: 'Origin of Time', itemId: 34703})
+    expect(art?.icon).toContain('origin-of-time.webp')
+    expect(art?.highlight).toBeFalsy()
+  })
+
+  it('resolves Curriculum cosmetics with item IDs regardless of localized name', () => {
     const cosmetics = (events as EventEntry[])
       .filter(({category}) => category === 'curriculum')
       .flatMap(({rewards}) => rewards?.flatMap(({items}) => items) ?? [])
-      .filter(({itemId}) => itemId !== undefined)
+      .filter(({cosmetic, itemId}) => cosmetic !== undefined && itemId !== undefined)
 
     expect(cosmetics.length).toBeGreaterThanOrEqual(220)
     for (const {itemId} of cosmetics) {
