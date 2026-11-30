@@ -40,7 +40,13 @@
           "value": "5"
         }
       },
-      "lore": "Portable hope."
+      "lore": "Portable hope.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-origin",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0414",
@@ -56,7 +62,13 @@
           "value": "10"
         }
       },
-      "lore": "Portable hope."
+      "lore": "Portable hope.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-origin",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0412",

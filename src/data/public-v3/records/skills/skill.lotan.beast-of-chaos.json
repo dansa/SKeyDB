@@ -39,7 +39,7 @@
       "ownerAwakenerId": "awakener-0031",
       "ownerAwakenerName": "Lotan",
       "patch": {
-        "descriptionTemplate": "Dispel self {Weakness} state. Deal [Damage:Arg1] DMG to all enemies [Arg3] {plural:[Arg3]|time|times}. In this battle, for each \"Strike\" played, increase DMG by [Arg2]. Add 2 \"Strike\" cards with {Exhaust} and {Fleeting} to your hand.",
+        "descriptionTemplate": "Dispel your own {Weakness} State. Deal [Damage:Arg1] DMG to all enemies [Arg3] {plural:[Arg3]|time|times}. Each \"Strike\" played this battle increases DMG by [Arg2]. Add 2 \"Strike\" cards with 0 Arithmetica Cost to your Hand, and give them {Exhaust} and {Fleeting}.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

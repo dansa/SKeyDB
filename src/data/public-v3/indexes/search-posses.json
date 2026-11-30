@@ -105,13 +105,15 @@
       "id": "posse-0008",
       "name": "Funus Aeternum",
       "aliases": [],
-      "tokens": ["aeternum", "faded", "faded legacy", "funus", "funus aeternum", "legacy"],
+      "tokens": ["aeternum", "faded", "faded legacy", "funus", "funus aeternum", "legacy", "murphy"],
       "fields": {
         "name": ["Funus Aeternum", "funus-aeternum"],
+        "owner": ["Murphy"],
         "facet": ["FADED_LEGACY", "Faded Legacy"]
       },
       "facets": {
-        "realm": "FADED_LEGACY"
+        "realm": "FADED_LEGACY",
+        "owner": "awakener-0034"
       }
     },
     {
@@ -343,13 +345,15 @@
       "id": "posse-0023",
       "name": "The Lone Seed",
       "aliases": [],
-      "tokens": ["caro", "lone", "seed", "the", "the lone seed"],
+      "tokens": ["caro", "lone", "seed", "thais", "the", "the lone seed"],
       "fields": {
         "name": ["The Lone Seed", "the-lone-seed"],
+        "owner": ["Thais"],
         "facet": ["CARO"]
       },
       "facets": {
-        "realm": "CARO"
+        "realm": "CARO",
+        "owner": "awakener-0048"
       }
     },
     {
@@ -421,13 +425,15 @@
       "id": "posse-0028",
       "name": "Symphony Fourth",
       "aliases": [],
-      "tokens": ["chaos", "fourth", "symphony", "symphony fourth"],
+      "tokens": ["chaos", "fourth", "hameln", "symphony", "symphony fourth"],
       "fields": {
         "name": ["Symphony Fourth", "symphony-fourth"],
+        "owner": ["Hameln"],
         "facet": ["CHAOS"]
       },
       "facets": {
-        "realm": "CHAOS"
+        "realm": "CHAOS",
+        "owner": "awakener-0022"
       }
     },
     {
@@ -435,13 +441,15 @@
       "id": "posse-0029",
       "name": "The Gated Answer",
       "aliases": [],
-      "tokens": ["answer", "answer of the gate", "chaos", "gate", "gated", "of", "the", "the gated answer"],
+      "tokens": ["answer", "answer of the gate", "chaos", "gate", "gated", "of", "tawil", "the", "the gated answer"],
       "fields": {
         "name": ["The Gated Answer", "answer-of-the-gate"],
+        "owner": ["Tawil"],
         "facet": ["CHAOS"]
       },
       "facets": {
-        "realm": "CHAOS"
+        "realm": "CHAOS",
+        "owner": "awakener-0047"
       }
     },
     {
@@ -997,10 +1005,10 @@
       "id": "posse-0065",
       "name": "The Unfallen Throne",
       "aliases": [],
-      "tokens": ["aequor", "godking", "the", "the unfallen throne", "throne", "tulu", "tulu godking", "unfallen"],
+      "tokens": ["aequor", "g", "g tulu", "godking", "gtulu", "the", "the unfallen throne", "throne", "tulu", "tulu godking", "unfallen"],
       "fields": {
         "name": ["The Unfallen Throne", "the-unfallen-throne"],
-        "owner": ["Tulu: Godking", "tulu-godking"],
+        "owner": ["Tulu: Godking", "tulu-godking", "gtulu", "g-tulu"],
         "facet": ["AEQUOR"]
       },
       "facets": {

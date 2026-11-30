@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0350",
+  "name": "Causality",
+  "route": {
+    "slug": "causality",
+    "canonicalPath": "/database/relics/causality"
+  },
+  "assets": {
+    "icon": "asset-relic-0350-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0621",
+  "rarity": "N",
+  "aliases": ["Causality+"],
+  "descriptionTemplate": "After an {Ultra} Awakener's Command Card triggers {overlay:Dimension Shuttle}, the next 1 Command Card played by a {Caro} Awakener this turn takes Effect [Arg1] {plural:[Arg1]|additional time|additional times}. Cooldown: [Arg2] {plural:[Arg2]|turn|turns}.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "1"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "3"
+    }
+  },
+  "lore": "The plague came before the doctors, not the other way around.\nYou hopeless fools.",
+  "variants": [
+    {
+      "id": "relic-variant-0621",
+      "name": "Causality",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "After an {Ultra} Awakener's Command Card triggers {overlay:Dimension Shuttle}, the next 1 Command Card played by a {Caro} Awakener this turn takes Effect [Arg1] {plural:[Arg1]|additional time|additional times}. Cooldown: [Arg2] {plural:[Arg2]|turn|turns}.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "3"
+        }
+      },
+      "lore": "The plague came before the doctors, not the other way around.\nYou hopeless fools.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0622",
+      "name": "Causality+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "After an {Ultra} Awakener's Command Card triggers {overlay:Dimension Shuttle}, the next 1 Command Card played by a {Caro} Awakener this turn takes Effect [Arg1] {plural:[Arg1]|additional time|additional times}. Cooldown: [Arg2] {plural:[Arg2]|turn|turns}.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "2"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "3"
+        }
+      },
+      "lore": "The plague came before the doctors, not the other way around.\nYou hopeless fools.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

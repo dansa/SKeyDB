@@ -42,7 +42,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Plague— an unconscious, restless manifestation of nature."
+      "lore": "Plague— an unconscious, restless manifestation of nature.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-caro",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0402",
@@ -59,7 +65,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Plague— an unconscious, restless manifestation of nature."
+      "lore": "Plague— an unconscious, restless manifestation of nature.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-caro",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0400",

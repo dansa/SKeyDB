@@ -11,19 +11,24 @@
     "icon": "asset-wheel-0113-icon"
   },
   "availabilityType": "EVENT",
-  "hasShopSource": false,
-  "acquisitionSource": "Event reward Wheel.",
+  "hasShopSource": true,
+  "acquisitionSource": "Event reward Wheel. Also available from the Lightless exchange shop.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "CRIT_RATE",
   "ownerAwakenerId": "awakener-0041",
   "ownerAwakenerName": "Pollux",
   "lineupToken": "yB",
-  "descriptionTemplate": "{Team Unique}: In the {Ultra Round}: Gain 3 stacks of {Alight}. When the wielder plays a Command Card, consume 1 stack to increase its Final DMG and Shield Generation by [StateArg1]%.",
+  "descriptionTemplate": "{Team Unique}: In the {Ultra Round}: Gain 3 stacks of {Alight}. When the wielder plays a Command Card, consume 1 stack to increase its Final DMG and Shield Generation by [StateArg1]%. If equipped by Pollux, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Everbright Nightfall\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["9", "11", "13", "15"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

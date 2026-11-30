@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0552",
   "rarity": "N",
   "aliases": ["Yellow Snail+"],
-  "descriptionTemplate": "The first \"Posse\" activation each turn triggers all Tentacle attacks [Arg1] {plural:[Arg1]|time|times} against enemies, dealing 50% DMG.",
+  "descriptionTemplate": "The first Posse each turn makes all Tentacles attack enemies [Arg1] {plural:[Arg1]|time|times}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,14 +33,20 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "The first \"Posse\" activation each turn triggers all Tentacle attacks [Arg1] {plural:[Arg1]|time|times} against enemies, dealing 50% DMG.",
+      "descriptionTemplate": "The first Posse each turn makes all Tentacles attack enemies [Arg1] {plural:[Arg1]|time|times}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
           "value": "1"
         }
       },
-      "lore": "This little yellow snail hails from a noble background, with a perfect and impeccable origin."
+      "lore": "This little yellow snail hails from a noble background, with a perfect and impeccable origin.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-aequor",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0553",
@@ -49,14 +55,20 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "The first \"Posse\" activation each turn triggers all Tentacle attacks [Arg1] {plural:[Arg1]|time|times} against enemies, dealing 50% DMG.",
+      "descriptionTemplate": "The first Posse each turn makes all Tentacles attack enemies [Arg1] {plural:[Arg1]|time|times}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
           "value": "2"
         }
       },
-      "lore": "This little yellow snail hails from a noble background, with a perfect and impeccable origin."
+      "lore": "This little yellow snail hails from a noble background, with a perfect and impeccable origin.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-aequor",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0551",

@@ -11,7 +11,7 @@
   "slot": "Defense",
   "cardFamily": "command",
   "cardTypes": ["defense"],
-  "descriptionTemplate": "Gain [Block:Arg1] Shield. Tulu: Godking gains [Energy:Arg2] Aliemus.\n{Resonance 3}: Apply {Weakness} to all enemies for [Arg3] turn.",
+  "descriptionTemplate": "Gain [Block:Arg1] Shield. Tulu: Godking gains [Energy:Arg2] Aliemus.\n{Resonance 3}: Inflict [Arg3] {plural:[Arg3]|turn|turns} of {Weakness} on all enemies.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -42,5 +42,6 @@
     }
   ],
   "cost": "2",
+  "lore": "He carved the world into His own flesh, and in that long night when even death has died, He could still hear the countless echoes of His subjects.",
   "ownerAwakenerName": "Tulu: Godking"
 }

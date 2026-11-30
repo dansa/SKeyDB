@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.abyssal-energy",
+  "name": "Abyssal Energy",
+  "route": {
+    "slug": "abyssal-energy",
+    "canonicalPath": "/database/overlays/abyssal-energy"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "{Sovereign's Power} gains 1 at turn start, up to 13. {Slumber} grants 1 more. Spend 1, 5, or 10 on {Arouse} for progressively stronger assistance from Tulu.",
+  "descriptionArgs": {}
+}

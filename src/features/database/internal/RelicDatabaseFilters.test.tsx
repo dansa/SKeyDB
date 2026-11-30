@@ -7,6 +7,7 @@ describe('RelicDatabaseFilters', () => {
   it('renders a single-select tier row and persistent multi-select display scopes', () => {
     const onTierFilterChange = vi.fn()
     const onDisplayScopeToggle = vi.fn()
+    const onSetFilterChange = vi.fn()
 
     render(
       <RelicDatabaseFilters
@@ -15,9 +16,11 @@ describe('RelicDatabaseFilters', () => {
         onCategoryFilterChange={vi.fn()}
         onDisplayScopeToggle={onDisplayScopeToggle}
         onQueryChange={vi.fn()}
+        onSetFilterChange={onSetFilterChange}
         onTierFilterChange={onTierFilterChange}
         query=''
         searchInputRef={{current: null}}
+        setFilter={null}
         tierFilter='SILVER'
       />,
     )
@@ -33,7 +36,7 @@ describe('RelicDatabaseFilters', () => {
     )
     expect(screen.getByRole('searchbox', {name: 'Search relics'})).toHaveAttribute(
       'placeholder',
-      'Name, category, or Awakener',
+      'Name, set, category, or Awakener',
     )
     expect(screen.queryByText('Saved for future visits')).not.toBeInTheDocument()
     const displayGroup = screen.getByRole('group', {name: 'Display'})
@@ -41,8 +44,18 @@ describe('RelicDatabaseFilters', () => {
 
     fireEvent.click(screen.getByRole('button', {name: 'Gold'}))
     fireEvent.click(screen.getByRole('button', {name: 'Display Events'}))
+    const advanced = screen.getByRole('button', {name: 'Advanced filters'})
+    expect(advanced).toHaveAttribute('aria-expanded', 'false')
+    fireEvent.click(advanced)
+    fireEvent.click(screen.getByRole('button', {name: 'Dominion (Rouse)'}))
 
     expect(onTierFilterChange).toHaveBeenCalledWith('GOLD')
     expect(onDisplayScopeToggle).toHaveBeenCalledWith('EVENT')
+    expect(onSetFilterChange).toHaveBeenCalledWith('relic-set-dominion-rouse')
+    expect(
+      within(screen.getByRole('group', {name: 'Realm'}))
+        .getAllByRole('button')
+        .map((button) => button.textContent),
+    ).toEqual(['Ultra', 'Caro', 'Aequor'])
   })
 })

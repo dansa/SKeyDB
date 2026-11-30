@@ -413,6 +413,22 @@
               "lineId": "traphase-135225"
             }
           ]
+        },
+        {
+          "id": "traphase-159490",
+          "title": "Chat: About Tulu: Godking",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Would you still step onto this stage, when you've already seen the ending?",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0056",
+              "lineId": "traphase-159490"
+            },
+            {
+              "awakenerId": "awakener-0063",
+              "lineId": "traphase-159476"
+            }
+          ]
         }
       ]
     }

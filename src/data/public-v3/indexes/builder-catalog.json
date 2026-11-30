@@ -242,7 +242,10 @@
       "covenant-0018",
       "covenant-0019",
       "covenant-0020",
-      "covenant-0021"
+      "covenant-0021",
+      "covenant-0022",
+      "covenant-0023",
+      "covenant-0024"
     ],
     "posses": [
       "posse-0001",
@@ -447,6 +450,9 @@
     "covenant-0019": "v",
     "covenant-0020": "w",
     "covenant-0021": "C",
+    "covenant-0022": "H",
+    "covenant-0023": "I",
+    "covenant-0024": "J",
     "posse-0001": "d",
     "posse-0002": "h",
     "posse-0003": "b",
@@ -653,7 +659,7 @@
     "wheel-0181": "zd",
     "wheel-0182": "ze",
     "wheel-0183": "zf",
-    "wheel-0184": "zi",
+    "wheel-0184": "zk",
     "wheel-0185": "zh",
     "wheel-0186": "zg",
     "wheel-0187": "zl"
@@ -772,12 +778,14 @@
       "awakener-0019": ["posse-0024"],
       "awakener-0020": ["posse-0016"],
       "awakener-0021": ["posse-0021"],
+      "awakener-0022": ["posse-0028"],
       "awakener-0024": ["posse-0026"],
       "awakener-0027": ["posse-0038"],
       "awakener-0029": ["posse-0018"],
       "awakener-0030": ["posse-0032"],
       "awakener-0032": ["posse-0025"],
       "awakener-0033": ["posse-0046"],
+      "awakener-0034": ["posse-0008"],
       "awakener-0035": ["posse-0044"],
       "awakener-0038": ["posse-0009"],
       "awakener-0040": ["posse-0042"],
@@ -787,6 +795,8 @@
       "awakener-0044": ["posse-0020"],
       "awakener-0045": ["posse-0014"],
       "awakener-0046": ["posse-0019"],
+      "awakener-0047": ["posse-0029"],
+      "awakener-0048": ["posse-0023"],
       "awakener-0050": ["posse-0031"],
       "awakener-0051": ["posse-0011"],
       "awakener-0052": ["posse-0013"],
@@ -823,7 +833,10 @@
         "covenant-0018",
         "covenant-0019",
         "covenant-0020",
-        "covenant-0021"
+        "covenant-0021",
+        "covenant-0022",
+        "covenant-0023",
+        "covenant-0024"
       ],
       "6": [
         "covenant-0001",
@@ -846,7 +859,10 @@
         "covenant-0018",
         "covenant-0019",
         "covenant-0020",
-        "covenant-0021"
+        "covenant-0021",
+        "covenant-0022",
+        "covenant-0023",
+        "covenant-0024"
       ]
     },
     "awakenerBuildsByAwakener": {

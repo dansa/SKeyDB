@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "[{Devour}: The next Command Card played this turn has its Arithmetica Cost -2.] Gain [Power:Arg1] {STR}. This turn, the Final DMG, Shield, and HP Recovery from other Awakeners' Exalts +[Arg2]%. {Discover} 3 Skills of the deployed Awakeners with {Painted Orisons}, choose 1 to add to your hand and grant it {Exhaust} and {Retain}.",
+  "descriptionTemplate": "[{Devour}: The next Command Card played this turn costs 2 less Arithmetica.] Gain [Power:Arg1] {STR}. This turn, other Awakeners' Exalt Final DMG, Shield, and Healing are increased by [Arg2]%, plus an additional [Float:Arg3]% per stack of {Crimson Frenzy}. {Discover} 3 \"Skills\" of deployed Awakeners with {Painted Orison}, choose 1 to place into your hand and grant it {Exhaust} and {Retain}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -22,6 +22,11 @@
     "Arg2": {
       "kind": "fixed",
       "value": "15",
+      "suffix": "%"
+    },
+    "Arg3": {
+      "kind": "fixed",
+      "value": "0.2",
       "suffix": "%"
     }
   },

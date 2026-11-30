@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0366",
   "rarity": "N",
   "aliases": ["Nameless Appendage+"],
-  "descriptionTemplate": "Switching to {Tranquil Sea} stance makes all enemies lose [Arg1] Temporary {STR▼}. 3-turn cooldown.",
+  "descriptionTemplate": "{Tranquil Sea Charge}: All enemies lose [Arg1] Temporary {STR▼}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
@@ -36,7 +36,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "Switching to {Tranquil Sea} stance makes all enemies lose [Arg1] Temporary {STR▼}. 3-turn cooldown.",
+      "descriptionTemplate": "{Tranquil Sea Charge}: All enemies lose [Arg1] Temporary {STR▼}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",
@@ -46,7 +46,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Be careful not to get pricked."
+      "lore": "Be careful not to get pricked.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-aequor",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0367",
@@ -55,7 +61,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "Switching to {Tranquil Sea} stance makes all enemies lose [Arg1] Temporary {STR▼}. 3-turn cooldown.",
+      "descriptionTemplate": "{Tranquil Sea Charge}: All enemies lose [Arg1] Temporary {STR▼}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",
@@ -65,7 +71,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Be careful not to get pricked."
+      "lore": "Be careful not to get pricked.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-aequor",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0365",

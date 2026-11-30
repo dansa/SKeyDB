@@ -5122,7 +5122,10 @@
         "aequor",
         "arithmetica",
         "astral",
+        "g",
+        "g tulu",
         "godking",
+        "gtulu",
         "limited",
         "limited astral reign",
         "reign",
@@ -5134,7 +5137,7 @@
       ],
       "fields": {
         "name": ["A Sleepless Wish", "a-sleepless-wish"],
-        "owner": ["Tulu: Godking", "tulu-godking"],
+        "owner": ["Tulu: Godking", "tulu-godking", "gtulu", "g-tulu"],
         "tag": ["arithmetica"],
         "facet": ["AEQUOR", "SSR", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign"]
       },
@@ -5152,10 +5155,10 @@
       "id": "wheel-0186",
       "name": "A Deathless Dream",
       "aliases": [],
-      "tokens": ["a", "a deathless dream", "deathless", "dream", "event", "godking", "neutral", "sr", "tulu", "tulu godking"],
+      "tokens": ["a", "a deathless dream", "deathless", "dream", "event", "g", "g tulu", "godking", "gtulu", "neutral", "sr", "tulu", "tulu godking"],
       "fields": {
         "name": ["A Deathless Dream", "a-deathless-dream"],
-        "owner": ["Tulu: Godking", "tulu-godking"],
+        "owner": ["Tulu: Godking", "tulu-godking", "gtulu", "g-tulu"],
         "facet": ["NEUTRAL", "SR", "EVENT"]
       },
       "facets": {

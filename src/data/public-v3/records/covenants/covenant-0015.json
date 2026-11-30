@@ -10,7 +10,7 @@
   "assets": {
     "icon": "asset-covenant-0015-icon"
   },
-  "acquisitionSource": "Purchase from Mythag Shop - Rose Scrip Exchange",
+  "acquisitionSource": "Purchase from Mythag Shop - Rose Scrip Exchange. Unlocks at Keeper level 25.",
   "lineupToken": "g",
   "setEffects": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "set": 6,
-      "descriptionTemplate": "{Team Unique}. At the start of exploration, reduce up to 100% {Death Resistance}. For every 1% of {Death Resistance} reduced, the wielder's Aliemus Generation +0.15%.",
+      "descriptionTemplate": "{Team Unique}. At the start of exploration, reduce up to 100% {Death Resistance}. For every 1% of {Death Resistance} reduced, the wielder's Aliemus Generation +0.2%.",
       "descriptionArgs": {}
     }
   ],

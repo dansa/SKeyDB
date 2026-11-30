@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0489",
   "rarity": "N",
   "aliases": ["Stellar Brew+"],
-  "descriptionTemplate": "After every 5 uses of \"Exalt,\" the next [Arg1] Non-Derived Command Card takes effect 1 more time.",
+  "descriptionTemplate": "After every 5 uses of \"Exalt,\" the next [Arg1] {plural:[Arg1]|Non-Derived Command Card|Non-Derived Command Cards} takes effect 1 more time.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,14 +33,20 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "After every 5 uses of \"Exalt,\" the next [Arg1] Non-Derived Command Card takes effect 1 more time.",
+      "descriptionTemplate": "After every 5 uses of \"Exalt,\" the next [Arg1] {plural:[Arg1]|Non-Derived Command Card|Non-Derived Command Cards} takes effect 1 more time.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
           "value": "1"
         }
       },
-      "lore": "Wandering among the stars."
+      "lore": "Wandering among the stars.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0490",
@@ -49,14 +55,20 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "After every 5 uses of \"Exalt,\" the next [Arg1] Non-Derived Command Card takes effect 1 more time.",
+      "descriptionTemplate": "After every 5 uses of \"Exalt,\" the next [Arg1] {plural:[Arg1]|Non-Derived Command Card|Non-Derived Command Cards} takes effect 1 more time.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
           "value": "2"
         }
       },
-      "lore": "Wandering among the stars."
+      "lore": "Wandering among the stars.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0488",

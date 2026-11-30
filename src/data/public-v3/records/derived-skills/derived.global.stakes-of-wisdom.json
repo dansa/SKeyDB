@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Shuffle all Command Cards in hand into the Draw Pile. Each card shuffled has a [Arg1]% chance to take effect 1 more time when next played, and for each card shuffled, all Awakeners gain 2 Aliemus.",
+  "descriptionTemplate": "Shuffle all Command Cards in hand into the Draw Pile. Each card shuffled has a [Arg1]% chance to take effect 1 more time when next played, and for each card shuffled, all Awakeners gain 5 Aliemus.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

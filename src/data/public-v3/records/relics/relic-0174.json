@@ -40,7 +40,13 @@
           "value": "10"
         }
       },
-      "lore": "The day of its transformation will be your doom."
+      "lore": "The day of its transformation will be your doom.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-caro",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0269",
@@ -56,7 +62,13 @@
           "value": "20"
         }
       },
-      "lore": "The day of its transformation will be your doom."
+      "lore": "The day of its transformation will be your doom.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-caro",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0267",

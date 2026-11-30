@@ -6,6 +6,7 @@ import {
   resolveDatabaseReferenceInfo,
   resolveDatabaseReferenceInfoById,
   resolveDatabaseReferenceInfoByKindAndName,
+  resolveDatabaseOverlay,
 } from './database-reference-info'
 import {
   buildDatabaseDerivedSkillReferenceInfo,
@@ -43,6 +44,39 @@ function getSegmentText(segment: RichSegment): string {
 }
 
 describe('hydrateGlobalDatabaseReferenceInfo', () => {
+  it('hydrates all eight Imagery effects from the Void Hues link', async () => {
+    const posse = await publicDetailRecordAdapters.loadPublicPosseDetailById('posse-0042')
+    const layer = buildGlobalDatabaseReferenceLayer()
+    expect(posse?.descriptionTemplate).toContain('{overlay:Constructed Imagery}')
+    const imagery = resolveDatabaseReferenceInfoByKindAndName(
+      layer,
+      'overlay',
+      'Constructed Imagery',
+    )
+    if (!imagery) throw new Error('Missing Constructed Imagery')
+
+    const {description} = await hydrateGlobalDatabaseReferenceInfo(imagery)
+    expect(description).toContain('{Exhaust}')
+    expect(
+      description
+        .split('\n')
+        .slice(1)
+        .map((line) => line.split(':')[0]),
+    ).toEqual(['Sun', 'Stars', 'Spring', 'Verse', 'Butterfly', 'Cloud', 'Bouquet', 'Cat'])
+  })
+
+  it('links Spiral’s Seal action to the Sealed status without renaming the action', async () => {
+    const spiral = await loadPublicRecord('derived-skills', 'derived.global.spiral')
+    const description = spiral?.descriptionTemplate
+    if (typeof description !== 'string') throw new Error('Missing Spiral description')
+    const referenceLayer = buildGlobalDatabaseReferenceLayer()
+    expect(parseDatabaseRichDescription({text: description, referenceLayer})).toContainEqual({
+      type: 'mechanic',
+      name: 'Seal',
+    })
+    expect(resolveDatabaseOverlay(referenceLayer, 'Seal')?.id).toBe('overlay.global.sealed')
+  })
+
   it("resolves the Unfallen Throne reference to its owner's Stars Surge group", async () => {
     const posse = await publicDetailRecordAdapters.loadPublicPosseDetailById('posse-0065')
     if (!posse?.ownerAwakenerId) throw new Error('Missing The Unfallen Throne owner')
@@ -73,7 +107,7 @@ describe('hydrateGlobalDatabaseReferenceInfo', () => {
     })
     expect(
       resolveDatabaseReferenceInfoById(layer, 'theophany-surge-extra-hits')?.description,
-    ).toContain('3–15 hits')
+    ).toContain('3-15 hits')
   })
 
   it.each([

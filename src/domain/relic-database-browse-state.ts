@@ -5,6 +5,7 @@ import {
   setSearchParam,
 } from '@/domain/browse-state-search-params'
 import type {CollectionSortDirection} from '@/domain/collection-sorting'
+import {getRelicSet} from '@/domain/relic-sets'
 import type {RelicCategory, RelicVariantTier} from '@/domain/relics'
 
 const RELIC_DATABASE_CATEGORIES = [
@@ -28,6 +29,7 @@ export type RelicDatabaseTierFilterId = (typeof RELIC_DATABASE_TIER_FILTER_IDS)[
 export interface RelicDatabaseBrowseState {
   categoryFilter: RelicDatabaseCategoryFilterId
   query: string
+  setFilter: string | null
   sortDirection: CollectionSortDirection
   sortKey: RelicDatabaseSortKey
   tierFilter: RelicDatabaseTierFilterId
@@ -36,6 +38,7 @@ export interface RelicDatabaseBrowseState {
 export const RELIC_DATABASE_BROWSE_DEFAULTS: RelicDatabaseBrowseState = {
   categoryFilter: 'ALL',
   query: '',
+  setFilter: null,
   sortDirection: 'ASC',
   sortKey: 'BEST_MATCH',
   tierFilter: 'ALL',
@@ -96,6 +99,7 @@ export function parseRelicDatabaseBrowseState(
     RELIC_DATABASE_SORT_OPTIONS,
     RELIC_DATABASE_BROWSE_DEFAULTS.sortKey,
   )
+  const setId = searchParams.get('set')
 
   return {
     categoryFilter: parseEnumSearchParam(
@@ -104,6 +108,7 @@ export function parseRelicDatabaseBrowseState(
       RELIC_DATABASE_BROWSE_DEFAULTS.categoryFilter,
     ),
     query: normalizeBrowseQuery(searchParams.get('q')),
+    setFilter: setId && getRelicSet(setId) ? setId : null,
     sortDirection: parseSortDirection(searchParams.get('dir'), sortKey),
     sortKey,
     tierFilter: parseEnumSearchParam(
@@ -132,6 +137,7 @@ export function patchRelicDatabaseBrowseState(
           : nextState.categoryFilter,
       )
       nextParams.delete('rarity')
+      setSearchParam(nextParams, 'set', nextState.setFilter ?? undefined)
       setSearchParam(
         nextParams,
         'tier',

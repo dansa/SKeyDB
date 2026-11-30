@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.24.depressed-persona",
+  "name": "Depressed Persona",
+  "route": {
+    "slug": "depressed-persona",
+    "canonicalPath": "/database/awakeners/24/overlays/depressed-persona"
+  },
+  "overlayType": "mechanic",
+  "ownerAwakenerId": "awakener-0001",
+  "aliases": [],
+  "descriptionTemplate": "24 starts exploration in this persona. {skill:skill.24.twisted-carrion-revel|Twisted Carrion Revel} switches her to Manic Persona. {Realm and Persona} covers the Exalt's realm-specific effects.",
+  "descriptionArgs": {},
+  "ownerAwakenerName": "24"
+}

@@ -14,9 +14,9 @@
   "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0565",
-  "rarity": "SSR",
+  "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "Hand Limit +1. At the start of combat or after playing {derived:Bone of Blades}, place 1 {derived:Bone of Fury} into hand and shuffle 1 {derived:Bone of Agony} into Draw Pile. If {derived:Bone of Fury} and {derived:Bone of Agony} are both played in the same turn, combine these two cards into {derived:Bone of Blades} and place it into hand.",
+  "descriptionTemplate": "Hand Limit +1. At the start of battle or after playing {derived:Bone of Blades}, place 1 {derived:Bone of Fury} into hand and shuffle 1 {derived:Bone of Agony} into Draw Pile. If {derived:Bone of Fury} and {derived:Bone of Agony} are both played in the same turn, combine these two cards into {derived:Bone of Blades} and place it into hand.",
   "descriptionArgs": {},
   "lore": "The bones of Leviathan shield Its chosen, rendering them invincible and immortal.",
   "variants": [
@@ -27,8 +27,8 @@
       "variantType": "EVENT",
       "tier": "Special",
       "category": "EVENT",
-      "rarity": "SSR",
-      "descriptionTemplate": "Hand Limit +1. At the start of combat or after playing {derived:Bone of Blades}, place 1 {derived:Bone of Fury} into hand and shuffle 1 {derived:Bone of Agony} into Draw Pile. If {derived:Bone of Fury} and {derived:Bone of Agony} are both played in the same turn, combine these two cards into {derived:Bone of Blades} and place it into hand.",
+      "rarity": "SR",
+      "descriptionTemplate": "Hand Limit +1. At the start of battle or after playing {derived:Bone of Blades}, place 1 {derived:Bone of Fury} into hand and shuffle 1 {derived:Bone of Agony} into Draw Pile. If {derived:Bone of Fury} and {derived:Bone of Agony} are both played in the same turn, combine these two cards into {derived:Bone of Blades} and place it into hand.",
       "descriptionArgs": {},
       "lore": "The bones of Leviathan shield Its chosen, rendering them invincible and immortal."
     }

@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0321",
   "rarity": "N",
   "aliases": ["Lemurian Delight+"],
-  "descriptionTemplate": "Use the {Raging Waves} stance to immediately activate all Tentacle attacks on enemies [Arg1] {plural:[Arg1]|time|times}, 3-turn cooldown.",
+  "descriptionTemplate": "{Raging Waves Charge}: Make all Tentacles attack enemies [Arg1] {plural:[Arg1]|time|times}, dealing 150% {Tentacle DMG}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,14 +33,20 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "Use the {Raging Waves} stance to immediately activate all Tentacle attacks on enemies [Arg1] {plural:[Arg1]|time|times}, 3-turn cooldown.",
+      "descriptionTemplate": "{Raging Waves Charge}: Make all Tentacles attack enemies [Arg1] {plural:[Arg1]|time|times}, dealing 150% {Tentacle DMG}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
           "value": "1"
         }
       },
-      "lore": "The Lord of Eternal Slumber awaits you in your dreams."
+      "lore": "The Lord of Eternal Slumber awaits you in your dreams.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-aequor",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0322",
@@ -49,14 +55,20 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "Use the {Raging Waves} stance to immediately activate all Tentacle attacks on enemies [Arg1] {plural:[Arg1]|time|times}, 3-turn cooldown.",
+      "descriptionTemplate": "{Raging Waves Charge}: Make all Tentacles attack enemies [Arg1] {plural:[Arg1]|time|times}, dealing 150% {Tentacle DMG}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
           "value": "2"
         }
       },
-      "lore": "The Lord of Eternal Slumber awaits you in your dreams."
+      "lore": "The Lord of Eternal Slumber awaits you in your dreams.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-aequor",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0320",

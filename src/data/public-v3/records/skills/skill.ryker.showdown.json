@@ -11,7 +11,7 @@
   "slot": "Skill2",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG 1~[Arg4] {plural:[Arg4]|time|times}, gaining [Energy:Arg2] Aliemus. If it deals 6 or more instances of DMG, obtain 1 {Unexpected Gain} with {Exhaust} and 0 Arithmetica Cost.",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG [Arg5] ~ [Arg4] {plural:[Arg4]|time|times} and gain [Energy:Arg2] Aliemus. If damage is dealt 6 or more times, gain 1 {Unexpected Gain} with 0 Arithmetica Cost and {Exhaust}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -26,6 +26,10 @@
     "Arg4": {
       "kind": "fixed",
       "value": "6"
+    },
+    "Arg5": {
+      "kind": "fixed",
+      "value": "1"
     }
   },
   "cardKeywords": [],
@@ -41,7 +45,7 @@
       "ownerAwakenerId": "awakener-0043",
       "ownerAwakenerName": "Ryker",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG 1~[Arg4] {plural:[Arg4]|time|times}, obtains [Energy:Arg2] Aliemus, and for each Crit. Hit, gain an additional [Arg3] Aliemus. If 6 or more instances of DMG are dealt, obtain 1 {Unexpected Gain} with {Exhaust} and 0 Arithmetica Cost.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG [Arg5] ~ [Arg4] {plural:[Arg4]|time|times} and gain [Energy:Arg2] Aliemus; on each Critical Hit, gain an additional [Arg3] Aliemus. If damage is dealt 6 or more times, gain 1 {Unexpected Gain} with 0 Arithmetica Cost and {Exhaust}.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",
@@ -60,6 +64,10 @@
           "Arg4": {
             "kind": "fixed",
             "value": "6"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "1"
           }
         }
       }

@@ -42,7 +42,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Not so lucky for the rabbit."
+      "lore": "Not so lucky for the rabbit.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0331",
@@ -59,7 +65,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Not so lucky for the rabbit."
+      "lore": "Not so lucky for the rabbit.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0329",

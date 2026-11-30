@@ -22,7 +22,7 @@
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "esotericResearchDepth",
-      "multiplier": 0.0075,
+      "multiplier": 0.00875,
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
@@ -42,11 +42,17 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.0075,
+          "multiplier": 0.00875,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It's probably just ordinary agate patterns. Perhaps."
+      "lore": "It's probably just ordinary agate patterns. Perhaps.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0237",
@@ -61,11 +67,17 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.015,
+          "multiplier": 0.0175,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It's probably just ordinary agate patterns. Perhaps."
+      "lore": "It's probably just ordinary agate patterns. Perhaps.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0235",
@@ -101,7 +113,7 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.0075,
+          "multiplier": 0.00875,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
@@ -120,7 +132,7 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.015,
+          "multiplier": 0.0175,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },

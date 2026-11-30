@@ -30,6 +30,10 @@
   "cardKeywords": [
     {
       "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.prepare",
+      "value": 1
     }
   ],
   "cost": "2",
@@ -44,7 +48,7 @@
       "ownerAwakenerId": "awakener-0017",
       "ownerAwakenerName": "Faros",
       "patch": {
-        "descriptionTemplate": "Faros gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle. For each card Faros plays, draw [Arg2] {plural:[Arg2]|card|cards}, trigger [Arg3]% {Poison} on all enemies, and when Tentacles deal DMG this turn, additionally inflict {Poison} equal to 5% of DMG dealt, up to 3 times per turn."
+        "descriptionTemplate": "Faros gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle. Each time you play a Faros Card, draw [Arg2] {plural:[Arg2]|card|cards}, trigger the {Poison} Effect on all enemies for [Arg3]%, and cause Tentacles to deal additional {Poison} equal to 8% of their DMG when they deal DMG this turn. This can trigger up to 3 times per turn."
       }
     }
   ],

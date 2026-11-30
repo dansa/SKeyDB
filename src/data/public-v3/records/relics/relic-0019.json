@@ -26,7 +26,7 @@
     },
     "Arg2": {
       "kind": "fixed",
-      "value": "20",
+      "value": "30",
       "suffix": "%"
     }
   },
@@ -49,7 +49,7 @@
         },
         "Arg2": {
           "kind": "fixed",
-          "value": "20",
+          "value": "30",
           "suffix": "%"
         }
       }

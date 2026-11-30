@@ -37,6 +37,7 @@ export function RelicsBrowse({
         {
           categoryFilter: browseState.categoryFilter,
           query: browseState.query,
+          setFilter: browseState.setFilter,
           sortDirection: browseState.sortDirection,
           sortKey: browseState.sortKey,
           tierFilter: browseState.tierFilter,
@@ -47,6 +48,7 @@ export function RelicsBrowse({
       browseState.categoryFilter,
       browseState.displayScopes,
       browseState.query,
+      browseState.setFilter,
       browseState.sortDirection,
       browseState.sortKey,
       browseState.tierFilter,
@@ -56,10 +58,12 @@ export function RelicsBrowse({
   const hasExplicitMatchRequest =
     query.trim().length > 0 ||
     browseState.categoryFilter !== 'ALL' ||
+    browseState.setFilter !== null ||
     browseState.tierFilter !== 'ALL'
   const activeFilterChips = buildRelicActiveFilterChips(browseState, {
     clearQuery: browseState.clearQuery,
     setCategoryFilter: browseState.setCategoryFilter,
+    setRelicSetFilter: browseState.setRelicSetFilter,
     setTierFilter: browseState.setTierFilter,
   })
   const detailResultSet = useMemo(() => createRelicDetailResultSet(relics), [relics])
@@ -71,9 +75,11 @@ export function RelicsBrowse({
         onCategoryFilterChange={browseState.setCategoryFilter}
         onDisplayScopeToggle={browseState.toggleDisplayScope}
         onQueryChange={browseState.setQuery}
+        onSetFilterChange={browseState.setRelicSetFilter}
         onTierFilterChange={browseState.setTierFilter}
         query={browseState.query}
         searchInputRef={controller.searchInputRef}
+        setFilter={browseState.setFilter}
         tierFilter={browseState.tierFilter}
       />
     ),
@@ -82,7 +88,9 @@ export function RelicsBrowse({
       browseState.displayScopes,
       browseState.query,
       browseState.setCategoryFilter,
+      browseState.setFilter,
       browseState.setQuery,
+      browseState.setRelicSetFilter,
       browseState.setTierFilter,
       browseState.tierFilter,
       browseState.toggleDisplayScope,

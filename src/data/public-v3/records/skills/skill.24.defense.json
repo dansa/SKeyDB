@@ -11,7 +11,7 @@
   "slot": "Defense",
   "cardFamily": "command",
   "cardTypes": ["defense"],
-  "descriptionTemplate": "Gain [Block:Arg1] Shield. \"24\" Gain [Energy:Arg2] Aliemus.\nDepressed Persona: Gain an additional [DescArg1] Aliemus. Manic Persona: Gain [DescArg2] additional instance of Shield",
+  "descriptionTemplate": "Gain [Block:Arg1] Shield. \"24\" Gain [Energy:Arg2] Aliemus.\nDepressed Persona: Gain an additional [DescArg1] Aliemus. Manic Persona: Gain [DescArg2] {plural:[DescArg2]|additional instance|additional instances} of Shield",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

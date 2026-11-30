@@ -26,12 +26,12 @@
     },
     "Arg2": {
       "kind": "fixed",
-      "value": "10",
+      "value": "20",
       "suffix": "%"
     },
     "Arg3": {
       "kind": "fixed",
-      "value": "50",
+      "value": "100",
       "suffix": "%"
     }
   },
@@ -54,12 +54,12 @@
         },
         "Arg2": {
           "kind": "fixed",
-          "value": "10",
+          "value": "20",
           "suffix": "%"
         },
         "Arg3": {
           "kind": "fixed",
-          "value": "50",
+          "value": "100",
           "suffix": "%"
         }
       }

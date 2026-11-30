@@ -438,6 +438,7 @@ export const awakenerOverlaySchema = z.object({
   ownerAwakenerId: z.number().int().positive().optional(),
   displayName: nonEmptyStringSchema,
   overlayType: overlayTypeSchema,
+  soulforgeMaxLevel: z.number().int().positive().optional(),
   aliases: z.array(nonEmptyStringSchema),
   iconId: nonEmptyStringSchema.optional(),
   textColor: z.enum(AWAKENER_TEXT_COLOR_NAMES).optional(),

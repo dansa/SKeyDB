@@ -11,7 +11,7 @@
   "slot": "Skill2",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Heal [Heal:Arg1] HP. Temporary {Tentacle DMG} +[TentaclePower:Arg2]. Apply {Weakness} to all enemies for 1 turn. Trigger 1 Tentacle to attack enemies, dealing [Arg3]% {Tentacle DMG}.",
+  "descriptionTemplate": "Restore [Heal:Arg1] HP. Temporary {Tentacle DMG} +[TentaclePower:Arg2]. Inflict {Weakness} on all enemies for 1 turn. Command 1 Tentacle to attack an enemy, dealing [Arg3]% {Tentacle DMG}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

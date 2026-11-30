@@ -11,7 +11,7 @@
     "icon": "asset-overlay.global.sealed-icon"
   },
   "overlayType": "mechanic",
-  "aliases": [],
+  "aliases": ["Seal"],
   "iconId": "IconS_Buff_027",
   "textColor": "misc",
   "descriptionTemplate": "Unable to Exalt. Remove 1 stack at the end of each turn.",

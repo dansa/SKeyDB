@@ -11,11 +11,15 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "This turn, the Final DMG of your Command Cards +15%. Gain [Arg1] Keyflare. {Discover} 5 Skill Cards from the current Realm, choose up to 3 to place into hand and treat them as Tawil's cards; these cards gain {Exhaust} and {Retain}. The next Command Card Tawil plays takes effect 1 additional time.",
+  "descriptionTemplate": "Your own Command Cards' Final DMG is increased by 15% this turn. Gain [Arg1] Keyflare. {Discover} [Arg3] {plural:[Arg3]|Skill Card|Skill Cards} from the current Realm; choose up to 3 to place into Hand and treat them as Tawil's cards; these cards gain {Exhaust} and {Retain}. The next Tawil Command Card played takes effect 1 additional time.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
       "values": ["100", "120", "140", "160", "180", "200"]
+    },
+    "Arg3": {
+      "kind": "fixed",
+      "value": "5"
     }
   },
   "cardKeywords": [],
@@ -31,7 +35,7 @@
       "ownerAwakenerId": "awakener-0047",
       "ownerAwakenerName": "Tawil",
       "patch": {
-        "descriptionTemplate": "This turn, the Final DMG of your Command Cards +15%. Gain [Arg1] Keyflare. {Discover} 5 Skill Cards from the current Realm, choose up to 3 to place into hand and treat them as Tawil's cards; these cards gain {Exhaust}, {Prepare 1}, and {Retain}. The next Command Card Tawil plays takes effect 1 additional time."
+        "descriptionTemplate": "Your own Command Cards' Final DMG is increased by 15% this turn. Gain [Arg1] Keyflare. {Discover} [Arg3] {plural:[Arg3]|Skill Card|Skill Cards} from the current Realm; choose up to 3 to place into Hand and treat them as Tawil's cards; these cards gain {Exhaust}, {Prepare 1}, and {Retain}. The next Tawil Command Card played takes effect 1 additional time."
       }
     }
   ],

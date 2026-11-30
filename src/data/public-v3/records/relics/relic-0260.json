@@ -15,7 +15,7 @@
   "variantCount": 2,
   "defaultVariantId": "relic-variant-0452",
   "aliases": [],
-  "descriptionTemplate": "At turn start, if there are more than [Arg1] Permanent Tentacles, lose [Arg2] Tentacles to gain [Arg3] Temporary Tentacles. Otherwise, gain [Arg4] Permanent Tentacles.",
+  "descriptionTemplate": "At turn start, if there are more than [Arg1] {plural:[Arg1]|Permanent Tentacle|Permanent Tentacles}, lose [Arg2] {plural:[Arg2]|Tentacle|Tentacles} to gain [Arg3] {plural:[Arg3]|Temporary Tentacle|Temporary Tentacles} and [Arg5] Temporary {Tentacle DMG}. Otherwise, gain [Arg4] {plural:[Arg4]|Permanent Tentacle|Permanent Tentacles}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -32,6 +32,13 @@
     "Arg4": {
       "kind": "fixed",
       "value": "1"
+    },
+    "Arg5": {
+      "kind": "computed",
+      "formulaKey": "scaled",
+      "baseFormula": "esotericResearchDepth",
+      "multiplier": 0.1,
+      "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
   "lore": "Embrace the agony.",
@@ -43,7 +50,7 @@
       "variantType": "STANDARD",
       "tier": "Cursed",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "At turn start, if there are more than [Arg1] Permanent Tentacles, lose [Arg2] Tentacles to gain [Arg3] Temporary Tentacles. Otherwise, gain [Arg4] Permanent Tentacles.",
+      "descriptionTemplate": "At turn start, if there are more than [Arg1] {plural:[Arg1]|Permanent Tentacle|Permanent Tentacles}, lose [Arg2] {plural:[Arg2]|Tentacle|Tentacles} to gain [Arg3] {plural:[Arg3]|Temporary Tentacle|Temporary Tentacles} and [Arg5] Temporary {Tentacle DMG}. Otherwise, gain [Arg4] {plural:[Arg4]|Permanent Tentacle|Permanent Tentacles}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -60,9 +67,22 @@
         "Arg4": {
           "kind": "fixed",
           "value": "1"
+        },
+        "Arg5": {
+          "kind": "computed",
+          "formulaKey": "scaled",
+          "baseFormula": "esotericResearchDepth",
+          "multiplier": 0.1,
+          "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Embrace the agony."
+      "lore": "Embrace the agony.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-aequor",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0451",
@@ -71,7 +91,7 @@
       "variantType": "STANDARD",
       "tier": "Cursed",
       "category": "FADED_LEGACY",
-      "descriptionTemplate": "Tentacle Limit reduced by 2. At turn end, all Tentacles attack once more.",
+      "descriptionTemplate": "Tentacle Limit reduced by 2. At turn end, Tentacles attack twice as many times.",
       "descriptionArgs": {},
       "lore": "Embrace the agony."
     }

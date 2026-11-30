@@ -11,19 +11,24 @@
     "icon": "asset-wheel-0115-icon"
   },
   "availabilityType": "EVENT",
-  "hasShopSource": false,
-  "acquisitionSource": "Event reward Wheel.",
+  "hasShopSource": true,
+  "acquisitionSource": "Event reward Wheel. Also available from the Lightless exchange shop.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "ALIEMUS_REGEN",
   "ownerAwakenerId": "awakener-0040",
   "ownerAwakenerName": "Pickman",
   "lineupToken": "yr",
-  "descriptionTemplate": "{Team Unique}: After the wielder unleashes Exalt, they gain 1 stack of {Collaboration}. The next Exalt of other Awakeners this turn can consume {Collaboration}, increasing its Crit. Rate by [StateArg1]%, and the Awakener consuming {Collaboration} gains Aliemus equal to [StateArg1]% the wielder's Aliemus Regen.",
+  "descriptionTemplate": "{Team Unique}: After the wielder unleashes Exalt, they gain 1 stack of {Collaboration}. The next Exalt of other Awakeners this turn can consume {Collaboration}, increasing its Crit. Rate by [StateArg1]%, and the Awakener consuming {Collaboration} gains Aliemus equal to [StateArg1]% the wielder's Aliemus Regen. If equipped by Pickman, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Dark Side of the Canvas\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["13", "17", "21", "25"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

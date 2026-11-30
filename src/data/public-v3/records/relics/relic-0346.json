@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0346",
+  "name": "Old Friend",
+  "route": {
+    "slug": "old-friend",
+    "canonicalPath": "/database/relics/old-friend"
+  },
+  "assets": {
+    "icon": "asset-relic-0346-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0615",
+  "rarity": "N",
+  "aliases": ["Old Friend+"],
+  "descriptionTemplate": "At turn start, {Embryo Fusion} +[Arg1]. After entering an {Ultra} Turn, each time an Exalt is Unleashed, generate 1 {Embryo} with {Fleeting}. Triggers up to 3 times.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "15"
+    }
+  },
+  "lore": "Suck, suck, suck—is that you?",
+  "variants": [
+    {
+      "id": "relic-variant-0615",
+      "name": "Old Friend",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "At turn start, {Embryo Fusion} +[Arg1]. After entering an {Ultra} Turn, each time an Exalt is Unleashed, generate 1 {Embryo} with {Fleeting}. Triggers up to 3 times.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "15"
+        }
+      },
+      "lore": "Suck, suck, suck—is that you?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0616",
+      "name": "Old Friend+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "At turn start, {Embryo Fusion} +[Arg1]. After entering an {Ultra} Turn, each time an Exalt is Unleashed, generate 1 {Scion of Purity} with {Fleeting}. Triggers up to 3 times.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "30"
+        }
+      },
+      "lore": "Suck, suck, suck—is that you?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

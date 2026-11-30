@@ -11,7 +11,7 @@
   "slot": "Skill1",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Heal [Heal:Arg1] HP. Gain [Arg2] Arithmetica and dispel hand {Stagnation} state. Trigger 1 Tentacle Attack on the enemy, dealing [Arg3]% {Tentacle DMG}.",
+  "descriptionTemplate": "Restore [Heal:Arg1] HP. Gain [Arg2] Arithmetica and dispel the {Stagnation} State from your Hand. Command 1 Tentacle to attack an enemy, dealing [Arg3]% {Tentacle DMG}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -50,7 +50,7 @@
       "ownerAwakenerId": "awakener-0009",
       "ownerAwakenerName": "Celeste",
       "patch": {
-        "descriptionTemplate": "Heal [Heal:Arg1] HP. Gain [Arg2] Arithmetica and dispel hand {Stagnation} state. For every {Retain} 1 turn, heal an additional [Arg3] HP on the next play. Trigger 1 Tentacle to attack the enemy, dealing [Arg4]% {Tentacle DMG}.",
+        "descriptionTemplate": "Recover [Heal:Arg1] HP. Gain [Arg2] Arithmetica and remove {Stagnation} from cards in hand. For each turn this card is {Retain}, recover an additional [Arg3] HP the next time it is played. Command 1 Tentacle to attack an enemy, dealing [Arg4]% {Tentacle DMG}.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

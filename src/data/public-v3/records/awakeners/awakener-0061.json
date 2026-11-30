@@ -310,7 +310,88 @@
           "content": "Black slime, stand forth as a rampart!"
         }
       ],
-      "traphase": []
+      "traphase": [
+        {
+          "id": "traphase-152609",
+          "title": "Opening",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Rest assured, I will keep It under control."
+        },
+        {
+          "id": "traphase-152595",
+          "title": "Thinking",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Tch. Don't even think of clouding my mind..."
+        },
+        {
+          "id": "traphase-152600",
+          "title": "Urging",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Awaiting your meticulous orders."
+        },
+        {
+          "id": "traphase-152599",
+          "title": "Fatal Blow",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Let this thick darkness devour everything...!"
+        },
+        {
+          "id": "traphase-152598",
+          "title": "Blunder",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "No matter. There will be another chance."
+        },
+        {
+          "id": "traphase-152602",
+          "title": "Death",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Why... have I failed my oath once again..."
+        },
+        {
+          "id": "traphase-152604",
+          "title": "Chat: About Winkle",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "No, this isn't... It seems you cannot hear a word of my explanation at all.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0053",
+              "lineId": "traphase-159491"
+            },
+            {
+              "awakenerId": "awakener-0061",
+              "lineId": "traphase-152604"
+            }
+          ]
+        },
+        {
+          "id": "traphase-152606",
+          "title": "Chat: About Horla",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "I have heard epics and ballads sung by bards before, yet none of them resemble the poetry Lady Horla composes."
+        },
+        {
+          "id": "traphase-152607",
+          "title": "Chat: About Pollux",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Whether my blood is pure no longer matters. As I am now, protecting everyone within my sight is true chivalry."
+        },
+        {
+          "id": "traphase-152596",
+          "title": "Chat: About Ogier",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "It's alright. Simply trust in the strength that belongs to you alone.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0038",
+              "lineId": "traphase-159488"
+            },
+            {
+              "awakenerId": "awakener-0061",
+              "lineId": "traphase-152596"
+            }
+          ]
+        }
+      ]
     }
   }
 }

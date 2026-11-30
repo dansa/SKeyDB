@@ -40,7 +40,13 @@
           "value": "500"
         }
       },
-      "lore": "An offering once presented."
+      "lore": "An offering once presented.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-rouse",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0430",
@@ -56,7 +62,13 @@
           "value": "1000"
         }
       },
-      "lore": "An offering once presented."
+      "lore": "An offering once presented.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-rouse",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0428",

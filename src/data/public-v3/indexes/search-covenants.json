@@ -211,6 +211,36 @@
       "fields": {
         "name": ["Cocoon of the Maiden", "cocoon-of-the-maiden"]
       }
+    },
+    {
+      "kind": "covenant",
+      "id": "covenant-0022",
+      "name": "Lunawright",
+      "aliases": [],
+      "tokens": ["lunawright"],
+      "fields": {
+        "name": ["Lunawright"]
+      }
+    },
+    {
+      "kind": "covenant",
+      "id": "covenant-0023",
+      "name": "Doom Recurring",
+      "aliases": [],
+      "tokens": ["doom", "doom recurring", "recurring"],
+      "fields": {
+        "name": ["Doom Recurring", "doom-recurring"]
+      }
+    },
+    {
+      "kind": "covenant",
+      "id": "covenant-0024",
+      "name": "Mare Cogitans",
+      "aliases": [],
+      "tokens": ["cogitans", "mare", "mare cogitans"],
+      "fields": {
+        "name": ["Mare Cogitans", "mare-cogitans"]
+      }
     }
   ]
 }

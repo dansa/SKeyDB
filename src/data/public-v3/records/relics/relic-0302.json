@@ -42,7 +42,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Is this the product of hatred or the result of revenge?"
+      "lore": "Is this the product of hatred or the result of revenge?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0544",
@@ -59,7 +65,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Is this the product of hatred or the result of revenge?"
+      "lore": "Is this the product of hatred or the result of revenge?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0542",

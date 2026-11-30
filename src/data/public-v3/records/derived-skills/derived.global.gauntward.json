@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Choose {Escort} or {Hunt}.",
+  "descriptionTemplate": "Choose {overlay:Escort} or {overlay:Hunt}.",
   "descriptionArgs": {},
   "cardKeywords": [
     {

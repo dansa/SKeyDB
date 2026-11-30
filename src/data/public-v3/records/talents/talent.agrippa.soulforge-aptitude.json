@@ -10,7 +10,7 @@
   "ownerAwakenerId": "awakener-0002",
   "family": "soulforge_aptitude",
   "maxLevel": 10,
-  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\n{Colorless Spiral} increases {Embryo Fusion} by [Arg3]. When {Devour} is triggered, 1 {Colorless Spiral} in hand has its Arithmetica Cost -1.",
+  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAfter playing {Colorless Spiral} {Embryo Fusion} +[Arg3], up to 5 times per turn.\nAfter triggering {Devour}, reduce the Arithmetica Cost of 1 {Colorless Spiral} in your hand by 1.\nEach time another Awakener triggers {Devour} your next Exalt additionally grants a Shield equal to 33% 1 time and +100% {Poison}.. Stacks up to 3 times.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "linear",

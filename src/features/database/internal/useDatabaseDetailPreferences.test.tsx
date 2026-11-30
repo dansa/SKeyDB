@@ -144,6 +144,7 @@ describe('useDatabaseDetailPreferences', () => {
         defaultEnhanceLevel: 0,
         expandLoreByDefault: true,
       },
+      posse: {primordiaChaos: false, pureRealm: false, realmMastery: 0},
     })
   })
 })

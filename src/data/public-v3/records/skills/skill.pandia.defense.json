@@ -37,7 +37,7 @@
       "ownerAwakenerId": "awakener-0039",
       "ownerAwakenerName": "Pandia",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. Pandia obtains [Energy:Arg2] Aliemus. Obtain [Counterattack:Arg3] stacks of {Counter}.",
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. Pandia obtains [Energy:Arg2] Aliemus. Obtain [Counterattack:Arg3] {plural:[Counterattack:Arg3]|stack|stacks} of {Counter}.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

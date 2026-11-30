@@ -11,7 +11,7 @@
   "slot": "Rouse",
   "cardFamily": "rouse",
   "cardTypes": ["rouse"],
-  "descriptionTemplate": "Daffodil gains [Energy:Arg1] Aliemus. {Rouse}: Whenever Daffodil's card enters {overlay:Ultra Space}, place 1 {derived:Insight} into hand, up to 2 times per turn.",
+  "descriptionTemplate": "Daffodil gains [Energy:Arg1] Aliemus. {Rouse}: Each time a Daffodil Card enters {overlay:Ultra Space}, put 1 {derived:Insight} into your Hand, up to 2 times per turn. Immediately create 1 Temporary {Skull Reaver} and put it into your Hand. Its Arithmetica Cost becomes 0.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -21,6 +21,10 @@
   "cardKeywords": [
     {
       "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.prepare",
+      "value": 1
     }
   ],
   "cost": "3",
@@ -35,7 +39,7 @@
       "ownerAwakenerId": "awakener-0012",
       "ownerAwakenerName": "Daffodil",
       "patch": {
-        "descriptionTemplate": "Daffodil gains [Energy:Arg1] Aliemus. {Rouse}: Whenever Daffodil's card enters {overlay:Ultra Space}, place 1 {derived:Insight} into hand, up to 2 times per turn. Generate 1 Temporary {Skull Reaver} with 0 Arithmetica Cost and place it into {Ultra Space}."
+        "descriptionTemplate": "Daffodil gains [Energy:Arg1] Aliemus. {Rouse}: Each time a Daffodil Card enters {overlay:Ultra Space}, put 1 {derived:Insight} into your Hand, up to 2 times per turn. Immediately create 1 Temporary {Skull Reaver} and put it into your Hand and {Ultra Space}. Its Arithmetica Cost becomes 0."
       }
     }
   ],

@@ -8,7 +8,11 @@ import {
   resolveAwakenerDatabaseState,
 } from './awakener-database-state'
 import {resolveAwakenerFormSkillGroups} from './awakeners-database-view'
-import {resolveDatabaseOverlay, resolveDatabaseReferenceInfo} from './database-reference-info'
+import {
+  resolveDatabaseOverlay,
+  resolveDatabaseReferenceInfo,
+  resolveDatabaseReferenceInfoById,
+} from './database-reference-info'
 import {parseDatabaseRichDescription} from './database-rich-text'
 import {getPosseBadgeAssetById, getPosseFullArtAssetById} from './posse-assets'
 import {loadPublicAwakenerDetailById} from './public-detail-record-adapters'
@@ -37,8 +41,8 @@ it('loads Theophany inside the Godking record without adding a second catalog en
   const scutum = form?.skillGroups
     .find(({key}) => key === 'asterisms')
     ?.entries.find(({key}) => key === 'scutum')
-  expect(scutum?.descriptionTemplate).toContain("enemies' {STR} by [Exhaustion:Arg2]")
-  expect(scutum?.descriptionArgs.Arg2).toMatchObject({
+  expect(scutum?.descriptionTemplate).toContain("enemies' {STR\u25bc} by [Exhaustion:Arg4]")
+  expect(scutum?.descriptionArgs.Arg4).toMatchObject({
     stat: 'DEF',
     values: ['9', '10.8', '12.6', '14.4', '16.2', '18'],
   })
@@ -47,6 +51,11 @@ it('loads Theophany inside the Godking record without adding a second catalog en
   expect(morimens?.upgrade?.descriptionArgs.Arg1).toMatchObject({
     values: ['12000', '14400', '16800', '19200', '21600', '24000'],
   })
+  const runes = form?.skillGroups.find(({key}) => key === 'runes')
+  expect(runes?.entries.find(({key}) => key === 'expand')?.descriptionTemplate).toContain(
+    'Gain 3 different random',
+  )
+  expect(runes?.intro).toContain('5 {Etched Memory}')
 })
 
 it('uses the selected stats and shared upgrades for both form kits', async () => {
@@ -71,9 +80,23 @@ it('uses the selected stats and shared upgrades for both form kits', async () =>
   )
 
   const groups = resolveAwakenerFormSkillGroups(form, shellView)
+  const departure = groups
+    .flatMap(({entries}) => entries)
+    .find(({label}) => label === 'After Departure')
+  expect(
+    parseDatabaseRichDescription({text: departure?.resolved.description ?? '', referenceLayer}),
+  ).toContainEqual({
+    type: 'skill',
+    name: 'Dimensional Image: Tulu: Godking',
+    referenceKind: 'relic',
+    referenceId: 'relic-0352',
+    referenceVariantId: 'relic-variant-0624',
+  })
+  expect(resolveDatabaseReferenceInfoById(referenceLayer, 'relic-0352')?.kind).toBe('relic')
+
   const scutum = groups.flatMap(({entries}) => entries).find(({label}) => label === 'Scutum')
-  expect(scutum?.resolved.resolvedArgs.Arg1.absoluteValue).toBeGreaterThan(0)
-  expect(scutum?.resolved.resolvedArgs.Arg2.absoluteValue).toBeGreaterThan(0)
+  expect(scutum?.resolved.resolvedArgs.Arg3.absoluteValue).toBeGreaterThan(0)
+  expect(scutum?.resolved.resolvedArgs.Arg4.absoluteValue).toBeGreaterThan(0)
   const morimens = groups.flatMap(({entries}) => entries).find(({label}) => label === 'Morimens')
   expect(morimens?.influencingEnlightenSlots).toEqual(['E3'])
   expect(morimens?.resolved.description).toContain('{Fainted}')
@@ -95,28 +118,27 @@ it('uses the selected stats and shared upgrades for both form kits', async () =>
   expect(resolveDatabaseReferenceInfo(referenceLayer, 'Rune')?.name).toBe('Runes')
   expect(resolveDatabaseReferenceInfo(referenceLayer, 'Tulu: Theophany')?.name).toBe('Theophany')
   expect(resolveDatabaseReferenceInfo(referenceLayer, 'Brilliance')?.description).toContain(
-    'The number on an Asterism, I to V.',
+    "An Asterism's rank, I to V.",
   )
   const surgeLink = resolveDatabaseReferenceInfo(referenceLayer, 'Stars Surge')
   expect(surgeLink?.description).toContain('As Theophany:')
   expect(surgeLink?.description).toContain('After {Morimens}: a random six-hit Surge')
   const surge = groups.find(({id}) => id === 'skills-theophany-surge')
   expect(surge?.entries.find(({label}) => label === 'Extra hits')?.resolved.description).toContain(
-    '3–15 hits',
+    '3-15 hits',
   )
   const perHit = surge?.entries.find(({key}) => key === 'theophany-surge-per-hit')
   expect(perHit?.resolved.description).toContain("team's {Tentacle DMG} stat")
   expect(perHit?.resolved.resolvedArgs.Arg3.absoluteValue).toBeGreaterThan(0)
 
   expect(resolveDatabaseOverlay(referenceLayer, 'Etched Memory')?.iconId).toBe('IconS_Buff_099')
-  expect(resolveDatabaseOverlay(referenceLayer, 'Erosion')).toMatchObject({displayName: 'Erosion'})
-  expect(resolveDatabaseOverlay(referenceLayer, 'Erosion')?.iconId).toBeUndefined()
+  expect(resolveDatabaseOverlay(referenceLayer, 'Erosion')?.iconId).toBe('IconS_Buff_100')
   expect(resolveDatabaseOverlay(referenceLayer, 'Vulnerable')?.iconId).toBe('IconS_Buff_003')
   expect(resolveDatabaseOverlay(referenceLayer, 'Weakness')?.iconId).toBe('IconS_Buff_005')
   expect(resolveDatabaseOverlay(referenceLayer, 'Fainted')?.iconId).toBe('IconS_Buff_023')
 })
 
-it('uses the published placeholder crystal and the announced Unfallen Throne badge', () => {
-  expect(getPosseFullArtAssetById('posse-0065')).toContain('KeyToken_Crystal_00.webp')
+it('uses the Unfallen Throne crystal and badge', () => {
+  expect(getPosseFullArtAssetById('posse-0065')).toContain('KeyToken_Crystal_60.webp')
   expect(getPosseBadgeAssetById('posse-0065')).toContain('KeyToken_Props_60.webp')
 })

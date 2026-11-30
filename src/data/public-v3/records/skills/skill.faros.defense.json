@@ -37,7 +37,7 @@
       "ownerAwakenerId": "awakener-0017",
       "ownerAwakenerName": "Faros",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. Faros gains [Energy:Arg2] Aliemus. Make 1 Tentacle Attack 2 times, but deal only 50% DMG."
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. Faros gains [Energy:Arg2] Aliemus. Command 1 Tentacle to attack twice, but it deals only 50% DMG."
       }
     }
   ],

@@ -36,22 +36,31 @@ describe('relic active filter chips', () => {
     const clearQuery = vi.fn()
     const setCategoryFilter = vi.fn()
     const setTierFilter = vi.fn()
+    const setRelicSetFilter = vi.fn()
     const chips = buildRelicActiveFilterChips(
       {
         categoryFilter: 'FADED_LEGACY',
         query: 'omen',
+        setFilter: 'relic-set-origin',
         tierFilter: 'CURSED',
       },
-      {clearQuery, setCategoryFilter, setTierFilter},
+      {clearQuery, setCategoryFilter, setRelicSetFilter, setTierFilter},
     )
 
-    expect(chips.map((chip) => chip.label)).toEqual(['Search: "omen"', 'Faded Legacy', 'Cursed'])
+    expect(chips.map((chip) => chip.label)).toEqual([
+      'Search: "omen"',
+      'Faded Legacy',
+      'Cursed',
+      'Origin',
+    ])
     chips[0]?.onClear()
     chips[1]?.onClear()
     chips[2]?.onClear()
+    chips[3]?.onClear()
     expect(clearQuery).toHaveBeenCalledOnce()
     expect(setCategoryFilter).toHaveBeenCalledWith('ALL')
     expect(setTierFilter).toHaveBeenCalledWith('ALL')
+    expect(setRelicSetFilter).toHaveBeenCalledWith(null)
   })
 })
 

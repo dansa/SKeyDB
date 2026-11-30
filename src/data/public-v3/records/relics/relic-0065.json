@@ -46,7 +46,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The end of fate."
+      "lore": "The end of fate.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0071",
@@ -65,7 +71,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The end of fate."
+      "lore": "The end of fate.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0069",

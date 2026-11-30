@@ -1,4 +1,5 @@
-import {resolveAccountLevelCurveEntry} from './gameplay-math-metadata'
+import {archiveMarkCurve, resolveAccountLevelCurveEntry} from './gameplay-math-metadata'
+import {normalizePossePreviewRealmMastery, PURE_PRIMORDIA_MASTERY_BONUS} from './posse-preview'
 import type {
   PublicComputedDescriptionArg,
   PublicPrimordiaPosseScaledComputedDescriptionArg,
@@ -38,6 +39,7 @@ export interface PublicScaledFormulaBreakdown {
   baseLabelPlacement: 'before' | 'after'
   baseValue: number
   ownedPosseCount: number | null
+  archiveMarkBonusPercent: number | null
   ownedPosseMultiplier: number | null
   multiplier: number | null
 }
@@ -105,8 +107,18 @@ export function getPublicScaledFormulaBreakdown(
 ): PublicScaledFormulaBreakdown {
   const resolvedContext = {...buildPublicFormulaContext(), ...context}
   const curve = resolveAccountLevelCurveEntry(resolvedContext.accountLevel)
-  const ownedPosseCount = Math.min(resolvedContext.ownedPosseCount ?? 0, 50)
-  const ownedPosseMultiplier = 1 + ownedPosseCount * 0.01
+  const count = resolvedContext.ownedPosseCount ?? 0
+  const ownedPosseCount = Number.isFinite(count) ? Math.max(0, Math.floor(count)) : 0
+  const archiveMarkBonusPercent = archiveMarkCurve
+    ? Math.min(
+        archiveMarkCurve.maxPercent,
+        Math.min(ownedPosseCount, archiveMarkCurve.firstTierCount) *
+          archiveMarkCurve.firstTierPercent +
+          Math.max(ownedPosseCount - archiveMarkCurve.firstTierCount, 0) *
+            archiveMarkCurve.additionalPercent,
+      )
+    : Math.min(ownedPosseCount, 50)
+  const ownedPosseMultiplier = 1 + archiveMarkBonusPercent / 100
   const multiplier =
     typeof arg.multiplier === 'number' && Number.isFinite(arg.multiplier) ? arg.multiplier : null
 
@@ -119,6 +131,7 @@ export function getPublicScaledFormulaBreakdown(
         baseLabelPlacement: 'after',
         baseValue: curve.stageGrow,
         ownedPosseCount: null,
+        archiveMarkBonusPercent: null,
         ownedPosseMultiplier: null,
         multiplier,
       }
@@ -130,6 +143,7 @@ export function getPublicScaledFormulaBreakdown(
         baseLabelPlacement: 'before',
         baseValue: curve.hpMultiplier,
         ownedPosseCount: null,
+        archiveMarkBonusPercent: null,
         ownedPosseMultiplier: null,
         multiplier,
       }
@@ -141,6 +155,7 @@ export function getPublicScaledFormulaBreakdown(
         baseLabelPlacement: 'before',
         baseValue: curve.stageGrow,
         ownedPosseCount,
+        archiveMarkBonusPercent,
         ownedPosseMultiplier,
         multiplier,
       }
@@ -152,6 +167,7 @@ export function getPublicScaledFormulaBreakdown(
         baseLabelPlacement: 'before',
         baseValue: curve.stageGrow * (curve.accountDamagePower / 100),
         ownedPosseCount,
+        archiveMarkBonusPercent,
         ownedPosseMultiplier,
         multiplier,
       }
@@ -163,6 +179,7 @@ export function getPublicScaledFormulaBreakdown(
         baseLabelPlacement: 'before',
         baseValue: curve.accountDamagePower / 100,
         ownedPosseCount,
+        archiveMarkBonusPercent,
         ownedPosseMultiplier,
         multiplier,
       }
@@ -195,16 +212,29 @@ export function resolvePublicScaledFormulaValue(
   return Number.isFinite(value) ? value : null
 }
 
+export function getPrimordiaPosseScaling(
+  bucket: PublicPrimordiaPosseScaledComputedDescriptionArg['scalingBucket'],
+  context: PublicFormulaContext = {},
+) {
+  const preview = context.possePreview
+  const enabled = preview?.primordiaChaos ?? true
+  const pure = enabled && (preview?.pureRealm ?? context.primordiaAllChaosTeam ?? false)
+  const masteryBonus = preview && pure ? PURE_PRIMORDIA_MASTERY_BONUS : 0
+  const realmMastery = preview
+    ? normalizePossePreviewRealmMastery(preview.realmMastery) + masteryBonus
+    : (context.realmMasteryFinal ?? 0)
+  const rate = bucket === 'offensive' ? 0.001 : 0.0005
+  const bonus = enabled ? realmMastery * rate * (pure ? 2 : 1) : 0
+  return {enabled, masteryBonus, realmMastery, rate, bonus}
+}
+
 export function resolvePrimordiaPosseScaledValue(
   arg: PublicPrimordiaPosseScaledComputedDescriptionArg,
   baseValue: number,
   context: PublicFormulaContext = {},
 ): number {
-  const resolvedContext = {...buildPublicFormulaContext(), ...context}
-  const realmMastery = resolvedContext.realmMasteryFinal ?? 0
-  const bucketRate = arg.scalingBucket === 'offensive' ? 0.001 : 0.0005
-  const teamMultiplier = resolvedContext.primordiaAllChaosTeam ? 2 : 1
-  return Math.ceil(baseValue * (1 + realmMastery * bucketRate * teamMultiplier) - 1e-9)
+  const {bonus} = getPrimordiaPosseScaling(arg.scalingBucket, context)
+  return Math.ceil(baseValue * (1 + bonus) - 1e-9)
 }
 
 export function evaluatePublicFormulaExpression(

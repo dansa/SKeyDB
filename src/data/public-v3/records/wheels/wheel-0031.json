@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0012",
   "ownerAwakenerName": "Daffodil",
   "lineupToken": "l",
-  "descriptionTemplate": "{Team Unique}: Gain [StateArg1] Black Sigils each time an enemy dies. After the wielder kills an enemy, the wielder's Crit. DMG in this stage permanently +[StateArg2]%, stacking up to 5 stacks. Each time the wielder triggers the {Leap} effect, increase the Final DMG dealt by the wielder this turn by [StateArg3]%, stacking up to 3 stacks.",
+  "descriptionTemplate": "{Team Unique}: Gain [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils} each time an enemy dies. After the wielder kills an enemy, the wielder's Crit. DMG in this stage permanently +[StateArg2]%, stacking up to 5 stacks. {Turn Unique}: after the wielder triggers the {Leap} effect, increase the Final DMG dealt by the wielder this turn by [StateArg3]%.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "fixed",
@@ -32,7 +32,7 @@
     },
     "StateArg3": {
       "kind": "scaling",
-      "values": ["2", "3", "4", "5"],
+      "values": ["6", "9", "12", "15"],
       "suffix": "%"
     },
     "StateArg4": {

@@ -212,8 +212,15 @@ export function buildDatabaseOverlayReferenceInfo(
   stats: FullStats | null = null,
   influenceBadges: DatabaseInfluenceBadge[] = [],
   formulaContext?: PublicFormulaContext,
+  soulforgeLevel = 0,
 ): DatabaseReferenceInfo<AwakenerOverlayRecord> {
-  const resolved = resolveDescribedRecord(overlay, {stats, formulaContext}, {stats, formulaContext})
+  const maxRank = overlay.soulforgeMaxLevel
+  const rank = maxRank === undefined ? undefined : Math.min(soulforgeLevel, maxRank)
+  const resolved = resolveDescribedRecord(
+    overlay,
+    {rank, stats, formulaContext},
+    {maxRank, stats, formulaContext},
+  )
   const influencingEnlightenSlots = influenceBadges.flatMap((badge) =>
     badge.kind === 'enlighten' && badge.slot ? [badge.slot] : [],
   )
@@ -225,12 +232,17 @@ export function buildDatabaseOverlayReferenceInfo(
     kind: 'overlay',
     id: overlay.id,
     name: overlay.displayName,
-    label: buildDatabaseOverlayLabel(overlay),
+    label:
+      rank === undefined
+        ? buildDatabaseOverlayLabel(overlay)
+        : rank > 0
+          ? `Soulforge Lv. ${String(rank)}`
+          : 'Soulforge Lv. 1 preview',
     record: overlay,
     description: resolved.description,
     keywordFooterText: undefined,
-    descriptionRank: undefined,
-    descriptionMaxRank: undefined,
+    descriptionRank: rank,
+    descriptionMaxRank: maxRank,
     influencingEnlightenSlots,
     influencingTalentIds,
     influenceBadges,

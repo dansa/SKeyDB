@@ -10,7 +10,7 @@
   "ownerAwakenerId": "awakener-0012",
   "family": "soulforge_aptitude",
   "maxLevel": 10,
-  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nWhen {Ashen Ruins} refreshes, the discount chance +[Arg3]%, and the discount rate +[Arg4]%.\n{Skull Reaver} Base DMG +[Arg5]%, which is calculated independently of the Base DMG increase from scoring kills.",
+  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nWhen {Ashen Ruins} refreshes, the discount chance +[Arg3]%, and the discount rate +[Arg4]%.\n{Skull Reaver} Base DMG +[Arg5]%, which is calculated independently of the Base DMG increase from scoring kills.\n\"{derived:derived.daffodil.thousand-mirage-poison|Miasma: Thousand Mirage}\" counts as triggering the Kill Effects of {Skull Reaver} and {Mist of Avarice} once, up to 5 times per exploration.\nIf the target of \"{derived:derived.daffodil.thousand-mirage-damage|Scythe: Thousand Mirage}\" has less than 25% HP, or is Killed after it is played, it deals 1 additional instance of DMG.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "linear",
@@ -33,7 +33,7 @@
     },
     "Arg5": {
       "kind": "scaling",
-      "values": ["20", "23", "26", "29", "32", "35", "38", "41", "44", "50"]
+      "values": ["40", "46", "52", "58", "64", "70", "76", "82", "88", "100"]
     }
   },
   "ownerAwakenerName": "Daffodil"

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.tentacle-gathering",
+  "name": "Tentacle Gathering",
+  "route": {
+    "slug": "tentacle-gathering",
+    "canonicalPath": "/database/overlays/tentacle-gathering"
+  },
+  "assets": {
+    "icon": "asset-overlay.global.tentacle-gathering-icon"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "iconId": "IconS_Buff_072",
+  "textColor": "misc",
+  "descriptionTemplate": "At turn end, trigger [Layer] {plural:[Layer]|additional Tentacle attack|additional Tentacle attacks}.",
+  "descriptionArgs": {
+    "Layer": {
+      "kind": "fixed",
+      "value": "X"
+    }
+  }
+}

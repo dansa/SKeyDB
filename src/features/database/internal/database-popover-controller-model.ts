@@ -162,6 +162,9 @@ export function withDescriptionRankContext<T extends TrailEntry>(
   entry: T,
   rankContext: DatabasePopoverDescriptionRankContext = {},
 ): T {
+  if (entry.record && 'soulforgeMaxLevel' in entry.record && entry.record.soulforgeMaxLevel) {
+    return entry
+  }
   if (rankContext.descriptionRank === undefined && rankContext.descriptionMaxRank === undefined) {
     return entry
   }

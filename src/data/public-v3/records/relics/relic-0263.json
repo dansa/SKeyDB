@@ -64,7 +64,13 @@
           "suffix": "%"
         }
       },
-      "lore": "A part of the sacred.\nEven when separated from the body, its warmth can still be felt."
+      "lore": "A part of the sacred.\nEven when separated from the body, its warmth can still be felt.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0457",

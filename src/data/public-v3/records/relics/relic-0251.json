@@ -50,7 +50,13 @@
           "value": "1"
         }
       },
-      "lore": "The ultimate companion for your time on the toilet."
+      "lore": "The ultimate companion for your time on the toilet.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-insight",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0425",
@@ -71,7 +77,13 @@
           "value": "2"
         }
       },
-      "lore": "The ultimate companion for your time on the toilet."
+      "lore": "The ultimate companion for your time on the toilet.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-insight",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0423",

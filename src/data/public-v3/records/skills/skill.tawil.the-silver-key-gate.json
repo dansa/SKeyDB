@@ -11,7 +11,7 @@
   "slot": "Rouse",
   "cardFamily": "rouse",
   "cardTypes": ["rouse"],
-  "descriptionTemplate": "Tawil obtains [Energy:Arg1] Aliemus. Place 1 {derived:Silver Key Dawn} into hand. Gain +50% Keyflare for every point of Arithmetica consumed by Tawil.\n{overlay:Rouse}",
+  "descriptionTemplate": "Tawil obtains [Energy:Arg1] Aliemus. Place 1 {derived:Silver Key Dawn} into hand. Gain +50% Keyflare for every point of Arithmetica consumed by Tawil.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -21,6 +21,10 @@
   "cardKeywords": [
     {
       "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.prepare",
+      "value": 1
     }
   ],
   "cost": "1",

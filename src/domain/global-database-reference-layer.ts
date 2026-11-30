@@ -475,6 +475,7 @@ export async function hydrateGlobalDatabaseReferenceInfo(
           stats,
           info.influenceBadges ?? [],
           formulaContext,
+          info.descriptionRank,
         )
       : info
   }

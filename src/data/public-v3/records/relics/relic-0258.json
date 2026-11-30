@@ -42,7 +42,13 @@
           "suffix": "%"
         }
       },
-      "lore": "The dissection doctor spends his life never seeing a beautiful woman, only bags of bones, inflamed nerves, muscles, and tissues damaged by diseases."
+      "lore": "The dissection doctor spends his life never seeing a beautiful woman, only bags of bones, inflamed nerves, muscles, and tissues damaged by diseases.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-caro",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0445",
@@ -59,7 +65,13 @@
           "suffix": "%"
         }
       },
-      "lore": "The dissection doctor spends his life never seeing a beautiful woman, only bags of bones, inflamed nerves, muscles, and tissues damaged by diseases."
+      "lore": "The dissection doctor spends his life never seeing a beautiful woman, only bags of bones, inflamed nerves, muscles, and tissues damaged by diseases.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-caro",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0443",

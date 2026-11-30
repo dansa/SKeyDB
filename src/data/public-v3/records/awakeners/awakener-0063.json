@@ -18,9 +18,9 @@
   "type": "ASSAULT",
   "availabilityType": "LIMITED_ASTRAL_REIGN",
   "releaseDate": "2026-11-30",
-  "faction": "Lemuria",
+  "faction": "Out of the Aeon",
   "aliases": ["gtulu", "g-tulu"],
-  "searchTags": ["Divine Realm", "Lemurian"],
+  "searchTags": ["Weakness", "Vulnerable", "STR Down", "Tentacle DMG", "Stun", "Fixed DMG", "Divine Realm", "Self-Damage", "Lemurian", "Tentacle Generation"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 39,
@@ -54,7 +54,427 @@
   },
   "profile": {
     "title": "Tulu: Godking",
-    "faction": "Lemuria"
+    "birthday": "20-Aug",
+    "voiceActor": "Seki Tomokazu & Miyazono Miumi",
+    "gender": "Male",
+    "height": "8'2.6''/10'8.3''",
+    "weight": "66.1 lbs/154 lbs",
+    "gnosticIndex": "92.06",
+    "faction": "Lemuria",
+    "storySections": [
+      {
+        "kind": "introduction",
+        "title": "Basic Information",
+        "unlockCondition": "Awakener Level 1",
+        "content": "Some kings rule lands. Some rule what is left when the lands are gone.\n\nHis throne is made of blue stone. Beneath it lies the abyss; before it, the Valley of Stelae; upon it, a god who cannot sleep.\n\nThe dead give Him their names. The not-yet-dead give Him their lives. He has accepted all of it, and is none the richer.\n\nNow and then the king laughs. It isn't joy, and it isn't quite madness... \n\nAnyone who had listened to prayers for tens of thousands of years would learn some kind of answer. Wouldn't they?"
+      },
+      {
+        "kind": "story",
+        "title": "Story: I",
+        "unlockCondition": "Affinity Level 3",
+        "content": "For a long time, Mythag's understanding of Tulu rested on excavation records from undersea ruins in the South Seas, and on the juvenile individual reproduced through Awakening experiments.\n\nWe once considered these findings sufficiently complete.\n\nThat changed when the Keeper, on the other side of the Gate, met a Godking who still reigned.\n\nFor a kingdom long since fallen, His reign has lasted remarkably long. For a monarch not yet dead, His subjects have died remarkably many times.\n\nEntering Lemuria requires carrying a stele. At first, the Keeper took this as a symbol of penance.\n\nOnly later did it become clear that a stele weighs more than stone. It carries words, history, and whatever life its carver has not yet spent. When one bearer falls on the road, another takes up the stele.\n\nThe body may be left behind. What it carried may not.\n\nThe temple's interior shifts with the degree of Tulu's wakefulness. Walls have become floors; floors have lost their standing as floors. A black liquid forms within the structure and displays predatory tendencies…\n\nField records note a rift beneath the throne that never closes. We have not measured its depth, nor confirmed whether it has a bottom in any ordinary sense.\n\n…\n\nIt should be noted that none of the above constitutes Mythag acquiring a new Awakener. Tulu: Godking has never been brought to campus, nor has He undergone the university's containment or assessment.\n\nThe link with Him was formed by the Keeper, who was then in another world.\n\nWe have obtained records of Him. The king Himself remains in Lemuria.\n\nObservation continues."
+      },
+      {
+        "kind": "story",
+        "title": "Story: II",
+        "unlockCondition": "Affinity Level 5",
+        "content": "Available records show no prior indication of this adult-presenting version of Tulu maintaining a continuous presence on the Mythag campus. What we know of Him comes chiefly from the Keeper's spiritual link and field reports.\n\nTulu is well acquainted with Mythag. He knows the Keeper's origins, the catastrophe Kadath once faced, and what His visitors most urgently desire. Yet He dislikes being treated as an old friend, and refuses any sympathy on account of His circumstances.\n\nHe hears a question out with patience, then points out where it is naive. Should the asker persist, He ceases to answer, rests His chin on His hand, and lets them talk on.\n\nThe little octopus at His side is among the few who openly complain about the Godking. It sleeps on the throne, accuses its master of idleness, and is frequently rebuked for its loose tongue.\n\nThe king appears thoroughly weary of it, yet always keeps it within arm's reach.\n\nAccording to the Keeper, the little octopus occasionally petitions for a raise, or for richer fare: plump fresh shrimp, meaty crab, tender shellfish…\n\nThe king then inquires what its nap on the throne just now ought to cost.\n\nThe octopus jester always has a great deal to say in its defense. The king is in no hurry to hear it out. He simply reaches over, as ever, to stroke its slippery head.\n\nKeeper %player% attributes this to long solitude, and a need for company."
+      },
+      {
+        "kind": "story",
+        "title": "Story: III",
+        "unlockCondition": "Affinity Level 7",
+        "content": "The king survived the first coming of Dissolution.\n\nHe inherited the faith of an entire nation, and the corpses of an entire nation with it.\n\nCreatures of the sea consumed the king's flesh and blood. They gained writing, feeling and faith, and became His subjects once more. They carved the histories of the dead, bore the stelae to the valley, and nourished the inscriptions with their lives.\n\nWhenever the king's wakefulness faltered, the world trembled.\n\nAnd so His subjects died, again and again, and again and again the king remade them. With every rebuilding came more stelae, more prayers, and more who were granted rest.\n\nAll but the king. He was never to rest again.\n\nThe High Priest once laid three questions before Him: what the Divine Realm is, how it is to be brought forth, and who will bring it to the world.\n\nThe king answered the last of them. From then on, every erased history was His to bear.\n\nOnce, before the ruins of the Divine Realm, He glimpsed another path. For its sake He took Himself apart, entrusting the pieces to the sea, to a thread, and to a body that need not bear the crown.\n\nWhen His domain collapsed once more, He took His own life, for the sake of a promise long forgotten.\n\nThis time, He was not alone.\n\nSome guarded His corpse. Some carried His body home. Some broke into the dream of the Supreme God, and brought back for Him a future beyond its gaze.\n\nAt last, past and future met in this moment, and the king came back to Himself."
+      },
+      {
+        "kind": "story",
+        "title": "Story: IV",
+        "unlockCondition": "Affinity Level 9",
+        "content": "Sleep. That is all He wants.\n\nOne night of it. And to wake with the temple where it was, His subjects still alive, no new names waiting to be carved, no barren world waiting to be rebuilt.\n\nHe once called this wish laziness. He called His believers' prayers greed, and His own promise a vicious curse. He seemed to have grown weary of everything, hope included.\n\nYet He still left the throne to carve the names of servants who had died. He still blessed those with a breath left in them, so they could walk out of the temple with hope. He still bowed His head amid trembling prayers, and looked His subjects in the eye.\n\nThey called on Him, and not only because He held power.\n\nHe answered them, and not only because He was a king.\n\nOnce the Divine Realm came, He no longer had to stay awake. He told Lemuria's residing High Priestess she could travel, could leave, could build a home again wherever she liked.\n\nAs for Himself, there is already a soft enough bed in His chambers.\n\nThis time, if the king closes His eyes, there is no need to wake Him."
+      }
+    ],
+    "voiceLines": {
+      "daily": [
+        {
+          "id": "voice-158848",
+          "title": "Awaken",
+          "content": "The prayers of the faithful... This One has heard far too many. \nGreedy little believer, what is it you would beg of me?"
+        },
+        {
+          "id": "voice-158830",
+          "title": "Upgrade: I",
+          "content": "Heh heh... and what do these cheap pleas hope to buy?"
+        },
+        {
+          "id": "voice-158860",
+          "title": "Upgrade: II",
+          "content": "The pain you offer is so very like those faithful's."
+        },
+        {
+          "id": "voice-158837",
+          "title": "Upgrade: III",
+          "content": "So long as I keep watch, Lemuria will endure forever."
+        },
+        {
+          "id": "voice-158821",
+          "title": "Enlighten: Observe",
+          "unlockCondition": "Unlocks at Enlighten Level 1",
+          "content": "Another stele? The graveyard beneath This One's throne never wants for new graves."
+        },
+        {
+          "id": "voice-158852",
+          "title": "Enlighten: Ponder",
+          "unlockCondition": "Unlocks at Enlighten Level 2",
+          "content": "The first time Dissolution swallowed Lemuria before my eyes, the High Priest entrusted his stele to me. A humble plea. A pointless hope. Heh heh... just like the ones you offer. Just like those of the countless faithful."
+        },
+        {
+          "id": "voice-158861",
+          "title": "Enlighten: Reflect",
+          "unlockCondition": "Unlocks at Enlighten Level 3",
+          "content": "Listen. The sound of the chisel. Lowly, desperate, never ceasing. It lasts as long as suffering, as long as hope. But the Divine Realm it begs for... who knows where that might be?"
+        },
+        {
+          "id": "voice-158823",
+          "title": "Enlighten: Insight",
+          "unlockCondition": "Unlocks at Enlighten Level 7",
+          "content": "History, art, emotions, people... no single stone can hold so much hope. But there is nowhere else left to put it. Beside the God-king of Lemuria is the only place left for it to rest."
+        },
+        {
+          "id": "voice-158827",
+          "title": "Enlighten: Elevate",
+          "unlockCondition": "Unlocks at Enlighten Level 11",
+          "content": "Helpless prayers. Cries of pain. Lost footsteps. Laughter that isn't there... You can't hear it? I can. Since the day I opened my eyes, it has whispered in my ear... It is the voice of the stelae. It is... the voice of the Divine Realm."
+        },
+        {
+          "id": "voice-158846",
+          "title": "Enlighten: Flourish",
+          "unlockCondition": "Unlocks at Enlighten Level 15",
+          "content": "This stele, This One left for Lemuria. On it lies nothing. On it lies everything. Come forward, Keeper. Take it, and the hope you have offered, and cast them into the Valley of Stelae. When I close my eyes, the Divine Realm will descend where it lies buried."
+        },
+        {
+          "id": "voice-158829",
+          "title": "Affinity: I",
+          "unlockCondition": "Unlocks at Affinity Level 2",
+          "content": "What will you perform for me? You understand, of course, that a dull performance is a crime."
+        },
+        {
+          "id": "voice-158851",
+          "title": "Affinity: II",
+          "unlockCondition": "Unlocks at Affinity Level 4",
+          "content": "When did I last dream? I can no longer remember. I remember only that in the dream, Lemuria blazed with light, full of song and laughter. And when I woke, Lemuria was nothing but black ruin... Heh heh heh. I have seen that sight many times."
+        },
+        {
+          "id": "voice-158843",
+          "title": "Affinity: III",
+          "unlockCondition": "Unlocks at Affinity Level 6",
+          "content": "Beside the loss of sleep, death is so light a punishment. A pity, then, that the life of Lemuria's king is not his alone to spend. That is the curse I bear."
+        },
+        {
+          "id": "voice-158839",
+          "title": "Affinity: IV",
+          "unlockCondition": "Unlocks at Affinity Level 8",
+          "content": "The temple of Lemuria holds the softest bed in all the world. I will sleep in it on the day I triumph... or the day I die."
+        },
+        {
+          "id": "voice-158847",
+          "title": "Affinity: V",
+          "unlockCondition": "Unlocks at Affinity Level 10",
+          "content": "Interesting. As a jester, you can't even match that chattering octopus. And yet, when I speak with you, the whispers in my head, the pain... they seem to quiet. Beside my throne, I shall set a place for you. This long road without dreams... perhaps you would walk it with me?"
+        },
+        {
+          "id": "voice-158859",
+          "title": "Chat: Touch",
+          "content": "If your counsel is not important, it had better be amusing."
+        },
+        {
+          "id": "voice-158841",
+          "title": "Chat: About Dissolution",
+          "content": "I chose the pain of sleeplessness. I will not let it be for nothing."
+        },
+        {
+          "id": "voice-158849",
+          "title": "Chat: About Mythag",
+          "content": "Like me, you know what it is you stand against. So many madmen sharing one delusion, gathered in one place... A spectacle, of sorts."
+        },
+        {
+          "id": "voice-158833",
+          "title": "Chat: What I Like",
+          "content": "Nothing in this world compares to a sleep no one disturbs."
+        },
+        {
+          "id": "voice-158819",
+          "title": "Chat: What I Hate",
+          "content": "Patience is a virtue for those who get to sleep. Never, ever trouble me with tedium. Is that understood?"
+        },
+        {
+          "id": "voice-158842",
+          "title": "Chat: About the Keeper",
+          "content": "To endure an age of agony, all to keep one small illusion alive. What a foolish, mad choice... Heh heh. But you have made the same one, have you not, Mythag's Keeper?"
+        },
+        {
+          "id": "voice-158818",
+          "title": "Chat: About Tulu",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Tulu\"",
+          "content": "Burdened with hope, powerless to change a thing, left with only a long waking or a long sleep... Tell me, Mythag's Keeper. Of the two punishments, which do you prefer?"
+        },
+        {
+          "id": "voice-159407",
+          "title": "Chat: About Murphy: Fauxborn",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Murphy: Fauxborn\"",
+          "content": "An eternity of illusion. A duty that heavy is a cruelty, truly, for a child to bear. That girl and I... neither of us has a fate we can escape."
+        },
+        {
+          "id": "voice-159409",
+          "title": "Chat: About Miryam",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Miryam\"",
+          "content": "Her obsession is a foolish catastrophe. And yet... it is from obsessions like hers that hope grows."
+        },
+        {
+          "id": "voice-159406",
+          "title": "Chat: About Goliath",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Goliath\"",
+          "content": "Such insolence, and so much life. Heh. The Philistine giant... if he could have this blue stone throne, what do you suppose he would pay for it?"
+        },
+        {
+          "id": "voice-159416",
+          "title": "Chat: About Faros",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Faros\"",
+          "content": "Faros. We are both waiting, waiting on a lie that will never arrive. Her watch is as long as mine."
+        },
+        {
+          "id": "voice-159410",
+          "title": "Chat: About Caecus",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Caecus\"",
+          "content": "The \"bloodline\" of Lemuria... Heh heh. What some long to escape as a curse, others crave for all eternity."
+        },
+        {
+          "id": "voice-159415",
+          "title": "Chat: About Doll: Inferno",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Doll: Inferno\"",
+          "content": "To yield to that Supreme Presence none may defy, and walk so easily into endless nothing... This One does not despise them. I envy them."
+        },
+        {
+          "id": "voice-159411",
+          "title": "Chat: About Clementine",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Clementine\"",
+          "content": "There is so much pain in this world, and it runs so deep. I wonder how much of it this little Sh@2ai can swallow."
+        },
+        {
+          "id": "voice-159408",
+          "title": "Chat: About Doresain",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Doresain\"",
+          "content": "Feasting on my subjects, and dressing them in wine and vinegar to cut the stench... Heh. I am curious. When the King of the Ghouls comes before This One's throne, what tribute will he bring?"
+        },
+        {
+          "id": "voice-159412",
+          "title": "Chat: About Arachne",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Arachne\"",
+          "content": "A stage woven without end, like this dream of mine... Heh heh heh. And what, in the end, can we truly save?"
+        },
+        {
+          "id": "voice-159413",
+          "title": "Chat: About Caraboo",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Caraboo\"",
+          "content": "Only when the lie shatters does the truth arrive. Come to think of it, I ought to thank her, for dragging me out of a fantasy in which I fooled no one but myself."
+        },
+        {
+          "id": "voice-159414",
+          "title": "Chat: About Tawil",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Tawil\"",
+          "content": "This is a long punishment. Everyone caught up in it will give everything they have for that tragic victory... I am no exception, nor are They."
+        }
+      ],
+      "battle": [
+        {
+          "id": "voice-158856",
+          "title": "Investigation Begins",
+          "content": "So. You too would play the jester for me?"
+        },
+        {
+          "id": "voice-158828",
+          "title": "Investigation Success",
+          "content": "A fine performance. It has earned its reward."
+        },
+        {
+          "id": "voice-158826",
+          "title": "Investigation Halted",
+          "content": "This One grows weary."
+        },
+        {
+          "id": "voice-158850",
+          "title": "Strike: I",
+          "content": "Kneel."
+        },
+        {
+          "id": "voice-158855",
+          "title": "Strike: II",
+          "content": "Perish."
+        },
+        {
+          "id": "voice-158825",
+          "title": "Defense: I",
+          "content": "Boring."
+        },
+        {
+          "id": "voice-158858",
+          "title": "Defense: II",
+          "content": "Hmph."
+        },
+        {
+          "id": "voice-158820",
+          "title": "Hit: I",
+          "content": "Insolence."
+        },
+        {
+          "id": "voice-158831",
+          "title": "Hit: II",
+          "content": "A pity."
+        },
+        {
+          "id": "voice-158835",
+          "title": "Skill: I",
+          "content": "Divine Punishment, descend—"
+        },
+        {
+          "id": "voice-158857",
+          "title": "Skill: II",
+          "content": "Stelae, stand guard here."
+        },
+        {
+          "id": "voice-158822",
+          "title": "Rouse",
+          "content": "Your yearning... This One shall answer."
+        },
+        {
+          "id": "voice-158838",
+          "title": "Exalt",
+          "content": "Let the heavens bear witness—\nThis One's word is law, and defiance shall not be forgiven!"
+        },
+        {
+          "id": "voice-158845",
+          "title": "Over-Exalt",
+          "content": "Hear it—the lament carved across eons of time!"
+        }
+      ],
+      "traphase": [
+        {
+          "id": "traphase-159478",
+          "title": "Opening",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "You have This One's attention; offer up your finest performance. Do not disappoint me."
+        },
+        {
+          "id": "traphase-159479",
+          "title": "Thinking",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Where should I begin rewriting it this time..."
+        },
+        {
+          "id": "traphase-159481",
+          "title": "Urging",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Do not test This One's patience. It is even shorter than the time you have left."
+        },
+        {
+          "id": "traphase-159494",
+          "title": "Fatal Blow",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Stars, heed Our decree!"
+        },
+        {
+          "id": "traphase-159469",
+          "title": "Blunder",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "No matter. This One have seen far worse boards than this."
+        },
+        {
+          "id": "traphase-159477",
+          "title": "Death",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Not yet... I cannot close my eyes yet..."
+        },
+        {
+          "id": "traphase-159474",
+          "title": "Chat: About Tulu",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "One of us has to stay awake. Between you and me, one good dream is enough.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0050",
+              "lineId": "traphase-159473"
+            },
+            {
+              "awakenerId": "awakener-0063",
+              "lineId": "traphase-159474"
+            }
+          ]
+        },
+        {
+          "id": "traphase-159486",
+          "title": "Chat: About Miryam",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "This One has no need of blind followers. This time, look upon the road ahead with your own eyes.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0032",
+              "lineId": "traphase-159467"
+            },
+            {
+              "awakenerId": "awakener-0063",
+              "lineId": "traphase-159486"
+            }
+          ]
+        },
+        {
+          "id": "traphase-159476",
+          "title": "Chat: About Arachne",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "I have already seen too many endings. I have no need of the one you scripted.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0056",
+              "lineId": "traphase-159490"
+            },
+            {
+              "awakenerId": "awakener-0063",
+              "lineId": "traphase-159476"
+            }
+          ]
+        },
+        {
+          "id": "traphase-159484",
+          "title": "Chat: About Tawil",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "This time... I see the course of the stars clearly.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0047",
+              "lineId": "traphase-159497"
+            },
+            {
+              "awakenerId": "awakener-0063",
+              "lineId": "traphase-159484"
+            }
+          ]
+        },
+        {
+          "id": "traphase-159571",
+          "title": "Chat: About Vivian",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Let us hope you have brewed a remedy for yourself as well, witch.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0062",
+              "lineId": "traphase-152608"
+            },
+            {
+              "awakenerId": "awakener-0063",
+              "lineId": "traphase-159571"
+            }
+          ]
+        }
+      ]
+    }
   },
   "forms": {
     "baseLabel": "Godking",
@@ -68,6 +488,11 @@
           {
             "key": "rebirth",
             "title": "Rebirth",
+            "intro": "Base values use the selected stats, before rebirth bonuses.",
+            "reference": {
+              "name": "Theophany",
+              "aliases": ["Tulu: Theophany"]
+            },
             "entries": [
               {
                 "key": "dei-gratia",
@@ -78,90 +503,89 @@
               {
                 "key": "rebirth-bonuses",
                 "title": "Rebirth bonuses",
-                "descriptionTemplate": "Each {Erosion} stack removed at rebirth grants +80% Max HP.\nEach permanent Silver Relic grants +15% ATK and +3% DEF; other permanent Relics count as two.\nEach {Etched Memory} at rebirth independently increases {Fixed DMG} multipliers by 2.5%, and {Temporary STR} reduction, {Tentacle DMG}, and Shield multipliers by 0.5% each.\nFor every six skill levels gained on Godking, all Theophany abilities gain one level.",
+                "descriptionTemplate": "Each {Erosion} stack cleared at rebirth grants +80% Max HP.\nEach permanent Silver Relic grants +15% ATK and +3% DEF; other permanent Relics count as two.\nEach {Etched Memory} at rebirth independently increases {Fixed DMG} multipliers by 2.5%, and {Temporary STR} reduction, {Tentacle DMG}, and Shield multipliers by 0.5% each.\nFor every six skill levels gained on Godking, all Theophany abilities gain one level.",
                 "descriptionArgs": {}
               }
-            ],
-            "intro": "Base values use the selected stats, before combat bonuses from Relics, {Erosion}, or {Etched Memory}.",
-            "reference": {
-              "name": "Theophany",
-              "aliases": ["Tulu: Theophany"]
-            }
+            ]
           },
           {
             "key": "asterisms",
             "title": "Asterisms & Orbits",
+            "intro": "Your deck is replaced by 45 Asterisms: three copies of each type (Antares, Scutum, and Pleiades) at every Brilliance rank from I to V. Draw four at turn start. Play them in order into three slots called Orbits. Cards in slots 1, 2, and 3 resolve one, two, and three times respectively. Filling all three triggers {Stars Surge} and ends your turn.",
+            "reference": {
+              "name": "Asterisms",
+              "aliases": ["Asterism", "Asterism Dominion", "Orbits"]
+            },
             "entries": [
               {
                 "key": "brilliance",
                 "title": "Brilliance",
-                "descriptionTemplate": "The number on an Asterism, I to V. Scutum III is a Scutum with Brilliance 3. Match three numbers or make a run of three to give {Stars Surge} extra hits. Runs work in any play order.",
+                "descriptionTemplate": "An Asterism's rank, I to V. Scutum III has Brilliance 3. Match three ranks or make a run of three to give {Stars Surge} extra hits. Runs work in any play order.",
                 "descriptionArgs": {}
               },
               {
                 "key": "antares",
+                "cost": "0",
                 "title": "Antares",
-                "descriptionTemplate": "Deals [FixedDamage:Arg1] {Fixed DMG}.",
+                "descriptionTemplate": "Deal [FixedDamage:Arg3] {Fixed DMG}.",
                 "descriptionArgs": {
-                  "Arg1": {
+                  "Arg3": {
                     "kind": "scaling",
                     "values": ["480", "576", "672", "768", "864", "960"],
                     "stat": "ATK",
                     "suffix": "%"
                   }
-                },
-                "cost": "0"
+                }
               },
               {
                 "key": "scutum",
+                "cost": "0",
                 "title": "Scutum",
-                "descriptionTemplate": "Deals [FixedDamage:Arg1] {Fixed DMG} and temporarily reduces all enemies' {STR} by [Exhaustion:Arg2].",
+                "descriptionTemplate": "Deal [FixedDamage:Arg3] {Fixed DMG}, and temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg4].",
                 "descriptionArgs": {
-                  "Arg1": {
+                  "Arg3": {
                     "kind": "scaling",
                     "values": ["360", "432", "504", "576", "648", "720"],
                     "stat": "ATK",
                     "suffix": "%"
                   },
-                  "Arg2": {
+                  "Arg4": {
                     "kind": "scaling",
                     "values": ["9", "10.8", "12.6", "14.4", "16.2", "18"],
                     "stat": "DEF",
                     "suffix": "%"
                   }
-                },
-                "cost": "0"
+                }
               },
               {
                 "key": "pleiades",
+                "cost": "0",
                 "title": "Pleiades",
-                "descriptionTemplate": "Deals [FixedDamage:Arg1] {Fixed DMG} and adds [TentaclePower:Arg2] to the team's {Tentacle DMG} stat.",
+                "descriptionTemplate": "Deal [FixedDamage:Arg3] {Fixed DMG}, {Tentacle DMG} +[TentaclePower:Arg4].",
                 "descriptionArgs": {
-                  "Arg1": {
+                  "Arg3": {
                     "kind": "scaling",
                     "values": ["240", "288", "336", "384", "432", "480"],
                     "stat": "ATK",
                     "suffix": "%"
                   },
-                  "Arg2": {
+                  "Arg4": {
                     "kind": "scaling",
                     "values": ["1.5", "1.8", "2.1", "2.4", "2.7", "3"],
                     "stat": "DEF",
                     "suffix": "%"
                   }
-                },
-                "cost": "0"
+                }
               }
-            ],
-            "intro": "Your deck is replaced by 45 Asterisms: three copies of each type at each {Brilliance}. Draw four at the start of each turn. Play them for free into three slots called Orbits. Cards in slots 1, 2, and 3 resolve one, two, and three times respectively. Filling all three slots triggers {Stars Surge} and ends your turn.",
-            "reference": {
-              "name": "Asterisms",
-              "aliases": ["Asterism", "Asterism Dominion", "Orbits"]
-            }
+            ]
           },
           {
             "key": "surge",
             "title": "Stars Surge",
+            "intro": "As Theophany: fill all three {Orbits} to trigger this {Pursuit} and end your turn. After {Morimens}: a random six-hit Surge fires at turn start without ending your turn.",
+            "reference": {
+              "name": "Stars Surge"
+            },
             "entries": [
               {
                 "key": "pursuit",
@@ -179,13 +603,13 @@
               {
                 "key": "extra-hits",
                 "title": "Extra hits",
-                "descriptionTemplate": "Numbers ({Brilliance}): three in a row (I, II, III in any order) add 3 hits; three of the same number add 6.\nTypes: three different types add 3 hits; three of the same type add 6.\nNumber and type bonuses stack, for 3–15 hits from the three cards. Antares III, Scutum I, and Pleiades II give 9 hits: 3 base, 3 for the run, and 3 for different types.",
+                "descriptionTemplate": "Ranks ({Brilliance}): three in a row (I, II, III in any order) add 3 hits; three of the same rank add 6.\nTypes: three different types add 3 hits; three of the same type add 6.\nRank and type bonuses stack, for 3-15 hits before outside bonuses. Antares III, Scutum I, and Pleiades II give 9 hits: 3 base, 3 for the run, and 3 for different types.",
                 "descriptionArgs": {}
               },
               {
                 "key": "per-hit",
                 "title": "Per-hit effects",
-                "descriptionTemplate": "{Antares}: add [FixedDamage:Arg1] {Fixed DMG} to the hit.\n{Scutum}: temporarily reduce all enemies' {STR} by [Exhaustion:Arg2].\n{Pleiades}: add [TentaclePower:Arg3] to the team's {Tentacle DMG} stat. This bonus stacks across hits and lasts for the rest of the battle.",
+                "descriptionTemplate": "Each {Antares} adds [FixedDamage:Arg1] {Fixed DMG} to the hit. Each {Scutum} temporarily reduces all enemies' {STR} by [Exhaustion:Arg3]. Each {Pleiades} adds [TentaclePower:Arg4] to the team's {Tentacle DMG} stat for the rest of the battle.",
                 "descriptionArgs": {
                   "Arg1": {
                     "kind": "scaling",
@@ -193,13 +617,13 @@
                     "stat": "ATK",
                     "suffix": "%"
                   },
-                  "Arg2": {
+                  "Arg3": {
                     "kind": "scaling",
                     "values": ["3", "3.6", "4.2", "4.8", "5.4", "6"],
                     "stat": "DEF",
                     "suffix": "%"
                   },
-                  "Arg3": {
+                  "Arg4": {
                     "kind": "scaling",
                     "values": ["0.5", "0.6", "0.7", "0.8", "0.9", "1"],
                     "stat": "DEF",
@@ -210,13 +634,14 @@
               {
                 "key": "matching-types",
                 "title": "Same-type effects",
-                "descriptionTemplate": "Three Antares add [Arg1]% of the team's {Tentacle DMG} to each hit as {Fixed DMG}. Three Scutum grant [Block:Arg2] Shield; three Pleiades independently increase Stars Surge's {Fixed DMG} by 2%.",
+                "descriptionTemplate": "Three Antares add [Arg5]% of the team's {Tentacle DMG} to each hit as {Fixed DMG}. Three Scutum grant [Block:Arg6] Shield per hit. With three Pleiades, each hit increases the Fixed DMG multiplier of subsequent Stars Surge hits by 2 percentage points for the rest of the battle.",
                 "descriptionArgs": {
-                  "Arg1": {
+                  "Arg5": {
                     "kind": "scaling",
-                    "values": ["150", "180", "210", "240", "270", "300"]
+                    "values": ["150", "180", "210", "240", "270", "300"],
+                    "suffix": "%"
                   },
-                  "Arg2": {
+                  "Arg6": {
                     "kind": "scaling",
                     "values": ["9", "10.8", "12.6", "14.4", "16.2", "18"],
                     "stat": "DEF",
@@ -224,64 +649,60 @@
                   }
                 }
               }
-            ],
-            "intro": "As Theophany: fill all three {Orbits} to trigger this {Pursuit} and end your turn. After {Morimens}: a random six-hit Surge fires at the start of each turn. It does not end your turn.",
-            "reference": {
-              "name": "Stars Surge"
-            }
+            ]
           },
           {
             "key": "runes",
             "title": "Runes",
+            "intro": "At turn start, add two random Runes to your hand. Generated Buff Cards and Buff Card options become random Runes added directly to your hand. Runes do not enter the draw or discard pile. Each costs 5 {Etched Memory} and has {Aftershock}: gain 1 {Etched Memory}.",
+            "reference": {
+              "name": "Runes",
+              "aliases": ["Rune", "Set in Stone"]
+            },
             "entries": [
               {
                 "key": "alter",
                 "title": "Alter",
-                "descriptionTemplate": "This turn, change each Asterism in hand to a random different type without changing its {Brilliance}.",
+                "descriptionTemplate": "All {Asterisms} in hand randomly change into other {Asterisms} of the same {Brilliance} this turn.",
                 "descriptionArgs": {}
               },
               {
                 "key": "gleam",
                 "title": "Gleam",
-                "descriptionTemplate": "Raise the {Brilliance} of Asterisms in hand by one this turn.",
+                "descriptionTemplate": "All {Asterisms} in hand gain +1 {Brilliance} this turn.",
                 "descriptionArgs": {}
               },
               {
                 "key": "dim",
                 "title": "Dim",
-                "descriptionTemplate": "Lower the {Brilliance} of Asterisms in hand by one this turn.",
+                "descriptionTemplate": "All {Asterisms} in hand gain -1 {Brilliance} this turn.",
                 "descriptionArgs": {}
               },
               {
                 "key": "herald",
                 "title": "Herald",
-                "descriptionTemplate": "Discover three Runes. Add one to your hand and set its cost to 0.",
+                "descriptionTemplate": "{Discover} 3 {Runes}, choose 1 to add to your hand and set its cost to 0.",
                 "descriptionArgs": {}
               },
               {
                 "key": "beckon",
                 "title": "Beckon",
-                "descriptionTemplate": "Draw two {Asterisms}.",
+                "descriptionTemplate": "Draw 2 {Asterisms}.",
                 "descriptionArgs": {}
               },
               {
                 "key": "expand",
                 "title": "Expand",
-                "descriptionTemplate": "Gain three different random Runes.",
+                "descriptionTemplate": "Gain 3 different random {Runes}.",
                 "descriptionArgs": {}
               },
               {
                 "key": "recast",
                 "title": "Recast",
-                "descriptionTemplate": "Clear the {Orbits}, discard your hand, draw four Asterisms, and gain two different random Runes.",
+                "descriptionTemplate": "Clear the Orbit, discard your entire hand, draw 4 {Asterisms}, and randomly obtain 2 different {Runes}.",
                 "descriptionArgs": {}
               }
-            ],
-            "intro": "Add two random Runes to your hand at the start of each turn. Generated Buff Cards and Buff Card options become random Runes added directly to your hand. Runes do not enter the draw or discard pile. Each costs 5 {Etched Memory} and has {Aftershock}: gain 1 {Etched Memory}.",
-            "reference": {
-              "name": "Runes",
-              "aliases": ["Rune", "Set in Stone"]
-            }
+            ]
           },
           {
             "key": "departure",
@@ -289,8 +710,8 @@
             "entries": [
               {
                 "key": "morimens",
+                "descriptionTemplate": "When Theophany reaches 0 HP or his six-turn countdown ends, deal [FixedDamage:Arg1] {Fixed DMG} to all enemies.\nThe other Awakeners return and Tulu leaves the battle. Restore the original deck, fully heal the team, and restore Relics, Arithmetica, Keyflare, and temporarily disabled buffs and Realm effects.",
                 "title": "Morimens",
-                "descriptionTemplate": "When Theophany reaches 0 HP or at the start of the turn after six turns elapse, deal [FixedDamage:Arg1] {Fixed DMG} to all enemies.\nThe other Awakeners return and Tulu leaves the battle. Restore the original deck, fully heal the team, and restore Relics, Arithmetica, Keyflare, and temporarily disabled buffs and Realm effects.",
                 "descriptionArgs": {
                   "Arg1": {
                     "kind": "scaling",
@@ -301,7 +722,7 @@
                 },
                 "upgrade": {
                   "slot": "E3",
-                  "descriptionTemplate": "When Theophany reaches 0 HP or at the start of the turn after six turns elapse, deal [FixedDamage:Arg1] {Fixed DMG} and inflict {Fainted} on all enemies.\nThe other Awakeners return and Tulu leaves the battle. Restore the original deck, fully heal the team, and restore Relics, Arithmetica, Keyflare, and temporarily disabled buffs and Realm effects.",
+                  "descriptionTemplate": "When Theophany reaches 0 HP or his six-turn countdown ends, deal [FixedDamage:Arg1] {Fixed DMG} and inflict {Fainted} on all enemies.\nThe other Awakeners return and Tulu leaves the battle. Restore the original deck, fully heal the team, and restore Relics, Arithmetica, Keyflare, and temporarily disabled buffs and Realm effects.",
                   "descriptionArgs": {
                     "Arg1": {
                       "kind": "scaling",
@@ -315,7 +736,7 @@
               {
                 "key": "after-departure",
                 "title": "After Departure",
-                "descriptionTemplate": "A random {Stars Surge} fires automatically at the start of each turn after {Morimens}. It gets the 3 base hits and 3 extra for consecutive {Brilliance}, with no bonus hits from Asterism types. It does not end your turn.",
+                "descriptionTemplate": "At turn start after {Morimens}, a random {Stars Surge} triggers automatically. It has 3 base hits and 3 extra for consecutive {Brilliance}, without a type combo. It does not end your turn. The {relic:0352@v-0624|Dimensional Image: Tulu: Godking} replaces that combination with equal ranks of three different types.",
                 "descriptionArgs": {}
               }
             ]
@@ -325,27 +746,27 @@
           {
             "key": "enlightens",
             "title": "Enlightens",
+            "intro": "Theophany's E1-E3 unlock with Godking's corresponding Enlightens.",
             "entries": [
               {
                 "key": "e1",
                 "title": "E1 · By This Flesh, I Endure",
-                "descriptionTemplate": "{Fixed DMG} multiplier +30%, plus 2% per point of Aliemus Regen from Godking, his Wheel, and his Covenant.",
+                "descriptionTemplate": "Tulu: Theophany's {Fixed DMG} multiplier increases by 30%, plus 2% per Aliemus Regen Lv. from Godking, his Wheel of Destiny, and his Covenant.",
                 "descriptionArgs": {}
               },
               {
                 "key": "e2",
                 "title": "E2 · By These Stars, I Kindle",
-                "descriptionTemplate": "{Turn Unique}: After playing two {Asterisms}, the next {Rune} that turn costs 2 less {Etched Memory}.",
+                "descriptionTemplate": "{Turn Unique}: After playing 2 {Asterisms}, the next {Rune} played this turn costs 2 fewer {Etched Memory} stacks.",
                 "descriptionArgs": {}
               },
               {
                 "key": "e3",
                 "title": "E3 · By This Stele, I Ordain",
-                "descriptionTemplate": "{Morimens} deals triple damage and inflicts {Fainted} on all enemies.",
+                "descriptionTemplate": "{Morimens} deals triple DMG and inflicts {Fainted} on all enemies.",
                 "descriptionArgs": {}
               }
-            ],
-            "intro": "Theophany's E1–E3 unlock with Godking's corresponding Enlightens."
+            ]
           },
           {
             "key": "talents",
@@ -353,8 +774,8 @@
             "entries": [
               {
                 "key": "soulforge-aptitude",
+                "descriptionTemplate": "Only active in {Astral Reign} stages.\nCON, ATK, and DEF +[Arg1]%. Gain [Arg2] Keyflare after playing {Gnosis Rouse} for the first time.\nIncreases the bonuses per {Etched Memory} stack by [Arg3]%. With 1/2/3 other Lemurian Awakeners, each Awakener gains [Arg6]/[Arg7]/[Arg8] Aliemus whenever {Stars Surge} triggers after Tulu leaves the battle.",
                 "title": "Soulforge Aptitude",
-                "descriptionTemplate": "Only active in {Astral Reign} stages.\nCON, ATK, and DEF +[Arg1]%. Gain [Arg2] Keyflare after playing {Gnosis Rouse} for the first time.\nIncreases the bonuses per {Etched Memory} stack by [Arg3]%. With 1/2/3 other Lemuria Awakeners, each Awakener gains [Arg6]/[Arg7]/[Arg8] Aliemus whenever {Stars Surge} triggers after Tulu leaves the battle.",
                 "descriptionArgs": {
                   "Arg1": {
                     "kind": "linear",

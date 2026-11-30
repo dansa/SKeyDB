@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.realm-charge",
+  "name": "Realm Charge",
+  "route": {
+    "slug": "realm-charge",
+    "canonicalPath": "/database/overlays/realm-charge"
+  },
+  "overlayType": "mechanic",
+  "aliases": ["Furnace Charge", "Annihilation Charge", "Raging Waves Charge", "Tranquil Sea Charge", "K-0617 Charge"],
+  "descriptionTemplate": "Each ability has its own Charge: start battle with 3, recover 1 at turn end (up to 5), and spend 3 to use it. Relic effects that name a Charge trigger when that Charge is spent.",
+  "descriptionArgs": {}
+}

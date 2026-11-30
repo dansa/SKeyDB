@@ -31,7 +31,7 @@ export function useRelicsDatabaseBrowseState() {
     parseState: parseRelicDatabaseBrowseState,
     patchState: patchRelicDatabaseBrowseState,
   })
-  const {categoryFilter, query, sortDirection, sortKey, tierFilter} = browseState
+  const {categoryFilter, query, setFilter, sortDirection, sortKey, tierFilter} = browseState
   const queryActions = useBrowseQueryActions(query, commitBrowseState)
 
   const setCategoryFilter = useCallback(
@@ -43,6 +43,12 @@ export function useRelicsDatabaseBrowseState() {
   const setTierFilter = useCallback(
     (next: RelicDatabaseTierFilterId) => {
       commitBrowseState({tierFilter: next}, 'push')
+    },
+    [commitBrowseState],
+  )
+  const setRelicSetFilter = useCallback(
+    (next: string | null) => {
+      commitBrowseState({setFilter: next}, 'push')
     },
     [commitBrowseState],
   )
@@ -77,7 +83,10 @@ export function useRelicsDatabaseBrowseState() {
     commitBrowseState({sortDirection: sortDirection === 'ASC' ? 'DESC' : 'ASC'}, 'replace')
   }, [commitBrowseState, sortDirection])
   const resetFilters = useCallback(() => {
-    commitBrowseState({categoryFilter: 'ALL', query: '', tierFilter: 'ALL'}, 'push')
+    commitBrowseState(
+      {categoryFilter: 'ALL', query: '', setFilter: null, tierFilter: 'ALL'},
+      'push',
+    )
   }, [commitBrowseState])
 
   return {
@@ -87,6 +96,8 @@ export function useRelicsDatabaseBrowseState() {
     query,
     resetFilters,
     setCategoryFilter,
+    setFilter,
+    setRelicSetFilter,
     setSortKey,
     setDisplayScopes,
     setTierFilter,

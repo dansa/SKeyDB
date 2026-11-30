@@ -14,9 +14,9 @@
   "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0578",
-  "rarity": "SSR",
+  "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "At turn start, apply {Burn} to 1 Command Card in hand and gain 1 stack of {Blackened Flame}. When {Blackened Flame} reaches 3 stacks, put 1 {Endless Combustion} into hand.",
+  "descriptionTemplate": "At turn start, apply {Burn} to 1 Command Card in hand and gain 1 stack of {overlay:Blackened Flame}. When {overlay:Blackened Flame} reaches 3 stacks, put 1 {Endless Combustion} into hand.",
   "descriptionArgs": {},
   "lore": "The pitch-black flames will execute her will, burning everything to ashes.",
   "variants": [
@@ -27,8 +27,8 @@
       "variantType": "EVENT",
       "tier": "Special",
       "category": "EVENT",
-      "rarity": "SSR",
-      "descriptionTemplate": "At turn start, apply {Burn} to 1 Command Card in hand and gain 1 stack of {Blackened Flame}. When {Blackened Flame} reaches 3 stacks, put 1 {Endless Combustion} into hand.",
+      "rarity": "SR",
+      "descriptionTemplate": "At turn start, apply {Burn} to 1 Command Card in hand and gain 1 stack of {overlay:Blackened Flame}. When {overlay:Blackened Flame} reaches 3 stacks, put 1 {Endless Combustion} into hand.",
       "descriptionArgs": {},
       "lore": "The pitch-black flames will execute her will, burning everything to ashes."
     }

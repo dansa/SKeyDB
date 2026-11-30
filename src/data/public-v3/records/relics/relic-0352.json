@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0352",
+  "name": "Dimensional Image: Tulu: Godking",
+  "route": {
+    "slug": "dimensional-image-tulu-godking",
+    "canonicalPath": "/database/relics/dimensional-image-tulu-godking"
+  },
+  "assets": {
+    "icon": "asset-relic-0352-icon"
+  },
+  "relicType": "Dimensional Image",
+  "categories": ["DIMENSIONAL_IMAGE"],
+  "variantCount": 1,
+  "defaultVariantId": "relic-variant-0624",
+  "ownerAwakenerId": "awakener-0063",
+  "ownerAwakenerName": "Tulu: Godking",
+  "rarity": "SSR",
+  "aliases": [],
+  "descriptionTemplate": "While Tulu: Godking is on the field: At turn start, Tulu: Godking gains [Arg3] Aliemus. When picked up, gain [Arg1] {plural:[Arg1]|stack|stacks} of {Etched Memory}, and increase the {Etched Memory} limit by +[Arg1].\nWhen Tulu: Theophany leaves the field: At turn start, other Awakeners gain [Arg2] Aliemus. {Stars Surge} resolves as if triggered by three different {Asterisms} with the same {Brilliance}.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "15"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "5"
+    },
+    "Arg3": {
+      "kind": "fixed",
+      "value": "15"
+    }
+  },
+  "variants": [
+    {
+      "id": "relic-variant-0624",
+      "name": "Dimensional Image: Tulu: Godking",
+      "label": "Dimensional Image",
+      "variantType": "DIMENSIONAL_IMAGE",
+      "tier": "Unique",
+      "category": "DIMENSIONAL_IMAGE",
+      "ownerAwakenerId": "awakener-0063",
+      "ownerAwakenerName": "Tulu: Godking",
+      "rarity": "SSR",
+      "descriptionTemplate": "While Tulu: Godking is on the field: At turn start, Tulu: Godking gains [Arg3] Aliemus. When picked up, gain [Arg1] {plural:[Arg1]|stack|stacks} of {Etched Memory}, and increase the {Etched Memory} limit by +[Arg1].\nWhen Tulu: Theophany leaves the field: At turn start, other Awakeners gain [Arg2] Aliemus. {Stars Surge} resolves as if triggered by three different {Asterisms} with the same {Brilliance}.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "15"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "5"
+        },
+        "Arg3": {
+          "kind": "fixed",
+          "value": "15"
+        }
+      }
+    }
+  ]
+}

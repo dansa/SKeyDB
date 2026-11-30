@@ -14,9 +14,9 @@
   "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0579",
-  "rarity": "SSR",
+  "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "Arithmetica Limit increased by 1, draw 1 extra card per turn, and at the start of the battle, gain [Arg1] {plural:[Arg1]|stack|stacks} of \"Fateful Cage\" count.\nEach stack of \"Fateful Cage\" reduces all Awakeners' Aliemus by [Arg2]%, and with each Exalt release, decrease 1 stack of \"Fateful Cage.\" After all \"Fateful Cages\" are removed, all Awakeners gain [Arg3] Aliemus, gaining \"Unyielding Heart\": all Awakeners' Aliemus +[Arg4]%, and Exalt can be released twice per turn.",
+  "descriptionTemplate": "Arithmetica Limit increased by 1, draw 1 extra card per turn, and at the start of the battle, gain [Arg1] {plural:[Arg1]|stack|stacks} of {Fateful Cage} count.\nEach stack of {Fateful Cage} reduces all Awakeners' Aliemus by [Arg2]%, and with each Exalt release, decrease 1 stack of {Fateful Cage}. After all {Fateful Cages} are removed, all Awakeners gain [Arg3] Aliemus, gaining {Unyielding Heart}: all Awakeners' Aliemus +[Arg4]%, and Exalt can be released twice per turn.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -46,8 +46,8 @@
       "variantType": "EVENT",
       "tier": "Special",
       "category": "EVENT",
-      "rarity": "SSR",
-      "descriptionTemplate": "Arithmetica Limit increased by 1, draw 1 extra card per turn, and at the start of the battle, gain [Arg1] {plural:[Arg1]|stack|stacks} of \"Fateful Cage\" count.\nEach stack of \"Fateful Cage\" reduces all Awakeners' Aliemus by [Arg2]%, and with each Exalt release, decrease 1 stack of \"Fateful Cage.\" After all \"Fateful Cages\" are removed, all Awakeners gain [Arg3] Aliemus, gaining \"Unyielding Heart\": all Awakeners' Aliemus +[Arg4]%, and Exalt can be released twice per turn.",
+      "rarity": "SR",
+      "descriptionTemplate": "Arithmetica Limit increased by 1, draw 1 extra card per turn, and at the start of the battle, gain [Arg1] {plural:[Arg1]|stack|stacks} of {Fateful Cage} count.\nEach stack of {Fateful Cage} reduces all Awakeners' Aliemus by [Arg2]%, and with each Exalt release, decrease 1 stack of {Fateful Cage}. After all {Fateful Cages} are removed, all Awakeners gain [Arg3] Aliemus, gaining {Unyielding Heart}: all Awakeners' Aliemus +[Arg4]%, and Exalt can be released twice per turn.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

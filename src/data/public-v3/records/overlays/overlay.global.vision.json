@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.vision",
+  "name": "Vision",
+  "route": {
+    "slug": "vision",
+    "canonicalPath": "/database/overlays/vision"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "{Effective Vision} gains 1 stack per Tentacle attack, up to 60. At the start of an {Ultra Round}, consume all stacks to add 1 {Singularity Beacon} to each Command Card drawn from {Ultra Space} per 2 stacks consumed (Silver) or per stack consumed (Gold).",
+  "descriptionArgs": {}
+}

@@ -810,7 +810,7 @@
       "name": "Doresain",
       "aliases": ["doresain"],
       "tokens": [
-        "aeons",
+        "aeon",
         "assault",
         "astral",
         "caro",
@@ -823,7 +823,7 @@
         "male",
         "of",
         "out",
-        "out of the aeons",
+        "out of the aeon",
         "pierce",
         "pierce damage",
         "pierce dmg",
@@ -858,14 +858,14 @@
           "pierce damage",
           "Self-Damage"
         ],
-        "facet": ["CARO", "SSR", "ASSAULT", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "Out of the Aeons", "Male"]
+        "facet": ["CARO", "SSR", "ASSAULT", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "Out of the Aeon", "Male"]
       },
       "facets": {
         "realm": "CARO",
         "rarity": "SSR",
         "type": "ASSAULT",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
-        "faction": "Out of the Aeons",
+        "faction": "Out of the Aeon",
         "gender": "Male",
         "tags": ["pierce-dmg", "self-harm", "str-up", "vulnerable"]
       }
@@ -1864,7 +1864,7 @@
       "name": "Lotan",
       "aliases": ["lotan"],
       "tokens": [
-        "aeons",
+        "aeon",
         "assault",
         "chaos",
         "cleanse",
@@ -1878,7 +1878,7 @@
         "max hp dmg",
         "of",
         "out",
-        "out of the aeons",
+        "out of the aeon",
         "remove",
         "sr",
         "str",
@@ -1894,14 +1894,14 @@
         "name": ["Lotan"],
         "alias": ["lotan"],
         "tag": ["str-up", "dispel", "max-hp-dmg", "strike", "STR Up", "strength up", "cleanse", "clear", "remove", "Max HP DMG"],
-        "facet": ["CHAOS", "SR", "ASSAULT", "WELFARE", "Out of the Aeons", "Female"]
+        "facet": ["CHAOS", "SR", "ASSAULT", "WELFARE", "Out of the Aeon", "Female"]
       },
       "facets": {
         "realm": "CHAOS",
         "rarity": "SR",
         "type": "ASSAULT",
         "availabilityType": "WELFARE",
-        "faction": "Out of the Aeons",
+        "faction": "Out of the Aeon",
         "gender": "Female",
         "tags": ["dispel", "max-hp-dmg", "str-up", "strike"]
       }
@@ -1912,7 +1912,7 @@
       "name": "Miryam",
       "aliases": ["miryam"],
       "tokens": [
-        "aeons",
+        "aeon",
         "aequor",
         "arithmetica",
         "chorus",
@@ -1937,7 +1937,7 @@
         "miryam",
         "of",
         "out",
-        "out of the aeons",
+        "out of the aeon",
         "pierce",
         "pierce damage",
         "pierce dmg",
@@ -1999,14 +1999,14 @@
           "tentacle gen",
           "tentacle limit"
         ],
-        "facet": ["AEQUOR", "SSR", "CHORUS", "LIMITED_FADED_LEGACY", "Limited: Faded Legacy", "Out of the Aeons", "Female"]
+        "facet": ["AEQUOR", "SSR", "CHORUS", "LIMITED_FADED_LEGACY", "Limited: Faded Legacy", "Out of the Aeon", "Female"]
       },
       "facets": {
         "realm": "AEQUOR",
         "rarity": "SSR",
         "type": "CHORUS",
         "availabilityType": "LIMITED_FADED_LEGACY",
-        "faction": "Out of the Aeons",
+        "faction": "Out of the Aeon",
         "gender": "Female",
         "tags": ["arithmetica", "draw", "heal", "lemurian", "pierce-dmg", "poison", "str-down", "str-up", "tentacle-dmg", "tentacles", "vulnerable", "weakness"]
       }
@@ -2138,7 +2138,7 @@
       "name": "Murphy: Fauxborn",
       "aliases": ["murphy: fauxborn", "g-murphy"],
       "tokens": [
-        "aeons",
+        "aeon",
         "aequor",
         "aftershock",
         "alt",
@@ -2171,7 +2171,7 @@
         "murphy fauxborn",
         "of",
         "out",
-        "out of the aeons",
+        "out of the aeon",
         "realm",
         "reign",
         "remove",
@@ -2211,14 +2211,14 @@
           "tentacle gen",
           "tentacle limit"
         ],
-        "facet": ["AEQUOR", "Genesis", "CHORUS", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "Out of the Aeons", "Female"]
+        "facet": ["AEQUOR", "Genesis", "CHORUS", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "Out of the Aeon", "Female"]
       },
       "facets": {
         "realm": "AEQUOR",
         "rarity": "Genesis",
         "type": "CHORUS",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
-        "faction": "Out of the Aeons",
+        "faction": "Out of the Aeon",
         "gender": "Female",
         "tags": ["aftershock", "arithmetica", "dispel", "divine-realm", "draw", "keyflare", "lemurian", "sacrifice", "tentacle-dmg", "tentacles"]
       }
@@ -2615,7 +2615,7 @@
       "name": "Salvador",
       "aliases": ["salvador"],
       "tokens": [
-        "aeons",
+        "aeon",
         "barrier",
         "caro",
         "damage",
@@ -2631,7 +2631,7 @@
         "male",
         "of",
         "out",
-        "out of the aeons",
+        "out of the aeon",
         "recovery",
         "salvador",
         "self",
@@ -2670,14 +2670,14 @@
           "hp recovery",
           "Self-Damage"
         ],
-        "facet": ["CARO", "SSR", "WARDEN", "LIMITED_FADED_LEGACY", "Limited: Faded Legacy", "Out of the Aeons", "Male"]
+        "facet": ["CARO", "SSR", "WARDEN", "LIMITED_FADED_LEGACY", "Limited: Faded Legacy", "Out of the Aeon", "Male"]
       },
       "facets": {
         "realm": "CARO",
         "rarity": "SSR",
         "type": "WARDEN",
         "availabilityType": "LIMITED_FADED_LEGACY",
-        "faction": "Out of the Aeons",
+        "faction": "Out of the Aeon",
         "gender": "Male",
         "tags": ["barrier", "heal", "self-harm", "str-up", "vulnerable", "weakness"]
       }
@@ -2882,7 +2882,7 @@
       "name": "Thais",
       "aliases": ["thais"],
       "tokens": [
-        "aeons",
+        "aeon",
         "arithmetica",
         "bleed",
         "caro",
@@ -2896,7 +2896,7 @@
         "limited faded legacy",
         "of",
         "out",
-        "out of the aeons",
+        "out of the aeon",
         "poison",
         "ssr",
         "str",
@@ -2930,14 +2930,14 @@
           "STR Up",
           "strength up"
         ],
-        "facet": ["CARO", "SSR", "CHORUS", "LIMITED_FADED_LEGACY", "Limited: Faded Legacy", "Out of the Aeons", "Female"]
+        "facet": ["CARO", "SSR", "CHORUS", "LIMITED_FADED_LEGACY", "Limited: Faded Legacy", "Out of the Aeon", "Female"]
       },
       "facets": {
         "realm": "CARO",
         "rarity": "SSR",
         "type": "CHORUS",
         "availabilityType": "LIMITED_FADED_LEGACY",
-        "faction": "Out of the Aeons",
+        "faction": "Out of the Aeon",
         "gender": "Female",
         "tags": ["arithmetica", "bleed", "counter", "keyflare", "poison", "str-up", "vulnerable", "weakness"]
       }
@@ -3013,7 +3013,7 @@
       "name": "Tulu",
       "aliases": ["tulu"],
       "tokens": [
-        "aeons",
+        "aeon",
         "aequor",
         "aftershock",
         "assault",
@@ -3035,7 +3035,7 @@
         "male",
         "of",
         "out",
-        "out of the aeons",
+        "out of the aeon",
         "pierce",
         "pierce damage",
         "pierce dmg",
@@ -3086,14 +3086,14 @@
           "tentacle gen",
           "tentacle limit"
         ],
-        "facet": ["AEQUOR", "SSR", "ASSAULT", "LIMITED_FADED_LEGACY", "Limited: Faded Legacy", "Out of the Aeons", "Male"]
+        "facet": ["AEQUOR", "SSR", "ASSAULT", "LIMITED_FADED_LEGACY", "Limited: Faded Legacy", "Out of the Aeon", "Male"]
       },
       "facets": {
         "realm": "AEQUOR",
         "rarity": "SSR",
         "type": "ASSAULT",
         "availabilityType": "LIMITED_FADED_LEGACY",
-        "faction": "Out of the Aeons",
+        "faction": "Out of the Aeon",
         "gender": "Male",
         "tags": ["aftershock", "dispel", "lemurian", "pierce-dmg", "str-down", "str-up", "tentacle-dmg", "tentacles"]
       }
@@ -3414,6 +3414,8 @@
       "tokens": [
         "alt",
         "alt realm",
+        "among",
+        "among the stars",
         "astral",
         "caro",
         "chorus",
@@ -3433,20 +3435,21 @@
         "self damage",
         "self harm",
         "ssr",
-        "tbd"
+        "stars",
+        "the"
       ],
       "fields": {
         "name": ["Saya"],
         "alias": ["saya"],
         "tag": ["discard", "corrosion", "divine-realm", "self-harm", "Divine Realm", "alt realm", "Self-Damage"],
-        "facet": ["CARO", "SSR", "CHORUS", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "TBD", "Female"]
+        "facet": ["CARO", "SSR", "CHORUS", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "Among the Stars", "Female"]
       },
       "facets": {
         "realm": "CARO",
         "rarity": "SSR",
         "type": "CHORUS",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
-        "faction": "TBD",
+        "faction": "Among the Stars",
         "gender": "Female",
         "tags": ["corrosion", "discard", "divine-realm", "self-harm"]
       }
@@ -3457,6 +3460,7 @@
       "name": "Pontos",
       "aliases": ["pontos"],
       "tokens": [
+        "aeon",
         "aequor",
         "alt",
         "alt realm",
@@ -3475,6 +3479,9 @@
         "limited",
         "limited astral reign",
         "male",
+        "of",
+        "out",
+        "out of the aeon",
         "pontos",
         "realm",
         "reign",
@@ -3484,10 +3491,10 @@
         "str down",
         "strength",
         "strength down",
-        "tbd",
         "tentacle",
         "tentacle damage",
         "tentacle dmg",
+        "the",
         "warden"
       ],
       "fields": {
@@ -3511,14 +3518,14 @@
           "Divine Realm",
           "alt realm"
         ],
-        "facet": ["AEQUOR", "SSR", "WARDEN", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "TBD", "Male"]
+        "facet": ["AEQUOR", "SSR", "WARDEN", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "Out of the Aeon", "Male"]
       },
       "facets": {
         "realm": "AEQUOR",
         "rarity": "SSR",
         "type": "WARDEN",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
-        "faction": "TBD",
+        "faction": "Out of the Aeon",
         "gender": "Male",
         "tags": ["dispel", "divine-realm", "fixed-dmg", "str-down", "tentacle-dmg"]
       }
@@ -3529,6 +3536,7 @@
       "name": "Lotan: Cetarchon",
       "aliases": ["lotan cetarchon", "cetarchon", "glotan", "rotan"],
       "tokens": [
+        "aeon",
         "alt",
         "alt realm",
         "assault",
@@ -3544,6 +3552,10 @@
         "limited astral reign",
         "lotan",
         "lotan cetarchon",
+        "of",
+        "out",
+        "out of the aeon",
+        "pursuit",
         "realm",
         "reign",
         "rotan",
@@ -3551,23 +3563,23 @@
         "str up",
         "strength",
         "strength up",
-        "tbd",
+        "the",
         "up"
       ],
       "fields": {
         "name": ["Lotan: Cetarchon", "lotan-cetarchon"],
         "alias": ["lotan cetarchon", "cetarchon", "glotan", "rotan"],
-        "tag": ["str-up", "divine-realm", "STR Up", "strength up", "Divine Realm", "alt realm"],
-        "facet": ["CHAOS", "Genesis", "ASSAULT", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "TBD", "Female"]
+        "tag": ["str-up", "pursuit", "divine-realm", "STR Up", "strength up", "Divine Realm", "alt realm"],
+        "facet": ["CHAOS", "Genesis", "ASSAULT", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "Out of the Aeon", "Female"]
       },
       "facets": {
         "realm": "CHAOS",
         "rarity": "Genesis",
         "type": "ASSAULT",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
-        "faction": "TBD",
+        "faction": "Out of the Aeon",
         "gender": "Female",
-        "tags": ["divine-realm", "str-up"]
+        "tags": ["divine-realm", "pursuit", "str-up"]
       }
     },
     {
@@ -3594,6 +3606,7 @@
         "fixed",
         "fixed damage",
         "fixed dmg",
+        "hybrid",
         "limited",
         "limited astral reign",
         "realm",
@@ -3606,7 +3619,6 @@
         "strength",
         "strength down",
         "strength up",
-        "tbd",
         "up",
         "warden",
         "weak",
@@ -3636,14 +3648,14 @@
           "Divine Realm",
           "alt realm"
         ],
-        "facet": ["CARO", "SSR", "WARDEN", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "TBD", "Female"]
+        "facet": ["CARO", "SSR", "WARDEN", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "Hybrid", "Female"]
       },
       "facets": {
         "realm": "CARO",
         "rarity": "SSR",
         "type": "WARDEN",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
-        "faction": "TBD",
+        "faction": "Hybrid",
         "gender": "Female",
         "tags": ["corrosion", "dispel", "divine-realm", "fixed-dmg", "str-down", "str-up", "weakness"]
       }
@@ -3718,6 +3730,7 @@
         "divine",
         "divine realm",
         "female",
+        "fools",
         "limited",
         "limited astral reign",
         "realm",
@@ -3727,7 +3740,8 @@
         "str up",
         "strength",
         "strength up",
-        "tbd",
+        "the",
+        "the fools",
         "up",
         "vivian"
       ],
@@ -3735,14 +3749,14 @@
         "name": ["Vivian"],
         "alias": ["vivian"],
         "tag": ["str-up", "corrosion", "divine-realm", "STR Up", "strength up", "Divine Realm", "alt realm"],
-        "facet": ["CHAOS", "SSR", "CHORUS", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "TBD", "Female"]
+        "facet": ["CHAOS", "SSR", "CHORUS", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "The Fools", "Female"]
       },
       "facets": {
         "realm": "CHAOS",
         "rarity": "SSR",
         "type": "CHORUS",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
-        "faction": "TBD",
+        "faction": "The Fools",
         "gender": "Female",
         "tags": ["corrosion", "divine-realm", "str-up"]
       }
@@ -3753,40 +3767,110 @@
       "name": "Tulu: Godking",
       "aliases": ["gtulu", "g-tulu"],
       "tokens": [
+        "aeon",
         "aequor",
         "alt",
         "alt realm",
         "assault",
         "astral",
+        "damage",
         "divine",
         "divine realm",
+        "dmg",
+        "down",
+        "fainted",
+        "fixed",
+        "fixed damage",
+        "fixed dmg",
         "g",
         "g tulu",
+        "gen",
+        "generation",
         "genesis",
         "godking",
         "gtulu",
+        "harm",
         "lemuria",
         "lemurian",
+        "limit",
         "limited",
         "limited astral reign",
+        "male",
+        "of",
+        "out",
+        "out of the aeon",
+        "petrified",
+        "petrify",
         "realm",
         "reign",
+        "self",
+        "self damage",
+        "self harm",
+        "str",
+        "str down",
+        "strength",
+        "strength down",
+        "stun",
+        "tentacle",
+        "tentacle damage",
+        "tentacle dmg",
+        "tentacle gen",
+        "tentacle generation",
+        "tentacle limit",
+        "tentacles",
+        "the",
         "tulu",
-        "tulu godking"
+        "tulu godking",
+        "vuln",
+        "vulnerability",
+        "vulnerable",
+        "weak",
+        "weakness"
       ],
       "fields": {
         "name": ["Tulu: Godking", "tulu-godking"],
         "alias": ["gtulu", "g-tulu"],
-        "tag": ["divine-realm", "lemurian", "Divine Realm", "alt realm", "lemuria"],
-        "facet": ["AEQUOR", "Genesis", "ASSAULT", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "Lemuria"]
+        "tag": [
+          "weakness",
+          "vulnerable",
+          "str-down",
+          "tentacle-dmg",
+          "stun",
+          "fixed-dmg",
+          "divine-realm",
+          "self-harm",
+          "lemurian",
+          "tentacles",
+          "weak",
+          "vulnerability",
+          "vuln",
+          "STR Down",
+          "strength down",
+          "Tentacle DMG",
+          "tentacle damage",
+          "petrify",
+          "petrified",
+          "fainted",
+          "Fixed DMG",
+          "fixed damage",
+          "Divine Realm",
+          "alt realm",
+          "Self-Damage",
+          "lemuria",
+          "Tentacle Generation",
+          "tentacle gen",
+          "tentacle limit"
+        ],
+        "facet": ["AEQUOR", "Genesis", "ASSAULT", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "Out of the Aeon", "Male"]
       },
       "facets": {
         "realm": "AEQUOR",
         "rarity": "Genesis",
         "type": "ASSAULT",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
-        "faction": "Lemuria",
-        "tags": ["divine-realm", "lemurian"]
+        "faction": "Out of the Aeon",
+        "gender": "Male",
+        "tags": ["divine-realm", "fixed-dmg", "lemurian", "self-harm", "str-down", "stun", "tentacle-dmg", "tentacles", "vulnerable", "weakness"]
       }
     }
   ]

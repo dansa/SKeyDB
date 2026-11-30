@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0335",
+  "name": "Crossed Shears",
+  "route": {
+    "slug": "crossed-shears",
+    "canonicalPath": "/database/relics/crossed-shears"
+  },
+  "assets": {
+    "icon": "asset-relic-0335-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0594",
+  "rarity": "N",
+  "aliases": ["Interlocking Shears+"],
+  "descriptionTemplate": "After a Command Card enters {overlay:Ultra Space}, the Awakener that owns that Card gains [Arg1] {plural:[Arg1]|stack|stacks} of {Crimson Frenzy}. Takes effect up to 2 times per turn.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "25"
+    }
+  },
+  "lore": "You can cut the umbilical cord, but not the bloodline.",
+  "variants": [
+    {
+      "id": "relic-variant-0594",
+      "name": "Crossed Shears",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "After a Command Card enters {overlay:Ultra Space}, the Awakener that owns that Card gains [Arg1] {plural:[Arg1]|stack|stacks} of {Crimson Frenzy}. Takes effect up to 2 times per turn.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "25"
+        }
+      },
+      "lore": "You can cut the umbilical cord, but not the bloodline.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0595",
+      "name": "Interlocking Shears+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "After a Command Card enters {overlay:Ultra Space}, the Awakener that owns that Card gains [Arg1] {plural:[Arg1]|stack|stacks} of {Crimson Frenzy}. Takes effect up to 2 times per turn.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "50"
+        }
+      },
+      "lore": "You can cut the umbilical cord, but not the bloodline.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

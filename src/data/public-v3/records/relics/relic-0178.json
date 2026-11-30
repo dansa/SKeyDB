@@ -42,7 +42,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Medicine of unknown composition.\nIt is said that the renowned violinist Eric has a particular fondness for it."
+      "lore": "Medicine of unknown composition.\nIt is said that the renowned violinist Eric has a particular fondness for it.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0279",
@@ -59,7 +65,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Medicine of unknown composition.\nIt is said that the renowned violinist Eric has a particular fondness for it."
+      "lore": "Medicine of unknown composition.\nIt is said that the renowned violinist Eric has a particular fondness for it.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0277",

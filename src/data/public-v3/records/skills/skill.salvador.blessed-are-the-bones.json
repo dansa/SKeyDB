@@ -11,7 +11,7 @@
   "slot": "Skill1",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "{Weakness} all enemies for 1 turn. {Embryo Fusion} +[Arg1]. Accumulate [Heal:Arg2] points of {Crimson Furnace}.",
+  "descriptionTemplate": "{Weakness} all enemies for 1 turn. {Embryo Fusion} +[Arg1]. Accumulate [Heal:Arg2] {plural:[Heal:Arg2]|point|points} of {Crimson Furnace}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

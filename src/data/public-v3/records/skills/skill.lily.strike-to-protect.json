@@ -12,7 +12,7 @@
   "cardFamily": "command",
   "cardTypes": ["skill"],
   "countsAs": ["strike"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG, trigger [Arg3]% of the target's {Poison}. If a Critical Hit occurs, the trigger ratio increases to [Arg4]%. Counts as a \"Strike\". For each stack of {Endure}, increase DMG by 2 and remove {Endure} after use.",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG, considered a \"Strike\". For each stack of {Endure}, increase DMG by 2. Trigger [Arg3]% of the target's {Poison} Effect. For every 1% of Max HP worth of {Endure}, increase the {Poison} multiplier triggered by +0.5%, up to an additional +100%. Remove {Endure} after playing this.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -21,11 +21,6 @@
       "suffix": "%"
     },
     "Arg3": {
-      "kind": "fixed",
-      "value": "50",
-      "suffix": "%"
-    },
-    "Arg4": {
       "kind": "fixed",
       "value": "100",
       "suffix": "%"
@@ -52,7 +47,7 @@
       "ownerAwakenerId": "awakener-0029",
       "ownerAwakenerName": "Lily",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG, trigger [Arg3]% of the target's {Poison}. If a Critical Hit occurs, the trigger rate increases to [Arg4]%. Counts as a Strike. For each stack of {Endure}, increase DMG by 2, and remove {Endure} after use. This card's Crit. Rate +20%.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG, considered a \"Strike\". For each stack of {Endure}, increase DMG by 2. Trigger [Arg3]% of the target's {Poison} Effect. For every 1% of Max HP worth of {Endure}, increase the {Poison} multiplier triggered by +0.5%, up to an additional +100%. This Card's Crit. Rate increases by 20%. Remove {Endure} after playing this.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",
@@ -61,11 +56,6 @@
             "suffix": "%"
           },
           "Arg3": {
-            "kind": "fixed",
-            "value": "50",
-            "suffix": "%"
-          },
-          "Arg4": {
             "kind": "fixed",
             "value": "100",
             "suffix": "%"
@@ -91,7 +81,7 @@
       "ownerAwakenerId": "awakener-0029",
       "ownerAwakenerName": "Lily",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG, trigger [Arg3]% of the target's {Poison}. If a Critical Hit occurs, the trigger rate increases to [Arg4]%. Counts as a \"Strike\". For each stack of {Endure}, increase DMG by 2, and remove half of the {Endure} after use. This card's Crit. Rate +20%.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG, considered a \"Strike\". For each stack of {Endure}, increase DMG by 2. Trigger [Arg3]% of the target's {Poison} Effect. For every 1% of Max HP worth of {Endure}, increase the {Poison} multiplier triggered by +0.5%, up to an additional +100%. This Card's Crit. Rate increases by 20%. Remove half of {Endure} after playing this.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",
@@ -100,11 +90,6 @@
             "suffix": "%"
           },
           "Arg3": {
-            "kind": "fixed",
-            "value": "50",
-            "suffix": "%"
-          },
-          "Arg4": {
             "kind": "fixed",
             "value": "100",
             "suffix": "%"

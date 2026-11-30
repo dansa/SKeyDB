@@ -6,10 +6,42 @@ import {
   resolveDescriptionArg,
   resolveDescriptionTemplate,
 } from './description-args'
-import {evaluatePublicFormulaExpression, type PublicDescriptionArg} from './public-description-args'
+import {
+  evaluatePublicFormulaExpression,
+  getPublicScaledFormulaBreakdown,
+  type PublicDescriptionArg,
+} from './public-description-args'
 import {publicDescriptionArgsSchema} from './public-description-args.schema'
 
 describe('public-description-args', () => {
+  it.each([
+    [0, 0],
+    [33, 33],
+    [34, 35],
+    [50, 67],
+    [65, 97],
+    [66, 99],
+    [70, 99],
+  ])('applies the .25 Astral Reign and D-Zone Archive Mark curve at %i Posses', (count, bonus) => {
+    for (const baseFormula of ['esotericResearchDepth', 'occultResearchDepth'] as const) {
+      const arg = {
+        kind: 'computed',
+        formulaKey: 'scaled',
+        baseFormula,
+        inputs: ['accountLevel', 'ownedPosseCount'],
+      } satisfies PublicDescriptionArg
+      const context = {accountLevel: 33, ownedPosseCount: count}
+      expect(getPublicScaledFormulaBreakdown(arg, context)).toMatchObject({
+        ownedPosseCount: count,
+        archiveMarkBonusPercent: bonus,
+        ownedPosseMultiplier: 1 + bonus / 100,
+      })
+      expect(evaluatePublicFormulaExpression(arg, context)).toEqual(
+        evaluatePublicFormulaExpression(arg, {...context, ownedPosseCount: 0}),
+      )
+    }
+  })
+
   it('validates public generated description args through the public schema', () => {
     const args = publicDescriptionArgsSchema.parse({
       DescArg1: {
@@ -183,7 +215,7 @@ describe('public-description-args', () => {
       resolveDescriptionArg(arg, {
         formulaContext: {accountLevel: 33, ownedPosseCount: 50},
       }).formattedTotalValue,
-    ).toBe('15 (24)')
+    ).toBe('15 (27)')
     expect(
       buildDescriptionArgHover(arg, {
         formulaContext: {accountLevel: 33, ownedPosseCount: 50},
@@ -192,7 +224,7 @@ describe('public-description-args', () => {
       [
         'Forbidden Lore Scaling',
         'Base (Account Lv 33): ceil((243 × 6%) ÷ 3) × 3 = 15',
-        'Astral Reign: 50 Posses add +50% to Research → 24',
+        'Archive Mark: 50 Posses add +67% to Research → 27',
       ].join('\n'),
     )
   })
@@ -245,7 +277,7 @@ describe('public-description-args', () => {
     ).toThrow()
   })
 
-  it('derives normal occult research while explaining its Astral Reign value', () => {
+  it('derives normal occult research while explaining its Archive Mark value', () => {
     const arg: PublicDescriptionArg = {
       kind: 'computed',
       formulaKey: 'scaled',
@@ -257,7 +289,7 @@ describe('public-description-args', () => {
     expect(
       evaluatePublicFormulaExpression(arg, {
         accountLevel: 1,
-        ownedPosseCount: 100,
+        ownedPosseCount: 50,
       }),
     ).toStrictEqual({
       resolved: true,
@@ -265,21 +297,21 @@ describe('public-description-args', () => {
     })
     expect(
       resolveDescriptionArg(arg, {
-        formulaContext: {accountLevel: 1, ownedPosseCount: 100},
+        formulaContext: {accountLevel: 1, ownedPosseCount: 50},
       }),
     ).toMatchObject({
-      formattedTotalValue: '71 (106)',
+      formattedTotalValue: '71 (118)',
     })
     expect(
       buildDescriptionArgHover(arg, {
-        formulaContext: {accountLevel: 1, ownedPosseCount: 100},
+        formulaContext: {accountLevel: 1, ownedPosseCount: 50},
         maxRank: 6,
       }),
     ).toBe(
       [
         'Forbidden Lore Scaling',
         'Base (Account Lv 1): Occult Research 70.1 = 71',
-        'Astral Reign: 50 Posses add +50% to Research → 106',
+        'Archive Mark: 50 Posses add +67% to Research → 118',
       ].join('\n'),
     )
   })
@@ -303,7 +335,7 @@ describe('public-description-args', () => {
       resolveDescriptionArg(arg, {
         formulaContext: {accountLevel: 1, ownedPosseCount: 50},
       }).formattedTotalValue,
-    ).toBe('57 (85)')
+    ).toBe('57 (95)')
   })
 
   it('resolves wheel refinement linear computed args from wheel refinement level', () => {
@@ -424,7 +456,32 @@ describe('public-description-args', () => {
     )
   })
 
-  it('preserves Forbidden Lore and Astral Reign values under Primordia scaling', () => {
+  it.each([
+    {primordiaChaos: false, pureRealm: false, offensive: 100, utility: 100},
+    {primordiaChaos: false, pureRealm: true, offensive: 100, utility: 100},
+    {primordiaChaos: true, pureRealm: false, offensive: 110, utility: 105},
+    {primordiaChaos: true, pureRealm: true, offensive: 170, utility: 135},
+  ])('previews both Posse rates with %o', ({primordiaChaos, pureRealm, offensive, utility}) => {
+    const context = {
+      possePreview: {primordiaChaos, pureRealm, realmMastery: 100},
+    }
+    for (const scalingBucket of ['offensive', 'utility'] as const) {
+      const arg: PublicDescriptionArg = {
+        kind: 'computed',
+        formulaKey: 'primordiaPosseScaled',
+        baseFormula: 'fixed',
+        baseValue: 100,
+        scalingBucket,
+        rounding: 'ceil',
+        inputs: ['realmMasteryFinal', 'primordiaAllChaosTeam'],
+      }
+      expect(evaluatePublicFormulaExpression(arg, context).value).toBe(
+        scalingBucket === 'offensive' ? offensive : utility,
+      )
+    }
+  })
+
+  it('preserves Forbidden Lore and Archive Mark values under Primordia scaling', () => {
     const arg: PublicDescriptionArg = {
       kind: 'computed',
       formulaKey: 'primordiaPosseScaled',
@@ -449,12 +506,22 @@ describe('public-description-args', () => {
       [
         'Forbidden Lore + Primordia Scaling',
         'Base (Account Lv 67): Esoteric Research 897 × 4% = 36',
-        'Astral Reign: 28 Posses add +28% to Research → 46',
+        'Archive Mark: 28 Posses add +28% to Research → 46',
         '',
         'Offensive Primordia: +0.1% per Realm Mastery (+0.2% with an all-Chaos lineup)',
         'Current Primordia bonus: +1%',
-        'Final effect: 37 (Astral Reign 47)',
+        'Final effect: 37 (with Archive Mark: 47)',
       ].join('\n'),
+    )
+    const purePreview = {
+      formulaContext: {
+        ...context.formulaContext,
+        possePreview: {primordiaChaos: true, pureRealm: true, realmMastery: 100},
+      },
+    }
+    expect(resolveDescriptionTemplate('[Arg1]', {Arg1: arg}, purePreview)).toBe('62 (79)')
+    expect(buildDescriptionArgHover(arg, purePreview)).toContain(
+      'Current Primordia bonus: +70% from 350 Realm Mastery (includes +250 Pure Chaos)',
     )
   })
 

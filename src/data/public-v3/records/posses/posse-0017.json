@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Special Ops: Phantom of the Rainy Town",
   "realm": "ULTRA",
   "lineupToken": "v",
-  "descriptionTemplate": "Gain [Arg1] {STR} and create [Arg2] {derived:Insight}. If in an {Ultra Round}, instead create [Arg3] {derived:Insight}.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Gain [Arg1] {STR} and create [Arg2] {derived:Insight}. If in an {Ultra Round}, instead create [Arg3] {derived:Insight}. Daffodil: The next {Skull Reaver} this turn deals [Arg4]% more Final DMG.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
@@ -35,6 +35,11 @@
     "Arg3": {
       "kind": "fixed",
       "value": "2"
+    },
+    "Arg4": {
+      "kind": "fixed",
+      "value": "100",
+      "suffix": "%"
     }
   },
   "lore": "A breeze lifts her long hair, and the reflection of the grey sea of fog briefly appears before vanishing into thin air. Before you stands the same elegant and composed her. But you know, it is not an illusion."

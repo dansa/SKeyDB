@@ -14,7 +14,7 @@
   "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0582",
-  "rarity": "SSR",
+  "rarity": "SR",
   "aliases": [],
   "descriptionTemplate": "Hand Limit +1. At battle start, add 1 {derived:derived.global.event-cauldron|Cauldron} to your hand. At turn start, if you hold a {derived:derived.global.event-cauldron|Cauldron}, you may {Exhaust} 1 card from your hand and put it into the {derived:derived.global.event-cauldron|Cauldron}. Once the brewing conditions are met, the {derived:derived.global.event-cauldron|Cauldron} transforms into a {derived:derived.global.event-potion|Potion}.",
   "descriptionArgs": {},
@@ -27,7 +27,7 @@
       "variantType": "EVENT",
       "tier": "Special",
       "category": "EVENT",
-      "rarity": "SSR",
+      "rarity": "SR",
       "descriptionTemplate": "Hand Limit +1. At battle start, add 1 {derived:derived.global.event-cauldron|Cauldron} to your hand. At turn start, if you hold a {derived:derived.global.event-cauldron|Cauldron}, you may {Exhaust} 1 card from your hand and put it into the {derived:derived.global.event-cauldron|Cauldron}. Once the brewing conditions are met, the {derived:derived.global.event-cauldron|Cauldron} transforms into a {derived:derived.global.event-potion|Potion}.",
       "descriptionArgs": {},
       "lore": "It may take many more centuries for anyone to figure out: why a story set in a midnight forest under a blood moon—with Witches and Seers—still needs to hold an election for a Sheriff."

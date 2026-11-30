@@ -20,7 +20,7 @@
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
-      "value": "10"
+      "value": "15"
     },
     "Arg2": {
       "kind": "computed",
@@ -44,7 +44,7 @@
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
-          "value": "10"
+          "value": "15"
         },
         "Arg2": {
           "kind": "computed",
@@ -54,7 +54,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It is not a demon, but It indeed conveys whispers from beyond the mortal realm."
+      "lore": "It is not a demon, but It indeed conveys whispers from beyond the mortal realm.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0388",
@@ -67,7 +73,7 @@
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
-          "value": "20"
+          "value": "30"
         },
         "Arg2": {
           "kind": "computed",
@@ -77,7 +83,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It is not a demon, but It indeed conveys whispers from beyond the mortal realm."
+      "lore": "It is not a demon, but It indeed conveys whispers from beyond the mortal realm.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0386",

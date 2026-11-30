@@ -32,12 +32,12 @@
     },
     "StateArg3": {
       "kind": "scaling",
-      "values": ["9", "11", "13", "15"],
+      "values": ["9", "13", "16", "20"],
       "suffix": "%"
     },
     "StateArg4": {
       "kind": "scaling",
-      "values": ["13", "17", "21", "25"],
+      "values": ["13", "19", "24", "30"],
       "suffix": "%"
     }
   },

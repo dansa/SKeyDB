@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0340",
+  "name": "Hyperspectrum",
+  "route": {
+    "slug": "hyperspectrum",
+    "canonicalPath": "/database/relics/hyperspectrum"
+  },
+  "assets": {
+    "icon": "asset-relic-0340-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0604",
+  "rarity": "N",
+  "aliases": ["Hyper Spectrum+"],
+  "descriptionTemplate": "After an {Aequor} Awakener deals Active DMG, {Ultra} Awakeners Final DMG +[Arg1]% this turn, stacking up to [Arg2] {plural:[Arg2]|time|times}.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "5",
+      "suffix": "%"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "6"
+    }
+  },
+  "lore": "A call visible to the naked eye.",
+  "variants": [
+    {
+      "id": "relic-variant-0604",
+      "name": "Hyperspectrum",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "After an {Aequor} Awakener deals Active DMG, {Ultra} Awakeners Final DMG +[Arg1]% this turn, stacking up to [Arg2] {plural:[Arg2]|time|times}.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "5",
+          "suffix": "%"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "6"
+        }
+      },
+      "lore": "A call visible to the naked eye.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-confluence",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0605",
+      "name": "Hyper Spectrum+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "After an {Aequor} Awakener deals Active DMG, {Ultra} Awakeners Final DMG +[Arg1]% this turn, stacking up to [Arg2] {plural:[Arg2]|time|times}.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "10",
+          "suffix": "%"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "6"
+        }
+      },
+      "lore": "A call visible to the naked eye.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-confluence",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

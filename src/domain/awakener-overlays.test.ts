@@ -124,7 +124,10 @@ describe('awakener-overlays', () => {
     expect(resolveAwakenerOverlay('Useable 3 times', overlays)?.id).toBe(
       'overlay.global.usable-x-times',
     )
-    expect(resolveAwakenerOverlay('Depressed Persona', overlays)).toBeNull()
+    expect(resolveAwakenerOverlay('Depressed Persona', overlays)?.id).toBe(
+      'overlay.24.depressed-persona',
+    )
+    expect(resolveAwakenerOverlay('Manic Persona', overlays)?.id).toBe('overlay.24.manic-persona')
     expect(resolveAwakenerOverlay('Depressed State', overlays)).toBeNull()
     expect(resolveAwakenerOverlay('Realm and Persona', overlays)?.id).toBe(
       'overlay.24.realm-and-persona',

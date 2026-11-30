@@ -19,11 +19,16 @@
   "ownerAwakenerId": "awakener-0025",
   "ownerAwakenerName": "Jenkin",
   "lineupToken": "2",
-  "descriptionTemplate": "{Team Unique}: After the wielder deals Active DMG, there is a [StateArg1]% chance to draw 1 of their Command Cards and reduce its Arithmetica Cost by 1. This effect activates only once per turn.",
+  "descriptionTemplate": "{Team Unique}: After the wielder deals Active DMG, their Command Cards gain [StateArg2]% Base DMG this turn, up to 10 stacks. Each such hit also has a [StateArg1]% chance to draw 1 of their Command Cards and reduce its Arithmetica Cost by 1. The draw and cost reduction can trigger once per turn.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["15", "20", "25", "30"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["2", "3", "4", "5"],
       "suffix": "%"
     }
   },

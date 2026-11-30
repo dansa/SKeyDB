@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0292",
   "rarity": "N",
   "aliases": ["Hyperstring Pocketwatch+"],
-  "descriptionTemplate": "Gain [Arg1] Shield from {Annihilation}, 3-turn cooldown.",
+  "descriptionTemplate": "{Annihilation Charge}: Gain [Arg1] Shield.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
@@ -36,7 +36,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "Gain [Arg1] Shield from {Annihilation}, 3-turn cooldown.",
+      "descriptionTemplate": "{Annihilation Charge}: Gain [Arg1] Shield.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",
@@ -46,7 +46,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "\"Oops, the pocket watch has stopped.\""
+      "lore": "\"Oops, the pocket watch has stopped.\"",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0293",
@@ -55,7 +61,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "Gain [Arg1] Shield from {Annihilation}, 3-turn cooldown.",
+      "descriptionTemplate": "{Annihilation Charge}: Gain [Arg1] Shield.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",
@@ -65,7 +71,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "\"Oops, the pocket watch has stopped.\""
+      "lore": "\"Oops, the pocket watch has stopped.\"",
+      "setMemberships": [
+        {
+          "setId": "relic-set-ultra",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0291",

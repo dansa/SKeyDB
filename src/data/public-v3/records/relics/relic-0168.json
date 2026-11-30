@@ -50,7 +50,13 @@
           "suffix": "%"
         }
       },
-      "lore": "A kind mother mends the wounds of the heart."
+      "lore": "A kind mother mends the wounds of the heart.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0249",
@@ -71,7 +77,13 @@
           "suffix": "%"
         }
       },
-      "lore": "A kind mother mends the wounds of the heart."
+      "lore": "A kind mother mends the wounds of the heart.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-corrosion",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0247",

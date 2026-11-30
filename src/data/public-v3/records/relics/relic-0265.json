@@ -22,7 +22,7 @@
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "esotericResearchDepth",
-      "multiplier": 0.05,
+      "multiplier": 0.065,
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
@@ -42,11 +42,17 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.05,
+          "multiplier": 0.065,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "As long as our brains remain a mystery, it's no big deal if they're filled with tentacles."
+      "lore": "As long as our brains remain a mystery, it's no big deal if they're filled with tentacles.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-aequor",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0464",
@@ -61,11 +67,17 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.1,
+          "multiplier": 0.13,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "As long as our brains remain a mystery, it's no big deal if they're filled with tentacles."
+      "lore": "As long as our brains remain a mystery, it's no big deal if they're filled with tentacles.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-aequor",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0462",

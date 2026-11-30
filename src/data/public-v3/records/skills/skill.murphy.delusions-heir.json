@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "All enemies DMG -[Arg1]%; when attacked, receive half the DMG as {Sacrifice} for 1 turn. Gain [Block:Arg2] Shield, command all Tentacles to attack once.",
+  "descriptionTemplate": "All enemies' DMG is reduced by [Arg1]%, but when you are attacked, you receive half the DMG as {Sacrifice} for 1 turn. Gain [Block:Arg2] Shield, and command all Tentacles to attack once.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",

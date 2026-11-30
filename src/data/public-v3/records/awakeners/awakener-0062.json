@@ -18,7 +18,7 @@
   "type": "CHORUS",
   "availabilityType": "LIMITED_ASTRAL_REIGN",
   "releaseDate": "2026-10-19",
-  "faction": "TBD",
+  "faction": "The Fools",
   "aliases": ["vivian"],
   "searchTags": ["STR Up", "Corrosion", "Divine Realm"],
   "primaryScalingBase": 20,
@@ -305,7 +305,24 @@
           "content": "Down into the stars with you!"
         }
       ],
-      "traphase": []
+      "traphase": [
+        {
+          "id": "traphase-152608",
+          "title": "Chat: About Tulu: Godking",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Care to try a witch's sleeping draught, Your Majesty? Who knows—it might even let you dream of a happy ending.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0062",
+              "lineId": "traphase-152608"
+            },
+            {
+              "awakenerId": "awakener-0063",
+              "lineId": "traphase-159571"
+            }
+          ]
+        }
+      ]
     }
   }
 }

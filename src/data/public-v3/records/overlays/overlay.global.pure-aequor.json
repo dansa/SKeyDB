@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.pure-aequor",
+  "name": "Pure Aequor",
+  "route": {
+    "slug": "pure-aequor",
+    "canonicalPath": "/database/overlays/pure-aequor"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "At battle start, increase the Tentacle limit by 1 and double the standard starting Tentacle gain. The Realm Mastery effect is also doubled. Requires an {Aequor} team with no {Caro}, {Ultra}, or {Primordia: Chaos} Awakeners.",
+  "descriptionArgs": {}
+}

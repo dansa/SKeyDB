@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0330",
+  "name": "Blooming Hour",
+  "route": {
+    "slug": "blooming-hour",
+    "canonicalPath": "/database/relics/blooming-hour"
+  },
+  "assets": {
+    "icon": "asset-relic-0330-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0584",
+  "rarity": "N",
+  "aliases": ["Blooming Time+"],
+  "descriptionTemplate": "After consuming an {Embryo}, the target Awakener gains [Arg1] Temporary {Singularity Prism}. Repeated triggers do not stack.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "8"
+    }
+  },
+  "lore": "The next second of bullet time.",
+  "variants": [
+    {
+      "id": "relic-variant-0584",
+      "name": "Blooming Hour",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "After consuming an {Embryo}, the target Awakener gains [Arg1] Temporary {Singularity Prism}. Repeated triggers do not stack.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "8"
+        }
+      },
+      "lore": "The next second of bullet time.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0585",
+      "name": "Blooming Time+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "After consuming an {Embryo}, the target Awakener gains [Arg1] Temporary {Singularity Prism}. Repeated triggers do not stack.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "16"
+        }
+      },
+      "lore": "The next second of bullet time.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

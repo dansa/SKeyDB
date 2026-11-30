@@ -40,7 +40,13 @@
           "value": "20"
         }
       },
-      "lore": "Do not look directly at the gods."
+      "lore": "Do not look directly at the gods.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0530",
@@ -56,7 +62,13 @@
           "value": "40"
         }
       },
-      "lore": "Do not look directly at the gods."
+      "lore": "Do not look directly at the gods.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0528",

@@ -12,8 +12,22 @@
   "rootSkillId": "skill.thais.ad-matrem-vocatus",
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "When there is no {Embryo}, this card can be {Devour} and trigger {Devour} twice. When played directly or automatically converted, this card is considered to have 1.5 times the effect of an {Embryo}.",
-  "descriptionArgs": {},
+  "descriptionTemplate": "If you have no {Embryo}, this card can be {Devoured} to trigger {Devour} twice. When played, choose an Awakener to gain [Energy:Arg1] Aliemus and [Arg4] {plural:[Arg4]|stack|stacks} of {Crimson Frenzy}. All Awakeners gain +[Arg2]% Temporary Crit. Rate.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "45"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "15",
+      "suffix": "%"
+    },
+    "Arg4": {
+      "kind": "fixed",
+      "value": "10"
+    }
+  },
   "cardKeywords": [
     {
       "id": "mechanic.retain"

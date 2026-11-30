@@ -40,7 +40,13 @@
           "value": "100"
         }
       },
-      "lore": "Preserve the beauty of fleeting moments forever."
+      "lore": "Preserve the beauty of fleeting moments forever.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-potential",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0243",
@@ -56,7 +62,13 @@
           "value": "200"
         }
       },
-      "lore": "Preserve the beauty of fleeting moments forever."
+      "lore": "Preserve the beauty of fleeting moments forever.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-potential",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0241",

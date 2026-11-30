@@ -11,7 +11,7 @@
   "slot": "Skill1",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Gain [Block:Arg1] Shield. Gain [Arg2] Tentacle. {Aftershock}: Gain an amount of Aliemus equal to the current Tentacle Count.",
+  "descriptionTemplate": "Gain [Block:Arg1] Shield. Gain [Arg2] {plural:[Arg2]|Tentacle|Tentacles}. {Aftershock}: Gain an amount of Aliemus equal to the current Tentacle Count.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -37,7 +37,7 @@
       "ownerAwakenerId": "awakener-0045",
       "ownerAwakenerName": "Sanga",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield, for each Tentacle, gain an additional [Arg3] Shield. Gain [Arg2] Tentacles. {Aftershock}: Gain Aliemus equal to the current Tentacle Count.",
+        "descriptionTemplate": "Gain [Block:Arg1] Shield, for each Tentacle, gain an additional [Arg3] Shield. Gain [Arg2] {plural:[Arg2]|Tentacle|Tentacles}. {Aftershock}: Gain Aliemus equal to the current Tentacle Count.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

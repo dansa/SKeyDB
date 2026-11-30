@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "kind": "derivedSkill",
   "id": "derived.daffodil.thousand-mirage-damage",
-  "name": "Thousand Mirage",
+  "name": "Thousand Mirage – Scythe",
   "route": {
     "slug": "thousand-mirage-damage",
     "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-damage"
@@ -16,7 +16,7 @@
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
-      "values": ["200", "240", "280", "320", "360", "400"],
+      "values": ["300", "360", "420", "480", "540", "600"],
       "stat": "ATK",
       "suffix": "%"
     },

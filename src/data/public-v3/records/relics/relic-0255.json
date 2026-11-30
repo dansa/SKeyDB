@@ -50,7 +50,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Amid the laughter of the night, the silhouette of the canoe glides effortlessly across the lake."
+      "lore": "Amid the laughter of the night, the silhouette of the canoe glides effortlessly across the lake.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0436",
@@ -71,7 +77,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Amid the laughter of the night, the silhouette of the canoe glides effortlessly across the lake."
+      "lore": "Amid the laughter of the night, the silhouette of the canoe glides effortlessly across the lake.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-apoptosis",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0434",

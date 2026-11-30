@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "{Caro} Awakeners consume this on Exalt to trigger {Devour}. On play: One Awakener gains [Energy:Arg1] Aliemus and +[Arg2]% Crit Rate this turn.",
+  "descriptionTemplate": "When a {Caro} Awakener uses Exalt, they can consume this card to trigger {Devour} once. When played, choose an Awakener to gain [Energy:Arg1] Aliemus and [Arg4] {plural:[Arg4]|stack|stacks} of {Crimson Frenzy}. All Awakeners gain +[Arg2]% Temporary Crit. Rate.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -19,6 +19,10 @@
       "kind": "fixed",
       "value": "10",
       "suffix": "%"
+    },
+    "Arg4": {
+      "kind": "fixed",
+      "value": "10"
     }
   },
   "cardKeywords": [

@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0017",
   "slot": "AbsoluteAxiom",
-  "descriptionTemplate": "{Rouse} {Abyssal Obsession} is enhanced: After Faros plays a card, Tentacles inflict {Poison} equal to 5% of {Tentacle DMG} generated this turn, up to 3 times.",
+  "descriptionTemplate": "{Rouse} {Abyssal Obsession} is enhanced: After Faros plays a card, Tentacles inflict {Poison} equal to 8% of {Tentacle DMG} generated this turn, up to 3 times.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Faros"
 }

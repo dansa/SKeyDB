@@ -7,7 +7,7 @@
       "section": "affix",
       "aliases": ["weak"],
       "order": 100,
-      "count": 25
+      "count": 26
     },
     {
       "id": "vulnerable",
@@ -15,7 +15,7 @@
       "section": "affix",
       "aliases": ["vulnerability", "vuln"],
       "order": 110,
-      "count": 25
+      "count": 26
     },
     {
       "id": "poison",
@@ -79,7 +79,7 @@
       "section": "affix",
       "aliases": ["strength down", "str down"],
       "order": 220,
-      "count": 17
+      "count": 18
     },
     {
       "id": "tentacle-dmg",
@@ -87,7 +87,7 @@
       "section": "archetype",
       "aliases": ["tentacle damage"],
       "order": 225,
-      "count": 19
+      "count": 20
     },
     {
       "id": "stun",
@@ -95,7 +95,7 @@
       "section": "affix",
       "aliases": ["petrify", "petrified", "fainted"],
       "order": 230,
-      "count": 2
+      "count": 3
     },
     {
       "id": "pursuit",
@@ -103,7 +103,7 @@
       "section": "mechanic",
       "aliases": [],
       "order": 240,
-      "count": 6
+      "count": 7
     },
     {
       "id": "steal-str",
@@ -127,7 +127,7 @@
       "section": "mechanic",
       "aliases": ["fixed damage"],
       "order": 255,
-      "count": 3
+      "count": 4
     },
     {
       "id": "aftershock",
@@ -255,7 +255,7 @@
       "section": "archetype",
       "aliases": [],
       "order": 990,
-      "count": 10
+      "count": 11
     },
     {
       "id": "lemurian",
@@ -295,7 +295,7 @@
       "section": "archetype",
       "aliases": ["tentacles", "tentacle gen", "tentacle limit"],
       "order": 1020,
-      "count": 11
+      "count": 12
     },
     {
       "id": "sacrifice",

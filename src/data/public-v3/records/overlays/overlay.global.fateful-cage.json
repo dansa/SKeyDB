@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.fateful-cage",
+  "name": "Fateful Cage",
+  "route": {
+    "slug": "fateful-cage",
+    "canonicalPath": "/database/overlays/fateful-cage"
+  },
+  "overlayType": "mechanic",
+  "aliases": ["Fateful Cages"],
+  "descriptionTemplate": "Each stack reduces all Awakeners' Aliemus generation by 5%. Each Exalt removes 1 stack. Removing the last stack grants all Awakeners 50 Aliemus and activates {Unyielding Heart}.",
+  "descriptionArgs": {}
+}

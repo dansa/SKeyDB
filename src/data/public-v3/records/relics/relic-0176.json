@@ -46,7 +46,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The hand that prays, the fist that remains steadfast."
+      "lore": "The hand that prays, the fist that remains steadfast.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0275",
@@ -65,7 +71,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The hand that prays, the fist that remains steadfast."
+      "lore": "The hand that prays, the fist that remains steadfast.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0273",

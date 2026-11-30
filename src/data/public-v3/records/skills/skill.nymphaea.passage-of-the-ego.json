@@ -49,7 +49,7 @@
       "ownerAwakenerId": "awakener-0037",
       "ownerAwakenerName": "Nymphaea",
       "patch": {
-        "descriptionTemplate": "Inflict [{Poison}:Arg1] {plural:[{Poison}:Arg1]|stack|stacks} of {Poison} on all enemies and trigger [Arg3]% of {Poison}. Obtain [Power:Arg2] {STR}. Subsequent uses of {Passage of the Ego} in this battle inflict [{Poison}:Arg4] more stacks of {Poison}.",
+        "descriptionTemplate": "Inflict [{Poison}:Arg1] {plural:[{Poison}:Arg1]|stack|stacks} of {Poison} on all enemies and trigger [Arg3]% of {Poison}. Obtain [Power:Arg2] {STR}. Subsequent uses of {Passage of the Ego} in this battle inflict [{Poison}:Arg4] {plural:[{Poison}:Arg4]|more stack|more stacks} of {Poison}.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

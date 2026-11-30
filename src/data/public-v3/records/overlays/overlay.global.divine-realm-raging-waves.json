@@ -9,7 +9,7 @@
   },
   "overlayType": "mechanic",
   "aliases": ["Divine Realm: Raging Waves"],
-  "descriptionTemplate": "This turn, {Tentacle DMG} becomes [Arg2]%, after dealing Active DMG, causes 1 Tentacle to attack the enemy. Loses 1 Tentacle at turn end. This stance can only be chosen when the current Permanent Tentacle Count exceeds 1, with a 3-turn cooldown.",
+  "descriptionTemplate": "Spend {Raging Waves Charge} to gain 25% team DMG Amplification for the rest of the battle. This turn, {Tentacle DMG} becomes [Arg2]%, and one Tentacle attacks the target after you deal Active DMG. Lose one Tentacle at turn end. Requires more than one permanent Tentacle.",
   "descriptionArgs": {
     "Arg2": {
       "kind": "fixed",

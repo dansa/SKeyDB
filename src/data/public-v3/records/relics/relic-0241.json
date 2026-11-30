@@ -22,14 +22,14 @@
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "occultResearchDepth",
-      "multiplier": 0.075,
+      "multiplier": 0.15,
       "inputs": ["accountLevel", "ownedPosseCount"]
     },
     "Arg2": {
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "occultResearchDepth",
-      "multiplier": 0.0375,
+      "multiplier": 0.075,
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
@@ -49,18 +49,24 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "occultResearchDepth",
-          "multiplier": 0.075,
+          "multiplier": 0.15,
           "inputs": ["accountLevel", "ownedPosseCount"]
         },
         "Arg2": {
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "occultResearchDepth",
-          "multiplier": 0.0375,
+          "multiplier": 0.075,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It grants your wish."
+      "lore": "It grants your wish.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0411",
@@ -75,18 +81,24 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "occultResearchDepth",
-          "multiplier": 0.15,
+          "multiplier": 0.3,
           "inputs": ["accountLevel", "ownedPosseCount"]
         },
         "Arg2": {
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "occultResearchDepth",
-          "multiplier": 0.075,
+          "multiplier": 0.15,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It grants your wish."
+      "lore": "It grants your wish.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0409",

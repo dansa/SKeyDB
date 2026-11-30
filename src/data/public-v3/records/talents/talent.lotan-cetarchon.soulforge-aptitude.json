@@ -10,7 +10,7 @@
   "ownerAwakenerId": "awakener-0059",
   "family": "soulforge_aptitude",
   "maxLevel": 10,
-  "descriptionTemplate": "This Talent only takes effect in {Astral Reign} Stages.\nThis Awakener's CON, Attack, and DEF are increased by [Arg1]%, and after this Awakener plays {Rouse} for the first time, they gain [Arg2] Keyflare.\n{Mundus Severance} enjoys an additional [Arg3]% {STR} Bonus. After killing an enemy, gain [Arg4] Black Sigils, which enjoys Lotan: Cetarchon's Sigil Yield Bonus. Takes effect up to once per battle.",
+  "descriptionTemplate": "This Talent only takes effect in {Astral Reign} Stages.\nThis Awakener's CON, Attack, and DEF are increased by [Arg1]%, and after this Awakener plays {Rouse} for the first time, they gain [Arg2] Keyflare.\n{Mundus Severance} enjoys an additional [Arg3]% {STR} Bonus. After killing an enemy, gain [Arg4] {plural:[Arg4]|Black Sigil|Black Sigils}, which enjoys Lotan: Cetarchon's Sigil Yield Bonus. Takes effect up to once per battle.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "linear",

@@ -12,6 +12,7 @@ import {
   type DatabaseDetailPreferences,
   writeDatabaseDetailPreferences,
 } from './database-detail-preferences'
+import {DEFAULT_POSSE_PREVIEW} from './posse-preview'
 
 function createStorage(initial: Record<string, string> = {}) {
   const state = new Map(Object.entries(initial))
@@ -77,6 +78,7 @@ describe('database-detail-preferences', () => {
         defaultEnhanceLevel: 15,
         expandLoreByDefault: true,
       },
+      posse: DEFAULT_POSSE_PREVIEW,
     })
   })
 
@@ -130,6 +132,7 @@ describe('database-detail-preferences', () => {
         defaultEnhanceLevel: 7,
         expandLoreByDefault: true,
       },
+      posse: DEFAULT_POSSE_PREVIEW,
     })
 
     const invalidStorage = createStorage({
@@ -228,6 +231,7 @@ describe('database-detail-preferences', () => {
         defaultEnhanceLevel: 11,
         expandLoreByDefault: true,
       },
+      posse: DEFAULT_POSSE_PREVIEW,
     })
   })
 
@@ -360,7 +364,28 @@ describe('database-detail-preferences', () => {
         defaultEnhanceLevel: 5,
         expandLoreByDefault: true,
       },
+      posse: DEFAULT_POSSE_PREVIEW,
     })
+  })
+
+  it('preserves Posse preview settings independently of shared settings', () => {
+    const storage = createStorage()
+    expect(readDatabaseDetailPreferences(storage).posse).toEqual({
+      primordiaChaos: false,
+      pureRealm: false,
+      realmMastery: 0,
+    })
+    writeDatabaseDetailPreferences(
+      {posse: {primordiaChaos: true, pureRealm: true, realmMastery: 425.9}},
+      storage,
+    )
+    writeDatabaseDetailPreferences({shared: {accountLevel: 57}}, storage)
+    expect(readDatabaseDetailPreferences(storage)).toMatchObject({
+      posse: {primordiaChaos: true, pureRealm: true, realmMastery: 425},
+      shared: {accountLevel: 57},
+    })
+    writeDatabaseDetailPreferences({posse: {realmMastery: -5}}, storage)
+    expect(readDatabaseDetailPreferences(storage).posse.realmMastery).toBe(0)
   })
 
   it('resolves persisted defaults against an awakener contract', () => {

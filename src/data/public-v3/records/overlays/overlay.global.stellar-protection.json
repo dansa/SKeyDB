@@ -10,7 +10,7 @@
   "overlayType": "mechanic",
   "aliases": [],
   "textColor": "shield",
-  "descriptionTemplate": "When using {Arouse}, gain [Layer] Arithmetica. If the current Realm is {Aequor}, an additional [Layer] Tentacles are generated temporarily.",
+  "descriptionTemplate": "When using {Arouse}, gain [Layer] Arithmetica. If the current Realm is {Aequor}, an additional [Layer] {plural:[Layer]|Tentacle|Tentacles} are generated temporarily.",
   "descriptionArgs": {
     "Layer": {
       "kind": "fixed",

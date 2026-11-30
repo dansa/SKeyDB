@@ -19,8 +19,7 @@
   "ownerAwakenerId": "awakener-0063",
   "ownerAwakenerName": "Tulu: Godking",
   "lineupToken": "zh",
-  "searchTags": ["Arithmetica"],
-  "descriptionTemplate": "{Team Unique}: Max Arithmetica +1. Effects of the same type cannot stack. The wielder deals [StateArg1]% more {Fixed DMG}. Tentacle Command effects +[StateArg2]%. Tentacle auto-attack DMG multiplier +[StateArg3]%.",
+  "descriptionTemplate": "{Team Unique}: Arithmetica Limit +1. Effects of the same type cannot stack. The wielder's {Fixed DMG} increases by [StateArg1]%, and the effect of commanding Tentacles increases by [StateArg2]%. The damage multiplier of Tentacle auto-attacks increases by [StateArg3]%.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
@@ -37,5 +36,7 @@
       "values": ["20", "30", "40", "50"],
       "suffix": "%"
     }
-  }
+  },
+  "lore": "On the first night He could not sleep, the Godking sat upon His throne and looked down upon Lemuria for a long, long while. \nThe stars turned with the hours, rising at dusk and fading at dawn. \nAcross the land of dreams His people crawled upon the earth, and did not know they were watched. \nO King, who longed above all things to rest, yet never once looked away. \nOf such nights, thousands upon thousands more were still to come.\n\nOn the hundred and first night He could not sleep, the Godking sat upon His throne, holding His weary body upright by will alone. \nThe first of the faithful to make the long journey came before Him and laid stelae of stone at His feet, carved edge to edge with writing. \nThe record of a kingdom long gone—and in it, perhaps, the answer that would let Him close His eyes. \nThe King read the lost words, stele after stele, until the stone had worn to dust under His hands. \n\nNew stelae were brought. Those wore away in their turn. The dust lay in the courts of Lemuria, and no one swept it.\nOn the thousand and first night He could not sleep, the Godking sat upon His throne, His hollow eyes cast down. \nHe no longer hoped for dawn, for every dawn led only to another dawn. \nThe blue stone of the throne had worn to the shape of Him. \nHis one comfort was the living souls who wandered through the dream below: \n\nevery hour He kept His eyes open, they struggled on, searching for some way to endure.\nOn the ten thousand and first night He could not sleep, the Godking sat upon His throne and, softly, blinked. \nIn the dark of that one blink, the dream broke loose and took Him. \nThe heavens fell. The crown shattered. \nAll the days and nights He had kept His watch, thousands upon thousands of them, were undone in a breath. \nO King who may not sleep, Your penance must begin again. \nBefore the new dawn, gather every Silver Core drowned in the black sea. With such nights, reforge the Divine Realm of Your sleepless wish.",
+  "searchTags": ["Arithmetica"]
 }

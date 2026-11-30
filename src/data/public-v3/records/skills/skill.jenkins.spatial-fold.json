@@ -31,6 +31,10 @@
   "cardKeywords": [
     {
       "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.prepare",
+      "value": 1
     }
   ],
   "cost": "2",
@@ -45,7 +49,7 @@
       "ownerAwakenerId": "awakener-0025",
       "ownerAwakenerName": "Jenkin",
       "patch": {
-        "descriptionTemplate": "Jenkin gains [Energy:Arg1] Aliemus. {Rouse}: Crit. Rate +[Arg2]%, and each time Jenkin deals DMG, Temporary Crit. DMG +[Arg3]%, stacking up to 5 times per turn. Double the Crit. DMG effect of {Spatial Fold} and {Mistborn Street Urchin}."
+        "descriptionTemplate": "Jenkin gains [Energy:Arg1] Aliemus. {Rouse}: Crit. Rate increases by [Arg2]%, and each time Jenkin deals DMG, Temp. Crit. DMG +[Arg3]%, stacking up to 10 times per turn. Jenkin gains double the Crit. DMG effect from {Spatial Fold} and {Mistborn Street Urchin}."
       }
     }
   ],

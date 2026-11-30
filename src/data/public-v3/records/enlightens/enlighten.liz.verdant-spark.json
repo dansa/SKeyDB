@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0030",
   "slot": "E1",
-  "descriptionTemplate": "{derived:Corrupted Flames} will upgrade to {derived:Deadly Flames} if it remains in the hand or {Ultra Space} at turn end.",
+  "descriptionTemplate": "{Turn Unique}: playing {Green Flames} or a related Derived Card doubles its DMG instances and makes it hit all enemies.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Liz"
 }

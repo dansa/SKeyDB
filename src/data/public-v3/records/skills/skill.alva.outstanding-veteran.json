@@ -11,7 +11,7 @@
   "slot": "Rouse",
   "cardFamily": "rouse",
   "cardTypes": ["rouse"],
-  "descriptionTemplate": "Alva gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Arg2] {Alert}. DMG from Alva's Command Cards increases with current Shield, increasing by 2 DMG for each point of Shield.",
+  "descriptionTemplate": "Alva gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Arg2] {Alert}. The DMG dealt by Alva's Command Cards increases with her current Shield, by 3 per point of Shield.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -27,6 +27,10 @@
   "cardKeywords": [
     {
       "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.prepare",
+      "value": 1
     }
   ],
   "cost": "2",
@@ -41,7 +45,7 @@
       "ownerAwakenerId": "awakener-0004",
       "ownerAwakenerName": "Alva",
       "patch": {
-        "descriptionTemplate": "Alva gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Arg2] {Alert}. DMG dealt by Alva's Command Cards scales with current Shield, +2 per Shield point. The first time DMG is dealt each turn, gain [Block:Arg3] Shield.",
+        "descriptionTemplate": "Alva gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Arg2] {Alert}. The DMG dealt by Alva's Command Cards increases with her current Shield, by 3 for each point of Shield. The first time she deals DMG each turn, gain [Block:Arg3] Shield.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

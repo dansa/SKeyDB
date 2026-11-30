@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "[{Devour}: The Crit. Rate of this Exalt +[Arg2]%. Gain [Power:Arg1] {STR}.]\nDeal [Damage:Arg3] DMG to the enemy with lowest HP. This DMG enjoys [Arg4]% {STR} bonus. For every 1% HP the target is missing, the Final DMG of this Exalt +3%.\nIf there are 3 stacks of {Corpse}, Doresain eats them all to recover [Heal:Arg5] HP and double the Crit. DMG bonus of this hit.",
+  "descriptionTemplate": "[{Devour} :This Exalt gains [Arg2]% Crit. Rate and [Power:Arg1] {STR}.] Deal [Damage:Arg3] DMG to the enemy with the lowest HP, benefiting from [Arg4]% {STR} Bonus. For every 1% HP the target has lost, this Exalt's Final DMG is independently increased by 3%. If you currently have 3 {Corpse}, consume them to restore [Heal:Arg5] HP and double the Crit. DMG Bonus this Exalt benefits from.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -55,7 +55,7 @@
       "ownerAwakenerId": "awakener-0014",
       "ownerAwakenerName": "Doresain",
       "patch": {
-        "descriptionTemplate": "[{Devour}: The Crit. Rate of this Exalt +[Arg2]%. Gain [Power:Arg1] {STR}.]Deal [Damage:Arg3] DMG to the enemy with lowest HP. This DMG enjoys [Arg4]% {STR} bonus. For every 1% HP the target is missing, the Final DMG of this Exalt +3%.If there are 3 stacks of {Corpse}, Doresain eats them all to recover [Heal:Arg5] HP and double the Crit. DMG bonus of this hit."
+        "descriptionTemplate": "【{Devour} :Crit. Rate for this Exalt increases by [Arg2]%, and gain [Power:Arg1] {STR}.】Deal [Damage:Arg3] DMG to the enemy with the lowest HP, benefiting from [Arg4]% {STR} Bonus. For every 1% HP the target has lost, this Exalt's Final DMG is independently increased by 3%. If you currently have 3 {Corpse}, consume them to restore [Heal:Arg5] HP and double the Crit. DMG Bonus this Exalt receives."
       }
     }
   ],

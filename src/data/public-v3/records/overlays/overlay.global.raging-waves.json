@@ -9,7 +9,7 @@
   },
   "overlayType": "mechanic",
   "aliases": [],
-  "descriptionTemplate": "This turn, {Tentacle DMG} becomes [Arg1]%, after dealing Active DMG, causes 1 Tentacle to attack the target enemy, dealing [Arg3]% {Tentacle DMG}, and loses 1 Tentacle at turn end. This stance can only be chosen when the current Permanent Tentacle Count exceeds 1.",
+  "descriptionTemplate": "This turn, {Tentacle DMG} becomes [Arg1]%, after dealing Active DMG, causes 1 Tentacle to attack the target enemy, dealing [Arg3]% {Tentacle DMG}, and loses 1 Tentacle at turn end. This stance can only be chosen when the current Permanent Tentacle Count exceeds 1. For this battle, Tentacle Dominion and {Tentacle Gathering} deal [Arg6]% more Final DMG.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -20,6 +20,11 @@
       "kind": "fixed",
       "value": "X",
       "displayFormula": "Base trigger is 50% of Tentacle DMG. For every 50 final Realm Mastery, add 1%, after applying Raging Waves wheel bonuses to that Realm Mastery contribution."
+    },
+    "Arg6": {
+      "kind": "fixed",
+      "value": "25",
+      "suffix": "%"
     }
   }
 }

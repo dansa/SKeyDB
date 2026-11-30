@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0032",
   "ownerAwakenerName": "Miryam",
   "lineupToken": "xQ",
-  "descriptionTemplate": "{Team Unique}: After battle start, gain {STR} equal to [StateArg1]% of the wielder's ATK. If the current realm is {Aequor}, also increase {Tentacle DMG} by [StateArg2]% of the wielder's ATK.",
+  "descriptionTemplate": "{Team Unique}: After battle start, gain {STR} equal to [StateArg1]% of the wielder's ATK. If the current realm is {Aequor}, also increase {Tentacle DMG} by [StateArg2]% of the wielder's ATK. If equipped by Miryam, Affinity gained from investigations increases by [StateArg3]%. This Affinity bonus doubles during {Abyss} Sacrifice.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
@@ -29,6 +29,11 @@
     "StateArg2": {
       "kind": "scaling",
       "values": ["5", "6", "7", "8"],
+      "suffix": "%"
+    },
+    "StateArg3": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

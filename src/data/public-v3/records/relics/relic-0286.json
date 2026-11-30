@@ -16,20 +16,20 @@
   "defaultVariantId": "relic-variant-0508",
   "rarity": "N",
   "aliases": ["Tiny Music Box+"],
-  "descriptionTemplate": "Gain [Arg1] {STR} at the start of the battle. Each time you play a card with {Exhaust}, gain [Arg2] Temporary {STR}, triggering up to 10 times per turn.",
+  "descriptionTemplate": "Gain [Arg1] {STR} at the start of the battle. Each time you play a card with {Exhaust}, gain [Arg2] Temporary {STR}, triggering up to 5 times per turn.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "esotericResearchDepth",
-      "multiplier": 0.035,
+      "multiplier": 0.045,
       "inputs": ["accountLevel", "ownedPosseCount"]
     },
     "Arg2": {
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "esotericResearchDepth",
-      "multiplier": 0.01,
+      "multiplier": 0.02,
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
@@ -43,39 +43,13 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "Gain [Arg1] {STR} at the start of the battle. Each time you play a card with {Exhaust}, gain [Arg2] Temporary {STR}, triggering up to 10 times per turn.",
+      "descriptionTemplate": "Gain [Arg1] {STR} at the start of the battle. Each time you play a card with {Exhaust}, gain [Arg2] Temporary {STR}, triggering up to 5 times per turn.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.035,
-          "inputs": ["accountLevel", "ownedPosseCount"]
-        },
-        "Arg2": {
-          "kind": "computed",
-          "formulaKey": "scaled",
-          "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.01,
-          "inputs": ["accountLevel", "ownedPosseCount"]
-        }
-      },
-      "lore": "Dexter's mansion has many collections. Before it was broken, the little music box was Miss Dexter's favorite toy.\nAs time passed, when Miss Dexter found it again, its gears were loose, the music off-key, but it still kept spinning."
-    },
-    {
-      "id": "relic-variant-0509",
-      "name": "Tiny Music Box+",
-      "label": "Astral Reign - Gold",
-      "variantType": "STANDARD",
-      "tier": "Gold",
-      "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "Gain [Arg1] {STR} at the start of the battle. Each time you play a card with {Exhaust}, gain [Arg2] Temporary {STR}, triggering up to 10 times per turn.",
-      "descriptionArgs": {
-        "Arg1": {
-          "kind": "computed",
-          "formulaKey": "scaled",
-          "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.07,
+          "multiplier": 0.045,
           "inputs": ["accountLevel", "ownedPosseCount"]
         },
         "Arg2": {
@@ -86,7 +60,45 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Dexter's mansion has many collections. Before it was broken, the little music box was Miss Dexter's favorite toy.\nAs time passed, when Miss Dexter found it again, its gears were loose, the music off-key, but it still kept spinning."
+      "lore": "Dexter's mansion has many collections. Before it was broken, the little music box was Miss Dexter's favorite toy.\nAs time passed, when Miss Dexter found it again, its gears were loose, the music off-key, but it still kept spinning.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0509",
+      "name": "Tiny Music Box+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "Gain [Arg1] {STR} at the start of the battle. Each time you play a card with {Exhaust}, gain [Arg2] Temporary {STR}, triggering up to 5 times per turn.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "computed",
+          "formulaKey": "scaled",
+          "baseFormula": "esotericResearchDepth",
+          "multiplier": 0.09,
+          "inputs": ["accountLevel", "ownedPosseCount"]
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formulaKey": "scaled",
+          "baseFormula": "esotericResearchDepth",
+          "multiplier": 0.04,
+          "inputs": ["accountLevel", "ownedPosseCount"]
+        }
+      },
+      "lore": "Dexter's mansion has many collections. Before it was broken, the little music box was Miss Dexter's favorite toy.\nAs time passed, when Miss Dexter found it again, its gears were loose, the music off-key, but it still kept spinning.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0507",

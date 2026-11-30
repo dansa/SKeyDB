@@ -18,7 +18,7 @@
   "ownerAwakenerName": "Tulu",
   "rarity": "SSR",
   "aliases": [],
-  "descriptionTemplate": "At turn start, Tulu gains [Arg1] Aliemus. Tulu's Base Aliemus -[Arg2], and after releasing Exalt, it instantly generates [Arg3] Temporary Tentacles.",
+  "descriptionTemplate": "At turn start, Tulu gains [Arg1] Aliemus. Tulu's Base Aliemus -[Arg2], and after releasing Exalt, it instantly generates [Arg3] {plural:[Arg3]|Temporary Tentacle|Temporary Tentacles}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -26,7 +26,7 @@
     },
     "Arg2": {
       "kind": "fixed",
-      "value": "10"
+      "value": "20"
     },
     "Arg3": {
       "kind": "fixed",
@@ -44,7 +44,7 @@
       "ownerAwakenerId": "awakener-0050",
       "ownerAwakenerName": "Tulu",
       "rarity": "SSR",
-      "descriptionTemplate": "At turn start, Tulu gains [Arg1] Aliemus. Tulu's Base Aliemus -[Arg2], and after releasing Exalt, it instantly generates [Arg3] Temporary Tentacles.",
+      "descriptionTemplate": "At turn start, Tulu gains [Arg1] Aliemus. Tulu's Base Aliemus -[Arg2], and after releasing Exalt, it instantly generates [Arg3] {plural:[Arg3]|Temporary Tentacle|Temporary Tentacles}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -52,7 +52,7 @@
         },
         "Arg2": {
           "kind": "fixed",
-          "value": "10"
+          "value": "20"
         },
         "Arg3": {
           "kind": "fixed",

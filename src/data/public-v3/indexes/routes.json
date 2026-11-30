@@ -1386,6 +1386,12 @@
         "canonicalSlug": "big-mouth-button",
         "canonicalPath": "/database/relics/big-mouth-button"
       },
+      "bird-eating-spider": {
+        "kind": "relic",
+        "id": "relic-0341",
+        "canonicalSlug": "bird-eating-spider",
+        "canonicalPath": "/database/relics/bird-eating-spider"
+      },
       "black-candle": {
         "kind": "relic",
         "id": "relic-0076",
@@ -1416,6 +1422,12 @@
         "canonicalSlug": "bloody-pebble",
         "canonicalPath": "/database/relics/bloody-pebble"
       },
+      "blooming-hour": {
+        "kind": "relic",
+        "id": "relic-0330",
+        "canonicalSlug": "blooming-hour",
+        "canonicalPath": "/database/relics/blooming-hour"
+      },
       "bone-chalice": {
         "kind": "relic",
         "id": "relic-0080",
@@ -1440,6 +1452,18 @@
         "canonicalSlug": "broken-visage",
         "canonicalPath": "/database/relics/broken-visage"
       },
+      "cabin-chronometer": {
+        "kind": "relic",
+        "id": "relic-0343",
+        "canonicalSlug": "cabin-chronometer",
+        "canonicalPath": "/database/relics/cabin-chronometer"
+      },
+      "candle-tears": {
+        "kind": "relic",
+        "id": "relic-0348",
+        "canonicalSlug": "candle-tears",
+        "canonicalPath": "/database/relics/candle-tears"
+      },
       "caro-ring": {
         "kind": "relic",
         "id": "relic-0084",
@@ -1451,6 +1475,12 @@
         "id": "relic-0085",
         "canonicalSlug": "cats-treasure",
         "canonicalPath": "/database/relics/cats-treasure"
+      },
+      "causality": {
+        "kind": "relic",
+        "id": "relic-0350",
+        "canonicalSlug": "causality",
+        "canonicalPath": "/database/relics/causality"
       },
       "celestial-astrolabe": {
         "kind": "relic",
@@ -1481,6 +1511,12 @@
         "id": "relic-0089",
         "canonicalSlug": "chaos-ring",
         "canonicalPath": "/database/relics/chaos-ring"
+      },
+      "chronicle-of-changes": {
+        "kind": "relic",
+        "id": "relic-0336",
+        "canonicalSlug": "chronicle-of-changes",
+        "canonicalPath": "/database/relics/chronicle-of-changes"
       },
       "chrono-pendulum-backlash": {
         "kind": "relic",
@@ -1769,6 +1805,12 @@
         "id": "relic-0137",
         "canonicalSlug": "crimson-brooch",
         "canonicalPath": "/database/relics/crimson-brooch"
+      },
+      "crossed-shears": {
+        "kind": "relic",
+        "id": "relic-0335",
+        "canonicalSlug": "crossed-shears",
+        "canonicalPath": "/database/relics/crossed-shears"
       },
       "crystal-globe": {
         "kind": "relic",
@@ -2190,6 +2232,12 @@
         "canonicalSlug": "dimensional-image-tulu",
         "canonicalPath": "/database/relics/dimensional-image-tulu"
       },
+      "dimensional-image-tulu-godking": {
+        "kind": "relic",
+        "id": "relic-0352",
+        "canonicalSlug": "dimensional-image-tulu-godking",
+        "canonicalPath": "/database/relics/dimensional-image-tulu-godking"
+      },
       "dimensional-image-uvhash": {
         "kind": "relic",
         "id": "relic-0051",
@@ -2274,6 +2322,12 @@
         "canonicalSlug": "eerie-hook",
         "canonicalPath": "/database/relics/eerie-hook"
       },
+      "effective-vision": {
+        "kind": "relic",
+        "id": "relic-0333",
+        "canonicalSlug": "effective-vision",
+        "canonicalPath": "/database/relics/effective-vision"
+      },
       "enthralling-chime": {
         "kind": "relic",
         "id": "relic-0158",
@@ -2327,6 +2381,12 @@
         "id": "relic-0166",
         "canonicalSlug": "fleeting-beauty",
         "canonicalPath": "/database/relics/fleeting-beauty"
+      },
+      "folded-route": {
+        "kind": "relic",
+        "id": "relic-0338",
+        "canonicalSlug": "folded-route",
+        "canonicalPath": "/database/relics/folded-route"
       },
       "fond-reminiscence": {
         "kind": "relic",
@@ -2436,6 +2496,12 @@
         "canonicalSlug": "honeyed-ink",
         "canonicalPath": "/database/relics/honeyed-ink"
       },
+      "hyperspectrum": {
+        "kind": "relic",
+        "id": "relic-0340",
+        "canonicalSlug": "hyperspectrum",
+        "canonicalPath": "/database/relics/hyperspectrum"
+      },
       "hyperstring-abyssal-elixir": {
         "kind": "relic",
         "id": "relic-0183",
@@ -2502,11 +2568,23 @@
         "canonicalSlug": "kaleidoscope",
         "canonicalPath": "/database/relics/kaleidoscope"
       },
+      "kindly-mineral": {
+        "kind": "relic",
+        "id": "relic-0344",
+        "canonicalSlug": "kindly-mineral",
+        "canonicalPath": "/database/relics/kindly-mineral"
+      },
       "knowledge-wheel": {
         "kind": "relic",
         "id": "relic-0193",
         "canonicalSlug": "knowledge-wheel",
         "canonicalPath": "/database/relics/knowledge-wheel"
+      },
+      "lady-ian": {
+        "kind": "relic",
+        "id": "relic-0347",
+        "canonicalSlug": "lady-ian",
+        "canonicalPath": "/database/relics/lady-ian"
       },
       "ladys-purse": {
         "kind": "relic",
@@ -2694,6 +2772,12 @@
         "canonicalSlug": "ogais-notes",
         "canonicalPath": "/database/relics/ogais-notes"
       },
+      "old-friend": {
+        "kind": "relic",
+        "id": "relic-0346",
+        "canonicalSlug": "old-friend",
+        "canonicalPath": "/database/relics/old-friend"
+      },
       "omen-ritual-bird": {
         "kind": "relic",
         "id": "relic-0229",
@@ -2759,6 +2843,12 @@
         "id": "relic-0237",
         "canonicalSlug": "pocketwatch-mirror",
         "canonicalPath": "/database/relics/pocketwatch-mirror"
+      },
+      "portable-faith": {
+        "kind": "relic",
+        "id": "relic-0334",
+        "canonicalSlug": "portable-faith",
+        "canonicalPath": "/database/relics/portable-faith"
       },
       "prasno-lens": {
         "kind": "relic",
@@ -2892,6 +2982,12 @@
         "canonicalSlug": "salvific-limb",
         "canonicalPath": "/database/relics/salvific-limb"
       },
+      "sanguine-glory": {
+        "kind": "relic",
+        "id": "relic-0337",
+        "canonicalSlug": "sanguine-glory",
+        "canonicalPath": "/database/relics/sanguine-glory"
+      },
       "serpents-husk": {
         "kind": "relic",
         "id": "relic-0264",
@@ -2952,6 +3048,12 @@
         "canonicalSlug": "silver-tongue",
         "canonicalPath": "/database/relics/silver-tongue"
       },
+      "sinful-smelting": {
+        "kind": "relic",
+        "id": "relic-0342",
+        "canonicalSlug": "sinful-smelting",
+        "canonicalPath": "/database/relics/sinful-smelting"
+      },
       "sirens-tear": {
         "kind": "relic",
         "id": "relic-0272",
@@ -2982,6 +3084,12 @@
         "canonicalSlug": "spatial-deflector",
         "canonicalPath": "/database/relics/spatial-deflector"
       },
+      "spyglass": {
+        "kind": "relic",
+        "id": "relic-0339",
+        "canonicalSlug": "spyglass",
+        "canonicalPath": "/database/relics/spyglass"
+      },
       "stand-in-doll": {
         "kind": "relic",
         "id": "relic-0277",
@@ -3006,17 +3114,35 @@
         "canonicalSlug": "sudden-fallacy",
         "canonicalPath": "/database/relics/sudden-fallacy"
       },
+      "sunken-artifact": {
+        "kind": "relic",
+        "id": "relic-0331",
+        "canonicalSlug": "sunken-artifact",
+        "canonicalPath": "/database/relics/sunken-artifact"
+      },
       "swarm-mind": {
         "kind": "relic",
         "id": "relic-0281",
         "canonicalSlug": "swarm-mind",
         "canonicalPath": "/database/relics/swarm-mind"
       },
+      "swelling-chorus": {
+        "kind": "relic",
+        "id": "relic-0345",
+        "canonicalSlug": "swelling-chorus",
+        "canonicalPath": "/database/relics/swelling-chorus"
+      },
       "the-futile-travail": {
         "kind": "relic",
         "id": "relic-0282",
         "canonicalSlug": "the-futile-travail",
         "canonicalPath": "/database/relics/the-futile-travail"
+      },
+      "thought-shuttle": {
+        "kind": "relic",
+        "id": "relic-0332",
+        "canonicalSlug": "thought-shuttle",
+        "canonicalPath": "/database/relics/thought-shuttle"
       },
       "tilted-scales": {
         "kind": "relic",
@@ -3132,6 +3258,12 @@
         "canonicalSlug": "warp-device",
         "canonicalPath": "/database/relics/warp-device"
       },
+      "weathervane": {
+        "kind": "relic",
+        "id": "relic-0349",
+        "canonicalSlug": "weathervane",
+        "canonicalPath": "/database/relics/weathervane"
+      },
       "weeping-pipe": {
         "kind": "relic",
         "id": "relic-0302",
@@ -3149,6 +3281,12 @@
         "id": "relic-0317",
         "canonicalSlug": "withered-pupil",
         "canonicalPath": "/database/relics/withered-pupil"
+      },
+      "world-in-a-box": {
+        "kind": "relic",
+        "id": "relic-0351",
+        "canonicalSlug": "world-in-a-box",
+        "canonicalPath": "/database/relics/world-in-a-box"
       },
       "wriggling-cord": {
         "kind": "relic",
@@ -3346,6 +3484,12 @@
         "canonicalSlug": "deus-ex-machina",
         "canonicalPath": "/database/covenants/deus-ex-machina"
       },
+      "doom-recurring": {
+        "kind": "covenant",
+        "id": "covenant-0023",
+        "canonicalSlug": "doom-recurring",
+        "canonicalPath": "/database/covenants/doom-recurring"
+      },
       "dream-of-medicine": {
         "kind": "covenant",
         "id": "covenant-0017",
@@ -3363,6 +3507,18 @@
         "id": "covenant-0013",
         "canonicalSlug": "life-drain",
         "canonicalPath": "/database/covenants/life-drain"
+      },
+      "lunawright": {
+        "kind": "covenant",
+        "id": "covenant-0022",
+        "canonicalSlug": "lunawright",
+        "canonicalPath": "/database/covenants/lunawright"
+      },
+      "mare-cogitans": {
+        "kind": "covenant",
+        "id": "covenant-0024",
+        "canonicalSlug": "mare-cogitans",
+        "canonicalPath": "/database/covenants/mare-cogitans"
       },
       "organic-form": {
         "kind": "covenant",
@@ -7276,6 +7432,12 @@
         "canonicalSlug": "memories-unfinished-wax-sculpture",
         "canonicalPath": "/database/derived-skills/memories-unfinished-wax-sculpture"
       },
+      "memory-resonance": {
+        "kind": "derivedSkill",
+        "id": "derived.global.memory-resonance",
+        "canonicalSlug": "memory-resonance",
+        "canonicalPath": "/database/derived-skills/memory-resonance"
+      },
       "miryam/call-of-the-divine-realm": {
         "kind": "derivedSkill",
         "id": "derived.miryam.call-of-the-divine-realm",
@@ -7552,11 +7714,23 @@
         "canonicalSlug": "solidify",
         "canonicalPath": "/database/derived-skills/solidify"
       },
+      "soul-devour": {
+        "kind": "derivedSkill",
+        "id": "derived.global.soul-devour",
+        "canonicalSlug": "soul-devour",
+        "canonicalPath": "/database/derived-skills/soul-devour"
+      },
       "soul-synchronization": {
         "kind": "derivedSkill",
         "id": "derived.global.soul-synchronization",
         "canonicalSlug": "soul-synchronization",
         "canonicalPath": "/database/derived-skills/soul-synchronization"
+      },
+      "spiral": {
+        "kind": "derivedSkill",
+        "id": "derived.global.spiral",
+        "canonicalSlug": "spiral",
+        "canonicalPath": "/database/derived-skills/spiral"
       },
       "spiritual-evolution": {
         "kind": "derivedSkill",
@@ -9048,11 +9222,23 @@
         "canonicalSlug": "dei-gratia",
         "canonicalPath": "/database/awakeners/tulu-godking/talents/dei-gratia"
       },
+      "tulu-godking/gnostic-potential": {
+        "kind": "talent",
+        "id": "talent.tulu-godking.gnostic-potential",
+        "canonicalSlug": "gnostic-potential",
+        "canonicalPath": "/database/awakeners/tulu-godking/talents/gnostic-potential"
+      },
       "tulu-godking/lightless-bottom": {
         "kind": "talent",
         "id": "talent.tulu-godking.lightless-bottom",
         "canonicalSlug": "lightless-bottom",
         "canonicalPath": "/database/awakeners/tulu-godking/talents/lightless-bottom"
+      },
+      "tulu-godking/madness-omen": {
+        "kind": "talent",
+        "id": "talent.tulu-godking.madness-omen",
+        "canonicalSlug": "madness-omen",
+        "canonicalPath": "/database/awakeners/tulu-godking/talents/madness-omen"
       },
       "tulu-godking/soulforge-aptitude": {
         "kind": "talent",
@@ -11104,11 +11290,35 @@
       }
     },
     "overlays": {
+      "24/depressed-persona": {
+        "kind": "overlay",
+        "id": "overlay.24.depressed-persona",
+        "canonicalSlug": "depressed-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/depressed-persona"
+      },
+      "24/manic-persona": {
+        "kind": "overlay",
+        "id": "overlay.24.manic-persona",
+        "canonicalSlug": "manic-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/manic-persona"
+      },
       "24/realm-and-persona": {
         "kind": "overlay",
         "id": "overlay.24.realm-and-persona",
         "canonicalSlug": "realm-and-persona",
         "canonicalPath": "/database/awakeners/24/overlays/realm-and-persona"
+      },
+      "abyss": {
+        "kind": "overlay",
+        "id": "overlay.global.abyss",
+        "canonicalSlug": "abyss",
+        "canonicalPath": "/database/overlays/abyss"
+      },
+      "abyssal-energy": {
+        "kind": "overlay",
+        "id": "overlay.global.abyssal-energy",
+        "canonicalSlug": "abyssal-energy",
+        "canonicalPath": "/database/overlays/abyssal-energy"
       },
       "aequor": {
         "kind": "overlay",
@@ -11169,6 +11379,12 @@
         "id": "overlay.global.arithmetica-harmony",
         "canonicalSlug": "arithmetica-harmony",
         "canonicalPath": "/database/overlays/arithmetica-harmony"
+      },
+      "ascension": {
+        "kind": "overlay",
+        "id": "overlay.global.ascension",
+        "canonicalSlug": "ascension",
+        "canonicalPath": "/database/overlays/ascension"
       },
       "ashen-ruins": {
         "kind": "overlay",
@@ -11284,6 +11500,12 @@
         "canonicalSlug": "counter",
         "canonicalPath": "/database/overlays/counter"
       },
+      "crimson-frenzy": {
+        "kind": "overlay",
+        "id": "overlay.global.crimson-frenzy",
+        "canonicalSlug": "crimson-frenzy",
+        "canonicalPath": "/database/overlays/crimson-frenzy"
+      },
       "crimson-furnace": {
         "kind": "overlay",
         "id": "overlay.global.crimson-furnace",
@@ -11398,6 +11620,12 @@
         "canonicalSlug": "corpse",
         "canonicalPath": "/database/awakeners/doresain/overlays/corpse"
       },
+      "doresain/devoured-memories": {
+        "kind": "overlay",
+        "id": "overlay.doresain.devoured-memories",
+        "canonicalSlug": "devoured-memories",
+        "canonicalPath": "/database/awakeners/doresain/overlays/devoured-memories"
+      },
       "echo": {
         "kind": "overlay",
         "id": "overlay.global.echo",
@@ -11422,6 +11650,12 @@
         "canonicalSlug": "enhance",
         "canonicalPath": "/database/overlays/enhance"
       },
+      "escort": {
+        "kind": "overlay",
+        "id": "overlay.global.gauntward-escort",
+        "canonicalSlug": "escort",
+        "canonicalPath": "/database/overlays/escort"
+      },
       "exhaust": {
         "kind": "overlay",
         "id": "overlay.global.exhaust",
@@ -11439,6 +11673,12 @@
         "id": "overlay.faros.dimmed-candle",
         "canonicalSlug": "dimmed-candle",
         "canonicalPath": "/database/awakeners/faros/overlays/dimmed-candle"
+      },
+      "fateful-cage": {
+        "kind": "overlay",
+        "id": "overlay.global.fateful-cage",
+        "canonicalSlug": "fateful-cage",
+        "canonicalPath": "/database/overlays/fateful-cage"
       },
       "final-rule": {
         "kind": "overlay",
@@ -11475,6 +11715,12 @@
         "id": "overlay.global.fragile",
         "canonicalSlug": "fragile",
         "canonicalPath": "/database/overlays/fragile"
+      },
+      "fullness": {
+        "kind": "overlay",
+        "id": "overlay.global.fullness",
+        "canonicalSlug": "fullness",
+        "canonicalPath": "/database/overlays/fullness"
       },
       "gnosis-rouse": {
         "kind": "overlay",
@@ -11547,6 +11793,12 @@
         "id": "overlay.horla.poetry-page",
         "canonicalSlug": "poetry-page",
         "canonicalPath": "/database/awakeners/horla/overlays/poetry-page"
+      },
+      "hunt": {
+        "kind": "overlay",
+        "id": "overlay.global.gauntward-hunt",
+        "canonicalSlug": "hunt",
+        "canonicalPath": "/database/overlays/hunt"
       },
       "infinite-devour": {
         "kind": "overlay",
@@ -11674,6 +11926,12 @@
         "canonicalSlug": "collaboration",
         "canonicalPath": "/database/awakeners/pickman/overlays/collaboration"
       },
+      "pickman/constructed-imagery": {
+        "kind": "overlay",
+        "id": "overlay.pickman.constructed-imagery",
+        "canonicalSlug": "constructed-imagery",
+        "canonicalPath": "/database/awakeners/pickman/overlays/constructed-imagery"
+      },
       "pickman/creativity": {
         "kind": "overlay",
         "id": "overlay.pickman.creativity",
@@ -11764,11 +12022,11 @@
         "canonicalSlug": "propagation-caro",
         "canonicalPath": "/database/overlays/propagation-caro"
       },
-      "propagation-frenzy": {
+      "pure-aequor": {
         "kind": "overlay",
-        "id": "overlay.global.propagation-frenzy",
-        "canonicalSlug": "propagation-frenzy",
-        "canonicalPath": "/database/overlays/propagation-frenzy"
+        "id": "overlay.global.pure-aequor",
+        "canonicalSlug": "pure-aequor",
+        "canonicalPath": "/database/overlays/pure-aequor"
       },
       "pure-dmg": {
         "kind": "overlay",
@@ -11811,6 +12069,12 @@
         "id": "overlay.ramona-timeworn.negentropy",
         "canonicalSlug": "negentropy",
         "canonicalPath": "/database/awakeners/ramona-timeworn/overlays/negentropy"
+      },
+      "realm-charge": {
+        "kind": "overlay",
+        "id": "overlay.global.realm-charge",
+        "canonicalSlug": "realm-charge",
+        "canonicalPath": "/database/overlays/realm-charge"
       },
       "resonance": {
         "kind": "overlay",
@@ -11974,11 +12238,23 @@
         "canonicalSlug": "tentacle-dmg",
         "canonicalPath": "/database/overlays/tentacle-dmg"
       },
+      "tentacle-gathering": {
+        "kind": "overlay",
+        "id": "overlay.global.tentacle-gathering",
+        "canonicalSlug": "tentacle-gathering",
+        "canonicalPath": "/database/overlays/tentacle-gathering"
+      },
       "tranquil-sea": {
         "kind": "overlay",
         "id": "overlay.global.tranquil-sea",
         "canonicalSlug": "tranquil-sea",
         "canonicalPath": "/database/overlays/tranquil-sea"
+      },
+      "transcendence": {
+        "kind": "overlay",
+        "id": "overlay.global.transcendence",
+        "canonicalSlug": "transcendence",
+        "canonicalPath": "/database/overlays/transcendence"
       },
       "tulu-godking/erosion": {
         "kind": "overlay",
@@ -12028,11 +12304,23 @@
         "canonicalSlug": "ultra-space",
         "canonicalPath": "/database/overlays/ultra-space"
       },
+      "unyielding-heart": {
+        "kind": "overlay",
+        "id": "overlay.global.unyielding-heart",
+        "canonicalSlug": "unyielding-heart",
+        "canonicalPath": "/database/overlays/unyielding-heart"
+      },
       "usable-x-times": {
         "kind": "overlay",
         "id": "overlay.global.usable-x-times",
         "canonicalSlug": "usable-x-times",
         "canonicalPath": "/database/overlays/usable-x-times"
+      },
+      "vision": {
+        "kind": "overlay",
+        "id": "overlay.global.vision",
+        "canonicalSlug": "vision",
+        "canonicalPath": "/database/overlays/vision"
       },
       "vivian/boiling-anger": {
         "kind": "overlay",
@@ -12093,6 +12381,12 @@
         "id": "overlay.wanda.murmurs",
         "canonicalSlug": "murmurs",
         "canonicalPath": "/database/awakeners/wanda/overlays/murmurs"
+      },
+      "warlust": {
+        "kind": "overlay",
+        "id": "overlay.global.warlust",
+        "canonicalSlug": "warlust",
+        "canonicalPath": "/database/overlays/warlust"
       },
       "weakness": {
         "kind": "overlay",
@@ -12690,6 +12984,12 @@
         "canonicalSlug": "faint-candlelight",
         "canonicalPath": "/database/awakeners/faros/enlightens/faint-candlelight"
       },
+      "horla/blossoms-and-verses": {
+        "kind": "enlighten",
+        "id": "enlighten.horla.blossoms-and-verses-reunited",
+        "canonicalSlug": "blossoms-and-verses-reunited",
+        "canonicalPath": "/database/awakeners/horla/enlightens/blossoms-and-verses-reunited"
+      },
       "murphy/oath-of-liberation": {
         "kind": "enlighten",
         "id": "enlighten.murphy.oath-of-freedom",
@@ -12715,7 +13015,26 @@
         "canonicalPath": "/database/awakeners/wanda/enlightens/salvations-hand"
       }
     },
-    "overlays": {},
+    "overlays": {
+      "propagation-frenzy": {
+        "kind": "overlay",
+        "id": "overlay.global.crimson-frenzy",
+        "canonicalSlug": "crimson-frenzy",
+        "canonicalPath": "/database/overlays/crimson-frenzy"
+      },
+      "propagation-fiesta": {
+        "kind": "overlay",
+        "id": "overlay.global.crimson-frenzy",
+        "canonicalSlug": "crimson-frenzy",
+        "canonicalPath": "/database/overlays/crimson-frenzy"
+      },
+      "breeding-frenzy": {
+        "kind": "overlay",
+        "id": "overlay.global.crimson-frenzy",
+        "canonicalSlug": "crimson-frenzy",
+        "canonicalPath": "/database/overlays/crimson-frenzy"
+      }
+    },
     "awakener-builds": {}
   }
 }

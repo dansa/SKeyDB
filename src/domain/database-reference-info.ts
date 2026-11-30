@@ -12,6 +12,7 @@ const PREFERRED_REFERENCE_IDS_BY_KIND_AND_NAME: Partial<
     'adv insight': 'derived.global.adv-insight',
     'adv. insight': 'derived.global.adv-insight',
     insight: 'derived.global.insight',
+    'silver key dawn': 'derived.global.silver-key-dawn',
     "illusion's end": 'derived.doll-inferno.illusions-end',
   },
 }

@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "[{Devour}: Grant other Awakeners [Energy:Arg1] Aliemus.] Deal [Damage:Arg2] DMG to all enemies and inflict {Bleed} equal to [Arg3]% DMG dealt, {Poison} equal to [Arg4]% DMG dealt, and gain {Counter} equal to [Arg5]% DMG dealt. Choose 1 non-Derived Command Card in hand, adding its [Arg7] {plural:[Arg7]|Base Copy|Base Copies} with {Exhaust}, {Fleeting} and -[Arg6] Arithmetica Cost to hand.",
+  "descriptionTemplate": "[{Devour}: Make other Awakeners gain [Energy:Arg1] Aliemus.] Deal [Damage:Arg2] DMG to all enemies, deal [Arg3]% DMG as {Bleed}, apply [Arg4]% DMG as {Poison} and gain [Arg5]% DMG as {Counter}. Choose 1 Non-Derived Command Card in your hand and place [Arg7] {plural:[Arg7]|Basic Copy|Basic Copies} of it with {Consume} and {Fleeting} added into your hand; the copied cards' Arithmetica Cost -[Arg6], and for every 10 stacks of {Crimson Frenzy} they gain 1 stack of {Temporary Enhance}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

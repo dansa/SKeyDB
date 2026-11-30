@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0479",
   "rarity": "N",
   "aliases": ["Solar Disc+"],
-  "descriptionTemplate": "After battle start, gain [Arg1] Realm Mastery. At the start of odd-numbered turns, draw [Arg2] card. At the start of even-numbered turns, gain [Arg2] Arithmetica.",
+  "descriptionTemplate": "After battle start, gain [Arg1] Realm Mastery. At the start of odd-numbered turns, draw [Arg2] {plural:[Arg2]|card|cards}. At the start of even-numbered turns, gain [Arg2] Arithmetica.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -37,7 +37,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "After battle start, gain [Arg1] Realm Mastery. At the start of odd-numbered turns, draw [Arg2] card. At the start of even-numbered turns, gain [Arg2] Arithmetica.",
+      "descriptionTemplate": "After battle start, gain [Arg1] Realm Mastery. At the start of odd-numbered turns, draw [Arg2] {plural:[Arg2]|card|cards}. At the start of even-numbered turns, gain [Arg2] Arithmetica.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -48,7 +48,13 @@
           "value": "1"
         }
       },
-      "lore": "Guess, is it black or white?"
+      "lore": "Guess, is it black or white?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0480",
@@ -57,7 +63,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "After battle start, gain [Arg1] Realm Mastery. At the start of odd-numbered turns, draw [Arg2] card. At the start of even-numbered turns, gain [Arg2] Arithmetica.",
+      "descriptionTemplate": "After battle start, gain [Arg1] Realm Mastery. At the start of odd-numbered turns, draw [Arg2] {plural:[Arg2]|card|cards}. At the start of even-numbered turns, gain [Arg2] Arithmetica.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -68,7 +74,13 @@
           "value": "2"
         }
       },
-      "lore": "Guess, is it black or white?"
+      "lore": "Guess, is it black or white?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0478",

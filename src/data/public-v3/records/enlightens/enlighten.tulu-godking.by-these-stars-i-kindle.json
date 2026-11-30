@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0063",
   "slot": "E2",
-  "descriptionTemplate": "Each time Tulu triggers {Resonance}, the next {Great Old Decree}'s Command multiplier increases by 15 percentage points, up to five stacks.\nTheophany: {Turn Unique}: After playing two {Asterisms}, the next {Rune} that turn costs 2 less {Etched Memory}.",
+  "descriptionTemplate": "When Tulu: Godking triggers {Resonance}, the Command multiplier of the next {Great Old Decree} +15%, stacking up to 5 times.\n{Turn Unique}: After playing 2 {Asterisms}, the next Rune played this turn costs -2 Etched Memory stacks.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Tulu: Godking"
 }

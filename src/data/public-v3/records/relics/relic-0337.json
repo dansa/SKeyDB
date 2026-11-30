@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0337",
+  "name": "Sanguine Glory",
+  "route": {
+    "slug": "sanguine-glory",
+    "canonicalPath": "/database/relics/sanguine-glory"
+  },
+  "assets": {
+    "icon": "asset-relic-0337-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0598",
+  "rarity": "N",
+  "aliases": ["Bloody Glory+"],
+  "descriptionTemplate": "After directly using {Embryo} on an {Aequor} Awakener, grant it [Arg1] Aliemus and [Arg2] {Crimson Frenzy}, with a [Arg3]-turn cooldown.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "30"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "30"
+    },
+    "Arg3": {
+      "kind": "fixed",
+      "value": "3"
+    }
+  },
+  "lore": "The coral grove is its winners' podium.",
+  "variants": [
+    {
+      "id": "relic-variant-0598",
+      "name": "Sanguine Glory",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "After directly using {Embryo} on an {Aequor} Awakener, grant it [Arg1] Aliemus and [Arg2] {Crimson Frenzy}, with a [Arg3]-turn cooldown.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "30"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "30"
+        },
+        "Arg3": {
+          "kind": "fixed",
+          "value": "3"
+        }
+      },
+      "lore": "The coral grove is its winners' podium.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-overflow",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0599",
+      "name": "Bloody Glory+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "After directly using {Embryo} on an {Aequor} Awakener, grant it [Arg1] Aliemus and [Arg2] {Crimson Frenzy}, with a [Arg3]-turn cooldown.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "60"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "60"
+        },
+        "Arg3": {
+          "kind": "fixed",
+          "value": "3"
+        }
+      },
+      "lore": "The coral grove is its winners' podium.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-overflow",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

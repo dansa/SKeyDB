@@ -18,7 +18,7 @@
   "type": "WARDEN",
   "availabilityType": "LIMITED_FADED_LEGACY",
   "releaseDate": "2024-04-04",
-  "faction": "Out of the Aeons",
+  "faction": "Out of the Aeon",
   "aliases": ["salvador"],
   "searchTags": ["Weakness", "Vulnerable", "Barrier", "STR Up", "Heal", "Self-Damage"],
   "primaryScalingBase": 20,
@@ -65,31 +65,31 @@
         "kind": "introduction",
         "title": "Basic Information",
         "unlockCondition": "Awakener Level 1",
-        "content": "You need not fear his black eye patch; the smothering darkness will not obscure his boundless compassion. The sightless body may have perished, yet the will for redemption endures. Before him, everything should be loved, and everything will be loved in turn.\n\nThe words of the Our Father are forever engraved onto the Tablet, and through these blessed flesh and bones, He will bestow upon you \"The Blessing\"."
+        "content": "You need not fear his black eye patch; the crisscrossing darkness will not obscure his compassion. His sightless body has perished, yet his will to bring salvation will endure forever. Before him, all things should be loved, and all things shall be loved.\nThe words of the Father are forever engraved on the Tablet. Through this blessed flesh and blood, he will bestow upon you \"the blessing.\""
       },
       {
         "kind": "story",
         "title": "Story: I",
         "unlockCondition": "Affinity Level 3",
-        "content": "Report on Anomalous Events in the Londinium Church District (Confidential)\n\nA.F. 315, February 3rd: During the anomalous event in the Londinium Church District, Bishop Salvador utilized the power of \"The Blessing\" to heal the Mythag Keeper and the residents of Londinium, exposing his identity as an Awakener in the process.\n\nDue to the insufficient spirit power of the linker, Bishop Salvador chose to exhaust himself to sustain \"The Blessing\" until the Keeper and the Awakener Ogier shattered the core of said anomaly—the Ritual Mirror. Subsequently, the Keeper took over Salvador's link, and \"The Blessing\" healed all individuals present, preventing any casualties.\n\nIt was discovered that Bishop Salvador's original linker was the former Bishop of the Church District, now the Archbishop of Londinium ■■■■■.\n\nIn A.F. 300, the Archbishop had accidentally awakened Salvador after coming into contact with the Holy Ash. Over the next five years, Salvador had served as an assistant priest in the Church District, succeeding him as the Bishop of the Church District following ■■■■■'s promotion.\n\nAfter the incident, the Keeper agreed to keep Bishop Salvador's Awakener identity confidential; thus, this information was not shared with the Mystia Treaty Committee. Apart from the core personnel of Mythag University, no one is currently aware of his identity as an Awakener."
+        "content": "Report on the Anomalous Event in the Londinium Church District (Confidential)\n\nOn A.F. 315 @2@3, during the anomalous event in the Londinium Church District, Bishop Salvador of the Church District used the power of \"the blessing\" to heal the Mythag Keeper and the citizens of Londinium present, revealing his identity as an Awakener in the process.\nWith his Linker's spiritual energy running low, Bishop Salvador chose to draw on his own vitality to avoid placing any further strain on his Linker. He sustained \"the blessing\" until the Keeper and the Awakener Ogier shattered the core of the anomaly—the Ritual Mirror. The Keeper then took over as Bishop Salvador's Linker, and \"the blessing\" healed everyone present, preventing any casualties.\nAn investigation established that Bishop Salvador's original Linker was @4, the former Bishop of the Church District and current Archbishop of Londinium.\nIn A.F. 300, the Archbishop accidentally awakened Salvador after coming into contact with the Holy Ash. Over the next five years, Salvador served as an assistant priest in the Church District, then succeeded ■■■■■ as Bishop of the Church District following the latter's promotion.\nAfter the incident, the Keeper agreed to keep Bishop Salvador's identity as an Awakener confidential, so the Mystia Treaty Committee was not informed. Apart from the core personnel of Mythag University, no one is currently aware of his identity as an Awakener."
       },
       {
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "Every time His Excellency the Bishop visits Mythag University, he is warmly welcomed by teachers and students alike.\n\nThe young Awakeners would tug at his hand, asking him to tell more stories from before the Flood. Students would also seek his counsel, inquiring if the Bishop would lend an ear to their troubles and woes. Even the seemingly cold and strong Awakeners and knowledgable professors approach the Bishop when he has free time: either to share their nightmares or to discuss the truths of the Soul.\n\nHis patience is unending, never tiring; Anyone may find acceptance and warmth with him.\n\n\"Of course, my child, is there aught I can do for you?\""
+        "content": "Every time the Bishop visits Mythag University, he is warmly welcomed by teachers and students alike.\nThe younger Awakeners tug at his hand, asking him to tell a few more stories from before the Flood. Students seek him out, asking whether he would be willing to listen to their troubles and worries. Even the seemingly stern, formidable Awakeners and the knowledgeable professors approach the Bishop when he has free time to talk about matters such as their nightmares or the true nature of the soul.\nHe is always patient and never tires of listening. Everyone can find acceptance and warmth with him.\n\"Of course, my child. Is there anything I can do for you?\""
       },
       {
         "kind": "story",
         "title": "Story: III",
         "unlockCondition": "Affinity Level 7",
-        "content": "\"...In the southern Constante Federation, there was told a legend of 'The Blessing Bishop.' Before the Flood, 'The Blessing Bishop' came from the Central Church, and in his devotion and kindness, established the only orphanage in the area, sheltering the many sick and displaced refugees during a devastating plague.\n\nThe plague was fierce, sparing noone from its wrath. The bishop prayed day and night, eventually receiving the Father's blessing—a life-giving tablet. He performed miracles, resurrecting the dead and healing those gravely ill from the plague, using his own flesh and blood as divine offerings. Yet regardless of his miracles, this benevolent bishop was framed as a cohort of demons, and ultimately sentenced to death by burning at the stake.\n\nCoincidentally, during the same period, there were reports of a 'Blood Heretic' in the central @2 (now near Bondos in the southern Constante Federation). According to the 'Continental Inquisition Heresy Records,' this heretic held a tablet marked with demonic symbols, performing rituals with flesh and blood, and conducting wicked ceremonies on moonless nights. The heretic was captured by the Inquisition in 107 BD,and in his sincere repentance to the Father, was also sentenced to death by burning at the stake.\n\n Undeniably, there are many similarities between 'The Blessing Bishop' and the 'Blood Heretic': The same era, same region, same use of tablets and rituals. Considering the Inquisition's strong subjectivity, it is likely they stigmatized certain individuals as heretics. If we were to believe coincidences, the legendary 'Blessing Bishop' might have indeed been real, possibly even the 'Blood Heretic' recorded by the Inquisition...\"\n\n—Excerpt from 'Our Gods: Religion and Folk Beliefs in Southern Constante Federation'"
+        "content": "\"...A legend of the 'Blessing Bishop' once circulated in Bondos, in the southern Constante Federation. Before the Flood, this devout and kind bishop came from the Central Church and single-handedly established the area's only orphanage. When a plague ravaged the region, the orphanage took in many sick people and refugees who had nowhere else to go.\nThe plague was merciless, and everyone suffered. This emissary prayed day and night until the Father granted him the Tablet of Life. Offering his own flesh and blood as a sacrifice, he performed miracles in the mortal world, raising the dead and healing the gravely ill. Yet this benevolent emissary was framed by demons and ultimately burned at the stake.\nCoincidentally, during the same period in which the legendary 'Blessing Bishop' was said to have been active, there lived an unusual 'Blood Heretic' in @1, in the central part of the former @2 (now the area near Bondos in the southern Constante Federation). According to <Italic:Continental Inquisition Heresy Records>, this heretic held a tablet engraved with demonic marks and performed evil rituals on nights when the moon was obscured, offering flesh and blood as sacrifices to sustain himself. The heretic was captured by the Inquisition in B.F. 107. He then saw the error of his ways, devoutly repented before the one and only Father, and was burned at the stake.\nThe same era, the same region, the same use of tablets and sacrifices to perform secret arts—undeniably, the 'Blessing Bishop' and the 'Blood Heretic' have much in common. Given the Inquisition's strong bias and the high likelihood that it vilified those it regarded as heretics, I cannot help suspecting that the legendary 'Blessing Bishop' may actually have existed, and may even have been the very 'Blood Heretic' recorded by the Inquisition...\"\n—Excerpt from <Italic:Our Gods: Religion and Folk Beliefs in the Southern Constante Federation>"
       },
       {
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "\"The benevolent Father once said: Cherish all things within the sky, on the ground, in the water, and in the soil. For all beings are my offspring.\n\n\"Thus, I say: Render all suffering unto me. Let those tormented by life or plagued by disease be made whole. Let all pain and madness melt as frost before the rising sun. Let you, my brethren, receive joy everlasting. \n\n\"Burn me, grind my bones to dust, and rend my flesh asunder. For as long as you can find solace, I have little complaints.\"\n\n—B.F. 1@1, May 30, Sal @1doMartin @2I @1as, left at @3 the Tribunal"
+        "content": "\"The merciful Father once exhorted us: 'Cherish everything in the sky, on the ground, in the water, and in the soil, for all things are my children.'\"\n\"Thus, I say: Lay all suffering upon me. Let those burdened by life's hardships and tormented by plague find release. Let all illness and madness melt away like ice and snow. May you, my sisters and brothers, find everlasting happiness.\"\n\"Burn me, grind my bones to dust, and destroy my flesh. As long as you can find solace, I will have no complaints.\"\n—Left by Sal@1do Martin@2 I@1as at the @3 Inquisition, May 30, B.F. 1@1"
       }
     ],
     "voiceLines": {
@@ -223,7 +223,7 @@
         {
           "id": "voice-45156",
           "title": "Chat: About the Keeper: II",
-          "unlockCondition": "Unlocks after clearing Special Operation \"Color of Blood\"",
+          "unlockCondition": "Unlocks after clearing Special Operation \"The Color of Blood\"",
           "content": "Let me express my gratitude once again, Keeper, for respecting my wishes and keeping my secret from the Committee. I fear their intervention would see me barred from continuing my service to the Chantry of Life."
         },
         {
@@ -259,13 +259,13 @@
         {
           "id": "voice-45157",
           "title": "Chat: About Ogier",
-          "unlockCondition": "Unlocks after clearing Special Operation \"Color of Blood\"",
+          "unlockCondition": "Unlocks after clearing Special Operation \"The Color of Blood\"",
           "content": "That child is sincere, steadfast, and kind, with a rare and radiant soul. The last time I met anyone like that was in my first life."
         },
         {
           "id": "voice-45161",
           "title": "Chat: About Hiding Identity",
-          "unlockCondition": "Unlocks after clearing Special Operation \"Color of Blood\"",
+          "unlockCondition": "Unlocks after clearing Special Operation \"The Color of Blood\"",
           "content": "In fact, I was told to hide my true identity by the Archbishop. He did not elaborate, but warned me: even in the purest places, shadows may exist, and one must remain cautious, even when doing good. Of course, I trust you completely."
         }
       ],

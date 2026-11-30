@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0063",
   "slot": "E1",
-  "descriptionTemplate": "{Turn Unique}: When Godking triggers {Resonance}, he gains 5 Aliemus plus 0.5 per point of Aliemus Regen Level from his own stats, Wheel, and Covenant.\nTheophany: {Fixed DMG} multiplier +30%, plus 2% per point of Aliemus Regen from Godking, his Wheel, and his Covenant.",
+  "descriptionTemplate": "{Turn Unique}: Tulu: Godking gains 5 Aliemus when he triggers {Resonance}. For each Aliemus Regen Lv. from himself, his Wheel of Destiny, and his Covenant, gain 0.5 additional Aliemus.\nTulu: Theophany's {Fixed DMG} multiplier increases by 30%, plus 2% per Aliemus Regen Lv. from those same sources.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Tulu: Godking"
 }

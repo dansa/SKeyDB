@@ -56,7 +56,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Looks like he didn't make it out either."
+      "lore": "Looks like he didn't make it out either.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-insight",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0455",
@@ -80,7 +86,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Looks like he didn't make it out either."
+      "lore": "Looks like he didn't make it out either.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-insight",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0453",

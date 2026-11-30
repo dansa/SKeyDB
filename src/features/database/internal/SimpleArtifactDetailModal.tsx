@@ -24,6 +24,7 @@ import {
 } from '@/features/database/detail/SimpleArtifactDetailBody'
 import {collectionOwnershipStore} from '@/stores/collectionOwnershipStore'
 
+import {PossePreviewSettingsPanel} from './PossePreviewSettingsPanel'
 import {useDatabaseDetailPreferences} from './useDatabaseDetailPreferences'
 import {useDatabasePopoverController} from './useDatabasePopoverController'
 
@@ -61,15 +62,16 @@ function SimpleArtifactDetailModalInner({
   onSelectAwakener,
   ownerFormSkills,
 }: SimpleArtifactDetailModalProps) {
-  const {preferences, updateSharedPreferences} = useDatabaseDetailPreferences()
+  const {preferences, updatePreferences, updateSharedPreferences} = useDatabaseDetailPreferences()
   const collectionOwnership = useStore(collectionOwnershipStore, (state) => state.ownership)
   const formulaContext = useMemo(
     () =>
       buildPublicFormulaContext({
         accountLevel: preferences.shared.accountLevel,
         collectionOwnership,
+        possePreview: kind === 'posse' ? preferences.posse : undefined,
       }),
-    [collectionOwnership, preferences.shared.accountLevel],
+    [collectionOwnership, kind, preferences.posse, preferences.shared.accountLevel],
   )
   const descriptions = useMemo(() => {
     if (kind === 'posse') {
@@ -126,6 +128,16 @@ function SimpleArtifactDetailModalInner({
       onClose={onClose}
       popoverController={popoverController}
       preferences={preferences}
+      settingsContent={
+        kind === 'posse' ? (
+          <PossePreviewSettingsPanel
+            onChange={(posse) => {
+              updatePreferences({posse})
+            }}
+            settings={preferences.posse}
+          />
+        ) : null
+      }
       showSideArtGradient={kind === 'posse'}
       sideArtClassName={kind === 'posse' ? 'object-cover' : 'object-contain p-2'}
       updateSharedPreferences={updateSharedPreferences}

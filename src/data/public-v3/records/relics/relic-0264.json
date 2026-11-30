@@ -42,7 +42,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Rebirth from self-mutilation."
+      "lore": "Rebirth from self-mutilation.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0461",
@@ -59,7 +65,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Rebirth from self-mutilation."
+      "lore": "Rebirth from self-mutilation.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0459",

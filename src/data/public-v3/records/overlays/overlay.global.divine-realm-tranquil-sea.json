@@ -9,7 +9,7 @@
   },
   "overlayType": "mechanic",
   "aliases": ["Divine Realm: Tranquil Sea"],
-  "descriptionTemplate": "Further gain [Block:Arg3] Shield. Tentacles will no longer attack at turn end, with a 3-turn cooldown.",
+  "descriptionTemplate": "Spend {Tranquil Sea Charge} to gain [Block:Arg3] Shield and prevent Tentacles from attacking at the end of this turn.",
   "descriptionArgs": {
     "Arg3": {
       "kind": "fixed",

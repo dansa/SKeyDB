@@ -22,6 +22,7 @@ import {
   getRelicDatabaseTierFilterLabel,
   type RelicDatabaseTierFilterId,
 } from '@/domain/relic-database-browse-state'
+import {getRelicSetLabel} from '@/domain/relic-sets'
 import {
   getPosseDatabaseRealmFilterLabel,
   getPosseDatabaseTypeFilterLabel,
@@ -71,6 +72,7 @@ interface WheelActiveFilterActions {
 interface RelicActiveFilterActions {
   clearQuery: () => void
   setCategoryFilter: (next: RelicDatabaseCategoryFilterId) => void
+  setRelicSetFilter: (next: string | null) => void
   setTierFilter: (next: RelicDatabaseTierFilterId) => void
 }
 
@@ -295,7 +297,7 @@ export function buildWheelActiveFilterChips(
 }
 
 export function buildRelicActiveFilterChips(
-  state: Pick<RelicDatabaseBrowseState, 'query' | 'categoryFilter' | 'tierFilter'>,
+  state: Pick<RelicDatabaseBrowseState, 'query' | 'categoryFilter' | 'setFilter' | 'tierFilter'>,
   actions: RelicActiveFilterActions,
 ): ActiveFilterChip[] {
   const chips: ActiveFilterChip[] = []
@@ -320,6 +322,16 @@ export function buildRelicActiveFilterChips(
       label: getRelicDatabaseTierFilterLabel(state.tierFilter),
       onClear: () => {
         actions.setTierFilter('ALL')
+      },
+    })
+  }
+  const setLabel = state.setFilter ? getRelicSetLabel(state.setFilter) : undefined
+  if (setLabel) {
+    chips.push({
+      key: 'set',
+      label: setLabel,
+      onClear: () => {
+        actions.setRelicSetFilter(null)
       },
     })
   }

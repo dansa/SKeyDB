@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0029",
   "ownerAwakenerName": "Lily",
   "lineupToken": "xM",
-  "descriptionTemplate": "{Team Unique}: The wielder's Shield Generation and {Poison} Infliction +[StateArg1]%. Upon triggering {Death Resistance}, all Awakeners gain [StateArg2]% Temporary Crit. Rate and Crit. DMG.",
+  "descriptionTemplate": "{Team Unique}: The wielder's Shield Generation and {Poison} Infliction +[StateArg1]%. Upon triggering {Death Resistance}, all Awakeners gain [StateArg2]% Temporary Crit. Rate and Crit. DMG. If equipped by Lily, Affinity gained from investigations increases by [StateArg3]%. This Affinity bonus doubles during \"The Magic of Stories\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
@@ -29,6 +29,11 @@
     "StateArg2": {
       "kind": "scaling",
       "values": ["9", "11", "13", "15"],
+      "suffix": "%"
+    },
+    "StateArg3": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

@@ -17,7 +17,12 @@
   "acquisitionSource": "Clear Special Ops: Elworth's Returnee",
   "realm": "CARO",
   "lineupToken": "E",
-  "descriptionTemplate": "Choose an Awakener; draw 2 of their Command Cards.",
-  "descriptionArgs": {},
+  "descriptionTemplate": "Choose an Awakener; draw 2 of their Command Cards. Helot and Helot: Catena: Grant [Arg1] {plural:[Arg1]|stack|stacks} of {Temporary Enhance} to one {derived:Bloodthirsty Flail} and one {Shattering Strike} in hand.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "35"
+    }
+  },
   "lore": "The towering mountains of the frigid glacier devour the valiant warriors and mad beasts, covering the remnants of stories with pure white snow.\nBut when spring comes next year, faint signs of life will finally traverse the blizzard. The mountains have long prepared for this awakening."
 }

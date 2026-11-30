@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0345",
+  "name": "Swelling Chorus",
+  "route": {
+    "slug": "swelling-chorus",
+    "canonicalPath": "/database/relics/swelling-chorus"
+  },
+  "assets": {
+    "icon": "asset-relic-0345-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0613",
+  "rarity": "N",
+  "aliases": ["Sound of Triumph+"],
+  "descriptionTemplate": "When {overlay:Dimension Shuttle} is triggered, gain [Arg1] {plural:[Arg1]|stack|stacks} of {Tentacle Gathering}, and for Cards placed into {overlay:Ultra Space}, add the effect \"gain [Arg1] {plural:[Arg1]|stack|stacks} of {Tentacle Gathering}\".",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "3"
+    }
+  },
+  "lore": "It sounds the gathering, sounds the scattering, sounds victory—and sounds death.",
+  "variants": [
+    {
+      "id": "relic-variant-0613",
+      "name": "Swelling Chorus",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "When {overlay:Dimension Shuttle} is triggered, gain [Arg1] {plural:[Arg1]|stack|stacks} of {Tentacle Gathering}, and for Cards placed into {overlay:Ultra Space}, add the effect \"gain [Arg1] {plural:[Arg1]|stack|stacks} of {Tentacle Gathering}\".",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "3"
+        }
+      },
+      "lore": "It sounds the gathering, sounds the scattering, sounds victory—and sounds death.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-confluence",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0614",
+      "name": "Sound of Triumph+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "When {overlay:Dimension Shuttle} is triggered, gain [Arg1] {plural:[Arg1]|stack|stacks} of {Tentacle Gathering}, and for Cards placed into {overlay:Ultra Space}, add the effect \"gain [Arg1] {plural:[Arg1]|stack|stacks} of {Tentacle Gathering}\".",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "6"
+        }
+      },
+      "lore": "It sounds the gathering, sounds the scattering, sounds victory—and sounds death.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-confluence",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

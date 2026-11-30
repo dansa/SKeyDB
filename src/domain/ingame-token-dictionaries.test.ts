@@ -46,7 +46,7 @@ describe('buildIngameTokenDictionaries', () => {
 
     expect(result.awakeners.byIdToken.size).toBeGreaterThan(40)
     expect(result.wheels.byIdToken.size).toBeGreaterThan(100)
-    expect(result.covenants.byIdToken.size).toBe(21)
+    expect(result.covenants.byIdToken.size).toBe(24)
     expect(result.posses.byIdToken.size).toBe(57)
     expect(result.issues).toEqual([])
   })
@@ -59,6 +59,9 @@ describe('buildIngameTokenDictionaries', () => {
     expect(result.wheels.byIdToken.get('wheel-0128')).toBe('yh')
     expect(result.wheels.byIdToken.get('wheel-0170')).toBe('y2')
     expect(result.covenants.byIdToken.get('covenant-0020')).toBe('w')
+    expect(result.covenants.byIdToken.get('covenant-0022')).toBe('H')
+    expect(result.covenants.byIdToken.get('covenant-0023')).toBe('I')
+    expect(result.covenants.byIdToken.get('covenant-0024')).toBe('J')
     expect(result.posses.byIdToken.get('posse-0002')).toBe('h')
     expect(result.posses.byIdToken.get('posse-0052')).toBe('6')
     expect(result.posses.byIdToken.get('posse-0065')).toBe('xc')

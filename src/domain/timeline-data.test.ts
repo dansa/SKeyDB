@@ -57,7 +57,7 @@ describe('timeline data loading', () => {
     const raid = timelineEvents.find(({id}) => id === 'end-astral-sea-261207')
     expect(raid?.rewards?.[0]?.items).toContainEqual({name: 'Silver', amount: '×10,000'})
     expect(raid?.missions?.map(({standard}) => standard)).toEqual(
-      ['×50', '×50', '×50', '×100'].map((amount) => [{name: 'Silver', amount}]),
+      ['×100', '×100', '×100', '×200'].map((amount) => [{name: 'Silver', amount}]),
     )
     expect(
       raid?.missions?.map(({dropRoll}) => dropRoll?.map(({chancePercent}) => chancePercent)),
@@ -291,10 +291,10 @@ describe('timeline data loading', () => {
     })
   })
 
-  it('keeps the announced Gifts totals and distinguishes the three Term 41 reward tracks', () => {
+  it('keeps the 35-login Gifts totals and distinguishes the three Term 41 reward tracks', () => {
     const gifts = timelineEvents.find(({id}) => id === 'mythag-gifts-261130')
     expect(gifts?.rewards?.[0].items).toHaveLength(7)
-    expect(gifts?.rewards?.[1].items).toContainEqual({name: 'Ethereal Core', amount: '×6'})
+    expect(gifts?.rewards?.[1].items).toContainEqual({name: 'Ethereal Core', amount: '×10'})
     const curriculum = timelineEvents.find(({id}) => id === 'curriculum-261130')
     expect(curriculum?.rewards?.map(({price}) => price)).toEqual([
       'Free',
@@ -305,7 +305,7 @@ describe('timeline data loading', () => {
     const premium = curriculum?.rewards?.[2].items ?? []
     expect(premium.filter(({cosmetic}) => cosmetic === 'avatar')).toHaveLength(3)
     expect(premium.filter(({cosmetic}) => cosmetic === 'emote')).toHaveLength(3)
-    expect(premium.map(({name}) => name)).not.toContain('Origin of Time')
+    expect(premium).toContainEqual({name: 'Origin of Time', amount: '×1', itemId: 34703})
   })
 
   it('keeps legacy artwork only on entries without dedicated crops', () => {
@@ -632,7 +632,7 @@ describe('timeline data loading', () => {
     const event = timelineEvents.find(({id}) => id === 'ex-stellis-261130')
     const tiers = [
       [5000, ['Ultra Mapping: Astral Reign', 'Ultra Prophecy: Astral Reign']],
-      [10000, ['Caro Advent: Astral Reign', 'Caro Whisper: Astral Reign']],
+      [10000, ['Caro Birth: Astral Reign', 'Caro Whisper: Astral Reign']],
       [20000, ['Chaos Echo: Astral Reign', 'Chaos Experiment: Astral Reign']],
       [
         30000,
@@ -737,6 +737,13 @@ describe('timeline data loading', () => {
     ).toContain('Helot: Catena')
   })
 
+  it('lists the Godking trial on his banner without adding an event', () => {
+    const banner = timelineBanners.find(({id}) => id === 'godking-duo-261130')
+    expect(banner?.description).toContain('Lord of the Stars')
+    expect(banner?.description).toContain('40 Silver and 1 Luminous Core')
+    expect(timelineEvents.some(({title}) => title === 'Lord of the Stars')).toBe(false)
+  })
+
   it('loads two anniversary paid banners with four independent realm pools each', () => {
     const banners = timelineBanners.filter(({id}) => /^stars-bloom-.+-261130$/.test(id))
     expect(banners).toHaveLength(2)
@@ -748,6 +755,7 @@ describe('timeline data loading', () => {
       expect(banner).toMatchObject({
         type: 'premium',
         pricing: 'USD 29.99',
+        description: expect.stringContaining('Awakeners below max Psyche Surge'),
         startDate: '2026-11-30T01:00:00.000Z',
         endDate: '2027-01-04T01:00:00.000Z',
       })
@@ -777,7 +785,7 @@ describe('timeline data loading', () => {
     ['lucky-winner', 'Stakes of Wisdom'],
     ['heure-du-the', 'Private Afternoon'],
     ['blossom-court', 'Sakura Reveries'],
-  ])('loads the announced %s rerun rewards without carrying over missions', (series, wheel) => {
+  ])('loads the %s rerun rewards and eight missions', (series, wheel) => {
     const event = timelineEvents.find(({id}) => id === `${series}-261130`)
     expect(event).toMatchObject({
       rerun: true,
@@ -802,7 +810,8 @@ describe('timeline data loading', () => {
         },
       ],
     })
-    expect(event?.missions).toBeUndefined()
+    expect(event?.missions).toHaveLength(8)
+    expect(event?.missions?.every(({premium}) => !!premium?.length)).toBe(true)
   })
 
   it('loads the May Kaleido SSR pools with their limited Genesis entries', () => {

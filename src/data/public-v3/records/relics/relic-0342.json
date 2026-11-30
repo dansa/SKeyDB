@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0342",
+  "name": "Sinful Smelting",
+  "route": {
+    "slug": "sinful-smelting",
+    "canonicalPath": "/database/relics/sinful-smelting"
+  },
+  "assets": {
+    "icon": "asset-relic-0342-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 1,
+  "defaultVariantId": "relic-variant-0608",
+  "aliases": [],
+  "descriptionTemplate": "Max HP +[Arg1]%, Tentacle Limit +[Arg2]. At turn start, gain {Crimson Furnace} equal to [Arg3]% of lost HP, and generate [Arg4] {plural:[Arg4]|Tentacle|Tentacles}. Arithmetica Limit -[Arg5], Draw count at turn start -[Arg6].",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "10",
+      "suffix": "%"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "2"
+    },
+    "Arg3": {
+      "kind": "fixed",
+      "value": "5",
+      "suffix": "%"
+    },
+    "Arg4": {
+      "kind": "fixed",
+      "value": "1"
+    },
+    "Arg5": {
+      "kind": "fixed",
+      "value": "1"
+    },
+    "Arg6": {
+      "kind": "fixed",
+      "value": "1"
+    }
+  },
+  "lore": "So fragrant, so steaming hot.",
+  "variants": [
+    {
+      "id": "relic-variant-0608",
+      "name": "Sinful Smelting",
+      "label": "Astral Reign - Cursed",
+      "variantType": "STANDARD",
+      "tier": "Cursed",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "Max HP +[Arg1]%, Tentacle Limit +[Arg2]. At turn start, gain {Crimson Furnace} equal to [Arg3]% of lost HP, and generate [Arg4] {plural:[Arg4]|Tentacle|Tentacles}. Arithmetica Limit -[Arg5], Draw count at turn start -[Arg6].",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "10",
+          "suffix": "%"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "2"
+        },
+        "Arg3": {
+          "kind": "fixed",
+          "value": "5",
+          "suffix": "%"
+        },
+        "Arg4": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg5": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg6": {
+          "kind": "fixed",
+          "value": "1"
+        }
+      },
+      "lore": "So fragrant, so steaming hot.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-overflow",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

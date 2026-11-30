@@ -40,7 +40,13 @@
           "value": "3"
         }
       },
-      "lore": "\"It changed history.\""
+      "lore": "\"It changed history.\"",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0205",
@@ -56,7 +62,13 @@
           "value": "6"
         }
       },
-      "lore": "\"It changed history.\""
+      "lore": "\"It changed history.\"",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0560",

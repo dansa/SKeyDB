@@ -12,10 +12,12 @@
     "crystal": "asset-posse-0008-crystal",
     "badge": "asset-posse-0008-badge"
   },
+  "ownerAwakenerId": "awakener-0034",
+  "ownerAwakenerName": "Murphy",
   "acquisitionSource": "Clear Operation: Faded Legacy - Ch. 6 - Twisted Stars",
   "realm": "FADED_LEGACY",
   "lineupToken": "f",
-  "descriptionTemplate": "Grant all Awakeners [Arg1] Aliemus. Suffer a Delayed {Sacrifice} equal to 5% of your Max HP.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Grant all Awakeners [Arg1] Aliemus. Suffer a Delayed {Sacrifice} equal to 5% of your Max HP. Murphy: Draw 1 {Vortex Reversed}.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",

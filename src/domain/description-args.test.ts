@@ -185,6 +185,36 @@ describe('description-args', () => {
     ).toContain('dealing 60% {Tentacle DMG}.')
   })
 
+  it.each([
+    ['skill.tulu.strike', 'Arg4', 10, 24],
+    ['skill.tulu.abyss-order', 'Arg3', 30, 72],
+  ] as const)(
+    'uses a formula for %s when the preview has no Aliemus Regen',
+    async (id, key, rate, total) => {
+      const {descriptionArgs, descriptionTemplate} = await loadResolvedSkill(50, id)
+      const formula = `Aliemus Regen × ${String(rate)}%`
+
+      expect(resolveDescriptionArg(descriptionArgs[key], {stats: {ATK: '100'}})).toMatchObject({
+        totalValue: null,
+        formattedTotalValue: formula,
+      })
+      expect(resolveDescriptionTemplate(descriptionTemplate, descriptionArgs)).toContain(
+        `additional ${formula} {Tentacle DMG}`,
+      )
+      expect(
+        resolveDescriptionArg(descriptionArgs[key], {stats: {AliemusRegen: '2.4'}}),
+      ).toMatchObject({
+        formattedTotalValue: `${String(total)}%`,
+      })
+      expect(
+        resolveDescriptionArg(descriptionArgs[key], {stats: {AliemusRegen: '0'}}),
+      ).toMatchObject({
+        totalValue: 0,
+        formattedTotalValue: '0%',
+      })
+    },
+  )
+
   it('defaults ladder-backed percent effects to base scaling when substats enhance the base effect', async () => {
     const skill = await loadResolvedSkill(52, 'skill.wanda.necropolis-of-dreams')
 
@@ -197,10 +227,10 @@ describe('description-args', () => {
     })
 
     expect(resolvedArg.baseValue).toBe(54)
-    expect(resolvedArg.substatBonusValue).toBeCloseTo(8.1, 6)
-    expect(resolvedArg.totalValue).toBeCloseTo(62.1, 6)
-    expect(resolvedArg.formattedTotalValue).toBe('62.1% {ATK}')
-    expect(resolvedArg.absoluteValue).toBe(87)
+    expect(resolvedArg.substatBonusValue).toBeCloseTo(13.5, 6)
+    expect(resolvedArg.totalValue).toBeCloseTo(67.5, 6)
+    expect(resolvedArg.formattedTotalValue).toBe('67.5% {ATK}')
+    expect(resolvedArg.absoluteValue).toBe(95)
     expect(formatDescriptionArgProgression(skill.descriptionArgs.Arg2, {maxRank: 6})).toBe(
       '45% (+9%/Lv) {ATK}',
     )
@@ -213,7 +243,7 @@ describe('description-args', () => {
         },
       }),
     ).toBe(
-      'Lv1: 51.75% ATK = 73 (45% ATK × 115% from Damage Amplification)\nLv2: 62.1% ATK = 87 (54% ATK × 115% from Damage Amplification)',
+      'Lv1: 56.25% ATK = 79 (45% ATK × 125% from Damage Amplification)\nLv2: 67.5% ATK = 95 (54% ATK × 125% from Damage Amplification)',
     )
   })
 
@@ -553,13 +583,13 @@ describe('description-args', () => {
     ).toBe(
       [
         'Forbidden Lore Scaling',
-        'Base (Account Lv 75): Occult Research 3,579 × 4.5% = 162',
-        'Astral Reign: 42 Posses add +42% to Research → 229',
+        'Base (Account Lv 75): Occult Research 5,116 × 4.5% = 231',
+        'Archive Mark: 42 Posses add +51% to Research → 348',
       ].join('\n'),
     )
   })
 
-  it('shows the normal value first and Astral Reign value second for Forbidden Lore scaling', () => {
+  it('shows the normal value first and Archive Mark value second for Forbidden Lore scaling', () => {
     const arg: PublicDescriptionArg = {
       kind: 'computed',
       formulaKey: 'scaled',
@@ -582,7 +612,7 @@ describe('description-args', () => {
       [
         'Forbidden Lore Scaling',
         'Base (Account Lv 67): Esoteric Research 897 × 4% = 36',
-        'Astral Reign: 28 Posses add +28% to Research → 46',
+        'Archive Mark: 28 Posses add +28% to Research → 46',
       ].join('\n'),
     )
   })

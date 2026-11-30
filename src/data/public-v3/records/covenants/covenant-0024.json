@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 3,
+  "kind": "covenant",
+  "id": "covenant-0024",
+  "name": "Mare Cogitans",
+  "route": {
+    "slug": "mare-cogitans",
+    "canonicalPath": "/database/covenants/mare-cogitans"
+  },
+  "assets": {
+    "icon": "asset-covenant-0024-icon"
+  },
+  "acquisitionSource": "Purchase from Mythag Shop - D-Jewel Exchange. Clear Astral Reign Ch. 6 to unlock.",
+  "lineupToken": "J",
+  "setEffects": [
+    {
+      "set": 3,
+      "descriptionTemplate": "Crit. Rate +[Arg1]%",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "4.8",
+          "suffix": "%"
+        }
+      }
+    },
+    {
+      "set": 6,
+      "descriptionTemplate": "{Team Unique}. The wielder's fixed {Corrosion} +25%. {Turn Unique}: After the wielder inflicts {Corrosion}, inflict Temp. {STR▼} equal to 12% of the wielder's DEF on all enemies.",
+      "descriptionArgs": {}
+    }
+  ],
+  "lore": "The boundary between you and the alien thing gradually loses all meaning."
+}

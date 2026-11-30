@@ -14,7 +14,7 @@
   "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0202",
-  "rarity": "SSR",
+  "rarity": "SR",
   "aliases": [],
   "descriptionTemplate": "Hand Limit +3. Record the first 3 Non-Derived Command Cards played each turn, and at the start of the turn 3 turns later, reduce their Arithmetica Cost by 1 and add copies with {Exhaust} to hand.",
   "descriptionArgs": {},
@@ -27,7 +27,7 @@
       "variantType": "EVENT",
       "tier": "Special",
       "category": "EVENT",
-      "rarity": "SSR",
+      "rarity": "SR",
       "descriptionTemplate": "Hand Limit +3. Record the first 3 Non-Derived Command Cards played each turn, and at the start of the turn 3 turns later, reduce their Arithmetica Cost by 1 and add copies with {Exhaust} to hand.",
       "descriptionArgs": {},
       "lore": "Forever the wheel turns."

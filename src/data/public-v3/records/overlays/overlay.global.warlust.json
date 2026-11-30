@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.warlust",
+  "name": "Warlust",
+  "route": {
+    "slug": "warlust",
+    "canonicalPath": "/database/overlays/warlust"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "textColor": "misc",
+  "descriptionTemplate": "Can be consumed by {derived:Bone of Blades} to gain a buff. This state can accumulate up to 15 stacks.",
+  "descriptionArgs": {}
+}

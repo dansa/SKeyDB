@@ -32,7 +32,16 @@ function matchesRelicBrowseFilters(
   relic: Relic,
   activeCategory: Relic['categories'][number] | null,
   activeTier: Relic['variantTiers'][number] | null,
+  activeSet: string | null,
 ): boolean {
+  if (activeSet) {
+    return relic.variantCategoryTiers.some(
+      (facet) =>
+        facet.setIds?.includes(activeSet) &&
+        (!activeCategory || facet.category === activeCategory) &&
+        (!activeTier || facet.tier === activeTier),
+    )
+  }
   if (activeCategory && activeTier) {
     return relic.variantCategoryTiers.some(
       (facet) => facet.category === activeCategory && facet.tier === activeTier,
@@ -64,7 +73,9 @@ export function buildRelicDatabaseViewResult(
   const activeTier = state.tierFilter === 'ALL' ? null : getRelicTierValue(state.tierFilter)
   const filtered = searchResults.flatMap((result) => {
     const relic = result.entity
-    return matchesRelicBrowseFilters(relic, activeCategory, activeTier) ? [relic] : []
+    return matchesRelicBrowseFilters(relic, activeCategory, activeTier, state.setFilter)
+      ? [relic]
+      : []
   })
 
   const sorted = filtered.toSorted((left, right) => {

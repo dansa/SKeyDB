@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 3,
+  "kind": "covenant",
+  "id": "covenant-0023",
+  "name": "Doom Recurring",
+  "route": {
+    "slug": "doom-recurring",
+    "canonicalPath": "/database/covenants/doom-recurring"
+  },
+  "assets": {
+    "icon": "asset-covenant-0023-icon"
+  },
+  "acquisitionSource": "Purchase from Mythag Shop - Lightless Exchange. Clear Astral Reign Ch. 5 to unlock.",
+  "lineupToken": "I",
+  "setEffects": [
+    {
+      "set": 3,
+      "descriptionTemplate": "{Death Resistance} +[Arg1]%",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "16.8",
+          "suffix": "%"
+        }
+      }
+    },
+    {
+      "set": 6,
+      "descriptionTemplate": "{Team Unique}. The wielder's {Pursuit} Base DMG is increased by 25%. Each time the wielder performs {Pursuit}, Temporary DMG Amplification increases by +10%, stacking up to 5 times.",
+      "descriptionArgs": {}
+    }
+  ],
+  "lore": "Hold your breath. Pray that before the unavoidable end, you may escape one more time."
+}

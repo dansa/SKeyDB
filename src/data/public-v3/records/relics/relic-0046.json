@@ -34,7 +34,7 @@
     },
     "Arg4": {
       "kind": "fixed",
-      "value": "5",
+      "value": "15",
       "suffix": "%"
     }
   },
@@ -65,7 +65,7 @@
         },
         "Arg4": {
           "kind": "fixed",
-          "value": "5",
+          "value": "15",
           "suffix": "%"
         }
       }

@@ -14,7 +14,7 @@
   "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0348",
-  "rarity": "SSR",
+  "rarity": "SR",
   "aliases": [],
   "descriptionTemplate": "Hand Limit +2, Draw +2. \"Clear Memory\" starts at 5 stacks. Playing marked cards changes the \"Clear Memory\". When \"Clear Memory\" is below 5, each reduction by 1 increases Final DMG by 10%, reduces Shield and HP Recovery by 5%; when above 5, each increase by 1 boosts Shield and HP Recovery by 5%, reduces Final DMG by 10%.",
   "descriptionArgs": {},
@@ -27,7 +27,7 @@
       "variantType": "EVENT",
       "tier": "Special",
       "category": "EVENT",
-      "rarity": "SSR",
+      "rarity": "SR",
       "descriptionTemplate": "Hand Limit +2, Draw +2. \"Clear Memory\" starts at 5 stacks. Playing marked cards changes the \"Clear Memory\". When \"Clear Memory\" is below 5, each reduction by 1 increases Final DMG by 10%, reduces Shield and HP Recovery by 5%; when above 5, each increase by 1 boosts Shield and HP Recovery by 5%, reduces Final DMG by 10%.",
       "descriptionArgs": {},
       "lore": "\"Come, listen to me.\"\n\"Let me transform your memories and dreams.\"\n\"Into an incredibly delicious dessert.\""

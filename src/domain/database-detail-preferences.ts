@@ -10,6 +10,11 @@ import {type AwakenerFullRecord} from './awakeners-full'
 import {DEFAULT_DATABASE_AWAKENER_TAB, type DatabaseAwakenerVisibleTab} from './database-paths'
 import {clampAccountLevel} from './gameplay-math-metadata'
 import {
+  DEFAULT_POSSE_PREVIEW,
+  normalizePossePreviewRealmMastery,
+  type PossePreviewSettings,
+} from './posse-preview'
+import {
   getBrowserLocalStorage,
   safeStorageRead,
   safeStorageWrite,
@@ -56,12 +61,14 @@ export interface DatabaseDetailPreferences {
   shared: DatabaseDetailSharedPreferences
   awakener: DatabaseAwakenerDetailPreferences
   wheel: DatabaseWheelDetailPreferences
+  posse: PossePreviewSettings
 }
 
 export interface DatabaseDetailPreferencesPatch {
   shared?: Partial<DatabaseDetailSharedPreferences>
   awakener?: Partial<DatabaseAwakenerDetailPreferences>
   wheel?: Partial<DatabaseWheelDetailPreferences>
+  posse?: Partial<PossePreviewSettings>
 }
 
 export interface DatabaseDetailPreferencesPersistenceAdapter {
@@ -141,12 +148,21 @@ const databaseDetailPreferencesSchema = z.object({
     DEFAULT_DATABASE_DETAIL_AWAKENER_PREFERENCES,
   ),
   wheel: databaseDetailWheelPreferencesSchema.default(DEFAULT_DATABASE_DETAIL_WHEEL_PREFERENCES),
+  posse: z
+    .object({
+      primordiaChaos: z.boolean().default(false).catch(false),
+      pureRealm: z.boolean().default(false).catch(false),
+      realmMastery: z.number().default(0).catch(0),
+    })
+    .default(DEFAULT_POSSE_PREVIEW)
+    .catch(DEFAULT_POSSE_PREVIEW),
 })
 
 export const DEFAULT_DATABASE_DETAIL_PREFERENCES: DatabaseDetailPreferences = {
   shared: DEFAULT_DATABASE_DETAIL_SHARED_PREFERENCES,
   awakener: DEFAULT_DATABASE_DETAIL_AWAKENER_PREFERENCES,
   wheel: DEFAULT_DATABASE_DETAIL_WHEEL_PREFERENCES,
+  posse: DEFAULT_POSSE_PREVIEW,
 }
 
 function extractLegacyPreferences(input: Record<string, unknown>) {
@@ -172,7 +188,7 @@ function extractLegacyPreferences(input: Record<string, unknown>) {
 export function normalizeDatabaseDetailPreferences(input: unknown = {}): DatabaseDetailPreferences {
   const rawInput = typeof input === 'object' && input ? (input as Record<string, unknown>) : {}
   const parsed = databaseDetailPreferencesSchema.parse(
-    'shared' in rawInput || 'awakener' in rawInput || 'wheel' in rawInput
+    'shared' in rawInput || 'awakener' in rawInput || 'wheel' in rawInput || 'posse' in rawInput
       ? rawInput
       : extractLegacyPreferences(rawInput),
   )
@@ -192,6 +208,10 @@ export function normalizeDatabaseDetailPreferences(input: unknown = {}): Databas
     wheel: {
       defaultEnhanceLevel: clampWheelEnhanceLevel(parsed.wheel.defaultEnhanceLevel),
       expandLoreByDefault: parsed.wheel.expandLoreByDefault,
+    },
+    posse: {
+      ...parsed.posse,
+      realmMastery: normalizePossePreviewRealmMastery(parsed.posse.realmMastery),
     },
   }
 }
@@ -213,6 +233,10 @@ export function mergeDatabaseDetailPreferences(
     wheel: {
       ...current.wheel,
       ...(next.wheel ?? {}),
+    },
+    posse: {
+      ...current.posse,
+      ...next.posse,
     },
   })
 }

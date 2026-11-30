@@ -11,7 +11,7 @@
   "slot": "Strike",
   "cardFamily": "command",
   "cardTypes": ["strike"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG. Tulu: Godking gains [Energy:Arg2] Aliemus.\n{Resonance 3}: Apply {Vulnerable} to all enemies for [Arg3] turn.",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG. Tulu: Godking gains [Energy:Arg2] Aliemus.\n{Resonance 3}: Inflict [Arg3] {plural:[Arg3]|turn|turns} of {Vulnerable} on all enemies.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -42,5 +42,6 @@
     }
   ],
   "cost": "2",
+  "lore": "The stars keep each to its own course, yet they answer only to His decree.",
   "ownerAwakenerName": "Tulu: Godking"
 }

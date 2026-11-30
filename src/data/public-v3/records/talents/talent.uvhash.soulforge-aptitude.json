@@ -10,7 +10,7 @@
   "ownerAwakenerId": "awakener-0051",
   "family": "soulforge_aptitude",
   "maxLevel": 10,
-  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nThe first [Arg3] {Screech, Blood!} cards played each turn do not add {Arithmetica Harmony}. Uvhash's Base DMG +[Arg4]%, and the effect doubles when HP is below 25%.",
+  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nThe first [Arg3] {plural:[Arg3]|“Screech, Blood!” card|“Screech, Blood!” cards} played each turn do not add {Arithmetica Harmony}. Uvhash's Base DMG +[Arg4]%, and the effect doubles when HP is below 25%.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "linear",

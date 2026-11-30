@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.pickman.constructed-imagery",
+  "name": "Constructed Imagery",
+  "route": {
+    "slug": "constructed-imagery",
+    "canonicalPath": "/database/awakeners/pickman/overlays/constructed-imagery"
+  },
+  "overlayType": "mechanic",
+  "ownerAwakenerId": "awakener-0040",
+  "aliases": [],
+  "textColor": "misc",
+  "descriptionTemplate": "All eight Imagery cards have {Exhaust}.\nSun: Gain 2 Arithmetica.\nStars: Draw 3 cards.\nSpring: All Awakeners gain 10 Aliemus.\nVerse: Gain 150 temporary Realm Mastery.\nButterfly: Add a Command Card of your choice from the Draw Pile to your hand and reduce its Arithmetica cost by 1.\nCloud: Gain 500 Keyflare.\nBouquet: Apply {Weakness} to all enemies for 2 turns.\nCat: Apply {Vulnerable} to all enemies for 2 turns.",
+  "descriptionArgs": {},
+  "ownerAwakenerName": "Pickman"
+}

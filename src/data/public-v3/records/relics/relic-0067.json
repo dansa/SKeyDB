@@ -121,7 +121,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, choose 3 cards to grant them \"{Aftershock}: Draw a card and gain [Arg3] Temporary {STR}\". At the start of the turn, draw 2 cards with {Aftershock}, all {Aftershock} effects trigger an additional time. After triggering {Aftershock} 10 times, put 1 {Echoes of Lost Shadows} into hand.",
+      "descriptionTemplate": "At battle start, choose 3 cards to grant them \"{Aftershock}: Draw a card and gain [Arg3] Temporary {STR}\". At turn start, draw 2 cards with {Aftershock}, all {Aftershock} effects trigger an additional time. After triggering {Aftershock} 10 times, put 1 {Echoes of Lost Shadows} into hand.",
       "descriptionArgs": {
         "Arg3": {
           "kind": "computed",

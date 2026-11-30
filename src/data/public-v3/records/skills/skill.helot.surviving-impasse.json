@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "[{Devour}: Draw [Arg1] \"Strike\" cards, Temporary Hand Limit +2, increase the Base DMG of Helot's \"Strike\" by [Arg3]% for this battle.] Dispel self {Weakness} and Temporary {STR▼} debuffs. In this turn, \"Strike\" Final DMG +[Arg2]%, Helot's DMG output +[Arg4]%.",
+  "descriptionTemplate": "[{Devour}: Draw [Arg1] {plural:[Arg1]|“Strike” card|“Strike” cards}, increase the Temporary Hand Limit by 2, and increase Helot's \"Strike\" Base DMG by [Arg3]% for this battle.] Dispel your own {Weakness} and non-permanent {STR▼} reduction States. This turn, increase the Final DMG dealt by \"Strike\" by [Arg2]%, increase Helot's Final DMG by [Arg4]%, and increase it by an additional [Float:Arg6]% for each stack of {Crimson Frenzy}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -24,18 +24,23 @@
     },
     "Arg3": {
       "kind": "fixed",
-      "value": "10",
+      "value": "15",
       "suffix": "%"
     },
     "Arg4": {
       "kind": "fixed",
-      "value": "0",
+      "value": "15",
       "suffix": "%",
       "substatBonus": {
         "substat": "DamageAmplification",
-        "multiplier": "0.3",
+        "multiplier": "0.6",
         "mode": "additive"
       }
+    },
+    "Arg6": {
+      "kind": "fixed",
+      "value": "0.6",
+      "suffix": "%"
     }
   },
   "cardKeywords": [],

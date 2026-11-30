@@ -48,7 +48,13 @@
           "value": "5"
         }
       },
-      "lore": "A species that is difficult to identify."
+      "lore": "A species that is difficult to identify.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-dominion-damage",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0225",

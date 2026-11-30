@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.spiral",
+  "name": "Spiral",
+  "route": {
+    "slug": "spiral",
+    "canonicalPath": "/database/derived-skills/spiral"
+  },
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "{Seal} an Awakener currently in {Transcendence} for 1 turn. Choose another Awakener to gain [Energy:Arg1] Aliemus and {Transcendence}.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "100"
+    }
+  },
+  "cardKeywords": [
+    {
+      "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.exhaust"
+    }
+  ],
+  "cost": "0"
+}

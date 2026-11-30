@@ -10,7 +10,7 @@
   "assets": {
     "icon": "asset-covenant-0016-icon"
   },
-  "acquisitionSource": "Purchase from Mythag Shop - Investigation Exchange",
+  "acquisitionSource": "Purchase from Mythag Shop - Investigation Exchange. Clear Astral Reign Ch. 3 to unlock.",
   "lineupToken": "p",
   "setEffects": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "set": 6,
-      "descriptionTemplate": "{Team Unique}. If {Annihilation} is unleashed and the Tentacle Stance is switched within 1 turn, the wielder's Shield, HP Recovery, and Final DMG +25% this turn, 3-turn cooldown.",
+      "descriptionTemplate": "{Team Unique}: If you use {Annihilation} and switch Tentacle Stance in the same turn, the wielder gains +25% Shield and HP Recovery and +35% Final DMG this turn. 3-turn cooldown.",
       "descriptionArgs": {}
     }
   ],

@@ -1,12 +1,14 @@
-import {useState} from 'react'
+import {Suspense, useState} from 'react'
 
-import {fireEvent, render, screen} from '@testing-library/react'
+import {fireEvent, render, screen, within} from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import {MemoryRouter} from 'react-router'
 import {beforeEach, describe, expect, it, vi} from 'vitest'
 
+import * as recordRepository from '@/data-access/public-data/recordRepository'
 import {getRelicById, loadRelicRecordById} from '@/domain/relics'
 
+import {createDatabaseDetailCatalogLookup, dbDetailRegistry} from '../detail/dbDetailRegistry'
 import {buildRelicVariantLabels, getRelicVariantMetadataLabels} from './relic-database-presentation'
 import {RelicDetailModal} from './RelicDetailModal'
 
@@ -34,6 +36,51 @@ describe('RelicDetailModal', () => {
     expect(getRelicVariantMetadataLabels({category: 'EVENT', variantType: 'EVENT'})).toEqual([
       'Event',
     ])
+  })
+
+  it('opens the owner form reference from Godking’s Dimensional Image', async () => {
+    const item = getRelicById('relic-0352')
+    const fullData = await dbDetailRegistry.relic.loadRecord('relic-0352')
+    if (!item || !fullData) throw new Error('Missing Godking Dimensional Image')
+    const user = userEvent.setup()
+    const lookup = createDatabaseDetailCatalogLookup({
+      awakeners: [],
+      orisons: [],
+      relics: [item],
+      wheels: [],
+    })
+    render(
+      <MemoryRouter>
+        <Suspense fallback={null}>
+          {dbDetailRegistry.relic.render({
+            item: {kind: 'relic', item},
+            lookup,
+            navigation: null,
+            navigationPort: {close: vi.fn(), select: vi.fn(), updateState: vi.fn()},
+            record: fullData,
+          })}
+        </Suspense>
+      </MemoryRouter>,
+    )
+    await user.click(await screen.findByRole('button', {name: 'Stars Surge'}, {timeout: 3000}))
+    const details = await screen.findByRole(
+      'dialog',
+      {name: 'Database reference details'},
+      {timeout: 3000},
+    )
+    expect(within(details).getByText('Stars Surge')).toBeInTheDocument()
+    expect(details).toHaveTextContent('Base attack')
+  })
+
+  it('loads an ordinary owned relic without fetching the owner record', async () => {
+    const loadRecord = vi.spyOn(recordRepository, 'loadPublicRecord')
+    try {
+      const record = await dbDetailRegistry.relic.loadRecord('relic-0001')
+      expect(record?.ownerAwakenerId).toBe('awakener-0001')
+      expect(loadRecord).not.toHaveBeenCalledWith('awakeners', 'awakener-0001')
+    } finally {
+      loadRecord.mockRestore()
+    }
   })
 
   it('adds honest ordinals when a family repeats variant labels', async () => {
@@ -79,6 +126,52 @@ describe('RelicDetailModal', () => {
       fullData.defaultVariantId,
     )
     expect(onRelicVariantChange).not.toHaveBeenCalled()
+  })
+
+  it('shows both set bonuses and updates the contribution for the forged variant', async () => {
+    const {fullData, item} = await loadFixture('relic-0330')
+    const forgedVariant = fullData.variants.find((variant) => variant.tier === 'Gold')
+    expect(fullData.variants).toHaveLength(2)
+    if (!forgedVariant) throw new Error('Missing forged Blooming Hour variant')
+
+    const modal = (selectedVariantId?: string) => (
+      <MemoryRouter>
+        <RelicDetailModal
+          fullData={fullData}
+          item={item}
+          onClose={vi.fn()}
+          selectedVariantId={selectedVariantId}
+        />
+      </MemoryRouter>
+    )
+    const view = render(modal())
+    expect(screen.getByText('Intertwine', {exact: true})).toBeVisible()
+    expect(screen.getByRole('heading', {name: 'Relic Set: Intertwine'})).toBeVisible()
+    expect(screen.getByText('This variant contributes 1 point.')).toBeVisible()
+    expect(screen.getByText('3 points', {selector: 'dt'})).toBeVisible()
+    expect(screen.getByText('6 points', {selector: 'dt'})).toBeVisible()
+
+    view.rerender(modal(forgedVariant.id))
+    expect(screen.getByText('This variant contributes 2 points.')).toBeVisible()
+  })
+
+  it('keeps the Rail IV Camera in the family and renders its censored name as glyphs', async () => {
+    setModalViewport(390)
+    const {fullData, item} = await loadFixture('relic-0200')
+    expect(fullData.variants).toHaveLength(4)
+    render(
+      <MemoryRouter>
+        <RelicDetailModal
+          fullData={fullData}
+          item={item}
+          onClose={vi.fn()}
+          selectedVariantId='relic-variant-0625'
+        />
+      </MemoryRouter>,
+    )
+    expect(screen.getByRole('option', {name: 'Rail Difficulty IV'})).toBeInTheDocument()
+    expect(screen.getAllByRole('img', {name: 'Redacted lore text'}).length).toBeGreaterThan(0)
+    expect(screen.queryByText(/@4 Camera/)).not.toBeInTheDocument()
   })
 
   it('falls back to non-empty family Effect and Lore when variant fields are blank', async () => {

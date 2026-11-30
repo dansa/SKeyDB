@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Special Ops: Rose's Abode",
   "realm": "ULTRA",
   "lineupToken": "A",
-  "descriptionTemplate": "Choose one of four {Poetry Pages} that haven't been chosen; reset after all {Poems} have been chosen.",
+  "descriptionTemplate": "Choose one of four {Poetry Pages} that haven't been chosen; reset after all {Poetry Pages} have been chosen. Horla: Trigger one additional page based on her {Emotion}: Moon's Anthem for {Anger}, Rain's Dirge for Sorrow, Floral Hymn for Joy, or Wind's Psalm for {Fear}.",
   "descriptionArgs": {},
   "lore": "Pray, accept my poem, this offering of spring to the garden.\nIn our desolate lives, the roses dwell in deep red."
 }

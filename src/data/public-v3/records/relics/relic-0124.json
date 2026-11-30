@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0159",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "Relic Capacity +1. In the first five turns of battle, gain a Relic at turn start, including \"{Crimson Brooch}, {Filigree Agate}, {SOS Signal}, {Omen {Ritual} Bird}, Chrono Pendulum: Trance\".",
+  "descriptionTemplate": "Relic Capacity +1. In the first five turns of battle, gain a Relic at turn start, including \"{Crimson Brooch}, {Filigree Agate}, {SOS Signal}, {Omen Ritual Bird}, Chrono Pendulum: Trance\".",
   "descriptionArgs": {},
   "lore": "It is said that Lemuria fell into these waters. Who can resist the temptation to explore the secrets of shipwreck treasures?",
   "variants": [
@@ -28,7 +28,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "Relic Capacity +1. In the first five turns of battle, gain a Relic at turn start, including \"{Crimson Brooch}, {Filigree Agate}, {SOS Signal}, {Omen {Ritual} Bird}, Chrono Pendulum: Trance\".",
+      "descriptionTemplate": "Relic Capacity +1. In the first five turns of battle, gain a Relic at turn start, including \"{Crimson Brooch}, {Filigree Agate}, {SOS Signal}, {Omen Ritual Bird}, Chrono Pendulum: Trance\".",
       "descriptionArgs": {},
       "lore": "It is said that Lemuria fell into these waters. Who can resist the temptation to explore the secrets of shipwreck treasures?"
     },

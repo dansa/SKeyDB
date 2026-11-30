@@ -14,7 +14,7 @@
   "variantCount": 2,
   "defaultVariantId": "orison-variant-0013",
   "aliases": [],
-  "descriptionTemplate": "The engraved card gains {Exhaust} and {Innate}. When played, takes effect [Arg1] additional {plural:[Arg1]|time|times}, and you receive [Arg2] Black Sigils.",
+  "descriptionTemplate": "The engraved card gains {Exhaust} and {Innate}. When played, takes effect [Arg1] {plural:[Arg1]|additional time|additional times}, and you receive [Arg2] {plural:[Arg2]|Black Sigil|Black Sigils}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -30,7 +30,7 @@
       "id": "orison-variant-0013",
       "name": "Echo",
       "tier": "Common",
-      "descriptionTemplate": "The engraved card gains {Exhaust} and {Innate}. When played, takes effect [Arg1] additional {plural:[Arg1]|time|times}, and you receive [Arg2] Black Sigils.",
+      "descriptionTemplate": "The engraved card gains {Exhaust} and {Innate}. When played, takes effect [Arg1] {plural:[Arg1]|additional time|additional times}, and you receive [Arg2] {plural:[Arg2]|Black Sigil|Black Sigils}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -50,7 +50,7 @@
       "id": "orison-variant-0014",
       "name": "Adv. Echo",
       "tier": "Advanced",
-      "descriptionTemplate": "The engraved card gains {Exhaust} and {Innate}. When played, takes effect [Arg1] additional {plural:[Arg1]|time|times}, and you receive [Arg2] Black Sigils.",
+      "descriptionTemplate": "The engraved card gains {Exhaust} and {Innate}. When played, takes effect [Arg1] {plural:[Arg1]|additional time|additional times}, and you receive [Arg2] {plural:[Arg2]|Black Sigil|Black Sigils}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

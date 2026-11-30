@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0029",
   "slot": "AbsoluteAxiom",
-  "descriptionTemplate": "{Rouse} {Slime Convergence} is enhanced: after Exalt, each attack taken this turn make the next {Strike to Protect} consumes and converts 40% more {Endure} stacks into effect. This effect stacks up to 5.",
+  "descriptionTemplate": "{Rouse} {Slime Convergence} is enhanced. Gain 50% more Shield from {Undying Flower Upon Slime}. After using it, each attack taken this turn increases the effect of {Endure} consumed by the next {Strike to Protect} by 40%, up to 5 stacks.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Lily"
 }

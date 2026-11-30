@@ -17,7 +17,7 @@
   "realm": "NEUTRAL",
   "mainstatKey": "KEYFLARE_REGEN",
   "lineupToken": "yQ",
-  "descriptionTemplate": "{Team Unique}: If the wielder is the Awakener \"Ramona: Timeworn,\" the Affinity gained by other Awakeners upon completing the stage +[StateArg1]%, but the wielder does not gain any Affinity.",
+  "descriptionTemplate": "{Team Unique}: If the wielder is \"Ramona: Timeworn\" the Affinity gained by other Awakeners from investigations +[StateArg1]%, but the wielder does not gain any Affinity.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "fixed",

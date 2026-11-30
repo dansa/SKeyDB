@@ -1,5 +1,7 @@
 import {useCallback, useEffect, useRef, useState} from 'react'
 
+import {GameLoreMarkupText} from '@/ui/game-content/GameLoreMarkupText'
+
 import {buildRelicVariantLabels} from './relic-database-presentation'
 import {scrollRelicVariantIntoView} from './relic-variant-scroll'
 
@@ -87,7 +89,7 @@ export function DatabaseFamilyVariantRail({
                     <span
                       className={`mt-0.5 block truncate text-[0.64rem] ${selected ? 'text-amber-100/55' : 'text-slate-500'}`}
                     >
-                      {variant.name}
+                      <GameLoreMarkupText text={variant.name} />
                     </span>
                   ) : null}
                 </span>

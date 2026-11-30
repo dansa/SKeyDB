@@ -19,11 +19,16 @@
   "ownerAwakenerId": "awakener-0060",
   "ownerAwakenerName": "Caraboo",
   "lineupToken": "yv",
-  "descriptionTemplate": "{Team Unique}: After the wielder plays a Command Card that inflicts {Weakness}, their next Command Card Base Shield +[StateArg1]%.",
+  "descriptionTemplate": "{Team Unique}: After the wielder plays a Command Card that inflicts {Weakness}, their next Command Card Base Shield +[StateArg1]%. If equipped by Caraboo, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"New Moon and Deep Snow\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["22", "28", "34", "40"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

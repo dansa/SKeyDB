@@ -15,7 +15,7 @@
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0540",
   "aliases": [],
-  "descriptionTemplate": "At turn start, draw [Arg1] less cards. Gain 1 Arithmetica for each card played with Arithmetica Cost >= [Arg2], triggering up to [Arg3] {plural:[Arg3]|time|times} per turn.",
+  "descriptionTemplate": "At turn start, draw [Arg1] {plural:[Arg1]|less card|less cards}. Gain 1 Arithmetica for each card played with Arithmetica Cost >= [Arg2], triggering up to [Arg3] {plural:[Arg3]|time|times} per turn.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -39,7 +39,7 @@
       "variantType": "STANDARD",
       "tier": "Cursed",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "At turn start, draw [Arg1] less cards. Gain 1 Arithmetica for each card played with Arithmetica Cost >= [Arg2], triggering up to [Arg3] {plural:[Arg3]|time|times} per turn.",
+      "descriptionTemplate": "At turn start, draw [Arg1] {plural:[Arg1]|less card|less cards}. Gain 1 Arithmetica for each card played with Arithmetica Cost >= [Arg2], triggering up to [Arg3] {plural:[Arg3]|time|times} per turn.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -54,7 +54,13 @@
           "value": "3"
         }
       },
-      "lore": "Ding-a-ling, ding-a-ling, the baby is weeping;\nDing-a-ling, ding-a-ling, the infant is shrieking.\nDing-a-ling, ding-a-ling, the child is wailing;\nDing-a-ling, ding-a-ling, it hungers, you see."
+      "lore": "Ding-a-ling, ding-a-ling, the baby is weeping;\nDing-a-ling, ding-a-ling, the infant is shrieking.\nDing-a-ling, ding-a-ling, the child is wailing;\nDing-a-ling, ding-a-ling, it hungers, you see.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-blood-sacrifice",
+          "points": 2
+        }
+      ]
     }
   ]
 }

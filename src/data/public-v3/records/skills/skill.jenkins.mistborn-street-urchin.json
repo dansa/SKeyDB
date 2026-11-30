@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "Place [Arg1] additional {Exhaust} {Get 'em! Brown!} into hand with an Arithmetica Cost of 0. Temporary Crit. DMG +[Arg2]%.",
+  "descriptionTemplate": "Place [Arg1] additional {Exhaust} \"{skill:skill.jenkins.get-em-brown|Get 'em, Brown!}\" into hand with an Arithmetica Cost of 0. Temporary Crit. DMG +[Arg2]%.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",

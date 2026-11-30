@@ -14,7 +14,7 @@
   "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0583",
-  "rarity": "SSR",
+  "rarity": "SR",
   "aliases": [],
   "descriptionTemplate": "At turn start and after releasing Exalt, gain 1 stack of {Sprint}. After every 2 Posses unleashed, convert {Sprint} into {Rush Headlong}. When {Rush Headlong} reaches 16 stacks for the first time, remove {Rush Headlong} and gain {Charge unto Glory}.",
   "descriptionArgs": {},
@@ -27,7 +27,7 @@
       "variantType": "EVENT",
       "tier": "Special",
       "category": "EVENT",
-      "rarity": "SSR",
+      "rarity": "SR",
       "descriptionTemplate": "At turn start and after releasing Exalt, gain 1 stack of {Sprint}. After every 2 Posses unleashed, convert {Sprint} into {Rush Headlong}. When {Rush Headlong} reaches 16 stacks for the first time, remove {Rush Headlong} and gain {Charge unto Glory}.",
       "descriptionArgs": {},
       "lore": "A symbol of knighthood, gilded in gold and bestowed by the king. Yet as a mere squire, he was granted only a pair of silver spurs. As for the gilded promise... that hope was severed long ago."

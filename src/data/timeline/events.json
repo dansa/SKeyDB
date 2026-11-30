@@ -3,7 +3,7 @@
     "id": "mythag-gifts-261130",
     "title": "Gifts from Mythag",
     "category": "login",
-    "description": "Daily login rewards include 10 Luminous Cores and 6 Ethereal Cores.\nRewards unlock in order as you log in. Login days don't have to be consecutive.",
+    "description": "Daily login rewards include 10 Luminous Cores and 10 Ethereal Cores.\nRewards unlock in order as you log in. Login days don't have to be consecutive.",
     "startDate": "2026/11/30 09:00",
     "endDate": "2027/01/04 09:00",
     "artVariants": {
@@ -46,27 +46,31 @@
         ]
       },
       {
-        "title": "Total across logins 8–28",
+        "title": "Total across logins 8–35",
         "items": [
           {
             "name": "Ethereal Core",
-            "amount": "×6"
+            "amount": "×10"
           },
           {
             "name": "Token of Concord",
-            "amount": "×1"
+            "amount": "×2"
           },
           {
             "name": "Remembrance Quill",
-            "amount": "×60"
+            "amount": "×100"
           },
           {
             "name": "Thousand Faces Seal",
-            "amount": "×600"
+            "amount": "×1,000"
+          },
+          {
+            "name": "Investigation Badge",
+            "amount": "×3,000"
           },
           {
             "name": "Rose Scrip",
-            "amount": "×270,000"
+            "amount": "×750,000"
           }
         ]
       }
@@ -238,6 +242,11 @@
             "cosmetic": "emote"
           },
           {
+            "name": "Origin of Time",
+            "amount": "×1",
+            "itemId": 34703
+          },
+          {
             "name": "Special Potion Supply",
             "amount": "×10"
           }
@@ -293,6 +302,176 @@
           }
         ]
       }
+    ],
+    "missions": [
+      {
+        "label": "Log in once",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×3"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×6"
+          },
+          {
+            "name": "Stakes of Wisdom",
+            "amount": "×1"
+          }
+        ]
+      },
+      {
+        "label": "Send an emote in a Traphase match",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×3"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×6"
+          },
+          {
+            "name": "Stakes of Wisdom",
+            "amount": "×1"
+          }
+        ]
+      },
+      {
+        "label": "View Traphase stats once",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×3"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×6"
+          },
+          {
+            "name": "Stakes of Wisdom",
+            "amount": "×1"
+          }
+        ]
+      },
+      {
+        "label": "Spectate one Traphase match",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×3"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×6"
+          },
+          {
+            "name": "Stakes of Wisdom",
+            "amount": "×1"
+          }
+        ]
+      },
+      {
+        "label": "Play one Traphase All Pick or Draft Pick match",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×4"
+          },
+          {
+            "name": "Stakes of Wisdom",
+            "amount": "×1"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×8"
+          },
+          {
+            "name": "Stakes of Wisdom",
+            "amount": "×2"
+          }
+        ]
+      },
+      {
+        "label": "Clear a Traphase All Pick or Draft Pick Seasonal Mission",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×4"
+          },
+          {
+            "name": "Stakes of Wisdom",
+            "amount": "×1"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×8"
+          },
+          {
+            "name": "Stakes of Wisdom",
+            "amount": "×2"
+          }
+        ]
+      },
+      {
+        "label": "Earn 150 Training Points in D-Effect Zone",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×5"
+          },
+          {
+            "name": "Stakes of Wisdom",
+            "amount": "×1"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×10"
+          },
+          {
+            "name": "Stakes of Wisdom",
+            "amount": "×2"
+          }
+        ]
+      },
+      {
+        "label": "Awaken 50 times",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×5"
+          },
+          {
+            "name": "Stakes of Wisdom",
+            "amount": "×1"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×10"
+          },
+          {
+            "name": "Stakes of Wisdom",
+            "amount": "×2"
+          }
+        ]
+      }
     ]
   },
   {
@@ -343,6 +522,176 @@
           }
         ]
       }
+    ],
+    "missions": [
+      {
+        "label": "Log in once",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×3"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×6"
+          },
+          {
+            "name": "Private Afternoon",
+            "amount": "×1"
+          }
+        ]
+      },
+      {
+        "label": "Like fellow Keepers 3 times",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×3"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×6"
+          },
+          {
+            "name": "Private Afternoon",
+            "amount": "×1"
+          }
+        ]
+      },
+      {
+        "label": "Clear Arcane Dominion once",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×3"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×6"
+          },
+          {
+            "name": "Private Afternoon",
+            "amount": "×1"
+          }
+        ]
+      },
+      {
+        "label": "Start Companionship once",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×3"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×6"
+          },
+          {
+            "name": "Private Afternoon",
+            "amount": "×1"
+          }
+        ]
+      },
+      {
+        "label": "Clear P-Dive: Astral Reign once",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×4"
+          },
+          {
+            "name": "Private Afternoon",
+            "amount": "×1"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×8"
+          },
+          {
+            "name": "Private Afternoon",
+            "amount": "×2"
+          }
+        ]
+      },
+      {
+        "label": "Clear a P-Dive: Astral Reign Seasonal Mission",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×4"
+          },
+          {
+            "name": "Private Afternoon",
+            "amount": "×1"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×8"
+          },
+          {
+            "name": "Private Afternoon",
+            "amount": "×2"
+          }
+        ]
+      },
+      {
+        "label": "Earn 150 Training Points in D-Effect Zone",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×5"
+          },
+          {
+            "name": "Private Afternoon",
+            "amount": "×1"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×10"
+          },
+          {
+            "name": "Private Afternoon",
+            "amount": "×2"
+          }
+        ]
+      },
+      {
+        "label": "Awaken 50 times",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×5"
+          },
+          {
+            "name": "Private Afternoon",
+            "amount": "×1"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×10"
+          },
+          {
+            "name": "Private Afternoon",
+            "amount": "×2"
+          }
+        ]
+      }
     ]
   },
   {
@@ -390,6 +739,176 @@
           {
             "name": "Luminous Core",
             "amount": "×60"
+          }
+        ]
+      }
+    ],
+    "missions": [
+      {
+        "label": "Log in once",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×3"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×6"
+          },
+          {
+            "name": "Sakura Reveries",
+            "amount": "×1"
+          }
+        ]
+      },
+      {
+        "label": "Leave a profile message",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×3"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×6"
+          },
+          {
+            "name": "Sakura Reveries",
+            "amount": "×1"
+          }
+        ]
+      },
+      {
+        "label": "Customize your profile once",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×3"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×6"
+          },
+          {
+            "name": "Sakura Reveries",
+            "amount": "×1"
+          }
+        ]
+      },
+      {
+        "label": "Spend 2,000 Menophin",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×3"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×6"
+          },
+          {
+            "name": "Sakura Reveries",
+            "amount": "×1"
+          }
+        ]
+      },
+      {
+        "label": "Defeat the first-stage boss in Hectic Skybound Rail",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×4"
+          },
+          {
+            "name": "Sakura Reveries",
+            "amount": "×1"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×8"
+          },
+          {
+            "name": "Sakura Reveries",
+            "amount": "×2"
+          }
+        ]
+      },
+      {
+        "label": "Clear a Hectic Skybound Rail Seasonal Mission",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×4"
+          },
+          {
+            "name": "Sakura Reveries",
+            "amount": "×1"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×8"
+          },
+          {
+            "name": "Sakura Reveries",
+            "amount": "×2"
+          }
+        ]
+      },
+      {
+        "label": "Earn 150 Training Points in D-Effect Zone",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×5"
+          },
+          {
+            "name": "Sakura Reveries",
+            "amount": "×1"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×10"
+          },
+          {
+            "name": "Sakura Reveries",
+            "amount": "×2"
+          }
+        ]
+      },
+      {
+        "label": "Awaken 50 times",
+        "standard": [
+          {
+            "name": "Pure Core",
+            "amount": "×5"
+          },
+          {
+            "name": "Sakura Reveries",
+            "amount": "×1"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Luminous Core",
+            "amount": "×10"
+          },
+          {
+            "name": "Sakura Reveries",
+            "amount": "×2"
           }
         ]
       }
@@ -8175,29 +8694,75 @@
     },
     "missions": [
       {
-        "label": "Log in to the game",
+        "label": "Log in once",
         "standard": [
           {
             "name": "Ethereal Core",
             "amount": "×100"
           }
+        ],
+        "premium": [
+          {
+            "name": "Ethereal Core",
+            "amount": "×100"
+          },
+          {
+            "name": "Gnosis Primer",
+            "amount": "×3"
+          },
+          {
+            "name": "Silver",
+            "amount": "×5,000"
+          }
         ]
       },
       {
-        "label": "Clear the Faded Legacy main story",
+        "label": "Clear Faded Legacy 9-13",
         "standard": [
           {
             "name": "Ethereal Core",
             "amount": "×100"
           }
+        ],
+        "premium": [
+          {
+            "name": "Ethereal Core",
+            "amount": "×100"
+          },
+          {
+            "name": "Refined Gnosis Primer",
+            "amount": "×1"
+          },
+          {
+            "name": "Silver",
+            "amount": "×5,000"
+          }
         ]
       },
       {
-        "label": "Clear the Astral Reign main story",
+        "label": "Clear Astral Reign 7-27",
         "standard": [
           {
             "name": "Ethereal Core",
             "amount": "×100"
+          }
+        ],
+        "premium": [
+          {
+            "name": "Ethereal Core",
+            "amount": "×100"
+          },
+          {
+            "name": "Soul Rewind Core",
+            "amount": "×1"
+          },
+          {
+            "name": "Fate Rewind Core",
+            "amount": "×1"
+          },
+          {
+            "name": "Silver",
+            "amount": "×5,000"
           }
         ]
       }
@@ -8342,7 +8907,7 @@
     "homepage": "featured",
     "title": "End of the Astral Sea",
     "category": "raid",
-    "description": "Server-wide raid across two fronts.\nIn the Bygone and Doomsday Fronts, each Avatar victory reduces its shared server count. Once all copies of a boss's Avatar are defeated, its Avatar stage closes and its Final Battle unlocks. Defeating the first three Avatars on a front can unlock its hidden Final Avatar. Server clears also unlock the latter half of Advent of the Divine Realm.\nAffinity gains are doubled. Support is required, and each fellow Keeper can support you once across both fronts. Keeper and Awakener levels are fixed at 70, with Skills, Madness Omen, and Soulforge Aptitude fixed at 6, 12, and 10.",
+    "description": "Server-wide raid across two fronts.\nEach front has 50,000 shared wins per Avatar for the first three bosses and 100,000 for its Final Avatar. Each win awards Silver and one random drop while stock lasts. Depleting a boss's stock closes its Avatar stage and opens its Final Battle early. Each Final Battle can be cleared once per Keeper.\nBygone Front opens Dec 7 and Doomsday Front opens Dec 14. Their Final Avatars open Dec 11 and Dec 18 respectively, or earlier if all three other Avatar stocks are depleted on that front. All Final Battles open by Dec 21. Server clears also unlock the latter half of Advent of the Divine Realm.\nAffinity gains are doubled. Support is required; each mutual Keeper can support you once across both fronts. Keeper and Awakener levels are fixed at 70, with Skills, Madness Omen, and Soulforge Aptitude fixed at 6, 12, and 10.",
     "startDate": "2026/12/07 09:00",
     "endDate": "2027/01/04 09:00",
     "artVariants": {
@@ -8352,7 +8917,7 @@
     "rewards": [
       {
         "title": "Final Battle first-clear rewards",
-        "note": "Combined total for the first clear of all eight stages across both fronts.",
+        "note": "Combined total for eight personal first clears across both fronts. Final Battles have their own rewards and do not draw from Avatar stock.",
         "summaryCount": 5,
         "items": [
           {
@@ -8400,7 +8965,7 @@
         "standard": [
           {
             "name": "Silver",
-            "amount": "×50"
+            "amount": "×100"
           }
         ],
         "dropRoll": [
@@ -8421,7 +8986,7 @@
         "standard": [
           {
             "name": "Silver",
-            "amount": "×50"
+            "amount": "×100"
           }
         ],
         "dropRoll": [
@@ -8442,7 +9007,7 @@
         "standard": [
           {
             "name": "Silver",
-            "amount": "×50"
+            "amount": "×100"
           }
         ],
         "dropRoll": [
@@ -8463,7 +9028,7 @@
         "standard": [
           {
             "name": "Silver",
-            "amount": "×100"
+            "amount": "×200"
           }
         ],
         "dropRoll": [
@@ -8486,7 +9051,7 @@
     "homepage": "featured",
     "title": "To the Other Shore",
     "category": "gameplay-event",
-    "description": "SR Wheel copies and a limited Tulu: Godking avatar.\nClear event stages and complete achievements. Tulu: Godking, A Sleepless Wish, and A Deathless Dream increase material drops. The dates shown are for gameplay, not reward claims.",
+    "description": "16 copies of A Deathless Dream and a limited Tulu: Godking avatar.\nFive Nameless Arrival stages open two days apart. Own Tulu: Godking, A Sleepless Wish, or A Deathless Dream to boost Lost Imprint drops; they do not have to be in your lineup.",
     "startDate": "2026/11/30 09:00",
     "endDate": "2027/01/04 09:00",
     "featured": [
@@ -8506,16 +9071,47 @@
     "related": ["godking-duo-261130"],
     "rewards": [
       {
-        "title": "Event rewards",
+        "title": "Achievements and first clears",
+        "note": "Each stage's first Madness clear awards 5 Dreamsparks.",
         "summaryCount": 4,
         "items": [
           {
             "name": "A Deathless Dream",
-            "amount": "×16"
+            "amount": "×6"
           },
           {
             "name": "By the Silver Key: Tulu: Godking",
             "amount": "×1"
+          },
+          {
+            "name": "Token of Concord",
+            "amount": "×1"
+          },
+          {
+            "name": "Dreamspark",
+            "amount": "×25"
+          },
+          {
+            "name": "Silver",
+            "amount": "×800"
+          },
+          {
+            "name": "Aetheric Shard",
+            "amount": "×75"
+          },
+          {
+            "name": "Dreamshard",
+            "amount": "×45"
+          }
+        ]
+      },
+      {
+        "title": "Royal Court Treasures",
+        "summaryCount": 4,
+        "items": [
+          {
+            "name": "A Deathless Dream",
+            "amount": "×10"
           },
           {
             "name": "Luminous Core",
@@ -8526,39 +9122,106 @@
             "amount": "×6"
           },
           {
-            "name": "Silver",
-            "amount": "×800"
-          },
-          {
-            "name": "Token of Concord",
-            "amount": "×1"
-          },
-          {
-            "name": "Aetheric Shard",
-            "amount": "×235"
-          },
-          {
             "name": "Mimetic Crystal",
             "amount": "×300"
           },
           {
-            "name": "Dreamspark",
-            "amount": "×25"
+            "name": "Aetheric Shard",
+            "amount": "×160"
           },
           {
-            "name": "Dreamshard",
-            "amount": "×45"
+            "name": "Rose Scrip",
+            "amount": "×1,000,000"
+          },
+          {
+            "name": "Chaos Crystal",
+            "amount": "×60"
+          },
+          {
+            "name": "Tempered Reason",
+            "amount": "×60"
+          },
+          {
+            "name": "Yucatan's Star",
+            "amount": "×60"
+          },
+          {
+            "name": "Meteorite Fragment",
+            "amount": "×60"
+          },
+          {
+            "name": "Spore Polymer",
+            "amount": "×60"
+          },
+          {
+            "name": "Worm Pupa",
+            "amount": "×60"
+          },
+          {
+            "name": "Uintacrinus",
+            "amount": "×60"
+          },
+          {
+            "name": "Tall Sea Lily",
+            "amount": "×60"
+          },
+          {
+            "name": "Shining Crystalfly",
+            "amount": "×60"
+          },
+          {
+            "name": "Gnosis Template",
+            "amount": "×60"
+          },
+          {
+            "name": "Psyche Template",
+            "amount": "×60"
+          },
+          {
+            "name": "Sentience Replica",
+            "amount": "×60"
+          },
+          {
+            "name": "Emotion Replica",
+            "amount": "×60"
+          },
+          {
+            "name": "Tempered Spirit",
+            "amount": "×60"
+          },
+          {
+            "name": "Pale Tomes",
+            "amount": "×60"
+          },
+          {
+            "name": "Pale Files",
+            "amount": "×60"
+          },
+          {
+            "name": "Gnosis Elixir III",
+            "amount": "×60"
+          },
+          {
+            "name": "Gnosis Elixir II",
+            "amount": "×60"
           }
         ]
       },
       {
         "title": "Repeatable exchange",
+        "note": "40 Rose Scrip per Lost Imprint.",
         "items": [
           {
             "name": "Rose Scrip",
             "amount": "Unlimited"
           }
         ]
+      }
+    ],
+    "keyDates": [
+      {
+        "label": "Shop and achievement claims until",
+        "date": "2027/01/11 09:00"
       }
     ]
   },
@@ -8591,7 +9254,7 @@
         "silverPrimeExtracted": 10000,
         "standard": [
           {
-            "name": "Caro Advent: Astral Reign",
+            "name": "Caro Birth: Astral Reign",
             "amount": "×1"
           },
           {

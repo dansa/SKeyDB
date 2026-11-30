@@ -10,7 +10,7 @@
   "ownerAwakenerId": "awakener-0014",
   "family": "soulforge_aptitude",
   "maxLevel": 10,
-  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAll teammates' {STR} Generation effect +[Arg3]%. When Doresain kills \"Departed\" enemies, he obtains [Arg4] Aliemus.",
+  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAll teammates' {STR} Generation effect +[Arg3]%.\nWhen Doresain kills \"Departed\" enemies, he obtains [Arg4] Aliemus.\nWhen you gain a {Corpse}, the {derived:Evernight's Revel} you gain gets {overlay:Devoured Memories}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "linear",
@@ -29,6 +29,11 @@
     "Arg4": {
       "kind": "scaling",
       "values": ["30", "32", "34", "36", "38", "40", "42", "44", "46", "50"]
+    },
+    "Arg5": {
+      "kind": "linear",
+      "base": "1",
+      "gainPerLevel": "1"
     }
   },
   "ownerAwakenerName": "Doresain"

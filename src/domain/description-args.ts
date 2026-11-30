@@ -8,6 +8,7 @@ import {
 } from './description-token-grammar'
 import {
   evaluatePublicFormulaExpression,
+  getPrimordiaPosseScaling,
   getPublicScaledFormulaBreakdown,
   resolveScaledBaseFormula,
   resolvePrimordiaPosseScaledValue,
@@ -276,6 +277,14 @@ function formatLiteralValue(rawValue: string, suffix: string, stat: string | nul
   return `${rawValue}${suffix}${statSuffix}`
 }
 
+function formatSubstatBonusTerm(
+  bonus: NonNullable<ReturnType<typeof getSubstatBonus>>,
+  suffix: string,
+  stat: string | null,
+): string {
+  return `${formatSubstatLabel(bonus.substat)} × ${formatLiteralValue(bonus.multiplier, suffix, stat)}`
+}
+
 function formatHoverFormulaNumber(value: number): string {
   if (Math.abs(value) >= 100) {
     return HOVER_NUMBER_FORMATTER.format(Math.round(value))
@@ -319,10 +328,12 @@ function hasAstralReignResearchBonus(
   breakdown: ReturnType<typeof getPublicScaledFormulaBreakdown>,
 ): breakdown is ReturnType<typeof getPublicScaledFormulaBreakdown> & {
   ownedPosseCount: number
+  archiveMarkBonusPercent: number
   ownedPosseMultiplier: number
 } {
   return (
     breakdown.ownedPosseCount !== null &&
+    breakdown.archiveMarkBonusPercent !== null &&
     breakdown.ownedPosseMultiplier !== null &&
     breakdown.ownedPosseCount > 0 &&
     breakdown.ownedPosseMultiplier > 1
@@ -364,7 +375,7 @@ function buildScaledComputedFormulaHover(
       [
         breakdown.title,
         `Base (Account Lv ${String(breakdown.accountLevel)}): ${baseFormulaText} = ${formatScaledFormulaResultText(baseResultValue, resolved.suffix, arg.channel)}`,
-        `Astral Reign: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.ownedPosseCount)}% to Research → ${formatScaledFormulaResultText(astralResultValue, resolved.suffix, arg.channel)}`,
+        `Archive Mark: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.archiveMarkBonusPercent)}% to Research → ${formatScaledFormulaResultText(astralResultValue, resolved.suffix, arg.channel)}`,
       ].join('\n'),
     )
   }
@@ -417,7 +428,7 @@ function buildScaledCeilThenMultiplyFormulaHover(
       [
         breakdown.title,
         `Base (Account Lv ${String(breakdown.accountLevel)}): ${formatExpression(breakdown.baseValue)} = ${formatHoverComputedValue(baseResultValue, resolved.suffix)}`,
-        `Astral Reign: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.ownedPosseCount)}% to Research → ${formatHoverComputedValue(astralResultValue, resolved.suffix)}`,
+        `Archive Mark: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.archiveMarkBonusPercent)}% to Research → ${formatHoverComputedValue(astralResultValue, resolved.suffix)}`,
       ].join('\n'),
     )
   }
@@ -520,11 +531,12 @@ function buildPrimordiaPosseFormulaHover(
   formulaContext: PublicFormulaContext = {},
 ): string {
   const context = buildPublicFormulaContext(formulaContext)
-  const realmMastery = context.realmMasteryFinal ?? 0
-  const perPointPercent = arg.scalingBucket === 'offensive' ? 0.1 : 0.05
-  const teamMultiplier = context.primordiaAllChaosTeam ? 2 : 1
-  const effectivePerPointPercent = perPointPercent * teamMultiplier
-  const currentBonusPercent = realmMastery * effectivePerPointPercent
+  const {enabled, masteryBonus, realmMastery, rate, bonus} = getPrimordiaPosseScaling(
+    arg.scalingBucket,
+    context,
+  )
+  const perPointPercent = rate * 100
+  const currentBonusPercent = bonus * 100
   const baseValue =
     arg.baseFormula === 'fixed'
       ? (arg.baseValue ?? 0)
@@ -532,6 +544,11 @@ function buildPrimordiaPosseFormulaHover(
   const baseText = formatHoverComputedValue(baseValue, inferSuffix(arg))
   const bucketLabel = arg.scalingBucket === 'offensive' ? 'Offensive' : 'Utility'
   const allChaosPerPointPercent = perPointPercent * 2
+  const currentMastery = masteryBonus
+    ? `${formatHoverFormulaNumber(realmMastery)} Realm Mastery (includes +${String(masteryBonus)} Pure Chaos)`
+    : `${formatHoverFormulaNumber(realmMastery)} Realm Mastery`
+  const effectiveBonus = enabled ? `+${formatHoverFormulaFactor(currentBonusPercent)}%` : 'Inactive'
+  const currentSummary = `Current Primordia bonus: ${effectiveBonus}${masteryBonus ? ` from ${currentMastery}` : ''}`
 
   if (arg.baseFormula !== 'fixed') {
     const baseArg = buildPrimordiaNormalPosseArg(arg)
@@ -559,17 +576,17 @@ function buildPrimordiaPosseFormulaHover(
       const astralBase = resolvePublicScaledFormulaValue(baseArg, astralResearchValue) ?? 0
       const astralFinal = resolvePrimordiaPosseScaledValue(arg, astralBase, context)
       rows.push(
-        `Astral Reign: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.ownedPosseCount)}% to Research → ${formatScaledFormulaResultText(astralBase, resolved.suffix)}`,
+        `Archive Mark: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.archiveMarkBonusPercent)}% to Research → ${formatScaledFormulaResultText(astralBase, resolved.suffix)}`,
         '',
         `${bucketLabel} Primordia: +${formatHoverFormulaFactor(perPointPercent)}% per Realm Mastery (+${formatHoverFormulaFactor(allChaosPerPointPercent)}% with an all-Chaos lineup)`,
-        `Current Primordia bonus: +${formatHoverFormulaFactor(currentBonusPercent)}%`,
-        `Final effect: ${formatHoverComputedValue(normalFinal, resolved.suffix)} (Astral Reign ${formatHoverComputedValue(astralFinal, resolved.suffix)})`,
+        currentSummary,
+        `Final effect: ${formatHoverComputedValue(normalFinal, resolved.suffix)} (with Archive Mark: ${formatHoverComputedValue(astralFinal, resolved.suffix)})`,
       )
     } else {
       rows.push(
         '',
         `${bucketLabel} Primordia: +${formatHoverFormulaFactor(perPointPercent)}% per Realm Mastery (+${formatHoverFormulaFactor(allChaosPerPointPercent)}% with an all-Chaos lineup)`,
-        `Current Primordia bonus: +${formatHoverFormulaFactor(currentBonusPercent)}%`,
+        currentSummary,
         `Final effect: ${formatHoverComputedValue(normalFinal, resolved.suffix)}`,
       )
     }
@@ -582,7 +599,7 @@ function buildPrimordiaPosseFormulaHover(
       'Primordia Scaling',
       `${bucketLabel}: +${formatHoverFormulaFactor(perPointPercent)}% per Realm Mastery (+${formatHoverFormulaFactor(allChaosPerPointPercent)}% with an all-Chaos lineup)`,
       `Base effect: ${baseText}`,
-      `Current bonus: +${formatHoverFormulaFactor(currentBonusPercent)}% from ${formatHoverFormulaNumber(realmMastery)} Realm Mastery`,
+      `Current bonus: ${enabled ? `${effectiveBonus} from ${currentMastery}` : effectiveBonus}`,
       '',
       `ceil(${baseText} x (1 + ${formatHoverFormulaFactor(currentBonusPercent)}%)) = ${resolved.formattedTotalValue}`,
     ].join('\n'),
@@ -720,27 +737,35 @@ export function resolveDescriptionArg(
   const parsedBaseValue = tryParseNumericValue(rawBaseValue)
   const hasLiteralBaseValue = rawBaseValue.trim().length > 0
   const baseValue = hasLiteralBaseValue ? parsedBaseValue : null
+  const substatBonus = getSubstatBonus(arg)
   const resolvedSubstatBonus = resolveSubstatBonusValue(arg, baseValue, context.stats)
+  const unresolvedSubstatOnly =
+    arg.kind === 'fixed' &&
+    substatBonus &&
+    (substatBonus.mode ?? 'additive') === 'additive' &&
+    (baseValue === null || baseValue === 0) &&
+    resolvedSubstatBonus.sourceValue === null
   const substatBonusValue = resolvedSubstatBonus.value
-  const totalValue =
-    baseValue === null
-      ? getSubstatBonus(arg)
-        ? substatBonusValue
-        : null
-      : baseValue + substatBonusValue
+  let totalValue: number | null = null
+  if (!unresolvedSubstatOnly) {
+    totalValue =
+      baseValue === null ? (substatBonus ? substatBonusValue : null) : baseValue + substatBonusValue
+  }
   const suffix = inferSuffix(arg)
   const stat = inferStat(arg, suffix)
   const formattedBaseValue =
     baseValue === null ? '' : formatResolvedValue(baseValue, suffix, stat, arg.channel)
-  const formattedTotalValue = formatDescriptionArgTotalValue(
-    arg,
-    rawBaseValue,
-    baseValue,
-    totalValue,
-    suffix,
-    stat,
-    context.formulaContext,
-  )
+  const formattedTotalValue = unresolvedSubstatOnly
+    ? formatSubstatBonusTerm(substatBonus, suffix, stat)
+    : formatDescriptionArgTotalValue(
+        arg,
+        rawBaseValue,
+        baseValue,
+        totalValue,
+        suffix,
+        stat,
+        context.formulaContext,
+      )
 
   return {
     input: arg,
@@ -934,7 +959,7 @@ function buildDescriptionArgFormula(
   }
 
   const substatTerm = formatHoverDisplayText(
-    `${formatSubstatLabel(arg.substatBonus.substat)} × ${formatLiteralValue(arg.substatBonus.multiplier, resolved.suffix, resolved.stat)}`,
+    formatSubstatBonusTerm(arg.substatBonus, resolved.suffix, resolved.stat),
   )
 
   if (resolved.baseValue === null || resolved.baseValue === 0) {

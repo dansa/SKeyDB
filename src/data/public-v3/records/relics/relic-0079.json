@@ -42,7 +42,13 @@
           "suffix": "%"
         }
       },
-      "lore": "One, two, three, four, five."
+      "lore": "One, two, three, four, five.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-caro",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0096",
@@ -59,7 +65,13 @@
           "suffix": "%"
         }
       },
-      "lore": "One, two, three, four, five."
+      "lore": "One, two, three, four, five.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-caro",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0094",

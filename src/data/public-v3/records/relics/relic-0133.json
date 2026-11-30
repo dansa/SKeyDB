@@ -48,7 +48,13 @@
           "value": "5"
         }
       },
-      "lore": "One of the most sinister inventions in human history."
+      "lore": "One of the most sinister inventions in human history.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0187",
@@ -68,7 +74,13 @@
           "value": "10"
         }
       },
-      "lore": "One of the most sinister inventions in human history."
+      "lore": "One of the most sinister inventions in human history.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-argent",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0185",

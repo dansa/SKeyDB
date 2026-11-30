@@ -7,6 +7,7 @@ import {getRelics} from './relics'
 const defaults: RelicDatabaseBrowseState = {
   categoryFilter: 'ALL',
   query: '',
+  setFilter: null,
   sortDirection: 'ASC',
   sortKey: 'BEST_MATCH',
   tierFilter: 'ALL',
@@ -55,6 +56,27 @@ describe('buildRelicDatabaseViewResult', () => {
     }).relics
     expect(filtered.length).toBeGreaterThan(0)
     expect(filtered.every((relic) => relic.categories.includes('PENDULUM'))).toBe(true)
+  })
+
+  it('combines set and tier on one variant and returns a single card per family', () => {
+    const matches = buildRelicDatabaseViewResult(relics, {
+      ...defaults,
+      setFilter: 'relic-set-intertwine',
+      categoryFilter: 'ASTRAL_REIGN',
+      tierFilter: 'GOLD',
+    }).relics
+    expect(matches).toHaveLength(6)
+    expect(matches.filter(({name}) => name === 'Blooming Hour')).toHaveLength(1)
+    expect(matches.some(({name}) => name === 'Lady Ian')).toBe(false)
+  })
+
+  it('searches relic set names without selecting a filter', () => {
+    const matches = buildRelicDatabaseViewResult(relics, {
+      ...defaults,
+      query: 'Intertwine',
+    }).relics
+    expect(matches.find(({name}) => name === 'Blooming Hour')).toBeDefined()
+    expect(matches.find(({name}) => name === 'Lady Ian')).toBeDefined()
   })
 
   it('filters families by variant tier without flattening variants', () => {

@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Psyche Deepdive: The Fall of A Giant",
   "realm": "AEQUOR",
   "lineupToken": "s",
-  "descriptionTemplate": "Gain 1 Arithmetica and [Arg1] {STR}, then grant a chosen Awakener [Arg2] Aliemus. If your Tentacle Stance is {Raging Waves}, instead gain +[Arg3] Temporary Crit. Rate & Crit. DMG.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Gain 1 Arithmetica and [Arg1] {STR}, then grant a chosen Awakener [Energy:Arg2] Aliemus. If the Realm is {Aequor} and your Tentacle Stance is {Raging Waves}, instead gain +[Arg3] Temporary Crit. Rate & Crit. DMG. Goliath: His Active DMG this turn also inflicts 30% {Bleed}.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
@@ -41,7 +41,7 @@
       "kind": "computed",
       "formulaKey": "primordiaPosseScaled",
       "baseFormula": "fixed",
-      "baseValue": 15.0,
+      "baseValue": 30.0,
       "rounding": "ceil",
       "inputs": ["realmMasteryFinal", "primordiaAllChaosTeam"],
       "suffix": "%",

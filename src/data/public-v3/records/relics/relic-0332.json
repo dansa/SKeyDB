@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0332",
+  "name": "Thought Shuttle",
+  "route": {
+    "slug": "thought-shuttle",
+    "canonicalPath": "/database/relics/thought-shuttle"
+  },
+  "assets": {
+    "icon": "asset-relic-0332-icon"
+  },
+  "relicType": "Relic",
+  "categories": ["ASTRAL_REIGN"],
+  "variantCount": 2,
+  "defaultVariantId": "relic-variant-0588",
+  "rarity": "N",
+  "aliases": ["Thought Shuttle+"],
+  "descriptionTemplate": "{Furnace Charge}: Remove the leftmost Card in {overlay:Ultra Space}, causing the next Command Card played to trigger {overlay:Dimension Shuttle}, and add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to it and its Temporary copy.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "20"
+    }
+  },
+  "lore": "I cut it open, so why still can't I find it? Has it already left?",
+  "variants": [
+    {
+      "id": "relic-variant-0588",
+      "name": "Thought Shuttle",
+      "label": "Astral Reign - Silver",
+      "variantType": "STANDARD",
+      "tier": "Silver",
+      "category": "ASTRAL_REIGN",
+      "rarity": "N",
+      "descriptionTemplate": "{Furnace Charge}: Remove the leftmost Card in {overlay:Ultra Space}, causing the next Command Card played to trigger {overlay:Dimension Shuttle}, and add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to it and its Temporary copy.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "20"
+        }
+      },
+      "lore": "I cut it open, so why still can't I find it? Has it already left?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "relic-variant-0589",
+      "name": "Thought Shuttle+",
+      "label": "Astral Reign - Gold",
+      "variantType": "STANDARD",
+      "tier": "Gold",
+      "category": "ASTRAL_REIGN",
+      "descriptionTemplate": "{Furnace Charge}: Remove the leftmost Card in {overlay:Ultra Space}, causing the next Command Card played to trigger {overlay:Dimension Shuttle}, and add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to it and its Temporary copy.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "40"
+        }
+      },
+      "lore": "I cut it open, so why still can't I find it? Has it already left?",
+      "setMemberships": [
+        {
+          "setId": "relic-set-intertwine",
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

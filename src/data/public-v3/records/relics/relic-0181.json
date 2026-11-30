@@ -22,7 +22,7 @@
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "esotericResearchDepth",
-      "multiplier": 0.11,
+      "multiplier": 0.15,
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
@@ -42,11 +42,17 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.11,
+          "multiplier": 0.15,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "An elegant and mysterious black short-haired cat, said to be revered as a deity in a distant desert kingdom. The name of that deity has now been lost to time.\nWorshipped, revered, then forgotten—perhaps this is the fate of all gods."
+      "lore": "An elegant and mysterious black short-haired cat, said to be revered as a deity in a distant desert kingdom. The name of that deity has now been lost to time.\nWorshipped, revered, then forgotten—perhaps this is the fate of all gods.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0287",
@@ -61,11 +67,17 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.22,
+          "multiplier": 0.3,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "An elegant and mysterious black short-haired cat, said to be revered as a deity in a distant desert kingdom. The name of that deity has now been lost to time.\nWorshipped, revered, then forgotten—perhaps this is the fate of all gods."
+      "lore": "An elegant and mysterious black short-haired cat, said to be revered as a deity in a distant desert kingdom. The name of that deity has now been lost to time.\nWorshipped, revered, then forgotten—perhaps this is the fate of all gods.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0285",

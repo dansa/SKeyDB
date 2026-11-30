@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Operation: Astral Reign - Ch. 2 - Metamorphosis",
   "realm": "ULTRA",
   "lineupToken": "M",
-  "descriptionTemplate": "Recover [Heal:Arg1] HP and gain [Arg2] {STR}. If Clementine is in the team, add 1 additional instance of the following effects to her next Command Card: DMG, Shield, HP Recovery, Aliemus, and Keyflare.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Recover [Heal:Arg1] HP and gain [Arg2] {STR}. Clementine: add 2 additional instances of the following effects to her next Command Card this turn: DMG, Shield, HP Recovery, Aliemus, and Keyflare.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",

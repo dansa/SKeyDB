@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Gain 4 stacks of Temporary Fervor and 2 Arithmetica.",
+  "descriptionTemplate": "Gain 4 stacks of Temporary {Elation} and 2 Arithmetica.",
   "descriptionArgs": {},
   "cardKeywords": [
     {

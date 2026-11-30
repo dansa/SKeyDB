@@ -8,6 +8,7 @@ import {
   getDerivedSkillsForAwakener,
   getDerivedSkillsForRootSkill,
 } from './derived-skills'
+import {resolveDescriptionTemplate} from './description-args'
 
 async function getDetailedDerivedSkills() {
   const derivedSkills = getDerivedSkills()
@@ -237,19 +238,22 @@ describe('derived-skills', () => {
       }),
     )
 
-    expect(getDerivedSkillById('derived.global.embryo', derivedSkills)).toEqual(
+    const embryo = getDerivedSkillById('derived.global.embryo', derivedSkills)
+    expect(embryo).toEqual(
       expect.objectContaining({
         displayName: 'Embryo',
-        descriptionTemplate:
-          '{Caro} Awakeners consume this on Exalt to trigger {Devour}. On play: One Awakener gains [Energy:Arg1] Aliemus and +[Arg2]% Crit Rate this turn.',
         descriptionArgs: {
           Arg1: {kind: 'fixed', value: '30'},
           Arg2: {kind: 'fixed', value: '10', suffix: '%'},
+          Arg4: {kind: 'fixed', value: '10'},
         },
         cost: '0',
         cardKeywords: retainExhaustKeywords,
       }),
     )
+    expect(
+      resolveDescriptionTemplate(embryo?.descriptionTemplate ?? '', embryo?.descriptionArgs ?? {}),
+    ).toContain('10 stacks of {Crimson Frenzy}')
 
     expect(getDerivedSkillById('derived.global.silver-key-gleam', derivedSkills)).toEqual(
       expect.objectContaining({
@@ -310,7 +314,8 @@ describe('derived-skills', () => {
 
     expect(getDerivedSkillById('derived.doresain.evernights-revel', derivedSkills)).toEqual(
       expect.objectContaining({
-        descriptionTemplate: 'Deal [Damage:Arg1] {Pierce DMG} to all enemies.',
+        descriptionTemplate:
+          'Deal [Damage:Arg1] {Pierce DMG} to all enemies.\nCan carry a {overlay:Devoured Memories} bonus from Soulforge Aptitude.',
         descriptionArgs: {
           Arg1: {
             kind: 'fixed',
@@ -369,7 +374,7 @@ describe('derived-skills', () => {
         descriptionArgs: {
           Arg1: {
             kind: 'scaling',
-            values: ['200', '240', '280', '320', '360', '400'],
+            values: ['300', '360', '420', '480', '540', '600'],
             suffix: '%',
             stat: 'ATK',
           },
@@ -695,14 +700,6 @@ describe('derived-skills', () => {
       }),
     )
 
-    expect(getDerivedSkillById('derived.doresain.evernights-revel', derivedSkills)).toEqual(
-      expect.objectContaining({
-        descriptionTemplate: 'Deal [Damage:Arg1] {Pierce DMG} to all enemies.',
-        cost: '0',
-        cardKeywords: retainExhaustKeywords,
-      }),
-    )
-
     expect(getDerivedSkillById('derived.goliath.usurp', derivedSkills)).toEqual(
       expect.objectContaining({
         descriptionArgs: expect.objectContaining({
@@ -795,6 +792,9 @@ describe('derived-skills', () => {
       'derived.caraboo.blessing-prices',
       'derived.caraboo.gift-drain',
       'derived.daffodil.thousand-mirage-effect-blessing',
+      'derived.daffodil.thousand-mirage-counter',
+      'derived.daffodil.thousand-mirage-damage',
+      'derived.daffodil.thousand-mirage-poison',
     ])
     const mismatches = derivedSkills.filter((entry) => {
       if (reviewedStableIdExceptions.has(entry.id)) return false

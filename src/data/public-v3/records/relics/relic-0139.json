@@ -46,7 +46,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The carpenter crafted a lifelike puppet for his wife, which would take the place of their son, resting in her womb."
+      "lore": "The carpenter crafted a lifelike puppet for his wife, which would take the place of their son, resting in her womb.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-caro",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0198",
@@ -65,7 +71,13 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The carpenter crafted a lifelike puppet for his wife, which would take the place of their son, resting in her womb."
+      "lore": "The carpenter crafted a lifelike puppet for his wife, which would take the place of their son, resting in her womb.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-caro",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0196",

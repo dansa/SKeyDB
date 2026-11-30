@@ -2,8 +2,34 @@
   "schemaVersion": 3,
   "scope": "overlays",
   "kind": "overlay",
-  "recordCount": 169,
+  "recordCount": 187,
   "records": [
+    {
+      "kind": "overlay",
+      "id": "overlay.24.depressed-persona",
+      "name": "Depressed Persona",
+      "route": {
+        "slug": "depressed-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/depressed-persona"
+      },
+      "ownerAwakenerId": "awakener-0001",
+      "ownerAwakenerName": "24",
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.24.manic-persona",
+      "name": "Manic Persona",
+      "route": {
+        "slug": "manic-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/manic-persona"
+      },
+      "ownerAwakenerId": "awakener-0001",
+      "ownerAwakenerName": "24",
+      "overlayType": "mechanic",
+      "aliases": []
+    },
     {
       "kind": "overlay",
       "id": "overlay.24.realm-and-persona",
@@ -263,6 +289,20 @@
     },
     {
       "kind": "overlay",
+      "id": "overlay.doresain.devoured-memories",
+      "name": "Devoured Memories",
+      "route": {
+        "slug": "devoured-memories",
+        "canonicalPath": "/database/awakeners/doresain/overlays/devoured-memories"
+      },
+      "ownerAwakenerId": "awakener-0014",
+      "ownerAwakenerName": "Doresain",
+      "overlayType": "mechanic",
+      "soulforgeMaxLevel": 10,
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
       "id": "overlay.faros.dimmed-candle",
       "name": "Dimmed candle",
       "route": {
@@ -274,6 +314,29 @@
       },
       "ownerAwakenerId": "awakener-0017",
       "ownerAwakenerName": "Faros",
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.abyss",
+      "name": "Abyss",
+      "route": {
+        "slug": "abyss",
+        "canonicalPath": "/database/overlays/abyss"
+      },
+      "overlayType": "mechanic",
+      "textColor": "affliction",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.abyssal-energy",
+      "name": "Abyssal Energy",
+      "route": {
+        "slug": "abyssal-energy",
+        "canonicalPath": "/database/overlays/abyssal-energy"
+      },
       "overlayType": "mechanic",
       "aliases": []
     },
@@ -354,6 +417,17 @@
       },
       "overlayType": "mechanic",
       "textColor": "misc",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.ascension",
+      "name": "Ascension",
+      "route": {
+        "slug": "ascension",
+        "canonicalPath": "/database/overlays/ascension"
+      },
+      "overlayType": "mechanic",
       "aliases": []
     },
     {
@@ -518,6 +592,21 @@
     },
     {
       "kind": "overlay",
+      "id": "overlay.global.crimson-frenzy",
+      "name": "Crimson Frenzy",
+      "route": {
+        "slug": "crimson-frenzy",
+        "canonicalPath": "/database/overlays/crimson-frenzy"
+      },
+      "assets": {
+        "icon": "asset-overlay.global.crimson-frenzy-icon"
+      },
+      "overlayType": "mechanic",
+      "textColor": "damage",
+      "aliases": ["Propagation Fiesta", "Propagation Frenzy", "Breeding Frenzy"]
+    },
+    {
+      "kind": "overlay",
       "id": "overlay.global.crimson-furnace",
       "name": "Crimson Furnace",
       "route": {
@@ -628,7 +717,7 @@
       },
       "overlayType": "mechanic",
       "textColor": "misc",
-      "aliases": ["Discovered"]
+      "aliases": ["Discovered", "Discovers"]
     },
     {
       "kind": "overlay",
@@ -774,6 +863,17 @@
     },
     {
       "kind": "overlay",
+      "id": "overlay.global.fateful-cage",
+      "name": "Fateful Cage",
+      "route": {
+        "slug": "fateful-cage",
+        "canonicalPath": "/database/overlays/fateful-cage"
+      },
+      "overlayType": "mechanic",
+      "aliases": ["Fateful Cages"]
+    },
+    {
+      "kind": "overlay",
       "id": "overlay.global.final-rule",
       "name": "Final Rule",
       "route": {
@@ -847,6 +947,39 @@
       },
       "overlayType": "mechanic",
       "textColor": "affliction",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.fullness",
+      "name": "Fullness",
+      "route": {
+        "slug": "fullness",
+        "canonicalPath": "/database/overlays/fullness"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.gauntward-escort",
+      "name": "Escort",
+      "route": {
+        "slug": "escort",
+        "canonicalPath": "/database/overlays/escort"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.gauntward-hunt",
+      "name": "Hunt",
+      "route": {
+        "slug": "hunt",
+        "canonicalPath": "/database/overlays/hunt"
+      },
+      "overlayType": "mechanic",
       "aliases": []
     },
     {
@@ -1065,18 +1198,14 @@
     },
     {
       "kind": "overlay",
-      "id": "overlay.global.propagation-frenzy",
-      "name": "Propagation Fiesta",
+      "id": "overlay.global.pure-aequor",
+      "name": "Pure Aequor",
       "route": {
-        "slug": "propagation-frenzy",
-        "canonicalPath": "/database/overlays/propagation-frenzy"
-      },
-      "assets": {
-        "icon": "asset-overlay.global.propagation-frenzy-icon"
+        "slug": "pure-aequor",
+        "canonicalPath": "/database/overlays/pure-aequor"
       },
       "overlayType": "mechanic",
-      "textColor": "damage",
-      "aliases": ["Propagation Frenzy", "Breeding Frenzy"]
+      "aliases": []
     },
     {
       "kind": "overlay",
@@ -1134,6 +1263,17 @@
       },
       "overlayType": "mechanic",
       "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.realm-charge",
+      "name": "Realm Charge",
+      "route": {
+        "slug": "realm-charge",
+        "canonicalPath": "/database/overlays/realm-charge"
+      },
+      "overlayType": "mechanic",
+      "aliases": ["Furnace Charge", "Annihilation Charge", "Raging Waves Charge", "Tranquil Sea Charge", "K-0617 Charge"]
     },
     {
       "kind": "overlay",
@@ -1210,7 +1350,7 @@
       },
       "overlayType": "mechanic",
       "textColor": "misc",
-      "aliases": []
+      "aliases": ["Seal"]
     },
     {
       "kind": "overlay",
@@ -1441,6 +1581,21 @@
     },
     {
       "kind": "overlay",
+      "id": "overlay.global.tentacle-gathering",
+      "name": "Tentacle Gathering",
+      "route": {
+        "slug": "tentacle-gathering",
+        "canonicalPath": "/database/overlays/tentacle-gathering"
+      },
+      "assets": {
+        "icon": "asset-overlay.global.tentacle-gathering-icon"
+      },
+      "overlayType": "mechanic",
+      "textColor": "misc",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
       "id": "overlay.global.tranquil-sea",
       "name": "Tranquil Sea",
       "route": {
@@ -1448,6 +1603,18 @@
         "canonicalPath": "/database/overlays/tranquil-sea"
       },
       "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.transcendence",
+      "name": "Transcendence",
+      "route": {
+        "slug": "transcendence",
+        "canonicalPath": "/database/overlays/transcendence"
+      },
+      "overlayType": "mechanic",
+      "textColor": "misc",
       "aliases": []
     },
     {
@@ -1508,6 +1675,17 @@
     },
     {
       "kind": "overlay",
+      "id": "overlay.global.unyielding-heart",
+      "name": "Unyielding Heart",
+      "route": {
+        "slug": "unyielding-heart",
+        "canonicalPath": "/database/overlays/unyielding-heart"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
       "id": "overlay.global.usable-x-times",
       "name": "Usable X times",
       "route": {
@@ -1542,6 +1720,17 @@
     },
     {
       "kind": "overlay",
+      "id": "overlay.global.vision",
+      "name": "Vision",
+      "route": {
+        "slug": "vision",
+        "canonicalPath": "/database/overlays/vision"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
       "id": "overlay.global.void",
       "name": "Void",
       "route": {
@@ -1569,6 +1758,18 @@
       "overlayType": "mechanic",
       "textColor": "damage",
       "aliases": ["Vulnerability"]
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.warlust",
+      "name": "Warlust",
+      "route": {
+        "slug": "warlust",
+        "canonicalPath": "/database/overlays/warlust"
+      },
+      "overlayType": "mechanic",
+      "textColor": "misc",
+      "aliases": []
     },
     {
       "kind": "overlay",
@@ -1910,6 +2111,20 @@
     },
     {
       "kind": "overlay",
+      "id": "overlay.pickman.constructed-imagery",
+      "name": "Constructed Imagery",
+      "route": {
+        "slug": "constructed-imagery",
+        "canonicalPath": "/database/awakeners/pickman/overlays/constructed-imagery"
+      },
+      "ownerAwakenerId": "awakener-0040",
+      "ownerAwakenerName": "Pickman",
+      "overlayType": "mechanic",
+      "textColor": "misc",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
       "id": "overlay.pickman.creativity",
       "name": "Creativity",
       "route": {
@@ -1951,7 +2166,7 @@
       "ownerAwakenerName": "Pickman",
       "overlayType": "mechanic",
       "textColor": "misc",
-      "aliases": ["Advanced Orisons", "Orisons"]
+      "aliases": ["Painted Orison", "Advanced Orisons", "Orisons"]
     },
     {
       "kind": "overlay",
@@ -2128,6 +2343,9 @@
       "route": {
         "slug": "erosion",
         "canonicalPath": "/database/awakeners/tulu-godking/overlays/erosion"
+      },
+      "assets": {
+        "icon": "asset-overlay.tulu-godking.erosion-icon"
       },
       "ownerAwakenerId": "awakener-0063",
       "ownerAwakenerName": "Tulu: Godking",

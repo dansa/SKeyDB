@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Deal Fixed {Corrosion} to all enemies equal to [Arg1]% of the wielder's ATK plus [Arg2]% of their Max HP. Then, apply {Perception Warp} to the Command Cards of all other Awakeners on the field, and shuffle 1 {derived:Falling Upward} into the Draw Pile.",
+  "descriptionTemplate": "Deal Fixed {Corrosion} to all enemies equal to [Arg1]% of the wielder's ATK plus [Arg2]% of the target's Max HP. Then, apply {Perception Warp} to the Command Cards of all other Awakeners on the field, and shuffle 1 {derived:Falling Upward} into the Draw Pile.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

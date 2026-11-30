@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0046",
   "slot": "E3",
-  "descriptionTemplate": "At battle start, {Embryo Fusion} +25. Each time {Death Resistance} is triggered, {Embryo Fusion} +25. For each instance of DMG Sorel deals this turn, her DMG dealt this turn +4% of her ATK.",
+  "descriptionTemplate": "At battle start, gain {Embryo Fusion} equal to 50% of its maximum. Repeat this effect after triggering {Death Resistance}. Each time Sorel deals DMG, increase her DMG this turn by 6% of her ATK.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Sorel"
 }

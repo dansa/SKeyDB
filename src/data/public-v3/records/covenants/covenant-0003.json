@@ -10,7 +10,7 @@
   "assets": {
     "icon": "asset-covenant-0003-icon"
   },
-  "acquisitionSource": "Purchase from Mythag Shop - Sediment Exchange",
+  "acquisitionSource": "Purchase from Mythag Shop - Sediment Exchange. Unlocks at Keeper level 25.",
   "lineupToken": "t",
   "setEffects": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "set": 6,
-      "descriptionTemplate": "The wielder gains 35 Keyflare when dealing DMG, or 70 Keyflare for Crit. DMG. This effect can trigger up to 3 times per turn.",
+      "descriptionTemplate": "When the wielder deals Active DMG, gain 70 Keyflare, up to 3 times per turn.",
       "descriptionArgs": {}
     }
   ],

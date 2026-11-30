@@ -42,7 +42,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Not suitable for sectioning live tissue."
+      "lore": "Not suitable for sectioning live tissue.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 1
+        }
+      ]
     },
     {
       "id": "relic-variant-0450",
@@ -59,7 +65,13 @@
           "suffix": "%"
         }
       },
-      "lore": "Not suitable for sectioning live tissue."
+      "lore": "Not suitable for sectioning live tissue.",
+      "setMemberships": [
+        {
+          "setId": "relic-set-execution",
+          "points": 2
+        }
+      ]
     },
     {
       "id": "relic-variant-0448",

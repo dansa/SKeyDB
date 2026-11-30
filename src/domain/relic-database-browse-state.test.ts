@@ -37,9 +37,24 @@ describe('relic-database-browse-state', () => {
       query: 'omen ritual',
       categoryFilter: 'FADED_LEGACY',
       tierFilter: 'CURSED',
+      setFilter: null,
       sortKey: 'VARIANT_COUNT',
       sortDirection: 'ASC',
     })
+  })
+
+  it('keeps a valid set in the URL and ignores unknown set IDs', () => {
+    const patched = patchRelicDatabaseBrowseState(new URLSearchParams('tier=GOLD'), {
+      setFilter: 'relic-set-intertwine',
+    })
+    expect(parseRelicDatabaseBrowseState(patched)).toMatchObject({
+      setFilter: 'relic-set-intertwine',
+      tierFilter: 'GOLD',
+    })
+    expect(
+      parseRelicDatabaseBrowseState(new URLSearchParams('set=constructor')).setFilter,
+    ).toBeNull()
+    expect(patchRelicDatabaseBrowseState(patched, {setFilter: null}).has('set')).toBe(false)
   })
 
   it('falls back safely for invalid and whitespace-only values', () => {

@@ -15,7 +15,13 @@
   "aliases": [],
   "iconId": "IconS_Buff_043",
   "textColor": "affliction",
-  "descriptionTemplate": "When Wanda's skill triggers the {Leap} effect and there are 5 stacks present, consume 5 stacks to grant an additional effect. The cap for {Dreamlure} is 10 stacks, which will carry over into the next battle.",
-  "descriptionArgs": {},
+  "descriptionTemplate": "When Wanda's skill triggers {Leap} with at least 5 {Dreamlure}, consume 5 stacks to grant the additional effect. {Dreamlure} carries over between battles. It caps at 10 stacks, or 15 with {Dimensional Image: Wanda}.",
+  "descriptionArgs": {
+    "DescArg1": {
+      "kind": "fixed",
+      "value": "10",
+      "omitsCombatScaling": true
+    }
+  },
   "ownerAwakenerName": "Wanda"
 }

@@ -311,6 +311,9 @@ export const COVENANT_ID_V1_TO_CURRENT = {
   '021': 'covenant-0019',
   '022': 'covenant-0020',
   '023': 'covenant-0021',
+  'covenant-0022': 'covenant-0022',
+  'covenant-0023': 'covenant-0023',
+  'covenant-0024': 'covenant-0024',
 } as const
 
 export const POSSE_ID_V1_TO_CURRENT = {
