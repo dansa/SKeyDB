@@ -1,5 +1,6 @@
 export interface SpriteClip {
   name: string
+  label: string
   duration: number
   hasEffects: boolean
   sequence?: {duration: number; travelSupported: boolean; hasPositionTrack?: boolean}
@@ -62,6 +63,7 @@ export interface SpriteExportState {
   recommendedSize: SpriteExportSize
   sceneKey: string
   pausedTime: number | null
+  speed: number
 }
 
 export function getSpriteExportSceneKey({
@@ -104,6 +106,7 @@ export const MAX_SPRITE_LOOP_SECONDS = 30
 export interface SpriteLoopExportOptions extends SpriteExportOptions {
   format: Exclude<SpriteExportFormat, 'png'>
   frameRate: SpriteFrameRate
+  speed: number
   onProgress: (progress: number) => void
 }
 
@@ -113,6 +116,7 @@ export interface SpriteRenderer {
   togglePlaying: () => void
   seek: (time: number) => void
   setSpeed: (speed: number) => void
+  getVisibleSlots: (clip: string, fullSequence: boolean) => ReadonlySet<string> | undefined
   readExportState: () => SpriteExportState | undefined
   subscribeExportState: (listener: () => void) => () => void
   snapshot: (options: SpriteExportOptions) => Promise<Blob>

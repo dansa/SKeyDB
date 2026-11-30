@@ -7,6 +7,7 @@ import {
 } from '@esotericsoftware/spine-webgl'
 
 import type {SpriteModelSource} from '../sprite-assets'
+import {getSpriteClipLabel} from '../sprite-clip-labels'
 import {
   getSpriteClipDuration,
   getSpriteExportDimensions,
@@ -30,6 +31,7 @@ import {
 } from './spine-scene'
 import {createSpriteDensityEstimator} from './sprite-density'
 import {createOutput, encodeCanvas, getWebmMime, recordWebm} from './sprite-export'
+import {collectVisibleSpriteSlots} from './sprite-slot-usage'
 
 interface SpriteRendererEvents {
   onPlayback: (state: SpritePlayback) => void
@@ -84,8 +86,8 @@ export function createSpriteRenderer(
       speed,
     })
     const pausedTime = isPlaying ? null : time
-    if (exportState && exportState.pausedTime !== pausedTime) {
-      publishExportState({...exportState, pausedTime})
+    if (exportState && (exportState.pausedTime !== pausedTime || exportState.speed !== speed)) {
+      publishExportState({...exportState, pausedTime, speed})
     }
   }
 
@@ -289,31 +291,32 @@ export function createSpriteRenderer(
     body = new Skeleton(data)
     fitBody = new Skeleton(data)
     const animations = model.animations ? new Set(model.animations) : undefined
-    const clips = data.animations
-      .filter(
-        ({name}) =>
-          !name.toLowerCase().startsWith('beifen/') && (!animations || animations.has(name)),
-      )
-      .map((animation) => {
-        const recipe = model.sequences[animation.name]
-        const composition = model.effects[animation.name]
-        return {
-          name: animation.name,
-          duration: animation.duration,
-          hasEffects: Boolean(composition),
-          sequence:
-            recipe && (recipe.clips.length > 1 || recipe.positionTrack)
-              ? {
-                  duration: recipe.duration,
-                  travelSupported: recipe.travelSupported,
-                  hasPositionTrack: Boolean(recipe.positionTrack),
-                }
-              : undefined,
-          battleSlots: composition?.battleSlots
-            ? Object.entries(composition.battleSlots).map(([id, slot]) => ({id, label: slot.label}))
+    const availableAnimations = data.animations.filter(
+      ({name}) =>
+        !name.toLowerCase().startsWith('beifen/') && (!animations || animations.has(name)),
+    )
+    const availableClipNames = availableAnimations.map(({name}) => name)
+    const clips = availableAnimations.map((animation) => {
+      const recipe = model.sequences[animation.name]
+      const composition = model.effects[animation.name]
+      return {
+        name: animation.name,
+        label: getSpriteClipLabel(animation.name, availableClipNames),
+        duration: animation.duration,
+        hasEffects: Boolean(composition),
+        sequence:
+          recipe && (recipe.clips.length > 1 || recipe.positionTrack)
+            ? {
+                duration: recipe.duration,
+                travelSupported: recipe.travelSupported,
+                hasPositionTrack: Boolean(recipe.positionTrack),
+              }
             : undefined,
-        }
-      })
+        battleSlots: composition?.battleSlots
+          ? Object.entries(composition.battleSlots).map(([id, slot]) => ({id, label: slot.label}))
+          : undefined,
+      }
+    })
     const preferred = model.initialAnimation
       ? clips.find(({name}) => name === model.initialAnimation)
       : undefined
@@ -356,6 +359,7 @@ export function createSpriteRenderer(
       recommendedSize,
       sceneKey: getSpriteExportSceneKey(scene),
       pausedTime: isPlaying ? null : time,
+      speed,
     }
   }
 
@@ -439,6 +443,14 @@ export function createSpriteRenderer(
       speed = next
       report()
     },
+    getVisibleSlots(name, fullSequence) {
+      if (body)
+        return collectVisibleSpriteSlots(
+          body.data,
+          name,
+          fullSequence ? model.sequences[name] : undefined,
+        )
+    },
     readExportState: () => exportState,
     subscribeExportState(listener) {
       exportStateListeners.add(listener)
@@ -460,7 +472,11 @@ export function createSpriteRenderer(
       if (!scene || capture) throw new Error('Sprite export is unavailable')
       signal.throwIfAborted()
       const output = initialiseExport(options)
-      const duration = getSpriteClipDuration(scene.clip, scene.options)
+      const {format, frameRate, speed: exportSpeed, onProgress} = options
+      const duration = getSpriteClipDuration(scene.clip, scene.options) / exportSpeed
+      const paint = (outputTime: number) => {
+        output.paint(outputTime * exportSpeed)
+      }
       const recording = new AbortController()
       const cancelRecording = () => {
         recording.abort()
@@ -468,7 +484,6 @@ export function createSpriteRenderer(
       capture = recording
       signal.addEventListener('abort', cancelRecording, {once: true})
       try {
-        const {format, frameRate, onProgress} = options
         if (format === 'webm') {
           if (!mime) throw new Error('WebM export is unavailable')
           return await recordWebm(
@@ -476,7 +491,7 @@ export function createSpriteRenderer(
             mime,
             duration,
             frameRate,
-            output.paint,
+            paint,
             recording.signal,
             onProgress,
           )
@@ -487,7 +502,7 @@ export function createSpriteRenderer(
           format,
           duration,
           frameRate,
-          output.paint,
+          paint,
           recording.signal,
           onProgress,
         )

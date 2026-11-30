@@ -1,4 +1,4 @@
-import {lazy, Suspense, useCallback, useEffect, useState, useSyncExternalStore} from 'react'
+import {lazy, Suspense, useCallback, useEffect, useRef, useState, useSyncExternalStore} from 'react'
 
 import {Link, Navigate, NavLink, Route, Routes, useLocation} from 'react-router'
 
@@ -11,13 +11,10 @@ import {RouteErrorBoundary} from './features/app-update/RouteErrorBoundary'
 import {useAppUpdateNotice} from './features/app-update/useAppUpdateNotice'
 import {useLoadingIncident} from './features/app-update/useLoadingIncident'
 import {
-  dismissBuilderV2BetaBanner,
-  isBuilderV2BetaBannerDismissed,
   isBuilderV2Default,
   setBuilderV2Default,
-} from './features/builder-v2/builder-v2-beta-preferences'
+} from './features/builder-v2/builder-v2-default-preference'
 import {DatabaseRouteElements} from './features/database/routes'
-import {FeedbackControl} from './features/feedback/FeedbackMenu'
 import {DomainMigrationNotice} from './features/migration/DomainMigrationNotice'
 import {HomePage} from './pages/HomePage'
 import {ScrollToTopButton} from './ui/navigation/ScrollToTopButton'
@@ -65,14 +62,11 @@ interface NavItem {
   showInMobileNav?: boolean
 }
 
-type MobileNavItem = NavItem & {showInMobileNav: true}
-
 const NAV_ITEMS: NavItem[] = [
   {label: 'Home', to: '/'},
   {
     label: 'Database',
     to: '/database',
-    isActive: (pathname) => pathname === '/database' || pathname.startsWith('/database/'),
     showInMobileNav: true,
   },
   {label: 'Events', to: '/timeline', showInMobileNav: true},
@@ -80,67 +74,36 @@ const NAV_ITEMS: NavItem[] = [
   {
     label: 'Builder',
     to: '/builder',
-    isActive: (pathname) => pathname === '/builder',
+    isActive: (pathname) => pathname === '/builder' || pathname === '/builder-v2',
     showInMobileNav: true,
   },
   {label: 'Collection', to: '/collection', showInMobileNav: true},
+  {label: 'About', to: '/about', showInMobileNav: true},
 ]
 
-function isMobileNavItem(item: NavItem): item is MobileNavItem {
-  return item.showInMobileNav === true
-}
-
-const BUILDER_V2_MOBILE_NAV_ITEM: MobileNavItem = {
-  label: 'Builder V2',
-  to: '/builder-v2',
-  showInMobileNav: true,
-}
-
-const MOBILE_NAV_ITEMS = NAV_ITEMS.reduce<MobileNavItem[]>((items, item) => {
-  if (!isMobileNavItem(item)) {
-    return items
-  }
-
-  items.push(item)
-  if (item.to === '/builder') {
-    items.push(BUILDER_V2_MOBILE_NAV_ITEM)
-  }
-  return items
-}, [])
+const MOBILE_NAV_ITEMS = NAV_ITEMS.filter((item) => item.showInMobileNav)
 const BASE_MOBILE_VISIBLE_ITEM_COUNT = 2
 const COMPACT_MOBILE_VISIBLE_ITEM_COUNT = 3
+const DESKTOP_NAV_QUERY = '(min-width: 48rem)'
 
 function App() {
   const location = useLocation()
   const {key: locationKey, pathname, search} = location
+  const navigationPathname = pathname.toLowerCase().replace(/\/+$/, '') || '/'
   const locationState: unknown = location.state
   const appUpdateNotice = useAppUpdateNotice()
   const loadingIncident = useLoadingIncident({pathname})
   const [storage] = useState(() => getBrowserLocalStorage())
   const [builderV2Default, setBuilderV2DefaultState] = useState(() => isBuilderV2Default(storage))
-  const [dismissedBuilderV2Surfaces, setDismissedBuilderV2Surfaces] = useState(() => ({
-    classic: isBuilderV2BetaBannerDismissed({
-      buildId: CURRENT_BUILD_ID,
-      storage,
-      surface: 'classic',
-    }),
-    v2: isBuilderV2BetaBannerDismissed({
-      buildId: CURRENT_BUILD_ID,
-      storage,
-      surface: 'v2',
-    }),
-  }))
   const [mobileNavOpenLocationKey, setMobileNavOpenLocationKey] = useState<string | null>(null)
+  const mobileNavButtonRef = useRef<HTMLButtonElement>(null)
   const compactMobileNavVisible = useMediaQuery('(min-width: 30rem)')
-  const wideMobileNavVisible = useMediaQuery('(min-width: 40rem)')
-  const mobileVisibleItemCount = getMobileVisibleItemCount({
-    compact: compactMobileNavVisible,
-    wide: wideMobileNavVisible,
-  })
+  const mobileVisibleItemCount = compactMobileNavVisible
+    ? COMPACT_MOBILE_VISIBLE_ITEM_COUNT
+    : BASE_MOBILE_VISIBLE_ITEM_COUNT
   const mobileQuickNavItems = MOBILE_NAV_ITEMS.slice(0, mobileVisibleItemCount)
   const mobileOverflowItems = MOBILE_NAV_ITEMS.slice(mobileVisibleItemCount)
-  const hasMobileOverflow = mobileOverflowItems.length > 0
-  const mobileNavOpen = mobileNavOpenLocationKey === locationKey && hasMobileOverflow
+  const mobileNavOpen = mobileNavOpenLocationKey === locationKey
   const routeErrorBoundaryKey = getDatabaseRouteBoundaryKey(pathname, locationState)
 
   // Mobile overflow state is keyed by the router location; this effect only wires Escape while open.
@@ -148,8 +111,9 @@ function App() {
     if (!mobileNavOpen) return
 
     const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') {
+      if (event.key === 'Escape' && !event.defaultPrevented) {
         setMobileNavOpenLocationKey(null)
+        mobileNavButtonRef.current?.focus()
       }
     }
 
@@ -162,56 +126,37 @@ function App() {
   useEffect(() => {
     if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return
 
-    const mediaQuery = window.matchMedia('(min-width: 40rem)')
-    const closeWhenWide = () => {
+    const mediaQuery = window.matchMedia(DESKTOP_NAV_QUERY)
+    const closeOnDesktop = () => {
       if (mediaQuery.matches) {
         setMobileNavOpenLocationKey(null)
       }
     }
 
-    mediaQuery.addEventListener('change', closeWhenWide)
+    mediaQuery.addEventListener('change', closeOnDesktop)
     return () => {
-      mediaQuery.removeEventListener('change', closeWhenWide)
+      mediaQuery.removeEventListener('change', closeOnDesktop)
     }
   }, [])
 
   function isNavActive(item: NavItem): boolean {
-    if (item.isActive) return item.isActive(pathname)
-    return pathname === item.to || (item.to !== '/' && pathname.startsWith(item.to))
+    if (item.isActive) return item.isActive(navigationPathname)
+    return (
+      navigationPathname === item.to ||
+      (item.to !== '/' && navigationPathname.startsWith(`${item.to}/`))
+    )
   }
 
   const activeHiddenMobileOverflowItem = mobileOverflowItems.find((item) => isNavActive(item))
-  const builderV2BannerSurface = getBuilderV2BannerSurface({
-    builderV2Default,
-    dismissedBuilderV2Surfaces,
-    pathname,
-    search,
-  })
+  const redirectToBuilderV2 = builderV2Default && !isClassicBuilderRequest(search)
+  const isBuilderV2Route = navigationPathname === '/builder-v2'
+  const showBuilderVersionBar =
+    isBuilderV2Route || (navigationPathname === '/builder' && !redirectToBuilderV2)
 
-  const optIntoBuilderV2 = () => {
-    setBuilderV2Default(storage, true)
-    setBuilderV2DefaultState(true)
-  }
-
-  const optOutOfBuilderV2 = () => {
-    setBuilderV2Default(storage, false)
-    setBuilderV2DefaultState(false)
-  }
-
-  const dismissBuilderV2Banner = () => {
-    if (!builderV2BannerSurface) {
-      return
-    }
-
-    dismissBuilderV2BetaBanner({
-      buildId: CURRENT_BUILD_ID,
-      storage,
-      surface: builderV2BannerSurface,
-    })
-    setDismissedBuilderV2Surfaces((current) => ({
-      ...current,
-      [builderV2BannerSurface]: true,
-    }))
+  const toggleDefaultBuilder = () => {
+    const nextDefault = !builderV2Default
+    setBuilderV2Default(storage, nextDefault)
+    setBuilderV2DefaultState(nextDefault)
   }
 
   return (
@@ -240,9 +185,9 @@ function App() {
                 className='site-mobile-quick-nav'
               >
                 {mobileQuickNavItems.map((item) => (
-                  <NavLink
-                    className={() => mobileQuickNavClassName(isNavActive(item))}
-                    end={item.to === '/'}
+                  <Link
+                    aria-current={isNavActive(item) ? 'page' : undefined}
+                    className={mobileQuickNavClassName(isNavActive(item))}
                     key={item.label}
                     onClick={() => {
                       setMobileNavOpenLocationKey(null)
@@ -250,7 +195,7 @@ function App() {
                     to={item.to}
                   >
                     {item.label}
-                  </NavLink>
+                  </Link>
                 ))}
               </nav>
 
@@ -263,6 +208,7 @@ function App() {
                     openKey === locationKey ? null : locationKey,
                   )
                 }}
+                ref={mobileNavButtonRef}
                 type='button'
               >
                 <span>{mobileNavOpen ? 'Close' : 'More'}</span>
@@ -274,38 +220,16 @@ function App() {
             </div>
 
             <nav aria-label='Primary navigation desktop' className='site-desktop-nav'>
-              {NAV_ITEMS.map((item) => {
-                const navLink = (
-                  <NavLink
-                    className={({isActive}) =>
-                      desktopNavClassName(item.isActive ? isNavActive(item) : isActive)
-                    }
-                    end={item.to === '/'}
-                    key={item.label}
-                    to={item.to}
-                  >
-                    {item.label}
-                  </NavLink>
-                )
-
-                if (item.to !== '/builder') {
-                  return navLink
-                }
-
-                return (
-                  <span className='site-builder-nav-cluster' key={item.label}>
-                    {navLink}
-                    <NavLink
-                      aria-label='Builder V2 beta'
-                      className={({isActive}) => builderV2NavMarkClassName(isActive)}
-                      to='/builder-v2'
-                    >
-                      V2
-                    </NavLink>
-                  </span>
-                )
-              })}
-              <FeedbackControl locationKey={locationKey} variant='desktop' />
+              {NAV_ITEMS.map((item) => (
+                <Link
+                  aria-current={isNavActive(item) ? 'page' : undefined}
+                  className={desktopNavClassName(isNavActive(item))}
+                  key={item.label}
+                  to={item.to}
+                >
+                  {item.label}
+                </Link>
+              ))}
             </nav>
           </div>
 
@@ -317,9 +241,9 @@ function App() {
             inert={!mobileNavOpen ? true : undefined}
           >
             {mobileOverflowItems.map((item) => (
-              <NavLink
-                className={() => mobileOverflowNavClassName(isNavActive(item))}
-                end={item.to === '/'}
+              <Link
+                aria-current={isNavActive(item) ? 'page' : undefined}
+                className={mobileOverflowNavClassName(isNavActive(item), item.to === '/about')}
                 key={item.label}
                 onClick={() => {
                   setMobileNavOpenLocationKey(null)
@@ -327,9 +251,8 @@ function App() {
                 to={item.to}
               >
                 {item.label}
-              </NavLink>
+              </Link>
             ))}
-            <FeedbackControl locationKey={locationKey} variant='mobile' />
           </nav>
         </div>
       </header>
@@ -344,20 +267,18 @@ function App() {
           onRefresh={loadingIncident.refresh}
         />
       ) : null}
-      {builderV2BannerSurface ? (
-        <BuilderV2BetaNotice
-          builderV2Default={builderV2Default}
-          onDismiss={dismissBuilderV2Banner}
-          onOptIn={optIntoBuilderV2}
-          onOptOut={optOutOfBuilderV2}
-          surface={builderV2BannerSurface}
-        />
-      ) : null}
 
       <main
         className='mx-auto w-full max-w-[1240px] px-4 py-4 sm:px-5 md:py-5 lg:px-8'
         id='main-content'
       >
+        {showBuilderVersionBar ? (
+          <BuilderVersionBar
+            builderV2Default={builderV2Default}
+            isV2={isBuilderV2Route}
+            onToggleDefault={toggleDefaultBuilder}
+          />
+        ) : null}
         <RouteErrorBoundary
           key={routeErrorBoundaryKey}
           onError={(error, errorInfo) => {
@@ -377,11 +298,7 @@ function App() {
               <Route element={<DZoneHistoryPage />} path='/d-zone/history' />
               <Route
                 element={
-                  builderV2Default && !isClassicBuilderRequest(search) ? (
-                    <Navigate replace to='/builder-v2' />
-                  ) : (
-                    <BuilderPage />
-                  )
+                  redirectToBuilderV2 ? <Navigate replace to='/builder-v2' /> : <BuilderPage />
                 }
                 path='/builder'
               />
@@ -399,119 +316,52 @@ function App() {
   )
 }
 
-const CURRENT_BUILD_ID = getCurrentBuildId()
-const BUILDER_V2_NOTICE_BASE_CONTROL_CLASS =
-  'ui-compact-control ui-compact-control--dense inline-flex min-h-8 items-center justify-center px-3 text-center text-xs font-semibold'
-const BUILDER_V2_NOTICE_PRIMARY_CONTROL_CLASS = `${BUILDER_V2_NOTICE_BASE_CONTROL_CLASS} border-[var(--ui-state-amber-border-emphasis)] bg-[var(--ui-state-amber-surface-strong)] text-[var(--ui-accent-gold-soft)]`
-const BUILDER_V2_NOTICE_SECONDARY_CONTROL_CLASS = `${BUILDER_V2_NOTICE_BASE_CONTROL_CLASS} text-[var(--ui-text-muted)]`
+const BUILDER_VERSION_CONTROL_CLASS =
+  'ui-compact-control inline-flex min-h-10 items-center justify-center px-3 text-xs font-semibold'
+const BUILDER_VERSION_CURRENT_CLASS = `${BUILDER_VERSION_CONTROL_CLASS} builder-version-current`
 
-function getBuilderV2BannerSurface({
+function BuilderVersionBar({
   builderV2Default,
-  dismissedBuilderV2Surfaces,
-  pathname,
-  search,
+  isV2,
+  onToggleDefault,
 }: {
   builderV2Default: boolean
-  dismissedBuilderV2Surfaces: Record<'classic' | 'v2', boolean>
-  pathname: string
-  search: string
-}): 'classic' | 'v2' | null {
-  if (
-    pathname === '/builder' &&
-    !builderV2Default &&
-    !dismissedBuilderV2Surfaces.classic &&
-    !isClassicBuilderRequest(search)
-  ) {
-    return 'classic'
-  }
-
-  if (
-    pathname === '/builder-v2' &&
-    !dismissedBuilderV2Surfaces.v2 &&
-    !isClassicBuilderRequest(search)
-  ) {
-    return 'v2'
-  }
-
-  return null
-}
-
-function BuilderV2BetaNotice({
-  builderV2Default,
-  onDismiss,
-  onOptIn,
-  onOptOut,
-  surface,
-}: {
-  builderV2Default: boolean
-  onDismiss: () => void
-  onOptIn: () => void
-  onOptOut: () => void
-  surface: 'classic' | 'v2'
+  isV2: boolean
+  onToggleDefault: () => void
 }) {
-  const isDefaultNotice = surface === 'v2' && builderV2Default
-
   return (
-    <section aria-label='Builder V2 beta' className='builder-v2-beta-notice'>
-      <p className='builder-v2-beta-notice__copy'>
-        <strong className='text-[var(--ui-accent-gold-soft)]'>Builder V2 is in beta.</strong>{' '}
-        {surface === 'classic'
-          ? 'Try the new builder flow when you have a minute.'
-          : isDefaultNotice
-            ? 'Builder V2 is your default builder route. You can switch back to the classic route here.'
-            : 'Make it your default builder route if this beta already fits your workflow.'}
-      </p>
-      <div className='builder-v2-beta-notice__actions'>
-        {surface === 'classic' ? (
-          <Link className={BUILDER_V2_NOTICE_PRIMARY_CONTROL_CLASS} to='/builder-v2'>
-            Try Builder V2
+    <div className='mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--ui-border-subtle)] pb-2'>
+      <nav aria-label='Builder version' className='flex flex-wrap gap-2'>
+        {isV2 ? (
+          <Link className={BUILDER_VERSION_CONTROL_CLASS} to='/builder?classic=1'>
+            Classic Builder
           </Link>
-        ) : isDefaultNotice ? (
-          <button
-            className={BUILDER_V2_NOTICE_PRIMARY_CONTROL_CLASS}
-            onClick={onOptOut}
-            type='button'
-          >
-            Use classic by default
-          </button>
         ) : (
-          <>
-            <button
-              className={BUILDER_V2_NOTICE_PRIMARY_CONTROL_CLASS}
-              onClick={onOptIn}
-              type='button'
-            >
-              Make Builder V2 default
-            </button>
-          </>
+          <span aria-current='page' className={BUILDER_VERSION_CURRENT_CLASS}>
+            Classic Builder
+          </span>
         )}
-        {surface === 'v2' ? (
-          <Link className={BUILDER_V2_NOTICE_SECONDARY_CONTROL_CLASS} to='/builder?classic=1'>
-            Classic builder
+        {isV2 ? (
+          <span aria-current='page' className={BUILDER_VERSION_CURRENT_CLASS}>
+            Builder V2
+          </span>
+        ) : (
+          <Link className={BUILDER_VERSION_CONTROL_CLASS} to='/builder-v2'>
+            Builder V2
           </Link>
-        ) : null}
-        <button
-          aria-label='Dismiss Builder V2 beta prompt'
-          className={BUILDER_V2_NOTICE_SECONDARY_CONTROL_CLASS}
-          onClick={onDismiss}
-          type='button'
-        >
-          Not now
+        )}
+      </nav>
+      {isV2 ? (
+        <button className={BUILDER_VERSION_CONTROL_CLASS} onClick={onToggleDefault} type='button'>
+          {builderV2Default ? 'Use classic by default' : 'Make V2 default'}
         </button>
-      </div>
-    </section>
+      ) : null}
+    </div>
   )
 }
 
 function isClassicBuilderRequest(search: string): boolean {
   return new URLSearchParams(search).get('classic') === '1'
-}
-
-function getCurrentBuildId(): string {
-  const configuredBuildId: unknown = import.meta.env.VITE_SKEYDB_BUILD_ID
-  return typeof configuredBuildId === 'string' && configuredBuildId.trim() !== ''
-    ? configuredBuildId
-    : 'dev'
 }
 
 function useMediaQuery(query: string): boolean {
@@ -544,20 +394,8 @@ function getServerMediaQuerySnapshot(): boolean {
   return false
 }
 
-function getMobileVisibleItemCount({compact, wide}: {compact: boolean; wide: boolean}): number {
-  if (wide) return MOBILE_NAV_ITEMS.length
-  if (compact) return Math.min(COMPACT_MOBILE_VISIBLE_ITEM_COUNT, MOBILE_NAV_ITEMS.length)
-  return Math.min(BASE_MOBILE_VISIBLE_ITEM_COUNT, MOBILE_NAV_ITEMS.length)
-}
-
 function desktopNavClassName(active: boolean): string {
   return `site-nav-link ${active ? 'site-nav-link--active' : 'site-nav-link--inactive'}`
-}
-
-function builderV2NavMarkClassName(active: boolean): string {
-  return `site-builder-v2-mark ${
-    active ? 'site-builder-v2-mark--active' : 'site-builder-v2-mark--inactive'
-  }`
 }
 
 function mobileQuickNavClassName(active: boolean): string {
@@ -568,10 +406,11 @@ function mobileQuickNavClassName(active: boolean): string {
   ].join(' ')
 }
 
-function mobileOverflowNavClassName(active: boolean): string {
+function mobileOverflowNavClassName(active: boolean, separated: boolean): string {
   return [
     'site-mobile-overflow-link',
     active ? 'site-mobile-overflow-link--active' : 'site-mobile-overflow-link--inactive',
+    separated ? 'site-mobile-overflow-link--separated' : '',
   ].join(' ')
 }
 

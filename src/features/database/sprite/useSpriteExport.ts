@@ -21,6 +21,7 @@ export interface SpriteExportRequest {
   format: SpriteExportFormat
   options: SpriteExportOptions
   frameRate: SpriteFrameRate
+  speed: number
   dimensions: SpriteExportSize
   key: string
 }
@@ -55,7 +56,7 @@ export function useSpriteExport(renderer: SpriteRenderer, filename: string) {
     [],
   )
 
-  async function run({format, options, frameRate, dimensions, key}: SpriteExportRequest) {
+  async function run({format, options, frameRate, speed, dimensions, key}: SpriteExportRequest) {
     if (active.current) return
     const controller = new AbortController()
     active.current = controller
@@ -69,7 +70,7 @@ export function useSpriteExport(renderer: SpriteRenderer, filename: string) {
         format === 'png'
           ? await renderer.snapshot(options)
           : await renderer.record(
-              {...options, format, frameRate, onProgress: setProgress},
+              {...options, format, frameRate, speed, onProgress: setProgress},
               controller.signal,
             )
       if (controller.signal.aborted) return

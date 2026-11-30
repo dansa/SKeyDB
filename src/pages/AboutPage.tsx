@@ -1,5 +1,5 @@
 import type {IconType} from 'react-icons'
-import {FaDiscord, FaGithub, FaGlobe, FaRightLeft, FaXTwitter} from 'react-icons/fa6'
+import {FaDiscord, FaGithub, FaGlobe, FaRegEnvelope, FaRightLeft, FaXTwitter} from 'react-icons/fa6'
 import {Link} from 'react-router'
 
 import {communityLinks, skeydbDiscordContactUrl, skeydbUpdates} from './home/communityLinks'
@@ -11,6 +11,12 @@ type AboutLink = {
 } & ({href: string; to?: never} | {to: string; href?: never})
 
 const projectLinks: AboutLink[] = [
+  {
+    name: 'Email SKeyDB',
+    href: 'mailto:skeydb@dansa.dev?subject=SKeyDB%20feedback',
+    description: 'Send bug reports, corrections, or suggestions to skeydb@dansa.dev.',
+    icon: FaRegEnvelope,
+  },
   {
     name: 'GitHub',
     href: 'https://github.com/dansa/SKeyDB',
@@ -57,7 +63,7 @@ export function AboutPage() {
       </header>
 
       <div className='mt-8 grid gap-7 border-y border-slate-700/45 py-6 sm:grid-cols-2 sm:gap-x-10'>
-        <AboutLinkGroup links={projectLinks} title='Project links' />
+        <AboutLinkGroup links={projectLinks} title='Contact and project links' />
         <AboutLinkGroup links={communityResources} title='Community and guides' />
       </div>
 
