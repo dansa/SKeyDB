@@ -6,6 +6,7 @@ import type {PublicFormulaContext} from '@/domain/public-formula-context'
 import type {RichSegment, RichTextReferenceKind} from '@/domain/rich-text'
 import {GameLoreMarkupText} from '@/ui/game-content/GameLoreMarkupText'
 
+import {attachReferencePunctuation} from './rich-segment-punctuation'
 import {RichDescriptionArgSegment} from './RichDescriptionArgSegment'
 import {RichScalingSegment} from './RichScalingSegment'
 import {MechanicToken, RealmToken, SkillToken, type ActivationEvent} from './RichSegmentTokens'
@@ -42,6 +43,22 @@ interface RichSegmentRendererProps {
 }
 
 export function RichSegmentRenderer({
+  punctuation,
+  ...props
+}: RichSegmentRendererProps & {punctuation?: string}) {
+  const content = <RichSegmentContent {...props} />
+  if (!punctuation) return content
+
+  // Keep the punctuation out of the hit target and aligned with the label's last line.
+  return (
+    <span className='inline-flex max-w-full items-baseline-last [&>*:first-child]:min-w-0 [&>*:first-child]:wrap-anywhere [&>button]:text-left'>
+      {content}
+      <span className='shrink-0 whitespace-nowrap'>{punctuation}</span>
+    </span>
+  )
+}
+
+function RichSegmentContent({
   segment,
   variant,
   skillLevel,
@@ -173,25 +190,28 @@ export function RichSegmentRenderer({
     }
 
     case 'formatting': {
-      const content = segment.segments.map((child, index) => (
-        <RichSegmentRenderer
-          descriptionArgs={descriptionArgs}
-          formulaContext={formulaContext}
-          descriptionMaxRank={descriptionMaxRank}
-          descriptionRank={descriptionRank}
-          key={`${segment.style}:${index.toString()}`}
-          onMechanicClick={onMechanicClick}
-          onSkillClick={onSkillClick}
-          overlayByName={overlayByName}
-          referenceInfoById={referenceInfoById}
-          segment={child}
-          showVisibleScaling={showVisibleScaling}
-          showTagIcons={showTagIcons}
-          skillLevel={skillLevel}
-          stats={stats}
-          variant={variant}
-        />
-      ))
+      const content = attachReferencePunctuation(segment.segments).map(
+        ({segment: child, punctuation}, index) => (
+          <RichSegmentRenderer
+            descriptionArgs={descriptionArgs}
+            formulaContext={formulaContext}
+            descriptionMaxRank={descriptionMaxRank}
+            descriptionRank={descriptionRank}
+            key={`${segment.style}:${index.toString()}`}
+            onMechanicClick={onMechanicClick}
+            onSkillClick={onSkillClick}
+            punctuation={punctuation}
+            overlayByName={overlayByName}
+            referenceInfoById={referenceInfoById}
+            segment={child}
+            showVisibleScaling={showVisibleScaling}
+            showTagIcons={showTagIcons}
+            skillLevel={skillLevel}
+            stats={stats}
+            variant={variant}
+          />
+        ),
+      )
       return segment.style === 'italic' ? (
         <em className='italic'>{content}</em>
       ) : (

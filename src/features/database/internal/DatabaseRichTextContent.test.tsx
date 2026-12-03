@@ -153,6 +153,34 @@ describe('DatabaseRichTextContent', () => {
     expect(onMechanicClick).toHaveBeenCalledWith(TEST_OVERLAY, expect.any(Object))
   })
 
+  it('keeps only adjacent punctuation in the reference layout group without changing the label or text', () => {
+    const onSkillClick = vi.fn()
+    const {container} = render(
+      <DatabaseRichTextContent
+        onMechanicClick={vi.fn()}
+        onSkillClick={onSkillClick}
+        referenceLayer={buildReferenceLayer()}
+        showTagIcons={false}
+        skillLevel={1}
+        stats={null}
+        text='Use ({Strike}), then <bold:{Counter}!> Leave {Counter Buff} .'
+        variant='inline'
+      />,
+    )
+
+    const strike = screen.getByRole('button', {name: 'Strike'})
+    const counter = screen.getByRole('button', {name: 'Counter'})
+    expect(strike.nextElementSibling?.textContent).toBe('),')
+    expect(counter.nextElementSibling?.textContent).toBe('!')
+    expect(counter.closest('strong')).not.toBeNull()
+    expect(screen.getByRole('button', {name: 'Counter Buff'}).nextElementSibling?.textContent).toBe(
+      ' .',
+    )
+    expect(container.textContent).toBe('Use (Strike), then Counter! Leave Counter Buff .')
+    fireEvent.click(strike)
+    expect(onSkillClick).toHaveBeenCalledWith('Strike', expect.any(Object))
+  })
+
   it('uses record descriptions ahead of fallback text at the component seam', () => {
     render(
       <DatabaseRichTextContent
