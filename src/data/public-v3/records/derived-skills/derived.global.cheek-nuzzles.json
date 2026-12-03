@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.cheek-nuzzles",
+  "name": "Cheek Nuzzles",
+  "route": {
+    "slug": "cheek-nuzzles",
+    "canonicalPath": "/database/derived-skills/cheek-nuzzles"
+  },
+  "derivedFromId": "derived.global.otters-dilemma",
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "All enemies gain 25 stacks of {Fortress}. All Awakeners' Base Aliemus +10. Gain 1 Arithmetica after unleashing Exalt, can only trigger once per Awakener per turn.",
+  "descriptionArgs": {},
+  "cardKeywords": []
+}

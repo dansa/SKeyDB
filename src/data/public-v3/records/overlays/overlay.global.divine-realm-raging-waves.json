@@ -9,7 +9,7 @@
   },
   "overlayType": "mechanic",
   "aliases": ["Divine Realm: Raging Waves"],
-  "descriptionTemplate": "Spend {Raging Waves Charge} to gain 25% team DMG Amplification for the rest of the battle. This turn, {Tentacle DMG} becomes [Arg2]%, and one Tentacle attacks the target after you deal Active DMG. Lose one Tentacle at turn end. Requires more than one permanent Tentacle.",
+  "descriptionTemplate": "Spend {Raging Waves Charge} to gain 25% team DMG Amplification for the rest of the battle. This turn, {Tentacle DMG} becomes [Arg2]%, and 1 Tentacle attacks the target after you deal Active DMG. Lose 1 Tentacle at turn end. Requires more than 1 permanent Tentacle.",
   "descriptionArgs": {
     "Arg2": {
       "kind": "fixed",

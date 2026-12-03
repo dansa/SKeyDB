@@ -9,6 +9,6 @@
   },
   "overlayType": "mechanic",
   "aliases": [],
-  "descriptionTemplate": "Default Tentacle stance at turn start, with 100% {Tentacle DMG}. At turn end, if still in {Surging Tides} stance, gain 1 Permanent Tentacle.",
+  "descriptionTemplate": "Default Tentacle stance at turn start, with 100% {Tentacle DMG}. If you end the turn in {Surging Tides}, generate 1 Permanent Tentacle at the start of the next turn.",
   "descriptionArgs": {}
 }

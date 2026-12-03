@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.symptom-delusions",
+  "name": "Symptom: Delusions",
+  "route": {
+    "slug": "symptom-delusions",
+    "canonicalPath": "/database/derived-skills/symptom-delusions"
+  },
+  "derivedFromId": "derived.global.symptoms",
+  "cardFamily": "curse",
+  "cardTypes": ["curse"],
+  "descriptionTemplate": "Lose 10% Max HP, gain 2 Arithmetica. Cannot sell.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "0"
+}

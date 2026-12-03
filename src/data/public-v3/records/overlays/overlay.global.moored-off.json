@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.moored-off",
+  "name": "Moored Off",
+  "route": {
+    "slug": "moored-off",
+    "canonicalPath": "/database/overlays/moored-off"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "Can enhance the effect when selecting {Harbored Rest}, up to 10 stacks.",
+  "descriptionArgs": {}
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.symptom-madness",
+  "name": "Symptom: Madness",
+  "route": {
+    "slug": "symptom-madness",
+    "canonicalPath": "/database/derived-skills/symptom-madness"
+  },
+  "derivedFromId": "derived.global.symptoms",
+  "cardFamily": "curse",
+  "cardTypes": ["curse"],
+  "descriptionTemplate": "Lose 10% Max HP, all Awakener gain 10 Aliemus. Cannot Sell.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "0"
+}

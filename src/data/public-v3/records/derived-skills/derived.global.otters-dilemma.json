@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.otters-dilemma",
+  "name": "Otter's Dilemma",
+  "route": {
+    "slug": "otters-dilemma",
+    "canonicalPath": "/database/derived-skills/otters-dilemma"
+  },
+  "nodeKind": "group",
+  "childDerivedSkillIds": ["derived.global.chin-scritches", "derived.global.feed-the-otter", "derived.global.cheek-nuzzles"],
+  "descriptionTemplate": "Choose from the remaining options. An option is no longer offered after its effect has been applied.",
+  "descriptionArgs": {},
+  "cardKeywords": []
+}

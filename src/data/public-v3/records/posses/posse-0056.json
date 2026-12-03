@@ -16,14 +16,16 @@
   "classification": "PRIMORDIAL_MEMORY",
   "equippable": false,
   "collectible": false,
-  "descriptionTemplate": "Restore [Heal:Arg1] HP",
+  "descriptionTemplate": "Restore [Heal:Arg1] HP\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
-      "formulaKey": "scaled",
+      "formulaKey": "primordiaPosseScaled",
       "baseFormula": "esotericResearchDepth",
+      "rounding": "floor",
       "multiplier": 0.08,
-      "inputs": ["accountLevel", "ownedPosseCount"]
+      "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
+      "scalingBucket": "utility"
     }
   }
 }

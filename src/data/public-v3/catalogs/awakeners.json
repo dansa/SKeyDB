@@ -568,7 +568,7 @@
       },
       "lineupToken": "8",
       "aliases": ["clementine"],
-      "searchTags": ["Bleed", "STR Up", "STR Down", "Dispel", "Keyflare"]
+      "searchTags": ["Bleed", "STR Up", "STR Down", "Prepare", "Dispel", "Keyflare"]
     },
     {
       "kind": "awakener",
@@ -624,7 +624,7 @@
       },
       "lineupToken": "5",
       "aliases": ["corposant"],
-      "searchTags": ["Weakness", "Vulnerable", "STR Up", "Tentacle DMG", "Aftershock", "Death Resistance", "Discard", "Draw", "Tentacle Generation"]
+      "searchTags": ["Weakness", "Vulnerable", "STR Up", "Tentacle DMG", "Aftershock", "Prepare", "Death Resistance", "Discard", "Draw", "Tentacle Generation"]
     },
     {
       "kind": "awakener",
@@ -1068,7 +1068,7 @@
       },
       "lineupToken": "h",
       "aliases": ["helot: catena", "g-helot"],
-      "searchTags": ["Bleed", "STR Up", "Draw", "Hand Limit", "Heal", "Self-Damage", "Strike"]
+      "searchTags": ["Bleed", "STR Up", "Prepare", "Draw", "Hand Limit", "Heal", "Self-Damage", "Strike"]
     },
     {
       "kind": "awakener",
@@ -1178,7 +1178,7 @@
       },
       "lineupToken": "e",
       "aliases": ["goliath"],
-      "searchTags": ["STR Up", "Tentacle DMG", "Lemurian", "Tentacle Generation"]
+      "searchTags": ["STR Up", "Tentacle DMG", "Prepare", "Lemurian", "Tentacle Generation"]
     },
     {
       "kind": "awakener",
@@ -1234,7 +1234,7 @@
       },
       "lineupToken": "X",
       "aliases": ["hameln"],
-      "searchTags": ["Weakness", "Vulnerable", "Poison", "Bleed", "STR Up", "STR Down", "Steal STR", "Pierce DMG", "Arithmetica"]
+      "searchTags": ["Weakness", "Vulnerable", "Poison", "Bleed", "STR Up", "STR Down", "Steal STR", "Pierce DMG", "Prepare", "Arithmetica"]
     },
     {
       "kind": "awakener",
@@ -1455,7 +1455,7 @@
       },
       "lineupToken": "l",
       "aliases": ["karen"],
-      "searchTags": ["Weakness", "Vulnerable", "Poison", "Dispel", "Arithmetica", "Draw", "Heal", "Keyflare"]
+      "searchTags": ["Weakness", "Vulnerable", "Poison", "Prepare", "Dispel", "Arithmetica", "Draw", "Heal", "Keyflare"]
     },
     {
       "kind": "awakener",
@@ -1622,7 +1622,7 @@
       },
       "lineupToken": "v",
       "aliases": ["lily"],
-      "searchTags": ["Poison", "Death Resistance", "Heal", "Strike"]
+      "searchTags": ["Poison", "Prepare", "Death Resistance", "Heal", "Strike"]
     },
     {
       "kind": "awakener",
@@ -1796,6 +1796,7 @@
         "STR Down",
         "Tentacle DMG",
         "Pierce DMG",
+        "Prepare",
         "Arithmetica",
         "Draw",
         "Heal",
@@ -1969,7 +1970,19 @@
       },
       "lineupToken": "G",
       "aliases": ["murphy: fauxborn", "g-murphy"],
-      "searchTags": ["Tentacle DMG", "Aftershock", "Dispel", "Arithmetica", "Divine Realm", "Draw", "Keyflare", "Lemurian", "Tentacle Generation", "Sacrifice"]
+      "searchTags": [
+        "Tentacle DMG",
+        "Aftershock",
+        "Prepare",
+        "Dispel",
+        "Arithmetica",
+        "Divine Realm",
+        "Draw",
+        "Keyflare",
+        "Lemurian",
+        "Tentacle Generation",
+        "Sacrifice"
+      ]
     },
     {
       "kind": "awakener",
@@ -2024,7 +2037,7 @@
       },
       "lineupToken": "f",
       "aliases": ["nautila"],
-      "searchTags": ["Counter"]
+      "searchTags": ["Counter", "Prepare"]
     },
     {
       "kind": "awakener",
@@ -2189,7 +2202,7 @@
       },
       "lineupToken": "b",
       "aliases": ["pandia"],
-      "searchTags": ["Vulnerable", "Counter", "STR Up", "Steal STR"]
+      "searchTags": ["Vulnerable", "Counter", "STR Up", "Steal STR", "Prepare"]
     },
     {
       "kind": "awakener",
@@ -2301,7 +2314,7 @@
       },
       "lineupToken": "2",
       "aliases": ["pollux"],
-      "searchTags": ["Bleed", "Discard", "Draw"]
+      "searchTags": ["Bleed", "Prepare", "Discard", "Draw"]
     },
     {
       "kind": "awakener",
@@ -2468,7 +2481,7 @@
       },
       "lineupToken": "Q",
       "aliases": ["salvador"],
-      "searchTags": ["Weakness", "Vulnerable", "Barrier", "STR Up", "Heal", "Self-Damage"]
+      "searchTags": ["Weakness", "Vulnerable", "Barrier", "STR Up", "Prepare", "Heal", "Self-Damage"]
     },
     {
       "kind": "awakener",
@@ -2635,7 +2648,7 @@
       },
       "lineupToken": "W",
       "aliases": ["tawil"],
-      "searchTags": ["Barrier", "STR Up", "Pierce DMG", "Arithmetica", "Discard", "Draw", "Keyflare", "Max HP DMG"]
+      "searchTags": ["Barrier", "STR Up", "Pierce DMG", "Prepare", "Arithmetica", "Discard", "Draw", "Keyflare", "Max HP DMG"]
     },
     {
       "kind": "awakener",
@@ -3136,7 +3149,7 @@
       },
       "lineupToken": "3",
       "aliases": ["arachne"],
-      "searchTags": ["Final Verdict", "Pursuit", "Dispel", "Divine Realm", "Self-Damage", "Spider"]
+      "searchTags": ["Final Verdict", "Pursuit", "Prepare", "Dispel", "Divine Realm", "Self-Damage", "Spider"]
     },
     {
       "kind": "awakener",
@@ -3248,7 +3261,7 @@
       },
       "lineupToken": "xn",
       "aliases": ["pontos"],
-      "searchTags": ["STR Down", "Tentacle DMG", "Fixed DMG", "Dispel", "Divine Realm"]
+      "searchTags": ["STR Down", "Tentacle DMG", "Fixed DMG", "Prepare", "Dispel", "Divine Realm"]
     },
     {
       "kind": "awakener",
@@ -3360,7 +3373,7 @@
       },
       "lineupToken": "4",
       "aliases": ["caraboo"],
-      "searchTags": ["Weakness", "STR Up", "STR Down", "Fixed DMG", "Dispel", "Corrosion", "Divine Realm"]
+      "searchTags": ["Weakness", "STR Up", "STR Down", "Fixed DMG", "Prepare", "Dispel", "Corrosion", "Divine Realm"]
     },
     {
       "kind": "awakener",
@@ -3536,6 +3549,7 @@
         "Tentacle DMG",
         "Stun",
         "Fixed DMG",
+        "Prepare",
         "Divine Realm",
         "Self-Damage",
         "Lemurian",

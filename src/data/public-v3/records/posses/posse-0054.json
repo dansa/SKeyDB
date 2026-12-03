@@ -25,7 +25,8 @@
       "rounding": "ceil",
       "multiplier": 0.04,
       "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
-      "scalingBucket": "utility"
+      "scalingBucket": "utility",
+      "baseRounding": "none"
     }
   }
 }

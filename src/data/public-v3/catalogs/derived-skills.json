@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "derived-skills",
   "kind": "derivedSkill",
-  "recordCount": 221,
+  "recordCount": 238,
   "records": [
     {
       "kind": "derivedSkill",
@@ -3034,6 +3034,218 @@
       "ownerAwakenerName": "Xu",
       "derivedFromId": "skill.xu.mist-bound-vow",
       "rootSkillId": "skill.xu.mist-bound-vow"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.archor-off",
+      "name": "Archor Off",
+      "route": {
+        "slug": "archor-off",
+        "canonicalPath": "/database/derived-skills/archor-off"
+      },
+      "cardFamily": "command",
+      "cardTypes": ["derived"],
+      "derivedFromId": "derived.global.navigators-dilemma"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.cheek-nuzzles",
+      "name": "Cheek Nuzzles",
+      "route": {
+        "slug": "cheek-nuzzles",
+        "canonicalPath": "/database/derived-skills/cheek-nuzzles"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"],
+      "derivedFromId": "derived.global.otters-dilemma"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.chin-scritches",
+      "name": "Chin Scritches",
+      "route": {
+        "slug": "chin-scritches",
+        "canonicalPath": "/database/derived-skills/chin-scritches"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"],
+      "derivedFromId": "derived.global.otters-dilemma"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.feed-the-otter",
+      "name": "Feed the Otter",
+      "route": {
+        "slug": "feed-the-otter",
+        "canonicalPath": "/database/derived-skills/feed-the-otter"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"],
+      "derivedFromId": "derived.global.otters-dilemma"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.harbored-rest",
+      "name": "Harbored Rest",
+      "route": {
+        "slug": "harbored-rest",
+        "canonicalPath": "/database/derived-skills/harbored-rest"
+      },
+      "cardFamily": "command",
+      "cardTypes": ["derived"],
+      "derivedFromId": "derived.global.navigators-dilemma"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.navigators-dilemma",
+      "name": "Navigator's Dilemma",
+      "route": {
+        "slug": "navigators-dilemma",
+        "canonicalPath": "/database/derived-skills/navigators-dilemma"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"],
+      "nodeKind": "group",
+      "childDerivedSkillIds": ["derived.global.archor-off", "derived.global.harbored-rest"],
+      "aliases": ["Navigator's Choice"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.otters-dilemma",
+      "name": "Otter's Dilemma",
+      "route": {
+        "slug": "otters-dilemma",
+        "canonicalPath": "/database/derived-skills/otters-dilemma"
+      },
+      "nodeKind": "group",
+      "childDerivedSkillIds": ["derived.global.chin-scritches", "derived.global.feed-the-otter", "derived.global.cheek-nuzzles"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-claustrophobia",
+      "name": "Symptom: Claustrophobia",
+      "route": {
+        "slug": "symptom-claustrophobia",
+        "canonicalPath": "/database/derived-skills/symptom-claustrophobia"
+      },
+      "cardFamily": "curse",
+      "cardTypes": ["curse"],
+      "derivedFromId": "derived.global.symptoms"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-delusions",
+      "name": "Symptom: Delusions",
+      "route": {
+        "slug": "symptom-delusions",
+        "canonicalPath": "/database/derived-skills/symptom-delusions"
+      },
+      "cardFamily": "curse",
+      "cardTypes": ["curse"],
+      "derivedFromId": "derived.global.symptoms"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-epilepsy",
+      "name": "Symptom: Epilepsy",
+      "route": {
+        "slug": "symptom-epilepsy",
+        "canonicalPath": "/database/derived-skills/symptom-epilepsy"
+      },
+      "cardFamily": "curse",
+      "cardTypes": ["curse"],
+      "derivedFromId": "derived.global.symptoms"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-hysteria",
+      "name": "Symptom: Hysteria",
+      "route": {
+        "slug": "symptom-hysteria",
+        "canonicalPath": "/database/derived-skills/symptom-hysteria"
+      },
+      "cardFamily": "curse",
+      "cardTypes": ["curse"],
+      "derivedFromId": "derived.global.symptoms"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-madness",
+      "name": "Symptom: Madness",
+      "route": {
+        "slug": "symptom-madness",
+        "canonicalPath": "/database/derived-skills/symptom-madness"
+      },
+      "cardFamily": "curse",
+      "cardTypes": ["curse"],
+      "derivedFromId": "derived.global.symptoms"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-somniloquy",
+      "name": "Symptom: Somniloquy",
+      "route": {
+        "slug": "symptom-somniloquy",
+        "canonicalPath": "/database/derived-skills/symptom-somniloquy"
+      },
+      "cardFamily": "curse",
+      "cardTypes": ["curse"],
+      "derivedFromId": "derived.global.symptoms"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-trauma",
+      "name": "Symptom: Trauma",
+      "route": {
+        "slug": "symptom-trauma",
+        "canonicalPath": "/database/derived-skills/symptom-trauma"
+      },
+      "cardFamily": "curse",
+      "cardTypes": ["curse"],
+      "derivedFromId": "derived.global.symptoms"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-weakness",
+      "name": "Symptom: Weakness",
+      "route": {
+        "slug": "symptom-weakness",
+        "canonicalPath": "/database/derived-skills/symptom-weakness"
+      },
+      "cardFamily": "curse",
+      "cardTypes": ["curse"],
+      "derivedFromId": "derived.global.symptoms"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptoms",
+      "name": "Symptoms",
+      "route": {
+        "slug": "symptoms",
+        "canonicalPath": "/database/derived-skills/symptoms"
+      },
+      "nodeKind": "group",
+      "childDerivedSkillIds": [
+        "derived.global.symptom-weakness",
+        "derived.global.symptom-delusions",
+        "derived.global.symptom-epilepsy",
+        "derived.global.symptom-claustrophobia",
+        "derived.global.symptom-madness",
+        "derived.global.symptom-trauma",
+        "derived.global.symptom-somniloquy",
+        "derived.global.symptom-hysteria"
+      ]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.taboo-trade",
+      "name": "Taboo Trade",
+      "route": {
+        "slug": "taboo-trade",
+        "canonicalPath": "/database/derived-skills/taboo-trade"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
     }
   ]
 }

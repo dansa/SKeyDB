@@ -2716,6 +2716,15 @@
         "canonicalPath": "/database/derived-skills/adv-insight"
       }
     },
+    "derived.global.archor-off": {
+      "kind": "derivedSkill",
+      "id": "derived.global.archor-off",
+      "name": "Archor Off",
+      "route": {
+        "slug": "archor-off",
+        "canonicalPath": "/database/derived-skills/archor-off"
+      }
+    },
     "derived.global.arouse": {
       "kind": "derivedSkill",
       "id": "derived.global.arouse",
@@ -2786,6 +2795,24 @@
       "route": {
         "slug": "brilliance-of-humanity",
         "canonicalPath": "/database/derived-skills/brilliance-of-humanity"
+      }
+    },
+    "derived.global.cheek-nuzzles": {
+      "kind": "derivedSkill",
+      "id": "derived.global.cheek-nuzzles",
+      "name": "Cheek Nuzzles",
+      "route": {
+        "slug": "cheek-nuzzles",
+        "canonicalPath": "/database/derived-skills/cheek-nuzzles"
+      }
+    },
+    "derived.global.chin-scritches": {
+      "kind": "derivedSkill",
+      "id": "derived.global.chin-scritches",
+      "name": "Chin Scritches",
+      "route": {
+        "slug": "chin-scritches",
+        "canonicalPath": "/database/derived-skills/chin-scritches"
       }
     },
     "derived.global.coalsie-smack": {
@@ -2978,6 +3005,15 @@
         "canonicalPath": "/database/derived-skills/falling-upward"
       }
     },
+    "derived.global.feed-the-otter": {
+      "kind": "derivedSkill",
+      "id": "derived.global.feed-the-otter",
+      "name": "Feed the Otter",
+      "route": {
+        "slug": "feed-the-otter",
+        "canonicalPath": "/database/derived-skills/feed-the-otter"
+      }
+    },
     "derived.global.fleeting-beauty": {
       "kind": "derivedSkill",
       "id": "derived.global.fleeting-beauty",
@@ -3048,6 +3084,15 @@
       "route": {
         "slug": "hanafubuki",
         "canonicalPath": "/database/derived-skills/hanafubuki"
+      }
+    },
+    "derived.global.harbored-rest": {
+      "kind": "derivedSkill",
+      "id": "derived.global.harbored-rest",
+      "name": "Harbored Rest",
+      "route": {
+        "slug": "harbored-rest",
+        "canonicalPath": "/database/derived-skills/harbored-rest"
       }
     },
     "derived.global.hide-beta": {
@@ -3221,6 +3266,16 @@
         "canonicalPath": "/database/derived-skills/mortal-sojourn"
       }
     },
+    "derived.global.navigators-dilemma": {
+      "kind": "derivedSkill",
+      "id": "derived.global.navigators-dilemma",
+      "name": "Navigator's Dilemma",
+      "route": {
+        "slug": "navigators-dilemma",
+        "canonicalPath": "/database/derived-skills/navigators-dilemma"
+      },
+      "nodeKind": "group"
+    },
     "derived.global.next-time-it-rains": {
       "kind": "derivedSkill",
       "id": "derived.global.next-time-it-rains",
@@ -3238,6 +3293,16 @@
         "slug": "one-way",
         "canonicalPath": "/database/derived-skills/one-way"
       }
+    },
+    "derived.global.otters-dilemma": {
+      "kind": "derivedSkill",
+      "id": "derived.global.otters-dilemma",
+      "name": "Otter's Dilemma",
+      "route": {
+        "slug": "otters-dilemma",
+        "canonicalPath": "/database/derived-skills/otters-dilemma"
+      },
+      "nodeKind": "group"
     },
     "derived.global.palette": {
       "kind": "derivedSkill",
@@ -3426,6 +3491,97 @@
       "route": {
         "slug": "suspicion",
         "canonicalPath": "/database/derived-skills/suspicion"
+      }
+    },
+    "derived.global.symptom-claustrophobia": {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-claustrophobia",
+      "name": "Symptom: Claustrophobia",
+      "route": {
+        "slug": "symptom-claustrophobia",
+        "canonicalPath": "/database/derived-skills/symptom-claustrophobia"
+      }
+    },
+    "derived.global.symptom-delusions": {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-delusions",
+      "name": "Symptom: Delusions",
+      "route": {
+        "slug": "symptom-delusions",
+        "canonicalPath": "/database/derived-skills/symptom-delusions"
+      }
+    },
+    "derived.global.symptom-epilepsy": {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-epilepsy",
+      "name": "Symptom: Epilepsy",
+      "route": {
+        "slug": "symptom-epilepsy",
+        "canonicalPath": "/database/derived-skills/symptom-epilepsy"
+      }
+    },
+    "derived.global.symptom-hysteria": {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-hysteria",
+      "name": "Symptom: Hysteria",
+      "route": {
+        "slug": "symptom-hysteria",
+        "canonicalPath": "/database/derived-skills/symptom-hysteria"
+      }
+    },
+    "derived.global.symptom-madness": {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-madness",
+      "name": "Symptom: Madness",
+      "route": {
+        "slug": "symptom-madness",
+        "canonicalPath": "/database/derived-skills/symptom-madness"
+      }
+    },
+    "derived.global.symptom-somniloquy": {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-somniloquy",
+      "name": "Symptom: Somniloquy",
+      "route": {
+        "slug": "symptom-somniloquy",
+        "canonicalPath": "/database/derived-skills/symptom-somniloquy"
+      }
+    },
+    "derived.global.symptom-trauma": {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-trauma",
+      "name": "Symptom: Trauma",
+      "route": {
+        "slug": "symptom-trauma",
+        "canonicalPath": "/database/derived-skills/symptom-trauma"
+      }
+    },
+    "derived.global.symptom-weakness": {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptom-weakness",
+      "name": "Symptom: Weakness",
+      "route": {
+        "slug": "symptom-weakness",
+        "canonicalPath": "/database/derived-skills/symptom-weakness"
+      }
+    },
+    "derived.global.symptoms": {
+      "kind": "derivedSkill",
+      "id": "derived.global.symptoms",
+      "name": "Symptoms",
+      "route": {
+        "slug": "symptoms",
+        "canonicalPath": "/database/derived-skills/symptoms"
+      },
+      "nodeKind": "group"
+    },
+    "derived.global.taboo-trade": {
+      "kind": "derivedSkill",
+      "id": "derived.global.taboo-trade",
+      "name": "Taboo Trade",
+      "route": {
+        "slug": "taboo-trade",
+        "canonicalPath": "/database/derived-skills/taboo-trade"
       }
     },
     "derived.global.toxic-infusion": {
@@ -8883,6 +9039,16 @@
       },
       "overlayType": "mechanic"
     },
+    "overlay.global.clear-memory": {
+      "kind": "overlay",
+      "id": "overlay.global.clear-memory",
+      "name": "Clear Memory",
+      "route": {
+        "slug": "clear-memory",
+        "canonicalPath": "/database/overlays/clear-memory"
+      },
+      "overlayType": "mechanic"
+    },
     "overlay.global.corrosion": {
       "kind": "overlay",
       "id": "overlay.global.corrosion",
@@ -9336,6 +9502,16 @@
       },
       "overlayType": "mechanic"
     },
+    "overlay.global.moored-off": {
+      "kind": "overlay",
+      "id": "overlay.global.moored-off",
+      "name": "Moored Off",
+      "route": {
+        "slug": "moored-off",
+        "canonicalPath": "/database/overlays/moored-off"
+      },
+      "overlayType": "mechanic"
+    },
     "overlay.global.over-exalt": {
       "kind": "overlay",
       "id": "overlay.global.over-exalt",
@@ -9572,6 +9748,16 @@
       },
       "assets": {
         "icon": "asset-overlay.global.sealed-icon"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.set-sail": {
+      "kind": "overlay",
+      "id": "overlay.global.set-sail",
+      "name": "Set Sail",
+      "route": {
+        "slug": "set-sail",
+        "canonicalPath": "/database/overlays/set-sail"
       },
       "overlayType": "mechanic"
     },
@@ -27516,6 +27702,7 @@
       "derived.erica.retract-mecha",
       "derived.global.adsorption",
       "derived.global.adv-insight",
+      "derived.global.archor-off",
       "derived.global.arouse",
       "derived.global.assemble",
       "derived.global.barbed-trident",
@@ -27524,6 +27711,8 @@
       "derived.global.bone-of-blades",
       "derived.global.bone-of-fury",
       "derived.global.brilliance-of-humanity",
+      "derived.global.cheek-nuzzles",
+      "derived.global.chin-scritches",
       "derived.global.coalsie-smack",
       "derived.global.cocoon-of-revival",
       "derived.global.convulsion",
@@ -27545,6 +27734,7 @@
       "derived.global.event-potion",
       "derived.global.fall-into-night",
       "derived.global.falling-upward",
+      "derived.global.feed-the-otter",
       "derived.global.fleeting-beauty",
       "derived.global.flicker-of-humanity",
       "derived.global.forbidden-truth",
@@ -27553,6 +27743,7 @@
       "derived.global.gluttonous-attack",
       "derived.global.gobble-up",
       "derived.global.hanafubuki",
+      "derived.global.harbored-rest",
       "derived.global.hide-beta",
       "derived.global.ichigo-ichie",
       "derived.global.imagos-clinic",
@@ -27572,8 +27763,10 @@
       "derived.global.memories-utopian-veil",
       "derived.global.memory-resonance",
       "derived.global.mortal-sojourn",
+      "derived.global.navigators-dilemma",
       "derived.global.next-time-it-rains",
       "derived.global.one-way",
+      "derived.global.otters-dilemma",
       "derived.global.palette",
       "derived.global.parasol",
       "derived.global.prion-virus",
@@ -27595,6 +27788,16 @@
       "derived.global.stagger",
       "derived.global.stakes-of-wisdom",
       "derived.global.suspicion",
+      "derived.global.symptom-claustrophobia",
+      "derived.global.symptom-delusions",
+      "derived.global.symptom-epilepsy",
+      "derived.global.symptom-hysteria",
+      "derived.global.symptom-madness",
+      "derived.global.symptom-somniloquy",
+      "derived.global.symptom-trauma",
+      "derived.global.symptom-weakness",
+      "derived.global.symptoms",
+      "derived.global.taboo-trade",
       "derived.global.toxic-infusion",
       "derived.global.toxic-outbreak",
       "derived.global.twilight-envoys-verdict",
@@ -28059,6 +28262,7 @@
       "overlay.global.caro",
       "overlay.global.chaos",
       "overlay.global.charge-unto-glory",
+      "overlay.global.clear-memory",
       "overlay.global.corrosion",
       "overlay.global.counter",
       "overlay.global.crimson-frenzy",
@@ -28101,6 +28305,7 @@
       "overlay.global.lemurian",
       "overlay.global.madness",
       "overlay.global.mental-interference",
+      "overlay.global.moored-off",
       "overlay.global.over-exalt",
       "overlay.global.perception",
       "overlay.global.perception-warp",
@@ -28124,6 +28329,7 @@
       "overlay.global.rush-headlong",
       "overlay.global.sacrifice",
       "overlay.global.sealed",
+      "overlay.global.set-sail",
       "overlay.global.singularity-annihilation",
       "overlay.global.singularity-beacon",
       "overlay.global.singularity-prism",

@@ -17,14 +17,16 @@
   "acquisitionSource": "Clear Psyche Deepdive: Final Steersmanship",
   "realm": "AEQUOR",
   "lineupToken": "N",
-  "descriptionTemplate": "Gain [Block:Arg1] Shield. Draw [Arg2] {plural:[Arg2]|card|cards}. Corposant: place 1 {derived:Pilot} into hand.",
+  "descriptionTemplate": "Gain [Block:Arg1] Shield. Draw [Arg2] {plural:[Arg2]|card|cards}. Corposant: place 1 {derived:Pilot} into hand.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
-      "formulaKey": "scaled",
+      "formulaKey": "primordiaPosseScaled",
       "baseFormula": "esotericResearchDepth",
+      "rounding": "floor",
       "multiplier": 0.06,
-      "inputs": ["accountLevel", "ownedPosseCount"]
+      "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
+      "scalingBucket": "utility"
     },
     "Arg2": {
       "kind": "fixed",

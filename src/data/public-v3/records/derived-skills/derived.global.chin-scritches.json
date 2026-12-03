@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.chin-scritches",
+  "name": "Chin Scritches",
+  "route": {
+    "slug": "chin-scritches",
+    "canonicalPath": "/database/derived-skills/chin-scritches"
+  },
+  "derivedFromId": "derived.global.otters-dilemma",
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "All enemies gain 25 stacks of {Fortress}. Draw -1 per turn. All Awakeners' Shield and HP Recovery +20%.",
+  "descriptionArgs": {},
+  "cardKeywords": []
+}

@@ -24,7 +24,8 @@
       "rounding": "ceil",
       "multiplier": 0.03,
       "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
-      "scalingBucket": "offensive"
+      "scalingBucket": "offensive",
+      "baseRounding": "none"
     }
   },
   "lore": "Given her obsession, I have a vague feeling that this millennia-spanning ritual has yet to reach its end..."

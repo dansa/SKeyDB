@@ -20,7 +20,7 @@
   "releaseDate": "2025-10-20",
   "faction": "Hybrid",
   "aliases": ["pollux"],
-  "searchTags": ["Bleed", "Discard", "Draw"],
+  "searchTags": ["Bleed", "Prepare", "Discard", "Draw"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 33,

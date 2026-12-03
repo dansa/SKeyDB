@@ -25,6 +25,7 @@ import {
   type ResolvedDatabaseReferenceLayer,
 } from './database-reference-layer'
 import {getDerivedSkills} from './derived-skills'
+import type {PrimordiaPossePreviewArg} from './description-args'
 import {
   resolveDescribedRecord,
   type CovenantDatabaseDescriptionRecord,
@@ -55,19 +56,66 @@ type ArtifactDescriptionRecord =
   | RelicDatabaseDescriptionRecord
   | OrisonDatabaseDescriptionRecord
 
+const SPLIT_STR_STEAL_POSSES = new Set(['posse-0002', 'posse-0037'])
+const STR_STEAL_TEXT = /\{Steal\} \[Arg1\] \{STR\} from (?:them|all enemies|each enemy)(?=\.)/
+
 export function buildPosseDatabaseDescriptionRecord(
   record: Pick<
     PosseFullRecord,
     'id' | 'name' | 'ownerAwakenerId' | 'descriptionTemplate' | 'descriptionArgs'
   >,
+  formulaContext?: PublicFormulaContext,
 ): PosseDatabaseDescriptionRecord {
-  return {
+  const description: PosseDatabaseDescriptionRecord = {
     id: record.id,
     kind: 'posse',
     displayName: record.name,
     ownerAwakenerId: record.ownerAwakenerId,
     descriptionTemplate: record.descriptionTemplate,
     descriptionArgs: record.descriptionArgs,
+  }
+  const args = record.descriptionArgs
+  const base = Object.hasOwn(args, 'Arg1') ? args.Arg1 : undefined
+  if (
+    !formulaContext?.possePreview?.primordiaChaos ||
+    !SPLIT_STR_STEAL_POSSES.has(record.id) ||
+    !STR_STEAL_TEXT.test(record.descriptionTemplate) ||
+    Object.hasOwn(args, 'Arg2') ||
+    Object.hasOwn(args, 'Arg3') ||
+    base?.kind !== 'computed' ||
+    base.formulaKey !== 'scaled' ||
+    base.baseFormula !== 'esotericResearchDepth'
+  ) {
+    return description
+  }
+
+  const previewArg = (
+    scalingBucket: PrimordiaPossePreviewArg['scalingBucket'],
+    rounding: PrimordiaPossePreviewArg['rounding'],
+    formulaNote: string,
+  ): PrimordiaPossePreviewArg => ({
+    kind: 'computed',
+    formulaKey: 'primordiaPosseScaled',
+    baseFormula: base.baseFormula,
+    multiplier: base.multiplier,
+    inputs: [...base.inputs, 'realmMasteryFinal', 'primordiaAllChaosTeam'],
+    baseRounding: 'none',
+    scalingBucket,
+    rounding,
+    formulaNote,
+  })
+
+  return {
+    ...description,
+    descriptionTemplate: record.descriptionTemplate.replace(
+      STR_STEAL_TEXT,
+      '$& (\u2212[Exhaustion:Arg2] STR to each enemy; +[Power:Arg3] STR per living enemy)',
+    ),
+    descriptionArgs: {
+      ...args,
+      Arg2: previewArg('utility', 'ceil', 'Applied separately to each enemy.'),
+      Arg3: previewArg('offensive', 'none', 'Multiply by living enemy count, then round up once.'),
+    },
   }
 }
 
@@ -500,7 +548,7 @@ export async function hydrateGlobalDatabaseReferenceInfo(
       return info
     }
     return buildArtifactReferenceInfo(
-      buildPosseDatabaseDescriptionRecord(record),
+      buildPosseDatabaseDescriptionRecord(record, formulaContext),
       info.label,
       formulaContext,
     )

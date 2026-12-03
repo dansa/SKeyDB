@@ -20,7 +20,19 @@
   "releaseDate": "2026-11-30",
   "faction": "Out of the Aeon",
   "aliases": ["gtulu", "g-tulu"],
-  "searchTags": ["Weakness", "Vulnerable", "STR Down", "Tentacle DMG", "Stun", "Fixed DMG", "Divine Realm", "Self-Damage", "Lemurian", "Tentacle Generation"],
+  "searchTags": [
+    "Weakness",
+    "Vulnerable",
+    "STR Down",
+    "Tentacle DMG",
+    "Stun",
+    "Fixed DMG",
+    "Prepare",
+    "Divine Realm",
+    "Self-Damage",
+    "Lemurian",
+    "Tentacle Generation"
+  ],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 39,

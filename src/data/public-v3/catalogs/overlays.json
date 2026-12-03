@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "overlays",
   "kind": "overlay",
-  "recordCount": 187,
+  "recordCount": 190,
   "records": [
     {
       "kind": "overlay",
@@ -2558,6 +2558,39 @@
       "ownerAwakenerName": "Xu",
       "overlayType": "mechanic",
       "textColor": "damage",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.clear-memory",
+      "name": "Clear Memory",
+      "route": {
+        "slug": "clear-memory",
+        "canonicalPath": "/database/overlays/clear-memory"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.moored-off",
+      "name": "Moored Off",
+      "route": {
+        "slug": "moored-off",
+        "canonicalPath": "/database/overlays/moored-off"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.set-sail",
+      "name": "Set Sail",
+      "route": {
+        "slug": "set-sail",
+        "canonicalPath": "/database/overlays/set-sail"
+      },
+      "overlayType": "mechanic",
       "aliases": []
     }
   ]

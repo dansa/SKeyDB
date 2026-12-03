@@ -20,7 +20,7 @@
   "releaseDate": "2026-06-29",
   "faction": "Out of the Aeon",
   "aliases": ["pontos"],
-  "searchTags": ["STR Down", "Tentacle DMG", "Fixed DMG", "Dispel", "Divine Realm"],
+  "searchTags": ["STR Down", "Tentacle DMG", "Fixed DMG", "Prepare", "Dispel", "Divine Realm"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 42,

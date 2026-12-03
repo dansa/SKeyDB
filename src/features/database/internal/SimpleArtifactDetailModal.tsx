@@ -75,7 +75,7 @@ function SimpleArtifactDetailModalInner({
   )
   const descriptions = useMemo(() => {
     if (kind === 'posse') {
-      const record = buildPosseDatabaseDescriptionRecord(fullData)
+      const record = buildPosseDatabaseDescriptionRecord(fullData, formulaContext)
       return [{heading: 'Description', record, label: 'Posse'}]
     }
 
@@ -88,7 +88,7 @@ function SimpleArtifactDetailModalInner({
       })
       return {heading: `${effect.set.toString()} Set`, record, label: 'Covenant'}
     })
-  }, [fullData, kind])
+  }, [formulaContext, fullData, kind])
   const referenceLayer = useMemo(
     () =>
       buildGlobalDatabaseReferenceLayer({

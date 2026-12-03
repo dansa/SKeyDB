@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.navigators-dilemma",
+  "name": "Navigator's Dilemma",
+  "route": {
+    "slug": "navigators-dilemma",
+    "canonicalPath": "/database/derived-skills/navigators-dilemma"
+  },
+  "nodeKind": "group",
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "childDerivedSkillIds": ["derived.global.archor-off", "derived.global.harbored-rest"],
+  "descriptionTemplate": "Choose: {Archor Off} or {Harbored Rest}. Discard {Exhaust} it.",
+  "descriptionArgs": {},
+  "cardKeywords": [
+    {
+      "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.exhaust"
+    }
+  ],
+  "cost": "0",
+  "aliases": ["Navigator's Choice"]
+}

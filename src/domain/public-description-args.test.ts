@@ -414,6 +414,24 @@ describe('public-description-args', () => {
     )
   })
 
+  it('rounds direct Posse Shield and healing down after Primordia, with minimum one', () => {
+    const arg: PublicDescriptionArg = {
+      kind: 'computed',
+      formulaKey: 'primordiaPosseScaled',
+      baseFormula: 'esotericResearchDepth',
+      multiplier: 0.01,
+      scalingBucket: 'utility',
+      rounding: 'floor',
+      inputs: ['accountLevel', 'ownedPosseCount', 'realmMasteryFinal', 'primordiaAllChaosTeam'],
+    }
+    const formulaContext = {accountLevel: 50, realmMasteryFinal: 500}
+    expect(evaluatePublicFormulaExpression(arg, formulaContext).value).toBe(6)
+    expect(evaluatePublicFormulaExpression({...arg, multiplier: 0}, formulaContext).value).toBe(1)
+    expect(buildDescriptionArgHover(arg, {formulaContext})).toContain(
+      'Round down after Primordia: max(1, floor(5 × (1 + 25%))) = 6',
+    )
+  })
+
   it('resolves Primordia Posse scaling and doubles it for all-Chaos teams', () => {
     const arg: PublicDescriptionArg = {
       kind: 'computed',
@@ -454,6 +472,41 @@ describe('public-description-args', () => {
         'ceil(50% x (1 + 5%)) = 53%',
       ].join('\n'),
     )
+  })
+
+  it('shows the multiplied base of fixed Primordia effects in the hover', () => {
+    const arg: PublicDescriptionArg = {
+      kind: 'computed',
+      formulaKey: 'primordiaPosseScaled',
+      baseFormula: 'fixed',
+      baseValue: 4,
+      multiplier: 2,
+      scalingBucket: 'utility',
+      rounding: 'floor',
+      inputs: ['realmMasteryFinal', 'primordiaAllChaosTeam'],
+    }
+
+    expect(buildDescriptionArgHover(arg, {formulaContext: {realmMasteryFinal: 500}})).toContain(
+      'max(1, floor(8 × (1 + 25%))) = 10',
+    )
+  })
+
+  it('does not attach enemy targeting to other unrounded bases, such as healing', () => {
+    const arg: PublicDescriptionArg = {
+      kind: 'computed',
+      formulaKey: 'primordiaPosseScaled',
+      baseFormula: 'esotericResearchDepth',
+      baseRounding: 'none',
+      multiplier: 0.04,
+      scalingBucket: 'utility',
+      rounding: 'ceil',
+      inputs: ['accountLevel', 'realmMasteryFinal'],
+    }
+    const hover = buildDescriptionArgHover(arg, {
+      formulaContext: {accountLevel: 1, realmMasteryFinal: 401},
+    })
+    expect(hover).toContain('Round up after Primordia: ceil(2.48 × (1 + 20.05%)) = 3')
+    expect(hover).not.toMatch(/enemy|enemies/i)
   })
 
   it.each([
