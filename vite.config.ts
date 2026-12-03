@@ -1,3 +1,4 @@
+import {randomUUID} from 'node:crypto'
 import path from 'path'
 
 import tailwindcss from '@tailwindcss/vite'
@@ -21,16 +22,14 @@ function getBasePath(): string {
 }
 
 function createAppVersionSnapshot(): AppVersionSnapshot {
-  const commitSha =
-    getNonEmptyEnv('CF_PAGES_COMMIT_SHA') ??
-    getNonEmptyEnv('GITHUB_SHA') ??
-    getNonEmptyEnv('SKEYDB_BUILD_ID')
+  const commitSha = getNonEmptyEnv('CF_PAGES_COMMIT_SHA') ?? getNonEmptyEnv('GITHUB_SHA')
   const generatedAt = new Date().toISOString()
+  // A new build of the same commit can produce different hashed assets.
+  const buildId = commitSha
+    ? `${commitSha}-${randomUUID()}`
+    : (getNonEmptyEnv('SKEYDB_BUILD_ID') ?? generatedAt)
 
-  return {
-    buildId: commitSha ?? generatedAt,
-    generatedAt,
-  }
+  return {buildId, generatedAt}
 }
 
 function getNonEmptyEnv(name: string, env = process.env): string | undefined {
