@@ -2942,6 +2942,15 @@
         "canonicalPath": "/database/derived-skills/echoes-of-lost-shadows"
       }
     },
+    "derived.global.echoes-of-lost-shadows-70": {
+      "kind": "derivedSkill",
+      "id": "derived.global.echoes-of-lost-shadows-70",
+      "name": "Echoes of Lost Shadows (70 Aliemus)",
+      "route": {
+        "slug": "echoes-of-lost-shadows-70-aliemus",
+        "canonicalPath": "/database/derived-skills/echoes-of-lost-shadows-70-aliemus"
+      }
+    },
     "derived.global.echoes-of-the-past": {
       "kind": "derivedSkill",
       "id": "derived.global.echoes-of-the-past",
@@ -3012,6 +3021,15 @@
       "route": {
         "slug": "feed-the-otter",
         "canonicalPath": "/database/derived-skills/feed-the-otter"
+      }
+    },
+    "derived.global.finale-research-illusions-end": {
+      "kind": "derivedSkill",
+      "id": "derived.global.finale-research-illusions-end",
+      "name": "Illusion's End (Finale Research)",
+      "route": {
+        "slug": "illusions-end-finale-research",
+        "canonicalPath": "/database/derived-skills/illusions-end-finale-research"
       }
     },
     "derived.global.fleeting-beauty": {
@@ -3446,6 +3464,61 @@
       "route": {
         "slug": "soul-synchronization",
         "canonicalPath": "/database/derived-skills/soul-synchronization"
+      }
+    },
+    "derived.global.sovereigns-power-arouse": {
+      "kind": "derivedSkill",
+      "id": "derived.global.sovereigns-power-arouse",
+      "name": "Arouse (Sovereign's Power)",
+      "route": {
+        "slug": "arouse-sovereigns-power",
+        "canonicalPath": "/database/derived-skills/arouse-sovereigns-power"
+      },
+      "nodeKind": "group"
+    },
+    "derived.global.sovereigns-power-awakening-i": {
+      "kind": "derivedSkill",
+      "id": "derived.global.sovereigns-power-awakening-i",
+      "name": "Awakening I",
+      "route": {
+        "slug": "awakening-i",
+        "canonicalPath": "/database/derived-skills/awakening-i"
+      }
+    },
+    "derived.global.sovereigns-power-awakening-ii": {
+      "kind": "derivedSkill",
+      "id": "derived.global.sovereigns-power-awakening-ii",
+      "name": "Awakening II",
+      "route": {
+        "slug": "awakening-ii",
+        "canonicalPath": "/database/derived-skills/awakening-ii"
+      }
+    },
+    "derived.global.sovereigns-power-awakening-iii": {
+      "kind": "derivedSkill",
+      "id": "derived.global.sovereigns-power-awakening-iii",
+      "name": "Awakening III",
+      "route": {
+        "slug": "awakening-iii",
+        "canonicalPath": "/database/derived-skills/awakening-iii"
+      }
+    },
+    "derived.global.sovereigns-power-slumber": {
+      "kind": "derivedSkill",
+      "id": "derived.global.sovereigns-power-slumber",
+      "name": "Slumber (Sovereign's Power)",
+      "route": {
+        "slug": "slumber-sovereigns-power",
+        "canonicalPath": "/database/derived-skills/slumber-sovereigns-power"
+      }
+    },
+    "derived.global.sovereigns-power-sovereign": {
+      "kind": "derivedSkill",
+      "id": "derived.global.sovereigns-power-sovereign",
+      "name": "Sovereign",
+      "route": {
+        "slug": "sovereign",
+        "canonicalPath": "/database/derived-skills/sovereign"
       }
     },
     "derived.global.spiral": {
@@ -8901,6 +8974,16 @@
       },
       "overlayType": "mechanic"
     },
+    "overlay.global.argent-return-sealed": {
+      "kind": "overlay",
+      "id": "overlay.global.argent-return-sealed",
+      "name": "Sealed (Argent Return)",
+      "route": {
+        "slug": "sealed-argent-return",
+        "canonicalPath": "/database/overlays/sealed-argent-return"
+      },
+      "overlayType": "mechanic"
+    },
     "overlay.global.arithmetica-harmony": {
       "kind": "overlay",
       "id": "overlay.global.arithmetica-harmony",
@@ -9389,6 +9472,16 @@
       },
       "overlayType": "mechanic"
     },
+    "overlay.global.freeze": {
+      "kind": "overlay",
+      "id": "overlay.global.freeze",
+      "name": "Freeze",
+      "route": {
+        "slug": "freeze",
+        "canonicalPath": "/database/overlays/freeze"
+      },
+      "overlayType": "mechanic"
+    },
     "overlay.global.fullness": {
       "kind": "overlay",
       "id": "overlay.global.fullness",
@@ -9459,6 +9552,16 @@
       },
       "overlayType": "mechanic"
     },
+    "overlay.global.lamp-of-salvation-lost": {
+      "kind": "overlay",
+      "id": "overlay.global.lamp-of-salvation-lost",
+      "name": "Lost",
+      "route": {
+        "slug": "lost",
+        "canonicalPath": "/database/overlays/lost"
+      },
+      "overlayType": "mechanic"
+    },
     "overlay.global.leap": {
       "kind": "overlay",
       "id": "overlay.global.leap",
@@ -9519,6 +9622,26 @@
       "route": {
         "slug": "over-exalt",
         "canonicalPath": "/database/overlays/over-exalt"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.paintover": {
+      "kind": "overlay",
+      "id": "overlay.global.paintover",
+      "name": "Paintover",
+      "route": {
+        "slug": "paintover",
+        "canonicalPath": "/database/overlays/paintover"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.pallid-egg-elation": {
+      "kind": "overlay",
+      "id": "overlay.global.pallid-egg-elation",
+      "name": "Elation (Pallid Egg)",
+      "route": {
+        "slug": "elation-pallid-egg",
+        "canonicalPath": "/database/overlays/elation-pallid-egg"
       },
       "overlayType": "mechanic"
     },
@@ -9585,6 +9708,16 @@
       },
       "overlayType": "mechanic"
     },
+    "overlay.global.primary-color": {
+      "kind": "overlay",
+      "id": "overlay.global.primary-color",
+      "name": "Color",
+      "route": {
+        "slug": "color",
+        "canonicalPath": "/database/overlays/color"
+      },
+      "overlayType": "mechanic"
+    },
     "overlay.global.primordia-chaos": {
       "kind": "overlay",
       "id": "overlay.global.primordia-chaos",
@@ -9614,6 +9747,26 @@
         "canonicalPath": "/database/overlays/propagation-caro"
       },
       "overlayType": "realm"
+    },
+    "overlay.global.psyche-analysis-crumble": {
+      "kind": "overlay",
+      "id": "overlay.global.psyche-analysis-crumble",
+      "name": "Crumble",
+      "route": {
+        "slug": "crumble",
+        "canonicalPath": "/database/overlays/crumble"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.psyche-analysis-mind-barrier": {
+      "kind": "overlay",
+      "id": "overlay.global.psyche-analysis-mind-barrier",
+      "name": "Mind Barrier (Psyche Analysis)",
+      "route": {
+        "slug": "mind-barrier-psyche-analysis",
+        "canonicalPath": "/database/overlays/mind-barrier-psyche-analysis"
+      },
+      "overlayType": "mechanic"
     },
     "overlay.global.pure-aequor": {
       "kind": "overlay",
@@ -27727,6 +27880,7 @@
       "derived.global.divine-dedication",
       "derived.global.dreaming-of-wonderland",
       "derived.global.echoes-of-lost-shadows",
+      "derived.global.echoes-of-lost-shadows-70",
       "derived.global.echoes-of-the-past",
       "derived.global.embryo",
       "derived.global.endless-combustion",
@@ -27735,6 +27889,7 @@
       "derived.global.fall-into-night",
       "derived.global.falling-upward",
       "derived.global.feed-the-otter",
+      "derived.global.finale-research-illusions-end",
       "derived.global.fleeting-beauty",
       "derived.global.flicker-of-humanity",
       "derived.global.forbidden-truth",
@@ -27783,6 +27938,12 @@
       "derived.global.solidify",
       "derived.global.soul-devour",
       "derived.global.soul-synchronization",
+      "derived.global.sovereigns-power-arouse",
+      "derived.global.sovereigns-power-awakening-i",
+      "derived.global.sovereigns-power-awakening-ii",
+      "derived.global.sovereigns-power-awakening-iii",
+      "derived.global.sovereigns-power-slumber",
+      "derived.global.sovereigns-power-sovereign",
       "derived.global.spiral",
       "derived.global.spiritual-evolution",
       "derived.global.stagger",
@@ -28250,6 +28411,7 @@
       "overlay.global.alert",
       "overlay.global.ancient-embers",
       "overlay.global.annihilation",
+      "overlay.global.argent-return-sealed",
       "overlay.global.arithmetica-harmony",
       "overlay.global.ascension",
       "overlay.global.ashen-ruins",
@@ -28294,6 +28456,7 @@
       "overlay.global.forbidden-lore",
       "overlay.global.fortress",
       "overlay.global.fragile",
+      "overlay.global.freeze",
       "overlay.global.fullness",
       "overlay.global.gauntward-escort",
       "overlay.global.gauntward-hunt",
@@ -28301,21 +28464,27 @@
       "overlay.global.infinite-devour",
       "overlay.global.innate",
       "overlay.global.keyflare-rouse",
+      "overlay.global.lamp-of-salvation-lost",
       "overlay.global.leap",
       "overlay.global.lemurian",
       "overlay.global.madness",
       "overlay.global.mental-interference",
       "overlay.global.moored-off",
       "overlay.global.over-exalt",
+      "overlay.global.paintover",
+      "overlay.global.pallid-egg-elation",
       "overlay.global.perception",
       "overlay.global.perception-warp",
       "overlay.global.pierce-dmg",
       "overlay.global.pistoles-de-marie",
       "overlay.global.poison",
       "overlay.global.prepare",
+      "overlay.global.primary-color",
       "overlay.global.primordia-chaos",
       "overlay.global.primordia-mastery-scaling",
       "overlay.global.propagation-caro",
+      "overlay.global.psyche-analysis-crumble",
+      "overlay.global.psyche-analysis-mind-barrier",
       "overlay.global.pure-aequor",
       "overlay.global.pure-dmg",
       "overlay.global.pure-ultra",

@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "derived-skills",
   "kind": "derivedSkill",
-  "recordCount": 238,
+  "recordCount": 246,
   "records": [
     {
       "kind": "derivedSkill",
@@ -3243,6 +3243,98 @@
       "route": {
         "slug": "taboo-trade",
         "canonicalPath": "/database/derived-skills/taboo-trade"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.echoes-of-lost-shadows-70",
+      "name": "Echoes of Lost Shadows (70 Aliemus)",
+      "route": {
+        "slug": "echoes-of-lost-shadows-70-aliemus",
+        "canonicalPath": "/database/derived-skills/echoes-of-lost-shadows-70-aliemus"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.finale-research-illusions-end",
+      "name": "Illusion's End (Finale Research)",
+      "route": {
+        "slug": "illusions-end-finale-research",
+        "canonicalPath": "/database/derived-skills/illusions-end-finale-research"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.sovereigns-power-arouse",
+      "name": "Arouse (Sovereign's Power)",
+      "route": {
+        "slug": "arouse-sovereigns-power",
+        "canonicalPath": "/database/derived-skills/arouse-sovereigns-power"
+      },
+      "nodeKind": "group",
+      "childDerivedSkillIds": [
+        "derived.global.sovereigns-power-awakening-i",
+        "derived.global.sovereigns-power-awakening-ii",
+        "derived.global.sovereigns-power-awakening-iii"
+      ]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.sovereigns-power-awakening-i",
+      "name": "Awakening I",
+      "route": {
+        "slug": "awakening-i",
+        "canonicalPath": "/database/derived-skills/awakening-i"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.sovereigns-power-awakening-ii",
+      "name": "Awakening II",
+      "route": {
+        "slug": "awakening-ii",
+        "canonicalPath": "/database/derived-skills/awakening-ii"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.sovereigns-power-awakening-iii",
+      "name": "Awakening III",
+      "route": {
+        "slug": "awakening-iii",
+        "canonicalPath": "/database/derived-skills/awakening-iii"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.sovereigns-power-slumber",
+      "name": "Slumber (Sovereign's Power)",
+      "route": {
+        "slug": "slumber-sovereigns-power",
+        "canonicalPath": "/database/derived-skills/slumber-sovereigns-power"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.sovereigns-power-sovereign",
+      "name": "Sovereign",
+      "route": {
+        "slug": "sovereign",
+        "canonicalPath": "/database/derived-skills/sovereign"
       },
       "cardFamily": "buff",
       "cardTypes": ["buff"]

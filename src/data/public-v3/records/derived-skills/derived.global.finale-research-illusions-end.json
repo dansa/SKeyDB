@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.finale-research-illusions-end",
+  "name": "Illusion's End (Finale Research)",
+  "route": {
+    "slug": "illusions-end-finale-research",
+    "canonicalPath": "/database/derived-skills/illusions-end-finale-research"
+  },
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "Deal {Pure DMG} equal to [Arg1]% of each enemy's Max HP to all enemies, with a minimum DMG equal to [Arg2]% of your Max HP.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "33",
+      "suffix": "%"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "1000",
+      "suffix": "%"
+    }
+  },
+  "cardKeywords": [
+    {
+      "id": "mechanic.exhaust"
+    },
+    {
+      "id": "mechanic.retain"
+    }
+  ],
+  "cost": "0"
+}

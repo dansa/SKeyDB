@@ -173,7 +173,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, {Rouse} all Awakeners, place {Twilight: Seed of Abundance} into hand. At turn end, {Retain} remaining Arithmetica and no longer discard cards. For each instance of Active DMG dealt, gain [Arg1] Temporary {STR} and [Arg2] Shield.",
+      "descriptionTemplate": "At battle start, {Rouse} all Awakeners, place {Twilight: Seed of Abundance} into hand. At turn end, Retain remaining Arithmetica and no longer discard cards. For each instance of Active DMG dealt, gain [Arg1] Temporary {STR} and [Arg2] Shield.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",

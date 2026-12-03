@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.psyche-analysis-mind-barrier",
+  "name": "Mind Barrier (Psyche Analysis)",
+  "route": {
+    "slug": "mind-barrier-psyche-analysis",
+    "canonicalPath": "/database/overlays/mind-barrier-psyche-analysis"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "All Awakeners' Aliemus Generation +50%. Gain Shield equal to 20% of Max HP at turn end.",
+  "descriptionArgs": {}
+}

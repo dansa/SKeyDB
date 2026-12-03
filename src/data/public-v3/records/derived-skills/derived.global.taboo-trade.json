@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Choose one effect from each of three groups when this card is created. Playing Strike, Defense, or Skill Command Cards enhances the first, second, or third effect, respectively.",
+  "descriptionTemplate": "When created, choose 1 of 3 random options from each pool. Playing Strike, Defense, or Skill Command Cards boosts the corresponding effect before this card is played.\n\n<Bold:Strike (6 possible):> Random {Pure DMG} that benefits from {STR}; {Poison} all enemies; temporary Crit. Rate and Crit. DMG for all Awakeners; gain {STR}; deal {Pure DMG} based on each enemy's missing HP; or grant all Awakeners Aliemus.\n\n<Bold:Defense (6 possible):> Random {Pure DMG} that benefits from {STR}; gain {Counter}; {Steal} temporary {STR} from all enemies; gain Shield; gain {Death Resistance}; or gain Arithmetica.\n\n<Bold:Skill (5 possible):> Extra Keyflare on upcoming Command Cards; increase {Counter} gained and {Poison} and {Bleed} inflicted this turn; grant all Awakeners Aliemus; grant one chosen Awakener Aliemus; or gain Realm Mastery.\n\nMatching plays increase the amount, the number of hits for the random damage, or the number of cards that grant extra Keyflare.",
   "descriptionArgs": {},
   "cardKeywords": [
     {

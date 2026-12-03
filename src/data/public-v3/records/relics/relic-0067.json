@@ -99,7 +99,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SR",
-      "descriptionTemplate": "At turn start, all Awakeners gain 25 Aliemus and draw a {derived:Insight} into their hand. After unleashing \"Exalt\" 4 times, remove the {Sealed} status from all Awakeners and grant them 50 Aliemus.",
+      "descriptionTemplate": "At turn start, all Awakeners gain 25 Aliemus and draw a {derived:Insight} into their hand. After unleashing \"Exalt\" 4 times, remove the {overlay:overlay.global.argent-return-sealed|Sealed} status from all Awakeners and grant them 50 Aliemus.",
       "descriptionArgs": {}
     },
     {
@@ -121,7 +121,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, choose 3 cards to grant them \"{Aftershock}: Draw a card and gain [Arg3] Temporary {STR}\". At turn start, draw 2 cards with {Aftershock}, all {Aftershock} effects trigger an additional time. After triggering {Aftershock} 10 times, put 1 {Echoes of Lost Shadows} into hand.",
+      "descriptionTemplate": "At battle start, choose 3 cards to grant them \"{Aftershock}: Draw a card and gain [Arg3] Temporary {STR}\". At turn start, draw 2 cards with {Aftershock}, all {Aftershock} effects trigger an additional time. After triggering {Aftershock} 10 times, put 1 {derived:derived.global.echoes-of-lost-shadows-70|Echoes of Lost Shadows} into hand.",
       "descriptionArgs": {
         "Arg3": {
           "kind": "computed",

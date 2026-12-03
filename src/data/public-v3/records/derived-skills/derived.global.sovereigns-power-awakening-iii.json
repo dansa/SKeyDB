@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.sovereigns-power-awakening-iii",
+  "name": "Awakening III",
+  "route": {
+    "slug": "awakening-iii",
+    "canonicalPath": "/database/derived-skills/awakening-iii"
+  },
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "Consumes 10 {Abyssal Energy} to place 1 {derived:derived.global.sovereigns-power-sovereign|Sovereign} into hand, increasing Crit. Rate and Crit. DMG of all Awakeners by 25%.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "0"
+}

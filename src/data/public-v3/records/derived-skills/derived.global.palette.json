@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "If two different {Colors} are recorded, it grants a continuous buff.",
+  "descriptionTemplate": "If two different {overlay:overlay.global.primary-color|Colors} are recorded, it grants a continuous buff.",
   "descriptionArgs": {},
   "cardKeywords": [
     {

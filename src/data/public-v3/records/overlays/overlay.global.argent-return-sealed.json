@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.argent-return-sealed",
+  "name": "Sealed (Argent Return)",
+  "route": {
+    "slug": "sealed-argent-return",
+    "canonicalPath": "/database/overlays/sealed-argent-return"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "iconId": "IconS_Buff_073",
+  "textColor": "affliction",
+  "descriptionTemplate": "Cannot play cards, cannot unleash Exalt.",
+  "descriptionArgs": {}
+}

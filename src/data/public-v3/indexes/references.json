@@ -559,6 +559,12 @@
         "id": "derived.global.arouse"
       }
     ],
+    "arouse sovereigns power": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-arouse"
+      }
+    ],
     "artistic dionysia": [
       {
         "kind": "enlighten",
@@ -653,6 +659,24 @@
       {
         "kind": "enlighten",
         "id": "enlighten.erica.auto-rectification"
+      }
+    ],
+    "awakening i": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-awakening-i"
+      }
+    ],
+    "awakening ii": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-awakening-ii"
+      }
+    ],
+    "awakening iii": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-awakening-iii"
       }
     ],
     "axis mundis": [
@@ -1909,6 +1933,12 @@
         "id": "enlighten.clementine.collective-unconscious"
       }
     ],
+    "color": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.primary-color"
+      }
+    ],
     "colorless spiral": [
       {
         "kind": "skill",
@@ -2141,6 +2171,12 @@
       {
         "kind": "posse",
         "id": "posse-0037"
+      }
+    ],
+    "crumble": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.psyche-analysis-crumble"
       }
     ],
     "crusade to utopia": [
@@ -3229,6 +3265,12 @@
         "id": "derived.global.echoes-of-lost-shadows"
       }
     ],
+    "echoes of lost shadows 70 aliemus": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.echoes-of-lost-shadows-70"
+      }
+    ],
     "echoes of whispers": [
       {
         "kind": "derivedSkill",
@@ -3263,6 +3305,12 @@
       {
         "kind": "derivedSkill",
         "id": "derived.doll-inferno.elation"
+      }
+    ],
+    "elation pallid egg": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.pallid-egg-elation"
       }
     ],
     "electromagnetic blast": [
@@ -4079,6 +4127,12 @@
       {
         "kind": "wheel",
         "id": "wheel-0167"
+      }
+    ],
+    "freeze": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.freeze"
       }
     ],
     "frenzied slash": [
@@ -4945,6 +4999,12 @@
         "id": "derived.doll-inferno.illusions-end"
       }
     ],
+    "illusions end finale research": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.finale-research-illusions-end"
+      }
+    ],
     "imaginary cathuria": [
       {
         "kind": "enlighten",
@@ -5623,6 +5683,12 @@
         "id": "overlay.ramona-timeworn.loop"
       }
     ],
+    "lost": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.lamp-of-salvation-lost"
+      }
+    ],
     "lost city of lemuria": [
       {
         "kind": "skill",
@@ -5999,6 +6065,12 @@
       {
         "kind": "wheel",
         "id": "wheel-0086"
+      }
+    ],
+    "mind barrier psyche analysis": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.psyche-analysis-mind-barrier"
       }
     ],
     "mind concerto": [
@@ -6803,6 +6875,12 @@
       {
         "kind": "talent",
         "id": "talent.pickman.painters-eye"
+      }
+    ],
+    "paintover": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.paintover"
       }
     ],
     "pale blessing": [
@@ -8257,6 +8335,12 @@
         "id": "overlay.global.sealed"
       }
     ],
+    "sealed argent return": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.argent-return-sealed"
+      }
+    ],
     "secondary swaddle": [
       {
         "kind": "talent",
@@ -8725,6 +8809,12 @@
         "id": "derived.wanda.slumber-counter"
       }
     ],
+    "slumber sovereigns power": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-slumber"
+      }
+    ],
     "snarl psalm": [
       {
         "kind": "skill",
@@ -8855,6 +8945,12 @@
       {
         "kind": "skill",
         "id": "skill.vivian.soup-rains-from-above"
+      }
+    ],
+    "sovereign": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-sovereign"
       }
     ],
     "sovereigns power": [

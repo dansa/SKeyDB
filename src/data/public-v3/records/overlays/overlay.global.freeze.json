@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.freeze",
+  "name": "Freeze",
+  "route": {
+    "slug": "freeze",
+    "canonicalPath": "/database/overlays/freeze"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "textColor": "misc",
+  "descriptionTemplate": "Unplayable. At turn end, if this card is in hand, keep it, grant its Awakener 5 Aliemus, and add 1 stack of Freeze. Thaw at 3 stacks or after its Awakener uses Exalt.",
+  "descriptionArgs": {}
+}

@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0240",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "Hand Limit +1. At turn start, if no Research has been conducted, choose an untried Research. Upon completion, gain the corresponding Research result from Doll: Inferno. After completing 3 Researches, place {derived:Illusion's End} into hand; this Relic becomes inactive.",
+  "descriptionTemplate": "Hand Limit +1. At turn start, if no Research has been conducted, choose an untried Research. Upon completion, gain the corresponding Research result from Doll: Inferno. After completing 3 Researches, place {derived:derived.global.finale-research-illusions-end|Illusion's End} into hand; this Relic becomes inactive.",
   "descriptionArgs": {},
   "variants": [
     {
@@ -27,7 +27,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SR",
-      "descriptionTemplate": "Hand Limit +1. At turn start, if no Research has been conducted, choose an untried Research. Upon completion, gain the corresponding Research result from Doll: Inferno. After completing 3 Researches, place {derived:Illusion's End} into hand; this Relic becomes inactive.",
+      "descriptionTemplate": "Hand Limit +1. At turn start, if no Research has been conducted, choose an untried Research. Upon completion, gain the corresponding Research result from Doll: Inferno. After completing 3 Researches, place {derived:derived.global.finale-research-illusions-end|Illusion's End} into hand; this Relic becomes inactive.",
       "descriptionArgs": {}
     }
   ]

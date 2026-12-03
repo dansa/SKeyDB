@@ -8061,6 +8061,54 @@
         "id": "derived.global.taboo-trade",
         "canonicalSlug": "taboo-trade",
         "canonicalPath": "/database/derived-skills/taboo-trade"
+      },
+      "echoes-of-lost-shadows-70-aliemus": {
+        "kind": "derivedSkill",
+        "id": "derived.global.echoes-of-lost-shadows-70",
+        "canonicalSlug": "echoes-of-lost-shadows-70-aliemus",
+        "canonicalPath": "/database/derived-skills/echoes-of-lost-shadows-70-aliemus"
+      },
+      "illusions-end-finale-research": {
+        "kind": "derivedSkill",
+        "id": "derived.global.finale-research-illusions-end",
+        "canonicalSlug": "illusions-end-finale-research",
+        "canonicalPath": "/database/derived-skills/illusions-end-finale-research"
+      },
+      "arouse-sovereigns-power": {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-arouse",
+        "canonicalSlug": "arouse-sovereigns-power",
+        "canonicalPath": "/database/derived-skills/arouse-sovereigns-power"
+      },
+      "awakening-i": {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-awakening-i",
+        "canonicalSlug": "awakening-i",
+        "canonicalPath": "/database/derived-skills/awakening-i"
+      },
+      "awakening-ii": {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-awakening-ii",
+        "canonicalSlug": "awakening-ii",
+        "canonicalPath": "/database/derived-skills/awakening-ii"
+      },
+      "awakening-iii": {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-awakening-iii",
+        "canonicalSlug": "awakening-iii",
+        "canonicalPath": "/database/derived-skills/awakening-iii"
+      },
+      "slumber-sovereigns-power": {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-slumber",
+        "canonicalSlug": "slumber-sovereigns-power",
+        "canonicalPath": "/database/derived-skills/slumber-sovereigns-power"
+      },
+      "sovereign": {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-sovereign",
+        "canonicalSlug": "sovereign",
+        "canonicalPath": "/database/derived-skills/sovereign"
       }
     },
     "talents": {
@@ -12531,6 +12579,54 @@
         "id": "overlay.global.set-sail",
         "canonicalSlug": "set-sail",
         "canonicalPath": "/database/overlays/set-sail"
+      },
+      "color": {
+        "kind": "overlay",
+        "id": "overlay.global.primary-color",
+        "canonicalSlug": "color",
+        "canonicalPath": "/database/overlays/color"
+      },
+      "crumble": {
+        "kind": "overlay",
+        "id": "overlay.global.psyche-analysis-crumble",
+        "canonicalSlug": "crumble",
+        "canonicalPath": "/database/overlays/crumble"
+      },
+      "elation-pallid-egg": {
+        "kind": "overlay",
+        "id": "overlay.global.pallid-egg-elation",
+        "canonicalSlug": "elation-pallid-egg",
+        "canonicalPath": "/database/overlays/elation-pallid-egg"
+      },
+      "freeze": {
+        "kind": "overlay",
+        "id": "overlay.global.freeze",
+        "canonicalSlug": "freeze",
+        "canonicalPath": "/database/overlays/freeze"
+      },
+      "lost": {
+        "kind": "overlay",
+        "id": "overlay.global.lamp-of-salvation-lost",
+        "canonicalSlug": "lost",
+        "canonicalPath": "/database/overlays/lost"
+      },
+      "mind-barrier-psyche-analysis": {
+        "kind": "overlay",
+        "id": "overlay.global.psyche-analysis-mind-barrier",
+        "canonicalSlug": "mind-barrier-psyche-analysis",
+        "canonicalPath": "/database/overlays/mind-barrier-psyche-analysis"
+      },
+      "paintover": {
+        "kind": "overlay",
+        "id": "overlay.global.paintover",
+        "canonicalSlug": "paintover",
+        "canonicalPath": "/database/overlays/paintover"
+      },
+      "sealed-argent-return": {
+        "kind": "overlay",
+        "id": "overlay.global.argent-return-sealed",
+        "canonicalSlug": "sealed-argent-return",
+        "canonicalPath": "/database/overlays/sealed-argent-return"
       }
     },
     "awakener-builds": {

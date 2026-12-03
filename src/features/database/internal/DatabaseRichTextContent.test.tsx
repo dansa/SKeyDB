@@ -38,10 +38,10 @@ describe('DatabaseRichTextContent', () => {
     const posse = await loadPublicPosseDetailById('posse-0037')
     if (!posse) throw new Error('Missing Cruel Homage')
     const referenceLayer = buildGlobalDatabaseReferenceLayer()
-    const view = (primordiaChaos: boolean, realmMastery: number) => {
+    const view = (primordiaChaos: boolean, realmMastery: number, ownedPosseCount = 0) => {
       const formulaContext = {
         accountLevel: 1,
-        ownedPosseCount: 0,
+        ownedPosseCount,
         possePreview: {primordiaChaos, pureRealm: false, realmMastery},
       }
       return (
@@ -59,22 +59,27 @@ describe('DatabaseRichTextContent', () => {
 
     const {rerender, container} = render(view(false, 401))
     const steal = screen.getByText('Steal')
-    expect(container).not.toHaveTextContent('per living enemy')
+    expect(container).not.toHaveTextContent('with one living enemy')
 
     rerender(view(true, 401))
     expect(screen.getByText('Steal')).toBe(steal)
     const loss = screen.getAllByText('3').find((node) => node.title.includes('Utility Primordia'))
     expect(loss).toHaveAttribute('title', expect.stringContaining('ceil(2.48 × (1 + 20.05%)) = 3'))
-    const gain = screen.getByText('3.47448')
+    expect(container).toHaveTextContent('STR▼ on each enemy')
+    const gain = screen.getByText('4')
     expect(gain).toHaveAttribute('title', expect.stringContaining('then round up once'))
+    expect(gain).toHaveAttribute('title', expect.stringContaining('ceil(2.48 × (1 + 40.1%)) = 4'))
 
     rerender(view(true, 1_000))
     expect(screen.getByText('4')).toBe(loss)
-    expect(screen.getByText('4.96')).toBe(gain)
-    expect(gain).toHaveAttribute('title', expect.stringContaining('2.48 × (1 + 100%) = 4.96'))
+    expect(screen.getByText('5')).toBe(gain)
+    expect(gain).toHaveAttribute('title', expect.stringContaining('ceil(2.48 × (1 + 100%)) = 5'))
+
+    rerender(view(true, 401, 57))
+    expect(screen.getByText('4 (7)')).toBe(gain)
 
     rerender(view(false, 1_000))
-    expect(container).not.toHaveTextContent('per living enemy')
+    expect(container).not.toHaveTextContent('with one living enemy')
     expect(screen.getByText('Steal')).toBe(steal)
   })
 

@@ -1,6 +1,6 @@
 import {Suspense, useState} from 'react'
 
-import {fireEvent, render, screen, within} from '@testing-library/react'
+import {fireEvent, render, screen, waitFor, within} from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import {MemoryRouter} from 'react-router'
 import {beforeEach, describe, expect, it, vi} from 'vitest'
@@ -29,6 +29,36 @@ describe('RelicDetailModal', () => {
     setModalViewport(1024)
   })
 
+  it.each([
+    ['Archor Off', 'Final DMG +10%', 'related'],
+    ['Harbored Rest', 'gain 1 Arithmetica', 'related'],
+    ['Archor Off', 'Final DMG +10%', 'inline'],
+    ['Harbored Rest', 'gain 1 Arithmetica', 'inline'],
+  ])('hydrates %s (%s) from the %s link on Guidance of Erasmus', async (name, effect, path) => {
+    const {fullData, item} = await loadFixture('relic-0177')
+    const user = userEvent.setup()
+    render(
+      <MemoryRouter>
+        <RelicDetailModal fullData={fullData} item={item} onClose={vi.fn()} />
+      </MemoryRouter>,
+    )
+    if (path === 'inline') {
+      await user.click(await screen.findByRole('button', {name}))
+    } else {
+      await user.click(await screen.findByRole('button', {name: "Navigator's Choice"}))
+      const trail = await screen.findByRole('dialog', {name: 'Database reference details'})
+      const options = await within(trail).findAllByRole('button', {name})
+      expect(options).toHaveLength(2)
+      await user.click(options[1])
+    }
+
+    const trail = await screen.findByRole('dialog', {name: 'Database reference details'})
+    await waitFor(() => {
+      expect(trail).toHaveTextContent(effect)
+      expect(trail).toHaveTextContent('Cost 0')
+    })
+  })
+
   it('de-duplicates equivalent variant type and category metadata', () => {
     expect(getRelicVariantMetadataLabels({category: 'PENDULUM', variantType: 'PENDULUM'})).toEqual([
       'Pendulum',
@@ -36,6 +66,27 @@ describe('RelicDetailModal', () => {
     expect(getRelicVariantMetadataLabels({category: 'EVENT', variantType: 'EVENT'})).toEqual([
       'Event',
     ])
+  })
+
+  it.each([
+    ['relic-0292', 'Color', 'primary colors'],
+    ['relic-0292', 'Paintover', '25% chance of -1'],
+    ['relic-0243', 'Mind Barrier', 'Aliemus Generation +50%'],
+    ['relic-0243', 'Crumble', 'lose 10% of current HP'],
+    ['relic-0275', 'Slumber', 'additionally accumulate 1'],
+  ])('opens %s %s at the exact event effect', async (id, name, effect) => {
+    const {fullData, item} = await loadFixture(id)
+    const user = userEvent.setup()
+    render(
+      <MemoryRouter>
+        <RelicDetailModal fullData={fullData} item={item} onClose={vi.fn()} />
+      </MemoryRouter>,
+    )
+    await user.click((await screen.findAllByRole('button', {name}))[0])
+    const trail = await screen.findByRole('dialog', {name: 'Database reference details'})
+    await waitFor(() => {
+      expect(trail).toHaveTextContent(effect)
+    })
   })
 
   it('opens the owner form reference from Godking’s Dimensional Image', async () => {

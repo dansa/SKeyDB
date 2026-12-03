@@ -21,6 +21,7 @@ import {GameLoreMarkupText} from '@/ui/game-content/GameLoreMarkupText'
 
 import {AwakenerEnlightenInfluenceBadges} from './AwakenerEnlightenInfluenceBadges'
 import type {DatabasePopoverDescriptionRankContext} from './database-popover-context'
+import {needsLazyReferenceHydration} from './database-popover-controller-model'
 import type {DatabaseReferenceEntry, KeyedDatabaseReferenceEntry} from './database-reference-entry'
 import type {DatabaseRichTextContentProps} from './DatabaseRichTextContent'
 import {scaledFontStyle} from './font-scale'
@@ -456,11 +457,16 @@ function DatabaseRelatedReferences({
             className='block w-full border border-slate-700/45 bg-slate-900/45 px-2.5 py-2 text-left transition-colors hover:border-amber-200/40 hover:bg-slate-900/75'
             key={relatedEntry.id}
             onClick={() => {
-              if (onInfoEntryClick) {
+              if (onInfoEntryClick && !needsLazyReferenceHydration(relatedEntry)) {
                 onInfoEntryClick(buildRelatedReferenceEntry(relatedEntry))
                 return
               }
-              onSkillTokenClick(relatedEntry.name)
+              onSkillTokenClick(
+                relatedEntry.name,
+                relatedEntry.kind,
+                relatedEntry.id,
+                relatedEntry.variantId,
+              )
             }}
             type='button'
           >

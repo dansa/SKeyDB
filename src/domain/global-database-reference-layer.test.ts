@@ -62,8 +62,12 @@ describe('Primordia STR steal preview', () => {
       const record = buildPosseDatabaseDescriptionRecord(posse, formulaContext)
       expect(buildPosseDatabaseDescriptionRecord(posse).descriptionTemplate).toBe(original)
       expect(record.descriptionTemplate).toContain('{Steal} [Arg1] {STR}')
-      expect(record.descriptionTemplate).toContain('[Exhaustion:Arg2] STR to each enemy')
-      expect(record.descriptionTemplate).toContain('[Power:Arg3] STR per living enemy')
+      expect(record.descriptionTemplate).toContain(
+        'inflict [Exhaustion:Arg2] temporary {STR▼} on each enemy',
+      )
+      expect(record.descriptionTemplate).toContain(
+        'gain [Power:Arg3] temporary {STR} with one living enemy',
+      )
       expect(posse.descriptionTemplate).toBe(original)
       expect(record.descriptionArgs.Arg1).toBe(posse.descriptionArgs.Arg1)
       expect(Object.keys(record.descriptionArgs)).toEqual(expect.arrayContaining(['Arg2', 'Arg3']))
@@ -72,7 +76,7 @@ describe('Primordia STR steal preview', () => {
       const base =
         (resolveScaledBaseFormula('esotericResearchDepth', formulaContext).value ?? 0) * multiplier
       expect(resolveDescriptionArg(Arg2, {formulaContext}).totalValue).toBe(Math.ceil(base * 1.25))
-      expect(resolveDescriptionArg(Arg3, {formulaContext}).totalValue).toBeCloseTo(base * 1.5)
+      expect(resolveDescriptionArg(Arg3, {formulaContext}).totalValue).toBe(Math.ceil(base * 1.5))
       expect(buildDescriptionArgHover(Arg2, {formulaContext})).toContain('Utility Primordia')
       expect(buildDescriptionArgHover(Arg2, {formulaContext})).toContain(
         'Applied separately to each enemy.',

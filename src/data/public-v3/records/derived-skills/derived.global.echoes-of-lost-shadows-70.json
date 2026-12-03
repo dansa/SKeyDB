@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.echoes-of-lost-shadows-70",
+  "name": "Echoes of Lost Shadows (70 Aliemus)",
+  "route": {
+    "slug": "echoes-of-lost-shadows-70-aliemus",
+    "canonicalPath": "/database/derived-skills/echoes-of-lost-shadows-70-aliemus"
+  },
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "Choose one Awakener to obtain 70 Aliemus.",
+  "descriptionArgs": {},
+  "cardKeywords": [
+    {
+      "id": "mechanic.exhaust"
+    },
+    {
+      "id": "mechanic.retain"
+    }
+  ],
+  "cost": "0"
+}
