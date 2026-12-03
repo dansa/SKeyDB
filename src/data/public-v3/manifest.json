@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "gameDataVersion": "2.7.0.2-scoped-followup",
-  "generatedAt": "2026-12-03T15:55:27Z",
-  "buildId": "public-v3-sha256-79cf28f8c7bf0e86",
+  "generatedAt": "2026-12-03T16:18:23Z",
+  "buildId": "public-v3-sha256-6f13e4125728185e",
   "build": {
     "gameDataVersion": "2.7.0.2-scoped-followup",
     "recordCount": 2157,
@@ -3503,8 +3503,8 @@
       "sha256": "714bf8d43740dc5bf931b9aab95e158eefe1c6ae398f757836022117aabbae83"
     },
     "records/overlays/overlay.global.pallid-egg-elation.json": {
-      "bytes": 489,
-      "sha256": "45cdf63f408b736dc737dc0e9b67733da8127164ac41a4520ba442f4c95db5c3"
+      "bytes": 543,
+      "sha256": "d30b1f9ec9667f9641236d2c435896c57fb98a86fc810e7048f38ae66bbfccbc"
     },
     "records/overlays/overlay.global.perception-warp.json": {
       "bytes": 558,
@@ -4971,8 +4971,8 @@
       "sha256": "75488e21f345b0108b15a63adbd0e1caaef3acea24a4beb8753e6b8d023a5371"
     },
     "records/relics/relic-0200.json": {
-      "bytes": 5219,
-      "sha256": "f8ae80914594f2fa011eb518012f1c79910265dbd52d3bc450d6798fbdc31b30"
+      "bytes": 5163,
+      "sha256": "33f6ef7a144b36be88a5ab5795c7152fa8cf2d2c5f6b26421c6a34477af137cc"
     },
     "records/relics/relic-0203.json": {
       "bytes": 1695,

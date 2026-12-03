@@ -34,6 +34,45 @@ function buildReferenceLayer(): ResolvedDatabaseReferenceLayer {
 }
 
 describe('DatabaseRichTextContent', () => {
+  it('styles exact overlay references as mechanics and leaves a missing id inert', () => {
+    const onSkillClick = vi.fn()
+    const base = TEST_OVERLAY
+    const referenceLayer = buildReferenceLayer()
+    referenceLayer.referenceInfoById.set(base.id, {
+      kind: 'overlay',
+      id: base.id,
+      name: base.displayName,
+      label: 'Mechanic',
+      description: base.descriptionTemplate,
+      record: base,
+      descriptionRank: undefined,
+      descriptionMaxRank: undefined,
+      influencingEnlightenSlots: [],
+      influencingTalentIds: [],
+    })
+    render(
+      <DatabaseRichTextContent
+        referenceLayer={referenceLayer}
+        onSkillClick={onSkillClick}
+        showTagIcons={false}
+        skillLevel={1}
+        stats={null}
+        text='{overlay:overlay.test.counter|Exact Counter} {overlay:overlay.test.missing|Counter}'
+        variant='inline'
+      />,
+    )
+    expect(screen.queryByRole('button', {name: 'Counter'})).not.toBeInTheDocument()
+    const exact = screen.getByRole('button', {name: 'Exact Counter'})
+    expect(exact).toHaveClass('whitespace-nowrap')
+    fireEvent.click(exact)
+    expect(onSkillClick).toHaveBeenCalledWith(
+      'Exact Counter',
+      expect.any(Object),
+      'overlay',
+      base.id,
+    )
+  })
+
   it('updates both STR steal previews while keeping the original reference token mounted', async () => {
     const posse = await loadPublicPosseDetailById('posse-0037')
     if (!posse) throw new Error('Missing Cruel Homage')

@@ -1,11 +1,12 @@
 import {Suspense, useState} from 'react'
 
-import {fireEvent, render, screen, waitFor, within} from '@testing-library/react'
+import {act, fireEvent, render, screen, waitFor, within} from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import {MemoryRouter} from 'react-router'
 import {beforeEach, describe, expect, it, vi} from 'vitest'
 
 import * as recordRepository from '@/data-access/public-data/recordRepository'
+import * as referenceLayer from '@/domain/global-database-reference-layer'
 import {getRelicById, loadRelicRecordById} from '@/domain/relics'
 
 import {createDatabaseDetailCatalogLookup, dbDetailRegistry} from '../detail/dbDetailRegistry'
@@ -27,6 +28,50 @@ function setModalViewport(width: number) {
 describe('RelicDetailModal', () => {
   beforeEach(() => {
     setModalViewport(1024)
+  })
+
+  it('shows a loading state for a cold Related Skills request and retries a failed request', async () => {
+    await import('./DatabaseRichTextContent')
+    const {fullData, item} = await loadFixture('relic-0177')
+    const hydrate = referenceLayer.hydrateGlobalDatabaseReferenceInfo
+    let rejectLoad: ((reason: Error) => void) | undefined
+    const delayed = new Promise<Awaited<ReturnType<typeof hydrate>>>((_, reject) => {
+      rejectLoad = reject
+    })
+    let first = true
+    const spy = vi
+      .spyOn(referenceLayer, 'hydrateGlobalDatabaseReferenceInfo')
+      .mockImplementation((info, ...args) => {
+        if (first && info.id === 'derived.global.archor-off') {
+          first = false
+          return delayed
+        }
+        return hydrate(info, ...args)
+      })
+    try {
+      const user = userEvent.setup()
+      render(
+        <MemoryRouter>
+          <RelicDetailModal fullData={fullData} item={item} onClose={vi.fn()} />
+        </MemoryRouter>,
+      )
+      await user.click(await screen.findByRole('button', {name: "Navigator's Choice"}))
+      const trail = await screen.findByRole('dialog', {name: 'Database reference details'})
+      const related = (await within(trail).findAllByRole('button', {name: 'Archor Off'}))[1]
+      await user.click(related)
+      expect(related).toHaveAttribute('aria-busy', 'true')
+      expect(related).toHaveTextContent('Loading details')
+      await act(async () => {
+        rejectLoad?.(new Error('temporary load failure'))
+      })
+      expect(related).toHaveTextContent('Select again to retry.')
+      await user.click(related)
+      await waitFor(() => {
+        expect(trail).toHaveTextContent('Final DMG +10%')
+      })
+    } finally {
+      spy.mockRestore()
+    }
   })
 
   it.each([

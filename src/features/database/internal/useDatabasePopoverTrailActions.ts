@@ -36,7 +36,10 @@ import {
   withDescriptionRankContext,
   withInheritedReferenceLayerOverride,
 } from './database-popover-controller-model'
-import type {KeyedDatabaseReferenceEntry} from './database-reference-entry'
+import type {
+  KeyedDatabaseReferenceEntry,
+  OpenDatabaseReferenceToken,
+} from './database-reference-entry'
 import type {DatabasePopoverRootProps} from './DatabasePopoverRoot'
 import {
   closeTrailFromIndex,
@@ -422,9 +425,14 @@ function useDatabasePopoverNestedActions({
       sourceKey: string | undefined,
       reference: DatabaseReferenceInfo,
       rankContext?: DatabasePopoverDescriptionRankContext,
+      onLoadSettled?: (loaded: boolean) => void,
     ) => {
       void hydrateReference(reference)
         .then((hydratedReference) => {
+          if (onLoadSettled && needsLazyReferenceHydration(hydratedReference)) {
+            onLoadSettled(false)
+            return
+          }
           setTrail((current) => {
             const currentSourceEntry = current.at(sourceIndex)
             if (!sourceKey || currentSourceEntry?.key !== sourceKey) {
@@ -441,8 +449,9 @@ function useDatabasePopoverNestedActions({
               withDescriptionRankContext(entry, rankContext),
             )
           })
+          onLoadSettled?.(true)
         })
-        .catch(() => undefined)
+        .catch(() => onLoadSettled?.(false))
     },
     [hydrateReference, selectedEnlightenSlot, setTrail],
   )
@@ -454,6 +463,7 @@ function useDatabasePopoverNestedActions({
       preferredKind?: DatabaseReferenceInfo['kind'],
       preferredId?: string,
       preferredVariantId?: string,
+      onLoadSettled?: (loaded: boolean) => void,
     ) => {
       setTrail((prev) => {
         const sourceEntry = prev.at(sourceIndex)
@@ -466,9 +476,20 @@ function useDatabasePopoverNestedActions({
           preferredVariantId,
         )
         if (!reference) {
+          if (onLoadSettled) {
+            queueMicrotask(() => {
+              onLoadSettled(false)
+            })
+          }
           return prev
         }
-        queueHydratedNestedReference(sourceIndex, sourceEntry?.key, reference)
+        queueHydratedNestedReference(
+          sourceIndex,
+          sourceEntry?.key,
+          reference,
+          undefined,
+          onLoadSettled,
+        )
         return prev
       })
     },
@@ -765,20 +786,16 @@ function buildPopoverPortalEntry({
       nestedActions.openNestedOverlayFrom(index, overlay, rankContext)
     },
     onNavigate,
-    onSkillTokenClick: (
-      name: string,
-      referenceKind?: DatabaseReferenceInfo['kind'],
-      referenceId?: string,
-      referenceVariantId?: string,
-    ) => {
+    onSkillTokenClick: ((name, referenceKind, referenceId, referenceVariantId, onLoadSettled) => {
       nestedActions.openNestedReferenceByNameFrom(
         index,
         name,
         referenceKind,
         referenceId,
         referenceVariantId,
+        onLoadSettled,
       )
-    },
+    }) satisfies OpenDatabaseReferenceToken,
     referenceLayer: activeEntry.referenceLayerOverride ?? referenceLayer,
   }
 }

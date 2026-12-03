@@ -11,6 +11,6 @@
   "aliases": [],
   "iconId": "IconS_Buff_001",
   "textColor": "misc",
-  "descriptionTemplate": "Each stack of Elation converts 10% of the Active DMG and {Tentacle DMG} dealt into {Bleed} stacks.",
+  "descriptionTemplate": "Each stack of Elation converts 10% of the Active DMG and {Tentacle DMG} dealt into {Bleed} stacks.\nThis adds Bleed; the original damage is still dealt.",
   "descriptionArgs": {}
 }

@@ -1,4 +1,5 @@
 import type {AwakenerOverlayRecord, FullStats} from '@/domain/awakener-source-schema'
+import type {DatabaseReferenceInfo} from '@/domain/database-reference-layer'
 import {resolveDescriptionArg} from '@/domain/description-args'
 import type {PublicDescriptionArg} from '@/domain/public-description-args'
 import type {PublicFormulaContext} from '@/domain/public-formula-context'
@@ -29,6 +30,7 @@ interface RichSegmentRendererProps {
   descriptionRank?: number
   descriptionMaxRank?: number
   overlayByName?: ReadonlyMap<string, AwakenerOverlayRecord>
+  referenceInfoById?: ReadonlyMap<string, DatabaseReferenceInfo>
   onSkillClick?: (
     name: string,
     event: ActivationEvent,
@@ -51,6 +53,7 @@ export function RichSegmentRenderer({
   descriptionRank,
   descriptionMaxRank,
   overlayByName,
+  referenceInfoById,
   onSkillClick,
   onMechanicClick,
 }: RichSegmentRendererProps) {
@@ -58,7 +61,24 @@ export function RichSegmentRenderer({
     case 'text':
       return <GameLoreMarkupText text={segment.value} />
 
-    case 'skill':
+    case 'skill': {
+      if (segment.referenceKind === 'overlay' && segment.referenceId) {
+        const record = referenceInfoById?.get(segment.referenceId)?.record
+        const overlay = record && 'overlayType' in record ? record : null
+        return (
+          <MechanicToken
+            name={segment.name}
+            overlayOverride={overlay}
+            showTagIcons={showTagIcons}
+            onMechanicClick={
+              onSkillClick &&
+              ((_overlay, event) => {
+                onSkillClick(segment.name, event, 'overlay', segment.referenceId)
+              })
+            }
+          />
+        )
+      }
       return (
         <SkillToken
           name={segment.name}
@@ -68,6 +88,7 @@ export function RichSegmentRenderer({
           referenceVariantId={segment.referenceVariantId}
         />
       )
+    }
 
     case 'reference':
       return <span className={DATABASE_REFERENCE_TOKEN_CLASS}>{segment.name}</span>
@@ -162,6 +183,7 @@ export function RichSegmentRenderer({
           onMechanicClick={onMechanicClick}
           onSkillClick={onSkillClick}
           overlayByName={overlayByName}
+          referenceInfoById={referenceInfoById}
           segment={child}
           showVisibleScaling={showVisibleScaling}
           showTagIcons={showTagIcons}
