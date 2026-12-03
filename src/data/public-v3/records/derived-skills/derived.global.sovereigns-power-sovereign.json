@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.sovereigns-power-sovereign",
+  "name": "Sovereign",
+  "route": {
+    "slug": "sovereign",
+    "canonicalPath": "/database/derived-skills/sovereign"
+  },
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "Deal {Pure DMG} to front-row enemies equal to 25% of their Max HP, causing them to faint for 1 turn.",
+  "descriptionArgs": {},
+  "cardKeywords": [
+    {
+      "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.exhaust"
+    }
+  ],
+  "cost": "0"
+}

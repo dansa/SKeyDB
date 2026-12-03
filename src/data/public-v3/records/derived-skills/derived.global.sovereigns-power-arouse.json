@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.sovereigns-power-arouse",
+  "name": "Arouse (Sovereign's Power)",
+  "route": {
+    "slug": "arouse-sovereigns-power",
+    "canonicalPath": "/database/derived-skills/arouse-sovereigns-power"
+  },
+  "nodeKind": "group",
+  "childDerivedSkillIds": [
+    "derived.global.sovereigns-power-awakening-i",
+    "derived.global.sovereigns-power-awakening-ii",
+    "derived.global.sovereigns-power-awakening-iii"
+  ],
+  "descriptionTemplate": "Spend 1, 5, or 10 {Abyssal Energy} for {derived:derived.global.sovereigns-power-awakening-i|Awakening I}, {derived:derived.global.sovereigns-power-awakening-ii|Awakening II}, or {derived:derived.global.sovereigns-power-awakening-iii|Awakening III}, respectively.",
+  "descriptionArgs": {},
+  "cardKeywords": []
+}

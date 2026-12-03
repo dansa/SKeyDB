@@ -1,11 +1,12 @@
 import {Suspense, useState} from 'react'
 
-import {fireEvent, render, screen, within} from '@testing-library/react'
+import {act, fireEvent, render, screen, waitFor, within} from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import {MemoryRouter} from 'react-router'
 import {beforeEach, describe, expect, it, vi} from 'vitest'
 
 import * as recordRepository from '@/data-access/public-data/recordRepository'
+import * as referenceLayer from '@/domain/global-database-reference-layer'
 import {getRelicById, loadRelicRecordById} from '@/domain/relics'
 
 import {createDatabaseDetailCatalogLookup, dbDetailRegistry} from '../detail/dbDetailRegistry'
@@ -29,6 +30,80 @@ describe('RelicDetailModal', () => {
     setModalViewport(1024)
   })
 
+  it('shows a loading state for a cold Related Skills request and retries a failed request', async () => {
+    await import('./DatabaseRichTextContent')
+    const {fullData, item} = await loadFixture('relic-0177')
+    const hydrate = referenceLayer.hydrateGlobalDatabaseReferenceInfo
+    let rejectLoad: ((reason: Error) => void) | undefined
+    const delayed = new Promise<Awaited<ReturnType<typeof hydrate>>>((_, reject) => {
+      rejectLoad = reject
+    })
+    let first = true
+    const spy = vi
+      .spyOn(referenceLayer, 'hydrateGlobalDatabaseReferenceInfo')
+      .mockImplementation((info, ...args) => {
+        if (first && info.id === 'derived.global.archor-off') {
+          first = false
+          return delayed
+        }
+        return hydrate(info, ...args)
+      })
+    try {
+      const user = userEvent.setup()
+      render(
+        <MemoryRouter>
+          <RelicDetailModal fullData={fullData} item={item} onClose={vi.fn()} />
+        </MemoryRouter>,
+      )
+      await user.click(await screen.findByRole('button', {name: "Navigator's Choice"}))
+      const trail = await screen.findByRole('dialog', {name: 'Database reference details'})
+      const related = (await within(trail).findAllByRole('button', {name: 'Archor Off'}))[1]
+      await user.click(related)
+      expect(related).toHaveAttribute('aria-busy', 'true')
+      expect(related).toHaveTextContent('Loading details')
+      await act(async () => {
+        rejectLoad?.(new Error('temporary load failure'))
+      })
+      expect(related).toHaveTextContent('Select again to retry.')
+      await user.click(related)
+      await waitFor(() => {
+        expect(trail).toHaveTextContent('Final DMG +10%')
+      })
+    } finally {
+      spy.mockRestore()
+    }
+  })
+
+  it.each([
+    ['Archor Off', 'Final DMG +10%', 'related'],
+    ['Harbored Rest', 'gain 1 Arithmetica', 'related'],
+    ['Archor Off', 'Final DMG +10%', 'inline'],
+    ['Harbored Rest', 'gain 1 Arithmetica', 'inline'],
+  ])('hydrates %s (%s) from the %s link on Guidance of Erasmus', async (name, effect, path) => {
+    const {fullData, item} = await loadFixture('relic-0177')
+    const user = userEvent.setup()
+    render(
+      <MemoryRouter>
+        <RelicDetailModal fullData={fullData} item={item} onClose={vi.fn()} />
+      </MemoryRouter>,
+    )
+    if (path === 'inline') {
+      await user.click(await screen.findByRole('button', {name}))
+    } else {
+      await user.click(await screen.findByRole('button', {name: "Navigator's Choice"}))
+      const trail = await screen.findByRole('dialog', {name: 'Database reference details'})
+      const options = await within(trail).findAllByRole('button', {name})
+      expect(options).toHaveLength(2)
+      await user.click(options[1])
+    }
+
+    const trail = await screen.findByRole('dialog', {name: 'Database reference details'})
+    await waitFor(() => {
+      expect(trail).toHaveTextContent(effect)
+      expect(trail).toHaveTextContent('Cost 0')
+    })
+  })
+
   it('de-duplicates equivalent variant type and category metadata', () => {
     expect(getRelicVariantMetadataLabels({category: 'PENDULUM', variantType: 'PENDULUM'})).toEqual([
       'Pendulum',
@@ -36,6 +111,27 @@ describe('RelicDetailModal', () => {
     expect(getRelicVariantMetadataLabels({category: 'EVENT', variantType: 'EVENT'})).toEqual([
       'Event',
     ])
+  })
+
+  it.each([
+    ['relic-0292', 'Color', 'primary colors'],
+    ['relic-0292', 'Paintover', '25% chance of -1'],
+    ['relic-0243', 'Mind Barrier', 'Aliemus Generation +50%'],
+    ['relic-0243', 'Crumble', 'lose 10% of current HP'],
+    ['relic-0275', 'Slumber', 'additionally accumulate 1'],
+  ])('opens %s %s at the exact event effect', async (id, name, effect) => {
+    const {fullData, item} = await loadFixture(id)
+    const user = userEvent.setup()
+    render(
+      <MemoryRouter>
+        <RelicDetailModal fullData={fullData} item={item} onClose={vi.fn()} />
+      </MemoryRouter>,
+    )
+    await user.click((await screen.findAllByRole('button', {name}))[0])
+    const trail = await screen.findByRole('dialog', {name: 'Database reference details'})
+    await waitFor(() => {
+      expect(trail).toHaveTextContent(effect)
+    })
   })
 
   it('opens the owner form reference from Godking’s Dimensional Image', async () => {

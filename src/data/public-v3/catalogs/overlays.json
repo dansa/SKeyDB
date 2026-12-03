@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "overlays",
   "kind": "overlay",
-  "recordCount": 190,
+  "recordCount": 198,
   "records": [
     {
       "kind": "overlay",
@@ -2591,6 +2591,98 @@
         "canonicalPath": "/database/overlays/set-sail"
       },
       "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.primary-color",
+      "name": "Color",
+      "route": {
+        "slug": "color",
+        "canonicalPath": "/database/overlays/color"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.psyche-analysis-crumble",
+      "name": "Crumble",
+      "route": {
+        "slug": "crumble",
+        "canonicalPath": "/database/overlays/crumble"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.pallid-egg-elation",
+      "name": "Elation (Pallid Egg)",
+      "route": {
+        "slug": "elation-pallid-egg",
+        "canonicalPath": "/database/overlays/elation-pallid-egg"
+      },
+      "overlayType": "mechanic",
+      "textColor": "misc",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.freeze",
+      "name": "Freeze",
+      "route": {
+        "slug": "freeze",
+        "canonicalPath": "/database/overlays/freeze"
+      },
+      "overlayType": "mechanic",
+      "textColor": "misc",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.lamp-of-salvation-lost",
+      "name": "Lost",
+      "route": {
+        "slug": "lost",
+        "canonicalPath": "/database/overlays/lost"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.psyche-analysis-mind-barrier",
+      "name": "Mind Barrier (Psyche Analysis)",
+      "route": {
+        "slug": "mind-barrier-psyche-analysis",
+        "canonicalPath": "/database/overlays/mind-barrier-psyche-analysis"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.paintover",
+      "name": "Paintover",
+      "route": {
+        "slug": "paintover",
+        "canonicalPath": "/database/overlays/paintover"
+      },
+      "overlayType": "mechanic",
+      "textColor": "misc",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.argent-return-sealed",
+      "name": "Sealed (Argent Return)",
+      "route": {
+        "slug": "sealed-argent-return",
+        "canonicalPath": "/database/overlays/sealed-argent-return"
+      },
+      "overlayType": "mechanic",
+      "textColor": "affliction",
       "aliases": []
     }
   ]

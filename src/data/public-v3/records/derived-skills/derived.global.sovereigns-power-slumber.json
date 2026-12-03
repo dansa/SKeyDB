@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.sovereigns-power-slumber",
+  "name": "Slumber (Sovereign's Power)",
+  "route": {
+    "slug": "slumber-sovereigns-power",
+    "canonicalPath": "/database/derived-skills/slumber-sovereigns-power"
+  },
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "Gain [Arg1] Shield and additionally accumulate 1 {Abyssal Energy}.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "computed",
+      "formulaKey": "scaled",
+      "baseFormula": "accountStageGrowth",
+      "multiplier": 0.06,
+      "inputs": ["accountLevel"]
+    }
+  },
+  "cardKeywords": [],
+  "cost": "0"
+}

@@ -1,4 +1,4 @@
-import {lazy, Suspense} from 'react'
+import {lazy, Suspense, useState} from 'react'
 
 import {FaXmark} from 'react-icons/fa6'
 import {Link} from 'react-router'
@@ -21,7 +21,12 @@ import {GameLoreMarkupText} from '@/ui/game-content/GameLoreMarkupText'
 
 import {AwakenerEnlightenInfluenceBadges} from './AwakenerEnlightenInfluenceBadges'
 import type {DatabasePopoverDescriptionRankContext} from './database-popover-context'
-import type {DatabaseReferenceEntry, KeyedDatabaseReferenceEntry} from './database-reference-entry'
+import {needsLazyReferenceHydration} from './database-popover-controller-model'
+import type {
+  DatabaseReferenceEntry,
+  KeyedDatabaseReferenceEntry,
+  OpenDatabaseReferenceToken,
+} from './database-reference-entry'
 import type {DatabaseRichTextContentProps} from './DatabaseRichTextContent'
 import {scaledFontStyle} from './font-scale'
 import {DATABASE_ENTRY_TITLE_CLASS} from './text-styles'
@@ -41,12 +46,7 @@ interface DatabaseReferencePopoverProps {
   stats: FullStats | null
   onClose: () => void
   onInfoEntryClick?: (entry: KeyedDatabaseReferenceEntry) => void
-  onSkillTokenClick: (
-    name: string,
-    referenceKind?: DatabaseReferenceInfo['kind'],
-    referenceId?: string,
-    referenceVariantId?: string,
-  ) => void
+  onSkillTokenClick: OpenDatabaseReferenceToken
   onMechanicTokenClick: (
     overlay: AwakenerOverlayRecord,
     rankContext?: DatabasePopoverDescriptionRankContext,
@@ -78,7 +78,10 @@ function getRelatedReferences(
 function getRelatedReferencePreview(entry: DatabaseReferenceInfo): string {
   return entry.description
     .replace(/<(?:Italic|Bold):([^<>]*)>/gi, '$1')
-    .replace(/\{(?:derived(?:-skill)?|overlay):([^{}]+)\}/gi, '$1')
+    .replace(
+      /\{(?:derived(?:-skill)?|overlay|skill|relic|orison):([^{}]+)\}/gi,
+      (_, payload: string) => payload.slice(payload.lastIndexOf('|') + 1),
+    )
     .replace(/[{}]/g, '')
     .replace(/\s+/g, ' ')
     .trim()
@@ -429,15 +432,11 @@ function DatabaseRelatedReferences({
 }: {
   entry: DatabaseReferencePopoverEntry
   onInfoEntryClick?: (entry: KeyedDatabaseReferenceEntry) => void
-  onSkillTokenClick: (
-    name: string,
-    referenceKind?: DatabaseReferenceInfo['kind'],
-    referenceId?: string,
-    referenceVariantId?: string,
-  ) => void
+  onSkillTokenClick: OpenDatabaseReferenceToken
   referenceLayer: ResolvedDatabaseReferenceLayer | null
 }) {
   const relatedReferences = getRelatedReferences(referenceLayer, entry.record)
+  const [loadStates, setLoadStates] = useState<Record<string, 'loading' | 'failed' | undefined>>({})
   if (relatedReferences.length === 0) {
     return null
   }
@@ -454,13 +453,35 @@ function DatabaseRelatedReferences({
         {relatedReferences.map((relatedEntry) => (
           <button
             className='block w-full border border-slate-700/45 bg-slate-900/45 px-2.5 py-2 text-left transition-colors hover:border-amber-200/40 hover:bg-slate-900/75'
+            aria-busy={loadStates[relatedEntry.id] === 'loading'}
+            aria-disabled={loadStates[relatedEntry.id] === 'loading'}
             key={relatedEntry.id}
             onClick={() => {
-              if (onInfoEntryClick) {
+              if (loadStates[relatedEntry.id] === 'loading') {
+                return
+              }
+              const lazy = needsLazyReferenceHydration(relatedEntry)
+              if (onInfoEntryClick && !lazy) {
                 onInfoEntryClick(buildRelatedReferenceEntry(relatedEntry))
                 return
               }
-              onSkillTokenClick(relatedEntry.name)
+              if (lazy) {
+                setLoadStates((current) => ({...current, [relatedEntry.id]: 'loading'}))
+              }
+              onSkillTokenClick(
+                relatedEntry.name,
+                relatedEntry.kind,
+                relatedEntry.id,
+                relatedEntry.variantId,
+                lazy
+                  ? (loaded) => {
+                      setLoadStates((current) => ({
+                        ...current,
+                        [relatedEntry.id]: loaded ? undefined : 'failed',
+                      }))
+                    }
+                  : undefined,
+              )
             }}
             type='button'
           >
@@ -469,9 +490,14 @@ function DatabaseRelatedReferences({
             </span>
             <span
               className='mt-0.5 block truncate text-[10px] text-slate-500'
+              aria-live='polite'
               style={scaledFontStyle(10)}
             >
-              {getRelatedReferencePreview(relatedEntry)}
+              {loadStates[relatedEntry.id] === 'loading'
+                ? 'Loading details…'
+                : loadStates[relatedEntry.id] === 'failed'
+                  ? 'Could not load details. Select again to retry.'
+                  : getRelatedReferencePreview(relatedEntry)}
             </span>
           </button>
         ))}
@@ -485,12 +511,7 @@ interface DatabaseReferencePopoverBodyProps {
   entry: DatabaseReferencePopoverEntry
   formulaContext?: PublicFormulaContext
   onInfoEntryClick?: (entry: KeyedDatabaseReferenceEntry) => void
-  onSkillTokenClick: (
-    name: string,
-    referenceKind?: DatabaseReferenceInfo['kind'],
-    referenceId?: string,
-    referenceVariantId?: string,
-  ) => void
+  onSkillTokenClick: OpenDatabaseReferenceToken
   referenceLayer: ResolvedDatabaseReferenceLayer | null
   stats: FullStats | null
 }

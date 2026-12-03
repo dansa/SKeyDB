@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.sovereigns-power-awakening-ii",
+  "name": "Awakening II",
+  "route": {
+    "slug": "awakening-ii",
+    "canonicalPath": "/database/derived-skills/awakening-ii"
+  },
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "Consumes 5 {Abyssal Energy}, choose one Awakener to Gain [Arg1] Aliemus. At turn start, all Awakeners Gain [Arg2] Aliemus until the end of the Battle.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "100"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "15"
+    }
+  },
+  "cardKeywords": [],
+  "cost": "0"
+}

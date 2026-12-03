@@ -19,7 +19,7 @@ export interface SkillSegment {
   referenceId?: string
   referenceVariantId?: string
 }
-export type RichTextReferenceKind = 'skill' | 'derived-skill' | 'orison' | 'relic'
+export type RichTextReferenceKind = 'skill' | 'derived-skill' | 'overlay' | 'orison' | 'relic'
 export interface StatSegment {
   type: 'stat'
   name: string
@@ -382,6 +382,15 @@ function parseTypedReferenceToken(token: string):
   }
 
   if (type === 'overlay') {
+    const match = /^(overlay\.[a-z0-9-]+\.[a-z0-9-]+)\|(.+)$/.exec(payload)
+    if (match?.[2].trim()) {
+      return {
+        type: 'reference',
+        name: match[2].trim(),
+        referenceKind: 'overlay',
+        referenceId: match[1],
+      }
+    }
     return {type: 'overlay', name: payload}
   }
 

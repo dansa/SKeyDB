@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.sovereigns-power-awakening-i",
+  "name": "Awakening I",
+  "route": {
+    "slug": "awakening-i",
+    "canonicalPath": "/database/derived-skills/awakening-i"
+  },
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "Consume 1 {Abyssal Energy} to add 1 {derived:Insight} to your hand, and gain [Arg1] Temporary {STR} and {Tentacle DMG}.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "computed",
+      "formulaKey": "scaled",
+      "baseFormula": "accountStageGrowth",
+      "multiplier": 0.06,
+      "inputs": ["accountLevel"]
+    }
+  },
+  "cardKeywords": [],
+  "cost": "0"
+}

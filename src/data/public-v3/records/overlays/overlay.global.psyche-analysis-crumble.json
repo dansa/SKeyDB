@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.psyche-analysis-crumble",
+  "name": "Crumble",
+  "route": {
+    "slug": "crumble",
+    "canonicalPath": "/database/overlays/crumble"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "At turn start, lose 10% of current HP and gain [DescArg1] {STR}. All Awakeners' Aliemus Generation -50%.",
+  "descriptionArgs": {
+    "DescArg1": {
+      "kind": "computed",
+      "formulaKey": "scaled",
+      "baseFormula": "esotericResearchDepth",
+      "multiplier": 0.09,
+      "inputs": ["accountLevel", "ownedPosseCount"]
+    }
+  }
+}

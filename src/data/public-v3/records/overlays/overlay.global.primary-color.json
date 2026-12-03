@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.primary-color",
+  "name": "Color",
+  "route": {
+    "slug": "color",
+    "canonicalPath": "/database/overlays/color"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "The primary colors that can be mixed to create other colors, consisting of red, yellow, and blue.",
+  "descriptionArgs": {}
+}

@@ -1,5 +1,6 @@
 import type {
   DatabaseInfluenceBadge,
+  DatabaseReferenceInfo,
   ResolvedDatabaseReferenceLayer,
 } from '@/domain/database-reference-layer'
 import type {DescribedRecord} from '@/domain/description-records'
@@ -55,3 +56,11 @@ export interface DatabaseReferenceEntry {
 }
 
 export type KeyedDatabaseReferenceEntry = DatabaseReferenceEntry & {key: string}
+
+export type OpenDatabaseReferenceToken = (
+  name: string,
+  referenceKind?: DatabaseReferenceInfo['kind'],
+  referenceId?: string,
+  referenceVariantId?: string,
+  onLoadSettled?: (loaded: boolean) => void,
+) => void

@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0522",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "Hand Limit +1. Gain {Palette} at the start of the battle.\nAt turn start, gain 1 \"{Color}\" and randomly apply {Paintover} to 2 Command Cards. Playing a {Paintover}-marked card grants 1 \"{Color}\" in sequence.\n\"{Color}\" used will be recorded on the {Palette}. If there are 2 different \"{Color}\" recorded on the {Palette}, it provides continuous buffs.\nIf there are 3 different \"{Color}\" recorded on the {Palette}, immediately deal 5% Max HP damage to all enemies and clear the {Palette}.",
+  "descriptionTemplate": "Hand Limit +1. Gain {Palette} at the start of the battle.\nAt turn start, gain 1 \"{overlay:overlay.global.primary-color|Color}\" and randomly apply {overlay:overlay.global.paintover|Paintover} to 2 Command Cards. Playing a {overlay:overlay.global.paintover|Paintover}-marked card grants 1 \"{overlay:overlay.global.primary-color|Color}\" in sequence.\n\"{overlay:overlay.global.primary-color|Color}\" used will be recorded on the {Palette}. If there are 2 different \"{overlay:overlay.global.primary-color|Color}\" recorded on the {Palette}, it provides continuous buffs.\nIf there are 3 different \"{overlay:overlay.global.primary-color|Color}\" recorded on the {Palette}, immediately deal 5% Max HP damage to all enemies and clear the {Palette}.",
   "descriptionArgs": {},
   "lore": "In the Vision, we will witness the birth of \"art\".",
   "variants": [
@@ -28,7 +28,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SR",
-      "descriptionTemplate": "Hand Limit +1. Gain {Palette} at the start of the battle.\nAt turn start, gain 1 \"{Color}\" and randomly apply {Paintover} to 2 Command Cards. Playing a {Paintover}-marked card grants 1 \"{Color}\" in sequence.\n\"{Color}\" used will be recorded on the {Palette}. If there are 2 different \"{Color}\" recorded on the {Palette}, it provides continuous buffs.\nIf there are 3 different \"{Color}\" recorded on the {Palette}, immediately deal 5% Max HP damage to all enemies and clear the {Palette}.",
+      "descriptionTemplate": "Hand Limit +1. Gain {Palette} at the start of the battle.\nAt turn start, gain 1 \"{overlay:overlay.global.primary-color|Color}\" and randomly apply {overlay:overlay.global.paintover|Paintover} to 2 Command Cards. Playing a {overlay:overlay.global.paintover|Paintover}-marked card grants 1 \"{overlay:overlay.global.primary-color|Color}\" in sequence.\n\"{overlay:overlay.global.primary-color|Color}\" used will be recorded on the {Palette}. If there are 2 different \"{overlay:overlay.global.primary-color|Color}\" recorded on the {Palette}, it provides continuous buffs.\nIf there are 3 different \"{overlay:overlay.global.primary-color|Color}\" recorded on the {Palette}, immediately deal 5% Max HP damage to all enemies and clear the {Palette}.",
       "descriptionArgs": {},
       "lore": "In the Vision, we will witness the birth of \"art\"."
     }

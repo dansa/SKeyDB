@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.lamp-of-salvation-lost",
+  "name": "Lost",
+  "route": {
+    "slug": "lost",
+    "canonicalPath": "/database/overlays/lost"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "Each stack reduces all Awakeners' Shield and HP Recovery by 10%.",
+  "descriptionArgs": {}
+}

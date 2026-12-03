@@ -123,6 +123,7 @@ export function DatabaseRichTextContent({
           onMechanicClick={onMechanicClick}
           onSkillClick={onSkillClick}
           overlayByName={referenceLayer?.overlayByName}
+          referenceInfoById={referenceLayer?.referenceInfoById}
           segment={segment}
           showVisibleScaling={showVisibleScaling}
           showTagIcons={showTagIcons}

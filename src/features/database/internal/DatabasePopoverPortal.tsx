@@ -4,7 +4,10 @@ import type {ResolvedDatabaseReferenceLayer} from '@/domain/database-reference-l
 import type {PublicFormulaContext} from '@/domain/public-formula-context'
 
 import type {DatabasePopoverDescriptionRankContext} from './database-popover-context'
-import type {KeyedDatabaseReferenceEntry} from './database-reference-entry'
+import type {
+  KeyedDatabaseReferenceEntry,
+  OpenDatabaseReferenceToken,
+} from './database-reference-entry'
 import {DatabaseReferencePopover} from './DatabaseReferencePopover'
 import type {FontScale} from './font-scale'
 import type {TrailEntry} from './popover-trail'
@@ -21,7 +24,7 @@ export interface DatabasePopoverPortalEntry {
     rankContext?: DatabasePopoverDescriptionRankContext,
   ) => void
   onNavigate?: () => void
-  onSkillTokenClick: (name: string) => void
+  onSkillTokenClick: OpenDatabaseReferenceToken
   referenceLayer?: ResolvedDatabaseReferenceLayer | null
 }
 

@@ -184,15 +184,18 @@ export function OverlayTokenLabel({
 export function MechanicToken({
   name,
   overlayByName,
+  overlayOverride,
   showTagIcons,
   onMechanicClick,
 }: {
   name: string
   overlayByName?: ReadonlyMap<string, AwakenerOverlayRecord>
+  overlayOverride?: AwakenerOverlayRecord | null
   showTagIcons: boolean
   onMechanicClick?: (overlay: AwakenerOverlayRecord, event: ActivationEvent) => void
 }) {
-  const overlay = resolveOverlay(name, overlayByName)
+  const overlay =
+    overlayOverride === undefined ? resolveOverlay(name, overlayByName) : overlayOverride
   const desc = overlay?.descriptionTemplate.trim()
   const tint = getDatabaseOverlayTint(overlay)
   const tintStyle = getDatabaseTintedTokenStyle(tint)

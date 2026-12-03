@@ -115,6 +115,9 @@ export function resolveReferenceByName(
   }
 
   const idReference = preferredId ? resolveDatabaseReferenceInfoById(layer, preferredId) : null
+  if (preferredId && preferredKind === 'overlay') {
+    return idReference?.kind === 'overlay' ? idReference : null
+  }
   const reference =
     idReference && (!preferredKind || idReference.kind === preferredKind)
       ? idReference

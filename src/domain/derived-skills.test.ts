@@ -781,6 +781,17 @@ describe('derived-skills', () => {
 
   it('keeps canonical ids aligned with source-backed display names', () => {
     const derivedSkills = getDerivedSkills()
+    // These display qualifiers distinguish same-name cards without changing their stable IDs.
+    const qualifiedEventNames = new Map([
+      ['derived.global.echoes-of-lost-shadows-70', 'Echoes of Lost Shadows (70 Aliemus)'],
+      ['derived.global.finale-research-illusions-end', "Illusion's End (Finale Research)"],
+      ['derived.global.sovereigns-power-arouse', "Arouse (Sovereign's Power)"],
+      ['derived.global.sovereigns-power-slumber', "Slumber (Sovereign's Power)"],
+    ])
+    for (const [id, displayName] of qualifiedEventNames) {
+      expect(getDerivedSkillById(id, derivedSkills)?.displayName).toBe(displayName)
+    }
+
     const reviewedStableIdExceptions = new Set([
       'derived.global.memories-envoys-verdict',
       'derived.global.memories-honey-mead',
@@ -797,7 +808,8 @@ describe('derived-skills', () => {
       'derived.daffodil.thousand-mirage-poison',
     ])
     const mismatches = derivedSkills.filter((entry) => {
-      if (reviewedStableIdExceptions.has(entry.id)) return false
+      if (reviewedStableIdExceptions.has(entry.id) || qualifiedEventNames.has(entry.id))
+        return false
 
       const slug = entry.id.split('.').slice(2).join('.')
       const normalizedDisplayName = entry.displayName

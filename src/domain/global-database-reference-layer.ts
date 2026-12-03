@@ -91,7 +91,6 @@ export function buildPosseDatabaseDescriptionRecord(
 
   const previewArg = (
     scalingBucket: PrimordiaPossePreviewArg['scalingBucket'],
-    rounding: PrimordiaPossePreviewArg['rounding'],
     formulaNote: string,
   ): PrimordiaPossePreviewArg => ({
     kind: 'computed',
@@ -101,7 +100,7 @@ export function buildPosseDatabaseDescriptionRecord(
     inputs: [...base.inputs, 'realmMasteryFinal', 'primordiaAllChaosTeam'],
     baseRounding: 'none',
     scalingBucket,
-    rounding,
+    rounding: 'ceil',
     formulaNote,
   })
 
@@ -109,12 +108,15 @@ export function buildPosseDatabaseDescriptionRecord(
     ...description,
     descriptionTemplate: record.descriptionTemplate.replace(
       STR_STEAL_TEXT,
-      '$& (\u2212[Exhaustion:Arg2] STR to each enemy; +[Power:Arg3] STR per living enemy)',
+      '$& (inflict [Exhaustion:Arg2] temporary {STR▼} on each enemy; gain [Power:Arg3] temporary {STR} with one living enemy)',
     ),
     descriptionArgs: {
       ...args,
-      Arg2: previewArg('utility', 'ceil', 'Applied separately to each enemy.'),
-      Arg3: previewArg('offensive', 'none', 'Multiply by living enemy count, then round up once.'),
+      Arg2: previewArg('utility', 'Applied separately to each enemy.'),
+      Arg3: previewArg(
+        'offensive',
+        'Shown for one living enemy. For more, multiply the unrounded amount by the living enemy count, then round up once.',
+      ),
     },
   }
 }

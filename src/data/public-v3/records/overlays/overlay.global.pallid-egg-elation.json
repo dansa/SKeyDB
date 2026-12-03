@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.pallid-egg-elation",
+  "name": "Elation (Pallid Egg)",
+  "route": {
+    "slug": "elation-pallid-egg",
+    "canonicalPath": "/database/overlays/elation-pallid-egg"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "iconId": "IconS_Buff_001",
+  "textColor": "misc",
+  "descriptionTemplate": "Each stack of Elation converts 10% of the Active DMG and {Tentacle DMG} dealt into {Bleed} stacks.\nThis adds Bleed; the original damage is still dealt.",
+  "descriptionArgs": {}
+}
