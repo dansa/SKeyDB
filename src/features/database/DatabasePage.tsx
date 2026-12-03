@@ -1,6 +1,6 @@
 import {Suspense, useCallback, useEffect, useMemo} from 'react'
 
-import {useLocation, useNavigate} from 'react-router'
+import {useLocation, useNavigate, useNavigationType} from 'react-router'
 
 import './database.css'
 
@@ -21,6 +21,7 @@ import {useDatabaseRouteResolution} from './runtime/useDatabaseRouteResolution'
 export function DatabasePage() {
   const location = useLocation()
   const navigate = useNavigate()
+  const locationNavigationType = useNavigationType()
   const locationState: unknown = location.state
   const parsedRoute = useMemo(() => parseDatabaseRoutePath(location.pathname), [location.pathname])
   const detailPreferenceStorage = useMemo(() => getBrowserLocalStorage(), [])
@@ -42,6 +43,8 @@ export function DatabasePage() {
     browseOrigin,
     isDetailOpen: parsedRoute.kind === 'detail',
     locationHash: location.hash,
+    locationKey: location.key,
+    locationNavigationType,
     locationPathname: location.pathname,
     locationSearch: location.search,
     locationState,

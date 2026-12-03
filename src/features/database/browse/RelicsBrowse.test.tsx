@@ -1,6 +1,13 @@
 import '@testing-library/jest-dom/vitest'
 import {render, screen, fireEvent, waitFor} from '@testing-library/react'
-import {MemoryRouter, Route, Routes, useLocation, useNavigate} from 'react-router'
+import {
+  MemoryRouter,
+  Route,
+  Routes,
+  useLocation,
+  useNavigate,
+  useNavigationType,
+} from 'react-router'
 import {afterEach, describe, expect, it} from 'vitest'
 
 import {RELIC_DATABASE_BROWSE_DEFAULTS} from '@/domain/relic-database-browse-state'
@@ -13,10 +20,13 @@ import {useEntityBrowseController} from './useEntityBrowseController'
 function RelicsBrowseHarness() {
   const location = useLocation()
   const navigate = useNavigate()
+  const locationNavigationType = useNavigationType()
   const controller = useEntityBrowseController({
     activeEntity: 'relics',
     browseOrigin: null,
     isDetailOpen: false,
+    locationKey: location.key,
+    locationNavigationType,
     locationPathname: location.pathname,
     locationSearch: location.search,
     locationState: location.state,
