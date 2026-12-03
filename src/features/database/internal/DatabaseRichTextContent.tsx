@@ -10,6 +10,7 @@ import type {DescribedRecord} from '@/domain/description-records'
 import type {PublicFormulaContext} from '@/domain/public-formula-context'
 import type {RichSegment, RichTextReferenceKind} from '@/domain/rich-text'
 
+import {attachReferencePunctuation} from './rich-segment-punctuation'
 import {
   RichSegmentRenderer,
   type ActivationEvent,
@@ -113,7 +114,7 @@ export function DatabaseRichTextContent({
 
   return (
     <>
-      {segments.map((segment, index) => (
+      {attachReferencePunctuation(segments).map(({segment, punctuation}, index) => (
         <RichSegmentRenderer
           descriptionArgs={record?.descriptionArgs}
           formulaContext={formulaContext}
@@ -122,6 +123,7 @@ export function DatabaseRichTextContent({
           key={segmentKeys[index]}
           onMechanicClick={onMechanicClick}
           onSkillClick={onSkillClick}
+          punctuation={punctuation}
           overlayByName={referenceLayer?.overlayByName}
           referenceInfoById={referenceLayer?.referenceInfoById}
           segment={segment}

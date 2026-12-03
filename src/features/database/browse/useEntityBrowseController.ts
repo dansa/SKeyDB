@@ -1,6 +1,6 @@
-import {useCallback, useEffect, useRef} from 'react'
+import {useCallback, useEffect, useLayoutEffect, useRef} from 'react'
 
-import type {NavigateFunction} from 'react-router'
+import {NavigationType, type NavigateFunction} from 'react-router'
 
 import {buildDatabaseEntityBrowsePath, type DatabaseEntityId} from '@/domain/database-entity-paths'
 import {sanitizeDatabaseEntitySearch} from '@/domain/database-entity-search'
@@ -21,6 +21,8 @@ interface UseEntityBrowseControllerOptions {
   browseOrigin: DatabaseDetailBrowseOrigin | null
   isDetailOpen: boolean
   locationHash?: string
+  locationKey: string
+  locationNavigationType: NavigationType
   locationPathname: string
   locationSearch: string
   locationState: unknown
@@ -28,7 +30,12 @@ interface UseEntityBrowseControllerOptions {
   routeEntity: DatabaseEntityId
 }
 
-type ActiveEntitySearchControlOptions = UseEntityBrowseControllerOptions
+type ActiveEntitySearchControlOptions = Omit<
+  UseEntityBrowseControllerOptions,
+  'locationKey' | 'locationNavigationType'
+>
+
+const DETAIL_HISTORY_CLOSE_FALLBACK_MS = 500
 
 export interface EntitySearchActions {
   appendSearchCharacter: (character: string) => void
@@ -85,6 +92,8 @@ export function useEntityBrowseController({
   browseOrigin,
   isDetailOpen,
   locationHash,
+  locationKey,
+  locationNavigationType,
   locationPathname,
   locationSearch,
   locationState,
@@ -124,35 +133,56 @@ export function useEntityBrowseController({
     preloadDatabaseDetailShell(kind)
   }, [])
 
-  const pendingDeepLinkClose = useRef<{pathname: string; search: string} | null>(null)
+  const pendingDeepLinkClose = useRef<{
+    fromKey: string
+    target: {pathname: string; search: string}
+  } | null>(null)
+  const historyCloseFallback = useRef<number | null>(null)
+  useLayoutEffect(
+    () => () => {
+      if (historyCloseFallback.current === null) return
+      window.clearTimeout(historyCloseFallback.current)
+      historyCloseFallback.current = null
+    },
+    [locationKey],
+  )
+
   useEffect(() => {
-    if (!pendingDeepLinkClose.current || getDatabaseDetailHistoryDepth(locationState)) return
-    const target = pendingDeepLinkClose.current
+    const pending = pendingDeepLinkClose.current
+    if (!pending || pending.fromKey === locationKey) return
     pendingDeepLinkClose.current = null
-    void navigate(target, {replace: true})
-  }, [locationPathname, locationSearch, locationState, navigate])
+    if (
+      locationNavigationType === NavigationType.Pop &&
+      isDetailOpen &&
+      !getDatabaseDetailHistoryDepth(locationState)
+    ) {
+      void navigate(pending.target, {replace: true})
+    }
+  }, [isDetailOpen, locationKey, locationNavigationType, locationState, navigate])
 
   const closeDetail = useCallback(() => {
+    const target = {
+      pathname: browsePath,
+      search: sanitizeDatabaseEntitySearch(activeEntity, activeSearch),
+    }
     const depth = getDatabaseDetailHistoryDepth(locationState)
     if (depth) {
+      if (historyCloseFallback.current !== null) return
       if (!browseOrigin) {
-        pendingDeepLinkClose.current = {
-          pathname: browsePath,
-          search: sanitizeDatabaseEntitySearch(activeEntity, activeSearch),
-        }
+        pendingDeepLinkClose.current = {fromKey: locationKey, target}
       }
+      // Out-of-range history traversal can do nothing without reporting a failure.
+      historyCloseFallback.current = window.setTimeout(() => {
+        historyCloseFallback.current = null
+        pendingDeepLinkClose.current = null
+        void navigate(target, {replace: true})
+      }, DETAIL_HISTORY_CLOSE_FALLBACK_MS)
       void navigate(-depth)
       return
     }
 
-    void navigate(
-      {
-        pathname: browsePath,
-        search: sanitizeDatabaseEntitySearch(activeEntity, activeSearch),
-      },
-      {replace: true},
-    )
-  }, [activeEntity, activeSearch, browseOrigin, browsePath, locationState, navigate])
+    void navigate(target, {replace: true})
+  }, [activeEntity, activeSearch, browseOrigin, browsePath, locationKey, locationState, navigate])
 
   return {
     activeEntity,
