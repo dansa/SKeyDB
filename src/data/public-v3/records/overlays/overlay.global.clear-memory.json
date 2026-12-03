@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.clear-memory",
+  "name": "Clear Memory",
+  "route": {
+    "slug": "clear-memory",
+    "canonicalPath": "/database/overlays/clear-memory"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "Starts at 5 stacks and changes when marked cards are played. Below 5, each missing stack grants 10% Final DMG and reduces Shield and HP Recovery by 5%. Above 5, each extra stack grants 5% Shield and HP Recovery and reduces Final DMG by 5%.",
+  "descriptionArgs": {}
+}

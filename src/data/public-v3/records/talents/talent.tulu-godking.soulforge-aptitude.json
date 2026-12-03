@@ -10,7 +10,7 @@
   "ownerAwakenerId": "awakener-0063",
   "family": "soulforge_aptitude",
   "maxLevel": 10,
-  "descriptionTemplate": "Only active in {Astral Reign} stages.\nCON, ATK, and DEF +[Arg1]%. Gain [Arg2] Keyflare after playing {Gnosis Rouse} for the first time.\nTentacle auto-attack DMG multiplier +[Arg5]%. Each {Resonance} increases the next {World-Drowning Tide}'s final DMG by [Arg4]%, stacking up to five times. With 1/2/3 other {Lemurian} Awakeners, each Awakener gains [Arg6]/[Arg7]/[Arg8] Aliemus at battle start.",
+  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nIncrease the amplification provided by Etched Memory by [Arg3]% and the DMG multiplier of Tentacle auto-attacks by [Arg5]%.\nWhen Tulu: Godking triggers {Resonance}, increase the Final DMG of the next {World-Drowning Tide} by [Arg4]%, stacking up to 5 times.\nWith 1/2/3 other {Lemurian} Awakeners on the team, all Awakeners gain 6/15/30 Aliemus at battle start and again each time {Stars Surge} activates after {Tulu: Theophany} leaves the field.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "linear",

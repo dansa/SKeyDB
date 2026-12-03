@@ -9,6 +9,6 @@
   },
   "overlayType": "realm",
   "aliases": [],
-  "descriptionTemplate": "An {Ultra} team's temporary copy of the first Command Card played each turn enters {Ultra Space} and triggers powerful {Leap} effects. When {Ultra Space} reaches its limit, gain 1 extra {Ultra Round}, during which all {Leap} effects are triggered. The key to mastering the {Ultra} Team: carefully plan the first card played each turn.",
+  "descriptionTemplate": "·{Dimension Shuttle}: After playing the first Command Card each turn, a Temporary Basic Copy of it will be put into {Ultra Space}. This cannot trigger during {Ultra} Turns.\n{Ultra} Turn: Upon entering an {Ultra} Turn, place all cards in {Ultra Space} into hand instead of drawing.\n{Annihilation}: Once per turn, remove the leftmost card in {Ultra Space} and place 1 {derived:Insight} into hand.\n{Ultra Mastery}: For each 1 point of Realm Mastery the team has, there is a 0.125% chance at turn start to gain 1 {derived:Insight}. If the chance exceeds 100%, multiple {derived:Insight} may be gained.\n{Pure Ultra}: If the team consists only of {Ultra} or {Chaos} Awakeners, the {Ultra Mastery} effect is doubled, and you gain 1 stack of {Dimension Shuttle} at the start of each battle.",
   "descriptionArgs": {}
 }

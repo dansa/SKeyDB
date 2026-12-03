@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.taboo-trade",
+  "name": "Taboo Trade",
+  "route": {
+    "slug": "taboo-trade",
+    "canonicalPath": "/database/derived-skills/taboo-trade"
+  },
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "Choose one effect from each of three groups when this card is created. Playing Strike, Defense, or Skill Command Cards enhances the first, second, or third effect, respectively.",
+  "descriptionArgs": {},
+  "cardKeywords": [
+    {
+      "id": "mechanic.exhaust"
+    },
+    {
+      "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.prepare",
+      "value": 1
+    }
+  ],
+  "cost": "4"
+}

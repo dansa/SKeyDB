@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Psyche Deepdive: Sculpted Like a Song",
   "realm": "AEQUOR",
   "lineupToken": "n",
-  "descriptionTemplate": "Gain [Arg1] Arithmetica. At the start of your next turn, gain [Block:Arg2] Shield. If your current Realm is {Aequor} and you are in the {Surging Tides} stance, you no longer gain Shield; instead, generate [Arg3] {plural:[Arg3]|Tentacle|Tentacles}. \"Sanga\": Before the next time you play a Command Card for Sanga from your hand, it gains {Prepare} and {Retain}.",
+  "descriptionTemplate": "Gain [Arg1] Arithmetica. At the start of your next turn, gain [Block:Arg2] Shield. If your current Realm is {Aequor} and you are in the {Surging Tides} stance, you no longer gain Shield; instead, generate [Arg3] {plural:[Arg3]|Tentacle|Tentacles}. \"Sanga\": Before the next time you play a Command Card for Sanga from your hand, it gains {Prepare} and {Retain}.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -25,10 +25,13 @@
     },
     "Arg2": {
       "kind": "computed",
-      "formulaKey": "scaled",
+      "formulaKey": "primordiaPosseScaled",
       "baseFormula": "esotericResearchDepth",
+      "rounding": "ceil",
       "multiplier": 0.1,
-      "inputs": ["accountLevel", "ownedPosseCount"]
+      "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
+      "scalingBucket": "utility",
+      "baseRounding": "none"
     },
     "Arg3": {
       "kind": "fixed",

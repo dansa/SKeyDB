@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.symptom-somniloquy",
+  "name": "Symptom: Somniloquy",
+  "route": {
+    "slug": "symptom-somniloquy",
+    "canonicalPath": "/database/derived-skills/symptom-somniloquy"
+  },
+  "derivedFromId": "derived.global.symptoms",
+  "cardFamily": "curse",
+  "cardTypes": ["curse"],
+  "descriptionTemplate": "Draw 2 cards and add 1 {Symptom: Somniloquy} to the Discard Pile. Cannot be sold.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "1"
+}

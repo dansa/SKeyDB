@@ -36,7 +36,8 @@
       "rounding": "ceil",
       "multiplier": 0.06,
       "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
-      "scalingBucket": "offensive"
+      "scalingBucket": "offensive",
+      "baseRounding": "none"
     },
     "Arg3": {
       "kind": "fixed",
@@ -44,10 +45,12 @@
     },
     "Arg4": {
       "kind": "computed",
-      "formulaKey": "scaled",
+      "formulaKey": "primordiaPosseScaled",
       "baseFormula": "esotericResearchDepth",
+      "rounding": "floor",
       "multiplier": 0.8,
-      "inputs": ["accountLevel", "ownedPosseCount"]
+      "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
+      "scalingBucket": "utility"
     },
     "Arg5": {
       "kind": "fixed",

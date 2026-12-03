@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.set-sail",
+  "name": "Set Sail",
+  "route": {
+    "slug": "set-sail",
+    "canonicalPath": "/database/overlays/set-sail"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "Can enhance the effect when selecting {Archor Off}, limit 10 stacks.",
+  "descriptionArgs": {}
+}

@@ -36,7 +36,8 @@
       "rounding": "ceil",
       "multiplier": 0.045,
       "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
-      "scalingBucket": "utility"
+      "scalingBucket": "utility",
+      "baseRounding": "none"
     }
   },
   "lore": "Let us recount the tale of your life—a story that shall echo no more.\nLike the sea surging into the abyss, to slumber there for all eternity."

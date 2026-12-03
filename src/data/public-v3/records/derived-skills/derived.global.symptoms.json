@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.symptoms",
+  "name": "Symptoms",
+  "route": {
+    "slug": "symptoms",
+    "canonicalPath": "/database/derived-skills/symptoms"
+  },
+  "nodeKind": "group",
+  "childDerivedSkillIds": [
+    "derived.global.symptom-weakness",
+    "derived.global.symptom-delusions",
+    "derived.global.symptom-epilepsy",
+    "derived.global.symptom-claustrophobia",
+    "derived.global.symptom-madness",
+    "derived.global.symptom-trauma",
+    "derived.global.symptom-somniloquy",
+    "derived.global.symptom-hysteria"
+  ],
+  "descriptionTemplate": "{Lone Wolf's Insignia} shuffles random cards from this pool into the Draw Pile at battle start.",
+  "descriptionArgs": {},
+  "cardKeywords": []
+}

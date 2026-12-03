@@ -10,7 +10,7 @@
   "overlayType": "tag",
   "ownerAwakenerId": "awakener-0024",
   "aliases": ["Poetry Pages", "Poems"],
-  "descriptionTemplate": "Rain's Dirge: Recover [DescArg1] HP.\nWind's Psalm: Gain [DescArg2] {STR}.\nFloral Hymn: Grant all Awakeners [DescArg3] Aliemus.\nMoon's Anthem: Crit. Rate +[DescArg4]% this turn.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Rain's Dirge: Recover [DescArg1] HP.\nWind's Psalm: Gain [DescArg2] {STR}.\nFloral Hymn: Grant all Awakeners [DescArg3] Aliemus.\nMoon's Anthem: Crit. Rate +[DescArg4] this turn.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "DescArg1": {
       "kind": "computed",
@@ -19,7 +19,8 @@
       "rounding": "ceil",
       "multiplier": 0.12,
       "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
-      "scalingBucket": "utility"
+      "scalingBucket": "utility",
+      "baseRounding": "none"
     },
     "DescArg2": {
       "kind": "computed",
@@ -28,18 +29,27 @@
       "rounding": "ceil",
       "multiplier": 0.035,
       "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
-      "scalingBucket": "offensive"
+      "scalingBucket": "offensive",
+      "baseRounding": "none"
     },
     "DescArg3": {
-      "kind": "fixed",
-      "value": "10",
-      "omitsCombatScaling": true
+      "kind": "computed",
+      "formulaKey": "primordiaPosseScaled",
+      "baseFormula": "fixed",
+      "baseValue": 10.0,
+      "rounding": "ceil",
+      "inputs": ["realmMasteryFinal", "primordiaAllChaosTeam"],
+      "scalingBucket": "utility"
     },
     "DescArg4": {
-      "kind": "fixed",
-      "value": "30",
+      "kind": "computed",
+      "formulaKey": "primordiaPosseScaled",
+      "baseFormula": "fixed",
+      "baseValue": 30.0,
+      "rounding": "ceil",
+      "inputs": ["realmMasteryFinal", "primordiaAllChaosTeam"],
       "suffix": "%",
-      "omitsCombatScaling": true
+      "scalingBucket": "utility"
     }
   },
   "ownerAwakenerName": "Horla"

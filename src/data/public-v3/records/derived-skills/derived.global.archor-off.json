@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.archor-off",
+  "name": "Archor Off",
+  "route": {
+    "slug": "archor-off",
+    "canonicalPath": "/database/derived-skills/archor-off"
+  },
+  "derivedFromId": "derived.global.navigators-dilemma",
+  "cardFamily": "command",
+  "cardTypes": ["derived"],
+  "descriptionTemplate": "Clear all {Set Sail}. For each stack cleared, Final DMG +10%, and all Awakeners gain 5 Aliemus.\nIf 5 or more stacks of {Set Sail} are cleared at once, inflict {Vulnerable} on all enemies for 1 turn, dealing {Pure DMG} equal to 35% of their lost HP.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "0"
+}

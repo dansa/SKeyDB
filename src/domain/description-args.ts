@@ -10,11 +10,12 @@ import {
   evaluatePublicFormulaExpression,
   getPrimordiaPosseScaling,
   getPublicScaledFormulaBreakdown,
-  resolveScaledBaseFormula,
+  resolvePrimordiaPosseBaseValue,
   resolvePrimordiaPosseScaledValue,
   resolvePublicScaledFormulaValue,
   type PublicDescriptionArg,
   type PublicFormulaContext,
+  type PublicPrimordiaPosseScaledComputedDescriptionArg,
 } from './public-description-args'
 import {buildPublicFormulaContext} from './public-formula-context'
 import {fmtNum} from './scaling'
@@ -37,6 +38,10 @@ export interface DescriptionArgProgressionContext {
   maxRank?: number
   stats?: Partial<FullStats> | null
   formulaContext?: PublicFormulaContext
+}
+
+export type PrimordiaPossePreviewArg = PublicPrimordiaPosseScaledComputedDescriptionArg & {
+  formulaNote?: string
 }
 
 export interface ResolvedDescriptionArg {
@@ -74,6 +79,10 @@ const HOVER_DECIMAL_FORMATTER = new Intl.NumberFormat('en-US', {
 
 const HOVER_FACTOR_FORMATTER = new Intl.NumberFormat('en-US', {
   maximumFractionDigits: 2,
+})
+
+const HOVER_OPERAND_FORMATTER = new Intl.NumberFormat('en-US', {
+  maximumFractionDigits: 10,
 })
 
 function ceilDisplayValue(value: number): number {
@@ -517,7 +526,7 @@ function buildPrimordiaNormalPosseArg(
     formulaKey: 'scaled',
     baseFormula: arg.baseFormula,
     multiplier: arg.multiplier,
-    rounding: 'ceil',
+    rounding: arg.baseRounding === 'none' ? undefined : 'ceil',
     inputs: arg.inputs.filter(
       (input): input is 'accountLevel' | 'ownedPosseCount' =>
         input === 'accountLevel' || input === 'ownedPosseCount',
@@ -526,7 +535,7 @@ function buildPrimordiaNormalPosseArg(
 }
 
 function buildPrimordiaPosseFormulaHover(
-  arg: Extract<PublicDescriptionArg, {kind: 'computed'; formulaKey: 'primordiaPosseScaled'}>,
+  arg: PrimordiaPossePreviewArg,
   resolved: ResolvedDescriptionArg,
   formulaContext: PublicFormulaContext = {},
 ): string {
@@ -537,11 +546,8 @@ function buildPrimordiaPosseFormulaHover(
   )
   const perPointPercent = rate * 100
   const currentBonusPercent = bonus * 100
-  const baseValue =
-    arg.baseFormula === 'fixed'
-      ? (arg.baseValue ?? 0)
-      : (resolveScaledBaseFormula(arg.baseFormula, context).value ?? 0) * (arg.multiplier ?? 1)
-  const baseText = formatHoverComputedValue(baseValue, inferSuffix(arg))
+  const formatOperand = (value: number) =>
+    `${HOVER_OPERAND_FORMATTER.format(value)}${resolved.suffix}`
   const bucketLabel = arg.scalingBucket === 'offensive' ? 'Offensive' : 'Utility'
   const allChaosPerPointPercent = perPointPercent * 2
   const currentMastery = masteryBonus
@@ -549,6 +555,8 @@ function buildPrimordiaPosseFormulaHover(
     : `${formatHoverFormulaNumber(realmMastery)} Realm Mastery`
   const effectiveBonus = enabled ? `+${formatHoverFormulaFactor(currentBonusPercent)}%` : 'Inactive'
   const currentSummary = `Current Primordia bonus: ${effectiveBonus}${masteryBonus ? ` from ${currentMastery}` : ''}`
+  const floorFormula = (base: number) =>
+    `max(1, floor(${HOVER_OPERAND_FORMATTER.format(Math.max(1, base))} × (1 + ${HOVER_OPERAND_FORMATTER.format(currentBonusPercent)}%)))`
 
   if (arg.baseFormula !== 'fixed') {
     const baseArg = buildPrimordiaNormalPosseArg(arg)
@@ -564,11 +572,19 @@ function buildPrimordiaPosseFormulaHover(
       multiplierText === null
         ? baseContextText
         : `${baseContextText} × ${multiplierText.formulaValue}`
-    const normalBase = resolvePublicScaledFormulaValue(baseArg, breakdown.baseValue) ?? 0
+    const normalBase = resolvePrimordiaPosseBaseValue(arg, context) ?? 0
     const normalFinal = resolvePrimordiaPosseScaledValue(arg, normalBase, context)
+    const formatFinal = (value: number) =>
+      arg.rounding === 'none'
+        ? formatOperand(value)
+        : formatHoverComputedValue(value, resolved.suffix)
+    const formatBase = (value: number) =>
+      arg.baseRounding === 'none'
+        ? formatOperand(value)
+        : formatScaledFormulaResultText(value, resolved.suffix)
     const rows = [
       'Forbidden Lore + Primordia Scaling',
-      `Base (Account Lv ${String(breakdown.accountLevel)}): ${baseFormulaText} = ${formatScaledFormulaResultText(normalBase, resolved.suffix)}`,
+      `Base (Account Lv ${String(breakdown.accountLevel)}): ${baseFormulaText} = ${formatBase(normalBase)}`,
     ]
 
     if (hasAstralReignResearchBonus(breakdown)) {
@@ -576,24 +592,41 @@ function buildPrimordiaPosseFormulaHover(
       const astralBase = resolvePublicScaledFormulaValue(baseArg, astralResearchValue) ?? 0
       const astralFinal = resolvePrimordiaPosseScaledValue(arg, astralBase, context)
       rows.push(
-        `Archive Mark: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.archiveMarkBonusPercent)}% to Research → ${formatScaledFormulaResultText(astralBase, resolved.suffix)}`,
+        `Archive Mark: ${String(breakdown.ownedPosseCount)} Posses add +${String(breakdown.archiveMarkBonusPercent)}% to Research → ${formatBase(astralBase)}`,
         '',
         `${bucketLabel} Primordia: +${formatHoverFormulaFactor(perPointPercent)}% per Realm Mastery (+${formatHoverFormulaFactor(allChaosPerPointPercent)}% with an all-Chaos lineup)`,
         currentSummary,
-        `Final effect: ${formatHoverComputedValue(normalFinal, resolved.suffix)} (with Archive Mark: ${formatHoverComputedValue(astralFinal, resolved.suffix)})`,
+        `Final effect: ${formatFinal(normalFinal)} (with Archive Mark: ${formatFinal(astralFinal)})`,
       )
     } else {
       rows.push(
         '',
         `${bucketLabel} Primordia: +${formatHoverFormulaFactor(perPointPercent)}% per Realm Mastery (+${formatHoverFormulaFactor(allChaosPerPointPercent)}% with an all-Chaos lineup)`,
         currentSummary,
-        `Final effect: ${formatHoverComputedValue(normalFinal, resolved.suffix)}`,
+        `Final effect: ${formatFinal(normalFinal)}`,
       )
     }
 
+    if (arg.rounding === 'floor') {
+      rows.push(
+        `Round down after Primordia: ${floorFormula(normalBase)} = ${formatHoverComputedValue(normalFinal, resolved.suffix)}`,
+      )
+    } else if (arg.baseRounding === 'none') {
+      const effect = `${formatOperand(normalBase)} × (1 + ${HOVER_OPERAND_FORMATTER.format(currentBonusPercent)}%)`
+      rows.push(
+        arg.rounding === 'none'
+          ? `Applied scaling: ${effect} = ${formatOperand(normalFinal)}`
+          : `Round up after Primordia: ceil(${effect}) = ${formatHoverComputedValue(normalFinal, resolved.suffix)}`,
+      )
+    }
+
+    if (arg.formulaNote) rows.push(arg.formulaNote)
     return formatHoverDisplayText(rows.join('\n'))
   }
 
+  const baseValue = resolvePrimordiaPosseBaseValue(arg, context) ?? 0
+  const baseText = formatOperand(baseValue)
+  const bonusText = HOVER_OPERAND_FORMATTER.format(currentBonusPercent)
   return formatHoverDisplayText(
     [
       'Primordia Scaling',
@@ -601,7 +634,11 @@ function buildPrimordiaPosseFormulaHover(
       `Base effect: ${baseText}`,
       `Current bonus: ${enabled ? `${effectiveBonus} from ${currentMastery}` : effectiveBonus}`,
       '',
-      `ceil(${baseText} x (1 + ${formatHoverFormulaFactor(currentBonusPercent)}%)) = ${resolved.formattedTotalValue}`,
+      arg.rounding === 'floor'
+        ? `${floorFormula(baseValue)} = ${resolved.formattedTotalValue}`
+        : arg.rounding === 'none'
+          ? `${baseText} x (1 + ${bonusText}%) = ${resolved.formattedTotalValue}`
+          : `ceil(${baseText} x (1 + ${bonusText}%)) = ${resolved.formattedTotalValue}`,
     ].join('\n'),
   )
 }
@@ -658,6 +695,10 @@ function formatDescriptionArgTotalValue(
   stat: string | null,
   formulaContext: PublicFormulaContext | undefined,
 ): string {
+  const displayChannel =
+    arg.kind === 'computed' && arg.formulaKey === 'primordiaPosseScaled' && arg.rounding === 'none'
+      ? 'Float'
+      : arg.channel
   const primaryValue =
     totalValue === null
       ? formatLiteralValue(rawBaseValue, suffix, stat)
@@ -665,7 +706,7 @@ function formatDescriptionArgTotalValue(
           shouldCeilDisplayedTotalValue(arg, baseValue) ? ceilDisplayValue(totalValue) : totalValue,
           suffix,
           stat,
-          arg.channel,
+          displayChannel,
         )
 
   if (
@@ -700,6 +741,7 @@ function formatDescriptionArgTotalValue(
       resolvePrimordiaPosseScaledValue(arg, astralBaseValue, formulaContext),
       suffix,
       stat,
+      displayChannel,
     )
     return astralValue === primaryValue ? primaryValue : `${primaryValue} (${astralValue})`
   }

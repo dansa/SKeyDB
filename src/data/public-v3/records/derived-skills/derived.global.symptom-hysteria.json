@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.symptom-hysteria",
+  "name": "Symptom: Hysteria",
+  "route": {
+    "slug": "symptom-hysteria",
+    "canonicalPath": "/database/derived-skills/symptom-hysteria"
+  },
+  "derivedFromId": "derived.global.symptoms",
+  "cardFamily": "curse",
+  "cardTypes": ["curse"],
+  "descriptionTemplate": "Gain 1 Arithmetica, adds 1 {Symptom: Hysteria} to the Discard Pile. Cannot be sold.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "0"
+}

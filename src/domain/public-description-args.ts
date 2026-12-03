@@ -234,7 +234,25 @@ export function resolvePrimordiaPosseScaledValue(
   context: PublicFormulaContext = {},
 ): number {
   const {bonus} = getPrimordiaPosseScaling(arg.scalingBucket, context)
-  return Math.ceil(baseValue * (1 + bonus) - 1e-9)
+  if (arg.rounding === 'floor') {
+    // The shared fixed Shield/heal handler clamps both the base and final result.
+    return Math.max(1, Math.floor(Math.max(1, baseValue) * (1 + bonus) + 1e-9))
+  }
+  const scaled = baseValue * (1 + bonus)
+  return arg.rounding === 'none' ? scaled : Math.ceil(scaled - 1e-9)
+}
+
+export function resolvePrimordiaPosseBaseValue(
+  arg: PublicPrimordiaPosseScaledComputedDescriptionArg,
+  context: PublicFormulaContext,
+): number | null {
+  const base =
+    arg.baseFormula === 'fixed'
+      ? (arg.baseValue ?? 0)
+      : resolveScaledBaseFormula(arg.baseFormula, context).value
+  if (base === null) return null
+  const scaled = base * (arg.multiplier ?? 1)
+  return arg.baseFormula === 'fixed' || arg.baseRounding === 'none' ? scaled : Math.ceil(scaled)
 }
 
 export function evaluatePublicFormulaExpression(
@@ -267,16 +285,10 @@ export function evaluatePublicFormulaExpression(
   }
 
   if (arg.formulaKey === 'primordiaPosseScaled') {
-    const base =
-      arg.baseFormula === 'fixed'
-        ? resolved(arg.baseValue ?? 0)
-        : resolveScaledBaseFormula(arg.baseFormula, context)
-    if (!base.resolved || base.value === null) {
-      return unresolved()
-    }
-    const scaledBaseValue = base.value * (arg.multiplier ?? 1)
-    const baseValue = arg.baseFormula === 'fixed' ? scaledBaseValue : Math.ceil(scaledBaseValue)
-    return resolved(resolvePrimordiaPosseScaledValue(arg, baseValue, context))
+    const base = resolvePrimordiaPosseBaseValue(arg, context)
+    return base === null
+      ? unresolved()
+      : resolved(resolvePrimordiaPosseScaledValue(arg, base, context))
   }
 
   const wheelRefinementLevel = context.wheelRefinementLevel

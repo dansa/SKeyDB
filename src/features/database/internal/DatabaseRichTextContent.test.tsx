@@ -3,6 +3,11 @@ import {describe, expect, it, vi} from 'vitest'
 
 import type {AwakenerOverlayRecord} from '@/domain/awakener-source-schema'
 import type {ResolvedDatabaseReferenceLayer} from '@/domain/database-reference-layer'
+import {
+  buildGlobalDatabaseReferenceLayer,
+  buildPosseDatabaseDescriptionRecord,
+} from '@/domain/global-database-reference-layer'
+import {loadPublicPosseDetailById} from '@/domain/public-detail-record-adapters'
 
 import {DatabaseRichTextContent} from './DatabaseRichTextContent'
 
@@ -29,6 +34,50 @@ function buildReferenceLayer(): ResolvedDatabaseReferenceLayer {
 }
 
 describe('DatabaseRichTextContent', () => {
+  it('updates both STR steal previews while keeping the original reference token mounted', async () => {
+    const posse = await loadPublicPosseDetailById('posse-0037')
+    if (!posse) throw new Error('Missing Cruel Homage')
+    const referenceLayer = buildGlobalDatabaseReferenceLayer()
+    const view = (primordiaChaos: boolean, realmMastery: number) => {
+      const formulaContext = {
+        accountLevel: 1,
+        ownedPosseCount: 0,
+        possePreview: {primordiaChaos, pureRealm: false, realmMastery},
+      }
+      return (
+        <DatabaseRichTextContent
+          formulaContext={formulaContext}
+          record={buildPosseDatabaseDescriptionRecord(posse, formulaContext)}
+          referenceLayer={referenceLayer}
+          showTagIcons={false}
+          skillLevel={1}
+          stats={null}
+          variant='inline'
+        />
+      )
+    }
+
+    const {rerender, container} = render(view(false, 401))
+    const steal = screen.getByText('Steal')
+    expect(container).not.toHaveTextContent('per living enemy')
+
+    rerender(view(true, 401))
+    expect(screen.getByText('Steal')).toBe(steal)
+    const loss = screen.getAllByText('3').find((node) => node.title.includes('Utility Primordia'))
+    expect(loss).toHaveAttribute('title', expect.stringContaining('ceil(2.48 × (1 + 20.05%)) = 3'))
+    const gain = screen.getByText('3.47448')
+    expect(gain).toHaveAttribute('title', expect.stringContaining('then round up once'))
+
+    rerender(view(true, 1_000))
+    expect(screen.getByText('4')).toBe(loss)
+    expect(screen.getByText('4.96')).toBe(gain)
+    expect(gain).toHaveAttribute('title', expect.stringContaining('2.48 × (1 + 100%) = 4.96'))
+
+    rerender(view(false, 1_000))
+    expect(container).not.toHaveTextContent('per living enemy')
+    expect(screen.getByText('Steal')).toBe(steal)
+  })
+
   it('renders mixed interactive rich-text tokens from the reference layer and appended footer text', () => {
     const onSkillClick = vi.fn()
     const onMechanicClick = vi.fn()

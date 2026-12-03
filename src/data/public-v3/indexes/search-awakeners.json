@@ -571,6 +571,7 @@
         "keyflare",
         "limited",
         "limited astral reign",
+        "prepare",
         "reign",
         "remove",
         "ssr",
@@ -589,7 +590,21 @@
       "fields": {
         "name": ["Clementine"],
         "alias": ["clementine"],
-        "tag": ["bleed", "str-up", "str-down", "dispel", "keyflare", "STR Up", "strength up", "STR Down", "strength down", "cleanse", "clear", "remove"],
+        "tag": [
+          "bleed",
+          "str-up",
+          "str-down",
+          "prepare",
+          "dispel",
+          "keyflare",
+          "STR Up",
+          "strength up",
+          "STR Down",
+          "strength down",
+          "cleanse",
+          "clear",
+          "remove"
+        ],
         "facet": ["ULTRA", "SSR", "CHORUS", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "The Unknowable", "Female"]
       },
       "facets": {
@@ -599,7 +614,7 @@
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "faction": "The Unknowable",
         "gender": "Female",
-        "tags": ["bleed", "dispel", "keyflare", "str-down", "str-up"]
+        "tags": ["bleed", "dispel", "keyflare", "prepare", "str-down", "str-up"]
       }
     },
     {
@@ -625,6 +640,7 @@
         "limit",
         "limited",
         "limited astral reign",
+        "prepare",
         "reign",
         "resistance",
         "ssr",
@@ -658,6 +674,7 @@
           "str-up",
           "tentacle-dmg",
           "aftershock",
+          "prepare",
           "death-resistance",
           "discard",
           "draw",
@@ -684,7 +701,7 @@
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "faction": "The Fools",
         "gender": "Female",
-        "tags": ["aftershock", "death-resistance", "discard", "draw", "str-up", "tentacle-dmg", "tentacles", "vulnerable", "weakness"]
+        "tags": ["aftershock", "death-resistance", "discard", "draw", "prepare", "str-up", "tentacle-dmg", "tentacles", "vulnerable", "weakness"]
       }
     },
     {
@@ -1201,6 +1218,7 @@
         "limit",
         "limited",
         "limited faded legacy",
+        "prepare",
         "recovery",
         "self",
         "self damage",
@@ -1220,6 +1238,7 @@
         "tag": [
           "bleed",
           "str-up",
+          "prepare",
           "draw",
           "hand-limit",
           "heal",
@@ -1241,7 +1260,7 @@
         "availabilityType": "LIMITED_FADED_LEGACY",
         "faction": "The Fools",
         "gender": "Female",
-        "tags": ["bleed", "draw", "hand-limit", "heal", "self-harm", "str-up", "strike"]
+        "tags": ["bleed", "draw", "hand-limit", "heal", "prepare", "self-harm", "str-up", "strike"]
       }
     },
     {
@@ -1310,6 +1329,7 @@
         "limit",
         "male",
         "permanent",
+        "prepare",
         "ssr",
         "str",
         "str up",
@@ -1332,6 +1352,7 @@
         "tag": [
           "str-up",
           "tentacle-dmg",
+          "prepare",
           "lemurian",
           "tentacles",
           "STR Up",
@@ -1352,7 +1373,7 @@
         "availabilityType": "PERMANENT",
         "faction": "The Fools",
         "gender": "Male",
-        "tags": ["lemurian", "str-up", "tentacle-dmg", "tentacles"]
+        "tags": ["lemurian", "prepare", "str-up", "tentacle-dmg", "tentacles"]
       }
     },
     {
@@ -1378,6 +1399,7 @@
         "pierce damage",
         "pierce dmg",
         "poison",
+        "prepare",
         "ssr",
         "steal",
         "steal str",
@@ -1411,6 +1433,7 @@
           "str-down",
           "steal-str",
           "pierce-dmg",
+          "prepare",
           "arithmetica",
           "weak",
           "vulnerability",
@@ -1435,7 +1458,7 @@
         "availabilityType": "LIMITED_FADED_LEGACY",
         "faction": "The Unknowable",
         "gender": "Male",
-        "tags": ["arithmetica", "bleed", "pierce-dmg", "poison", "steal-str", "str-down", "str-up", "vulnerable", "weakness"]
+        "tags": ["arithmetica", "bleed", "pierce-dmg", "poison", "prepare", "steal-str", "str-down", "str-up", "vulnerable", "weakness"]
       }
     },
     {
@@ -1604,6 +1627,7 @@
         "outlanders",
         "permanent",
         "poison",
+        "prepare",
         "recovery",
         "remove",
         "ssr",
@@ -1620,6 +1644,7 @@
           "weakness",
           "vulnerable",
           "poison",
+          "prepare",
           "dispel",
           "arithmetica",
           "draw",
@@ -1643,7 +1668,7 @@
         "availabilityType": "PERMANENT",
         "faction": "Outlanders",
         "gender": "Female",
-        "tags": ["arithmetica", "dispel", "draw", "heal", "keyflare", "poison", "vulnerable", "weakness"]
+        "tags": ["arithmetica", "dispel", "draw", "heal", "keyflare", "poison", "prepare", "vulnerable", "weakness"]
       }
     },
     {
@@ -1791,6 +1816,7 @@
         "limited",
         "limited faded legacy",
         "poison",
+        "prepare",
         "recovery",
         "resistance",
         "ssr",
@@ -1800,7 +1826,7 @@
       "fields": {
         "name": ["Lily"],
         "alias": ["lily"],
-        "tag": ["poison", "death-resistance", "heal", "strike", "Death Resistance", "resistance", "healing", "hp recovery"],
+        "tag": ["poison", "prepare", "death-resistance", "heal", "strike", "Death Resistance", "resistance", "healing", "hp recovery"],
         "facet": ["CHAOS", "SSR", "WARDEN", "LIMITED_FADED_LEGACY", "Limited: Faded Legacy", "Hybrid", "Female"]
       },
       "facets": {
@@ -1810,7 +1836,7 @@
         "availabilityType": "LIMITED_FADED_LEGACY",
         "faction": "Hybrid",
         "gender": "Female",
-        "tags": ["death-resistance", "heal", "poison", "strike"]
+        "tags": ["death-resistance", "heal", "poison", "prepare", "strike"]
       }
     },
     {
@@ -1942,6 +1968,7 @@
         "pierce damage",
         "pierce dmg",
         "poison",
+        "prepare",
         "recovery",
         "ssr",
         "str",
@@ -1976,6 +2003,7 @@
           "str-down",
           "tentacle-dmg",
           "pierce-dmg",
+          "prepare",
           "arithmetica",
           "draw",
           "heal",
@@ -2008,7 +2036,21 @@
         "availabilityType": "LIMITED_FADED_LEGACY",
         "faction": "Out of the Aeon",
         "gender": "Female",
-        "tags": ["arithmetica", "draw", "heal", "lemurian", "pierce-dmg", "poison", "str-down", "str-up", "tentacle-dmg", "tentacles", "vulnerable", "weakness"]
+        "tags": [
+          "arithmetica",
+          "draw",
+          "heal",
+          "lemurian",
+          "pierce-dmg",
+          "poison",
+          "prepare",
+          "str-down",
+          "str-up",
+          "tentacle-dmg",
+          "tentacles",
+          "vulnerable",
+          "weakness"
+        ]
       }
     },
     {
@@ -2172,6 +2214,7 @@
         "of",
         "out",
         "out of the aeon",
+        "prepare",
         "realm",
         "reign",
         "remove",
@@ -2191,6 +2234,7 @@
         "tag": [
           "tentacle-dmg",
           "aftershock",
+          "prepare",
           "dispel",
           "arithmetica",
           "divine-realm",
@@ -2220,7 +2264,7 @@
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "faction": "Out of the Aeon",
         "gender": "Female",
-        "tags": ["aftershock", "arithmetica", "dispel", "divine-realm", "draw", "keyflare", "lemurian", "sacrifice", "tentacle-dmg", "tentacles"]
+        "tags": ["aftershock", "arithmetica", "dispel", "divine-realm", "draw", "keyflare", "lemurian", "prepare", "sacrifice", "tentacle-dmg", "tentacles"]
       }
     },
     {
@@ -2228,11 +2272,11 @@
       "id": "awakener-0036",
       "name": "Nautila",
       "aliases": ["nautila"],
-      "tokens": ["chaos", "counter", "female", "fools", "nautila", "permanent", "ssr", "the", "the fools", "warden"],
+      "tokens": ["chaos", "counter", "female", "fools", "nautila", "permanent", "prepare", "ssr", "the", "the fools", "warden"],
       "fields": {
         "name": ["Nautila"],
         "alias": ["nautila"],
-        "tag": ["counter"],
+        "tag": ["counter", "prepare"],
         "facet": ["CHAOS", "SSR", "WARDEN", "PERMANENT", "The Fools", "Female"]
       },
       "facets": {
@@ -2242,7 +2286,7 @@
         "availabilityType": "PERMANENT",
         "faction": "The Fools",
         "gender": "Female",
-        "tags": ["counter"]
+        "tags": ["counter", "prepare"]
       }
     },
     {
@@ -2362,6 +2406,7 @@
         "outlanders",
         "pandia",
         "permanent",
+        "prepare",
         "ssr",
         "steal",
         "steal str",
@@ -2384,6 +2429,7 @@
           "counter",
           "str-up",
           "steal-str",
+          "prepare",
           "vulnerability",
           "vuln",
           "STR Up",
@@ -2402,7 +2448,7 @@
         "availabilityType": "PERMANENT",
         "faction": "Outlanders",
         "gender": "Female",
-        "tags": ["counter", "steal-str", "str-up", "vulnerable"]
+        "tags": ["counter", "prepare", "steal-str", "str-up", "vulnerable"]
       }
     },
     {
@@ -2479,11 +2525,26 @@
       "id": "awakener-0041",
       "name": "Pollux",
       "aliases": ["pollux"],
-      "tokens": ["assault", "astral", "bleed", "discard", "draw", "hybrid", "limited", "limited astral reign", "male", "pollux", "reign", "ssr", "ultra"],
+      "tokens": [
+        "assault",
+        "astral",
+        "bleed",
+        "discard",
+        "draw",
+        "hybrid",
+        "limited",
+        "limited astral reign",
+        "male",
+        "pollux",
+        "prepare",
+        "reign",
+        "ssr",
+        "ultra"
+      ],
       "fields": {
         "name": ["Pollux"],
         "alias": ["pollux"],
-        "tag": ["bleed", "discard", "draw"],
+        "tag": ["bleed", "prepare", "discard", "draw"],
         "facet": ["ULTRA", "SSR", "ASSAULT", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign", "Hybrid", "Male"]
       },
       "facets": {
@@ -2493,7 +2554,7 @@
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "faction": "Hybrid",
         "gender": "Male",
-        "tags": ["bleed", "discard", "draw"]
+        "tags": ["bleed", "discard", "draw", "prepare"]
       }
     },
     {
@@ -2632,6 +2693,7 @@
         "of",
         "out",
         "out of the aeon",
+        "prepare",
         "recovery",
         "salvador",
         "self",
@@ -2659,6 +2721,7 @@
           "vulnerable",
           "barrier",
           "str-up",
+          "prepare",
           "heal",
           "self-harm",
           "weak",
@@ -2679,7 +2742,7 @@
         "availabilityType": "LIMITED_FADED_LEGACY",
         "faction": "Out of the Aeon",
         "gender": "Male",
-        "tags": ["barrier", "heal", "self-harm", "str-up", "vulnerable", "weakness"]
+        "tags": ["barrier", "heal", "prepare", "self-harm", "str-up", "vulnerable", "weakness"]
       }
     },
     {
@@ -2838,6 +2901,7 @@
         "pierce",
         "pierce damage",
         "pierce dmg",
+        "prepare",
         "ssr",
         "str",
         "str up",
@@ -2853,6 +2917,7 @@
           "barrier",
           "str-up",
           "pierce-dmg",
+          "prepare",
           "arithmetica",
           "discard",
           "draw",
@@ -2873,7 +2938,7 @@
         "availabilityType": "LIMITED_FADED_LEGACY",
         "faction": "Gateway",
         "gender": "Female",
-        "tags": ["arithmetica", "barrier", "discard", "draw", "keyflare", "max-hp-dmg", "pierce-dmg", "str-up"]
+        "tags": ["arithmetica", "barrier", "discard", "draw", "keyflare", "max-hp-dmg", "pierce-dmg", "prepare", "str-up"]
       }
     },
     {
@@ -3360,6 +3425,7 @@
         "harm",
         "limited",
         "limited astral reign",
+        "prepare",
         "pursuit",
         "realm",
         "reign",
@@ -3381,6 +3447,7 @@
         "tag": [
           "final-verdict",
           "pursuit",
+          "prepare",
           "dispel",
           "divine-realm",
           "self-harm",
@@ -3403,7 +3470,7 @@
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "faction": "The Unknowable",
         "gender": "Female",
-        "tags": ["dispel", "divine-realm", "final-verdict", "pursuit", "self-harm", "spider"]
+        "tags": ["dispel", "divine-realm", "final-verdict", "prepare", "pursuit", "self-harm", "spider"]
       }
     },
     {
@@ -3483,6 +3550,7 @@
         "out",
         "out of the aeon",
         "pontos",
+        "prepare",
         "realm",
         "reign",
         "remove",
@@ -3504,6 +3572,7 @@
           "str-down",
           "tentacle-dmg",
           "fixed-dmg",
+          "prepare",
           "dispel",
           "divine-realm",
           "STR Down",
@@ -3527,7 +3596,7 @@
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "faction": "Out of the Aeon",
         "gender": "Male",
-        "tags": ["dispel", "divine-realm", "fixed-dmg", "str-down", "tentacle-dmg"]
+        "tags": ["dispel", "divine-realm", "fixed-dmg", "prepare", "str-down", "tentacle-dmg"]
       }
     },
     {
@@ -3609,6 +3678,7 @@
         "hybrid",
         "limited",
         "limited astral reign",
+        "prepare",
         "realm",
         "reign",
         "remove",
@@ -3632,6 +3702,7 @@
           "str-up",
           "str-down",
           "fixed-dmg",
+          "prepare",
           "dispel",
           "corrosion",
           "divine-realm",
@@ -3657,7 +3728,7 @@
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "faction": "Hybrid",
         "gender": "Female",
-        "tags": ["corrosion", "dispel", "divine-realm", "fixed-dmg", "str-down", "str-up", "weakness"]
+        "tags": ["corrosion", "dispel", "divine-realm", "fixed-dmg", "prepare", "str-down", "str-up", "weakness"]
       }
     },
     {
@@ -3801,6 +3872,7 @@
         "out of the aeon",
         "petrified",
         "petrify",
+        "prepare",
         "realm",
         "reign",
         "self",
@@ -3837,6 +3909,7 @@
           "tentacle-dmg",
           "stun",
           "fixed-dmg",
+          "prepare",
           "divine-realm",
           "self-harm",
           "lemurian",
@@ -3870,7 +3943,7 @@
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "faction": "Out of the Aeon",
         "gender": "Male",
-        "tags": ["divine-realm", "fixed-dmg", "lemurian", "self-harm", "str-down", "stun", "tentacle-dmg", "tentacles", "vulnerable", "weakness"]
+        "tags": ["divine-realm", "fixed-dmg", "lemurian", "prepare", "self-harm", "str-down", "stun", "tentacle-dmg", "tentacles", "vulnerable", "weakness"]
       }
     }
   ]

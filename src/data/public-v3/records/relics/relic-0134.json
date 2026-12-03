@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0188",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "At the start of the first 3 turns, trigger \"Otter's Dilemma\" once per turn. At the start of the {ordinal:5th} turn, remove all negative effects of \"Otter's Dilemma\" and gain {Coalsie SMACK!}.",
+  "descriptionTemplate": "At the start of the first 3 turns, trigger {Otter's Dilemma} once per turn. At the start of the {ordinal:5th} turn, remove all negative effects of {Otter's Dilemma} and gain {Coalsie SMACK!}.",
   "descriptionArgs": {},
   "lore": "Miss Vortice insists this is a Relic.\n\"Bad guy! Bite him!\"",
   "variants": [
@@ -28,7 +28,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SR",
-      "descriptionTemplate": "At the start of the first 3 turns, trigger \"Otter's Dilemma\" once per turn. At the start of the {ordinal:5th} turn, remove all negative effects of \"Otter's Dilemma\" and gain {Coalsie SMACK!}.",
+      "descriptionTemplate": "At the start of the first 3 turns, trigger {Otter's Dilemma} once per turn. At the start of the {ordinal:5th} turn, remove all negative effects of {Otter's Dilemma} and gain {Coalsie SMACK!}.",
       "descriptionArgs": {},
       "lore": "Miss Vortice insists this is a Relic.\n\"Bad guy! Bite him!\""
     }

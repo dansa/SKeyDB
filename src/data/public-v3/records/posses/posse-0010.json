@@ -30,7 +30,8 @@
       "rounding": "ceil",
       "multiplier": 0.01,
       "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
-      "scalingBucket": "offensive"
+      "scalingBucket": "offensive",
+      "baseRounding": "none"
     }
   },
   "lore": "Glass tank. Fish tank. Palace.\n\nCall it whatever you like. It is a small paradise where Aurita's friends reside, free from Dissolution and suffering."

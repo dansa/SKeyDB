@@ -26,7 +26,8 @@
       "rounding": "ceil",
       "multiplier": 0.015,
       "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
-      "scalingBucket": "offensive"
+      "scalingBucket": "offensive",
+      "baseRounding": "none"
     },
     "Arg2": {
       "kind": "computed",

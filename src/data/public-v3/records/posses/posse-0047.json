@@ -17,14 +17,17 @@
   "acquisitionSource": "Clear Psyche Deepdive: Whispers Behind the Fan",
   "realm": "CARO",
   "lineupToken": "2",
-  "descriptionTemplate": "Gain 1 Arithmetica and inflict [Exhaustion:Arg1] Temp. {STR▼} on all enemies. Xu: also inflict 1 stack of {Spellbound} on all enemies.",
+  "descriptionTemplate": "Gain 1 Arithmetica and inflict [Exhaustion:Arg1] Temp. {STR▼} on all enemies. Xu: also inflict 1 stack of {Spellbound} on all enemies.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
-      "formulaKey": "scaled",
+      "formulaKey": "primordiaPosseScaled",
       "baseFormula": "esotericResearchDepth",
+      "rounding": "ceil",
       "multiplier": 0.041,
-      "inputs": ["accountLevel", "ownedPosseCount"]
+      "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
+      "scalingBucket": "utility",
+      "baseRounding": "none"
     }
   },
   "lore": "The secluded manor holds too many secrets—of power, of obsession, of desire.\nOf the glimpse the evil deity casts upon the mortal world, brimming with love both \"delighted\" and \"twisted.\""

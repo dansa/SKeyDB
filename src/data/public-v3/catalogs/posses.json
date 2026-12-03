@@ -960,7 +960,8 @@
           "rounding": "ceil",
           "multiplier": 0.04,
           "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
-          "scalingBucket": "utility"
+          "scalingBucket": "utility",
+          "baseRounding": "none"
         }
       }
     },
@@ -1011,14 +1012,16 @@
       "classification": "PRIMORDIAL_MEMORY",
       "equippable": false,
       "collectible": false,
-      "descriptionTemplate": "Restore [Heal:Arg1] HP",
+      "descriptionTemplate": "Restore [Heal:Arg1] HP\nScaling guide: {Primordia Mastery Scaling}",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",
-          "formulaKey": "scaled",
+          "formulaKey": "primordiaPosseScaled",
           "baseFormula": "esotericResearchDepth",
+          "rounding": "floor",
           "multiplier": 0.08,
-          "inputs": ["accountLevel", "ownedPosseCount"]
+          "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
+          "scalingBucket": "utility"
         }
       }
     },
@@ -1048,7 +1051,8 @@
           "rounding": "ceil",
           "multiplier": 0.3,
           "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
-          "scalingBucket": "offensive"
+          "scalingBucket": "offensive",
+          "baseRounding": "none"
         }
       }
     },
@@ -1078,7 +1082,8 @@
           "rounding": "ceil",
           "multiplier": 0.6,
           "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
-          "scalingBucket": "offensive"
+          "scalingBucket": "offensive",
+          "baseRounding": "none"
         }
       }
     },
@@ -1108,7 +1113,8 @@
           "rounding": "ceil",
           "multiplier": 0.03,
           "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
-          "scalingBucket": "offensive"
+          "scalingBucket": "offensive",
+          "baseRounding": "none"
         }
       }
     },
@@ -1129,14 +1135,16 @@
       "classification": "PRIMORDIAL_MEMORY",
       "equippable": false,
       "collectible": false,
-      "descriptionTemplate": "Gain [Block:Arg1] Shield.",
+      "descriptionTemplate": "Gain [Block:Arg1] Shield.\nScaling guide: {Primordia Mastery Scaling}",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",
-          "formulaKey": "scaled",
+          "formulaKey": "primordiaPosseScaled",
           "baseFormula": "esotericResearchDepth",
+          "rounding": "floor",
           "multiplier": 0.1,
-          "inputs": ["accountLevel", "ownedPosseCount"]
+          "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
+          "scalingBucket": "utility"
         }
       }
     },

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.symptom-epilepsy",
+  "name": "Symptom: Epilepsy",
+  "route": {
+    "slug": "symptom-epilepsy",
+    "canonicalPath": "/database/derived-skills/symptom-epilepsy"
+  },
+  "derivedFromId": "derived.global.symptoms",
+  "cardFamily": "curse",
+  "cardTypes": ["curse"],
+  "descriptionTemplate": "Lose 10% Max HP, draw 2 cards. Cannot be sold.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "0"
+}

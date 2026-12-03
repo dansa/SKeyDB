@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.symptom-claustrophobia",
+  "name": "Symptom: Claustrophobia",
+  "route": {
+    "slug": "symptom-claustrophobia",
+    "canonicalPath": "/database/derived-skills/symptom-claustrophobia"
+  },
+  "derivedFromId": "derived.global.symptoms",
+  "cardFamily": "curse",
+  "cardTypes": ["curse"],
+  "descriptionTemplate": "Lose 5% Max HP, gain double that value in Shield. Cannot sell.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "1"
+}

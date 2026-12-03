@@ -7959,6 +7959,108 @@
         "id": "derived.xu.enthrall",
         "canonicalSlug": "enthrall",
         "canonicalPath": "/database/awakeners/xu/derived-skills/enthrall"
+      },
+      "archor-off": {
+        "kind": "derivedSkill",
+        "id": "derived.global.archor-off",
+        "canonicalSlug": "archor-off",
+        "canonicalPath": "/database/derived-skills/archor-off"
+      },
+      "cheek-nuzzles": {
+        "kind": "derivedSkill",
+        "id": "derived.global.cheek-nuzzles",
+        "canonicalSlug": "cheek-nuzzles",
+        "canonicalPath": "/database/derived-skills/cheek-nuzzles"
+      },
+      "chin-scritches": {
+        "kind": "derivedSkill",
+        "id": "derived.global.chin-scritches",
+        "canonicalSlug": "chin-scritches",
+        "canonicalPath": "/database/derived-skills/chin-scritches"
+      },
+      "feed-the-otter": {
+        "kind": "derivedSkill",
+        "id": "derived.global.feed-the-otter",
+        "canonicalSlug": "feed-the-otter",
+        "canonicalPath": "/database/derived-skills/feed-the-otter"
+      },
+      "harbored-rest": {
+        "kind": "derivedSkill",
+        "id": "derived.global.harbored-rest",
+        "canonicalSlug": "harbored-rest",
+        "canonicalPath": "/database/derived-skills/harbored-rest"
+      },
+      "navigators-dilemma": {
+        "kind": "derivedSkill",
+        "id": "derived.global.navigators-dilemma",
+        "canonicalSlug": "navigators-dilemma",
+        "canonicalPath": "/database/derived-skills/navigators-dilemma"
+      },
+      "otters-dilemma": {
+        "kind": "derivedSkill",
+        "id": "derived.global.otters-dilemma",
+        "canonicalSlug": "otters-dilemma",
+        "canonicalPath": "/database/derived-skills/otters-dilemma"
+      },
+      "symptom-claustrophobia": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-claustrophobia",
+        "canonicalSlug": "symptom-claustrophobia",
+        "canonicalPath": "/database/derived-skills/symptom-claustrophobia"
+      },
+      "symptom-delusions": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-delusions",
+        "canonicalSlug": "symptom-delusions",
+        "canonicalPath": "/database/derived-skills/symptom-delusions"
+      },
+      "symptom-epilepsy": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-epilepsy",
+        "canonicalSlug": "symptom-epilepsy",
+        "canonicalPath": "/database/derived-skills/symptom-epilepsy"
+      },
+      "symptom-hysteria": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-hysteria",
+        "canonicalSlug": "symptom-hysteria",
+        "canonicalPath": "/database/derived-skills/symptom-hysteria"
+      },
+      "symptom-madness": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-madness",
+        "canonicalSlug": "symptom-madness",
+        "canonicalPath": "/database/derived-skills/symptom-madness"
+      },
+      "symptom-somniloquy": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-somniloquy",
+        "canonicalSlug": "symptom-somniloquy",
+        "canonicalPath": "/database/derived-skills/symptom-somniloquy"
+      },
+      "symptom-trauma": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-trauma",
+        "canonicalSlug": "symptom-trauma",
+        "canonicalPath": "/database/derived-skills/symptom-trauma"
+      },
+      "symptom-weakness": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-weakness",
+        "canonicalSlug": "symptom-weakness",
+        "canonicalPath": "/database/derived-skills/symptom-weakness"
+      },
+      "symptoms": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptoms",
+        "canonicalSlug": "symptoms",
+        "canonicalPath": "/database/derived-skills/symptoms"
+      },
+      "taboo-trade": {
+        "kind": "derivedSkill",
+        "id": "derived.global.taboo-trade",
+        "canonicalSlug": "taboo-trade",
+        "canonicalPath": "/database/derived-skills/taboo-trade"
       }
     },
     "talents": {
@@ -12411,6 +12513,24 @@
         "id": "overlay.xu.spellbound",
         "canonicalSlug": "spellbound",
         "canonicalPath": "/database/awakeners/xu/overlays/spellbound"
+      },
+      "clear-memory": {
+        "kind": "overlay",
+        "id": "overlay.global.clear-memory",
+        "canonicalSlug": "clear-memory",
+        "canonicalPath": "/database/overlays/clear-memory"
+      },
+      "moored-off": {
+        "kind": "overlay",
+        "id": "overlay.global.moored-off",
+        "canonicalSlug": "moored-off",
+        "canonicalPath": "/database/overlays/moored-off"
+      },
+      "set-sail": {
+        "kind": "overlay",
+        "id": "overlay.global.set-sail",
+        "canonicalSlug": "set-sail",
+        "canonicalPath": "/database/overlays/set-sail"
       }
     },
     "awakener-builds": {

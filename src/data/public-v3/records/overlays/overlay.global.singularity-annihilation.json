@@ -9,6 +9,6 @@
   },
   "overlayType": "mechanic",
   "aliases": [],
-  "descriptionTemplate": "Spend {Annihilation Charge} to draw the leftmost card from {Ultra Space}. It costs 0 Arithmetica until played.",
+  "descriptionTemplate": "Spend {Annihilation Charge} to take the leftmost card out of {Ultra Space}. It costs 0 Arithmetica until played. After Arachne's first {Gnosis Rouse} that battle, choose the card instead: it takes effect an additional time when played, and your next Command Card triggers {Dimension Shuttle}. This also enables Arachne's next {overlay:Singularity Warp} this turn.",
   "descriptionArgs": {}
 }

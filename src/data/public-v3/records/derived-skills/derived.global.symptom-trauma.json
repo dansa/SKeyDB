@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.symptom-trauma",
+  "name": "Symptom: Trauma",
+  "route": {
+    "slug": "symptom-trauma",
+    "canonicalPath": "/database/derived-skills/symptom-trauma"
+  },
+  "derivedFromId": "derived.global.symptoms",
+  "cardFamily": "curse",
+  "cardTypes": ["curse"],
+  "descriptionTemplate": "At turn end, if in hand, this card inflicts {Fragile} on team for 1 turn. Play this card to inflict {Vulnerable} on all enemies for 1 turn. Cannot be sold.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "1"
+}

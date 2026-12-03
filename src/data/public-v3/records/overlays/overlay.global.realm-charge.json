@@ -9,6 +9,6 @@
   },
   "overlayType": "mechanic",
   "aliases": ["Furnace Charge", "Annihilation Charge", "Raging Waves Charge", "Tranquil Sea Charge", "K-0617 Charge"],
-  "descriptionTemplate": "Each ability has its own Charge: start battle with 3, recover 1 at turn end (up to 5), and spend 3 to use it. Relic effects that name a Charge trigger when that Charge is spent.",
+  "descriptionTemplate": "Active Realm abilities spend their own Charge. Saving charges lets you use the same ability on consecutive turns. A relic effect marked for one of these abilities triggers when you spend Charge to use that ability.",
   "descriptionArgs": {}
 }

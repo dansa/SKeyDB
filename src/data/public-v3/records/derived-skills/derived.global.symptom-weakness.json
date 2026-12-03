@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.symptom-weakness",
+  "name": "Symptom: Weakness",
+  "route": {
+    "slug": "symptom-weakness",
+    "canonicalPath": "/database/derived-skills/symptom-weakness"
+  },
+  "derivedFromId": "derived.global.symptoms",
+  "cardFamily": "curse",
+  "cardTypes": ["curse"],
+  "descriptionTemplate": "At turn end, if in hand, this card inflicts {Weakness} on team for 1 turn. Play this card to inflict {Weakness} on all enemies 1 turn. Cannot be sold.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "1"
+}

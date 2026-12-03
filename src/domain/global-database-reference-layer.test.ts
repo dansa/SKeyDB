@@ -14,7 +14,11 @@ import {
   type DatabaseReferenceInfo,
 } from './database-reference-layer'
 import {parseDatabaseRichDescription} from './database-rich-text'
-import {resolveDescriptionTemplate} from './description-args'
+import {
+  buildDescriptionArgHover,
+  resolveDescriptionArg,
+  resolveDescriptionTemplate,
+} from './description-args'
 import {
   buildCovenantDatabaseDescriptionRecord,
   buildGlobalDatabaseReferenceLayer,
@@ -22,6 +26,7 @@ import {
   buildPosseReferenceEntries,
   hydrateGlobalDatabaseReferenceInfo,
 } from './global-database-reference-layer'
+import {resolveScaledBaseFormula} from './public-description-args'
 import * as publicDetailRecordAdapters from './public-detail-record-adapters'
 import type {RichSegment} from './rich-text'
 import {buildWheelDatabaseDescriptionRecord} from './wheels-database-reference-layer'
@@ -42,6 +47,41 @@ function getSegmentText(segment: RichSegment): string {
       return 'name' in segment ? segment.name : ''
   }
 }
+
+describe('Primordia STR steal preview', () => {
+  it.each(['posse-0002', 'posse-0037'])(
+    'keeps %s game copy and exposes two formula hovers',
+    async (id) => {
+      const posse = await publicDetailRecordAdapters.loadPublicPosseDetailById(id)
+      if (!posse) throw new Error('Missing Posse')
+      const original = posse.descriptionTemplate
+      const formulaContext = {
+        accountLevel: 61,
+        possePreview: {primordiaChaos: true, pureRealm: false, realmMastery: 500},
+      }
+      const record = buildPosseDatabaseDescriptionRecord(posse, formulaContext)
+      expect(buildPosseDatabaseDescriptionRecord(posse).descriptionTemplate).toBe(original)
+      expect(record.descriptionTemplate).toContain('{Steal} [Arg1] {STR}')
+      expect(record.descriptionTemplate).toContain('[Exhaustion:Arg2] STR to each enemy')
+      expect(record.descriptionTemplate).toContain('[Power:Arg3] STR per living enemy')
+      expect(posse.descriptionTemplate).toBe(original)
+      expect(record.descriptionArgs.Arg1).toBe(posse.descriptionArgs.Arg1)
+      expect(Object.keys(record.descriptionArgs)).toEqual(expect.arrayContaining(['Arg2', 'Arg3']))
+      const {Arg2, Arg3} = record.descriptionArgs
+      const multiplier = id === 'posse-0002' ? 0.01 : 0.04
+      const base =
+        (resolveScaledBaseFormula('esotericResearchDepth', formulaContext).value ?? 0) * multiplier
+      expect(resolveDescriptionArg(Arg2, {formulaContext}).totalValue).toBe(Math.ceil(base * 1.25))
+      expect(resolveDescriptionArg(Arg3, {formulaContext}).totalValue).toBeCloseTo(base * 1.5)
+      expect(buildDescriptionArgHover(Arg2, {formulaContext})).toContain('Utility Primordia')
+      expect(buildDescriptionArgHover(Arg2, {formulaContext})).toContain(
+        'Applied separately to each enemy.',
+      )
+      expect(buildDescriptionArgHover(Arg3, {formulaContext})).toContain('Offensive Primordia')
+      expect(buildDescriptionArgHover(Arg3, {formulaContext})).toContain('then round up once')
+    },
+  )
+})
 
 describe('hydrateGlobalDatabaseReferenceInfo', () => {
   it('hydrates all eight Imagery effects from the Void Hues link', async () => {

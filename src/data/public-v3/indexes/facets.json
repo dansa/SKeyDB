@@ -553,6 +553,12 @@
         "order": 260
       },
       {
+        "value": "prepare",
+        "label": "Prepare",
+        "section": "mechanic",
+        "order": 262
+      },
+      {
         "value": "discover",
         "label": "Discover",
         "section": "mechanic",

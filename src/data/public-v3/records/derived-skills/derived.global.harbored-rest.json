@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.harbored-rest",
+  "name": "Harbored Rest",
+  "route": {
+    "slug": "harbored-rest",
+    "canonicalPath": "/database/derived-skills/harbored-rest"
+  },
+  "derivedFromId": "derived.global.navigators-dilemma",
+  "cardFamily": "command",
+  "cardTypes": ["derived"],
+  "descriptionTemplate": "Clear all {Moored Off}. For each stack cleared,{Death Resistance} +15%, gain 1 Arithmetica, draw 1 card.\nIf 5 or more stacks of {Moored Off} are cleared at once, gain 1 stack of {Barrier}.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "0"
+}
