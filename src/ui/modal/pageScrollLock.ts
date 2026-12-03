@@ -3,8 +3,10 @@ interface PageScrollLockSnapshot {
   documentScrollbarGutter: string
   scrollX: number
   scrollY: number
+  frozenRoot: HTMLElement | null
 }
 
+const FROZEN_ROOT_ATTRIBUTE = 'data-page-scroll-frozen'
 const activePageScrollLocks = new Set<symbol>()
 let pageScrollLockSnapshot: PageScrollLockSnapshot | null = null
 let scrollRestoreGeneration = 0
@@ -14,17 +16,27 @@ export function acquirePageScrollLock(): symbol {
 
   if (activePageScrollLocks.size === 0) {
     scrollRestoreGeneration += 1
-    pageScrollLockSnapshot = {
+    const root = document.getElementById('root')
+    const frozenRoot =
+      root && window.matchMedia('(hover: none) and (pointer: coarse)').matches ? root : null
+    const snapshot: PageScrollLockSnapshot = {
       documentOverflow: document.documentElement.style.overflow,
       documentScrollbarGutter: document.documentElement.style.scrollbarGutter,
       scrollX: window.scrollX,
       scrollY: window.scrollY,
+      frozenRoot,
     }
+    pageScrollLockSnapshot = snapshot
 
-    // Keep body in the page coordinate space so sticky and fixed app chrome stay anchored.
     document.documentElement.style.overflow = 'hidden'
     document.documentElement.style.scrollbarGutter = 'stable'
-    window.addEventListener('scroll', restoreLockedPagePosition, {passive: true})
+    if (frozenRoot) {
+      // Move the existing view into a fixed scroll container so it stays behind stacked dialogs.
+      frozenRoot.setAttribute(FROZEN_ROOT_ATTRIBUTE, '')
+      frozenRoot.scrollTo({left: snapshot.scrollX, top: snapshot.scrollY})
+    } else {
+      window.addEventListener('scroll', restoreLockedPagePosition, {passive: true})
+    }
   }
 
   activePageScrollLocks.add(lockToken)
@@ -40,6 +52,7 @@ export function releasePageScrollLock(lockToken: symbol) {
   const snapshot = pageScrollLockSnapshot
   pageScrollLockSnapshot = null
   window.removeEventListener('scroll', restoreLockedPagePosition)
+  snapshot.frozenRoot?.removeAttribute(FROZEN_ROOT_ATTRIBUTE)
   document.documentElement.style.overflow = snapshot.documentOverflow
   document.documentElement.style.scrollbarGutter = snapshot.documentScrollbarGutter
   restorePagePosition(snapshot)

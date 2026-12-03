@@ -46,6 +46,25 @@ describe('ScrollToTopButton', () => {
     expect(button).toHaveAttribute('tabindex', '0')
   })
 
+  it('keeps the shortcut visible while a modal freezes the page', () => {
+    setPageDimensions({innerHeight: 800, scrollHeight: 4800, scrollY: 700})
+    const root = document.createElement('div')
+    root.id = 'root'
+    document.body.appendChild(root)
+    render(<ScrollToTopButton routeKey='long-page' />, {container: root})
+    const button = screen.getByRole('button', {name: 'Scroll to top'})
+
+    root.setAttribute('data-page-scroll-frozen', '')
+    setPageDimensions({innerHeight: 800, scrollHeight: 800, scrollY: 0})
+    fireEvent.scroll(window)
+    expect(button).toHaveClass('scroll-to-top-button--visible')
+
+    root.removeAttribute('data-page-scroll-frozen')
+    setPageDimensions({innerHeight: 800, scrollHeight: 4800, scrollY: 0})
+    fireEvent.scroll(window)
+    expect(button).not.toHaveClass('scroll-to-top-button--visible')
+  })
+
   it('updates as the user scrolls and returns smoothly to the top', () => {
     setPageDimensions({innerHeight: 800, scrollHeight: 4800, scrollY: 0})
     const scrollTo = vi.spyOn(window, 'scrollTo').mockImplementation(() => undefined)
