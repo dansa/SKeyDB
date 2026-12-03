@@ -320,6 +320,13 @@ body,
   isolation: isolate;
 }
 
+/* A zoomed iOS viewport can scroll the document past overflow: hidden. */
+#root[data-page-scroll-frozen] {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+
 .app-shell {
   position: relative;
   overflow-x: clip;

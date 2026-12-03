@@ -22,6 +22,8 @@ export function ScrollToTopButton({routeKey}: ScrollToTopButtonProps) {
   const [visible, setVisible] = useState(false)
 
   const updateVisibility = useCallback(() => {
+    if (document.getElementById('root')?.hasAttribute('data-page-scroll-frozen')) return
+
     const viewportHeight = window.innerHeight
     const maximumScroll = Math.max(0, document.documentElement.scrollHeight - viewportHeight)
     const pageWarrantsShortcut = maximumScroll >= viewportHeight
