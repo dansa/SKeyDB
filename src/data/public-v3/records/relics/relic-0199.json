@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "After playing the {ordinal:3rd} card each turn, place 1 {derived:Insight} into the Discard Pile. After playing the {ordinal:6th} card each turn, place 1 {derived:Insight} from the Discard Pile into hand.",
   "descriptionArgs": {},
-  "lore": "A meteor streaking across the night sky.",
+  "lore": "A lone meteor streaking across the abyss of the night sky.",
   "variants": [
     {
       "id": "relic-variant-0324",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "After playing the {ordinal:3rd} card each turn, place 1 {derived:Insight} into the Discard Pile. After playing the {ordinal:6th} card each turn, place 1 {derived:Insight} from the Discard Pile into hand.",
       "descriptionArgs": {},
-      "lore": "A meteor streaking across the night sky."
+      "lore": "A lone meteor streaking across the abyss of the night sky."
     }
   ]
 }

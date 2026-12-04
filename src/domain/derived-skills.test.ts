@@ -460,7 +460,7 @@ describe('derived-skills', () => {
       expect.objectContaining({
         cost: '0',
         descriptionTemplate:
-          "Deal {Pure DMG} equal to [Arg1]% of the target's max HP to the enemy in the backmost row. This DMG cannot be less than 300% of your own max HP.",
+          "Deal {Pure DMG} equal to [Arg1]% of the target's max HP to the enemy in the backmost row. This DMG cannot be less than 300% of self's Max HP.",
         descriptionArgs: {
           Arg1: {kind: 'fixed', value: '15', suffix: '%'},
         },

@@ -11,7 +11,7 @@
   "slot": "Rouse",
   "cardFamily": "rouse",
   "cardTypes": ["rouse"],
-  "descriptionTemplate": "Liz gains [Energy:Arg1] Aliemus. {Rouse}: Every [Arg2] {plural:[Arg2]|time|times} Liz deals damage, put 1 {Green Flames} with {Exhaust} into your Hand.",
+  "descriptionTemplate": "Liz gains [Energy:Arg1] Aliemus. {Rouse}: Every [Arg2] {plural:[Arg2]|time|times} Liz deals damage, put 1 {Green Flames} with {Exhaust} into your hand.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -43,7 +43,7 @@
       "ownerAwakenerId": "awakener-0030",
       "ownerAwakenerName": "Liz",
       "patch": {
-        "descriptionTemplate": "Liz gains [Energy:Arg1] Aliemus. {Rouse}: Every [Arg2] {plural:[Arg2]|time|times} Liz deals damage, put 1 {Green Flames} with {Exhaust} into your Hand. Also, every 3 times Liz deals damage, increase the damage Liz deals this battle by [Arg3].",
+        "descriptionTemplate": "Liz gains [Energy:Arg1] Aliemus. {Rouse}: Every [Arg2] {plural:[Arg2]|time|times} Liz deals damage, put 1 {Green Flames} with {Exhaust} into your hand. Also, every 3 times Liz deals damage, increase the damage Liz deals this battle by [Arg3].",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

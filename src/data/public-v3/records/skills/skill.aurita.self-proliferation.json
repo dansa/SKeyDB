@@ -11,7 +11,7 @@
   "slot": "Rouse",
   "cardFamily": "rouse",
   "cardTypes": ["rouse"],
-  "descriptionTemplate": "Aurita gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle and put 2 {Gland Division} into your Hand. Whenever Aurita deals DMG, command [Arg2] {plural:[Arg2]|Tentacle|Tentacles} to attack once.",
+  "descriptionTemplate": "Aurita gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle and put 2 {Gland Division} into your hand. Whenever Aurita deals DMG, command [Arg2] {plural:[Arg2]|Tentacle|Tentacles} to attack once.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -43,7 +43,7 @@
       "ownerAwakenerId": "awakener-0005",
       "ownerAwakenerName": "Aurita",
       "patch": {
-        "descriptionTemplate": "Aurita gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle and put 2 {Gland Division} into your Hand. Whenever Aurita deals DMG, command [Arg2] {plural:[Arg2]|Tentacle|Tentacles} to attack once. Aurita's \"Basic Strike\" and {Clamorous Ocean} deal DMG 3 additional times."
+        "descriptionTemplate": "Aurita gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle and put 2 {Gland Division} into your hand. Whenever Aurita deals DMG, command [Arg2] {plural:[Arg2]|Tentacle|Tentacles} to attack once. Aurita's \"Basic Strike\" and {Clamorous Ocean} deal DMG 3 additional times."
       }
     }
   ],

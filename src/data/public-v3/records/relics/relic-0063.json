@@ -42,7 +42,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "The artwork, once embedded in the heavy frame, has been missing a piece since the day it was displayed.",
+  "lore": "The artwork, encased in its heavy frame, has lacked a vital fragment ever since the day it was unveiled.",
   "variants": [
     {
       "id": "relic-variant-0065",
@@ -78,7 +78,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The artwork, once embedded in the heavy frame, has been missing a piece since the day it was displayed."
+      "lore": "The artwork, encased in its heavy frame, has lacked a vital fragment ever since the day it was unveiled."
     }
   ]
 }

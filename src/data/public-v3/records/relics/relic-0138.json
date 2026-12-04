@@ -17,7 +17,7 @@
   "aliases": ["Sinful: Cursed Stele"],
   "descriptionTemplate": "Upon pickup, gain 75 Black Sigil. Choose 1 Relic to transform it into a random Cursed Relic.",
   "descriptionArgs": {},
-  "lore": "You heard the call of the deep sea while touching this stele.",
+  "lore": "A cold touch upon this stele summons the distant murmur of the abyssal deep.",
   "variants": [
     {
       "id": "relic-variant-0194",
@@ -28,7 +28,7 @@
       "category": "FADED_LEGACY",
       "descriptionTemplate": "Upon pickup, gain 75 Black Sigil. Choose 1 Relic to transform it into a random Cursed Relic.",
       "descriptionArgs": {},
-      "lore": "You heard the call of the deep sea while touching this stele."
+      "lore": "A cold touch upon this stele summons the distant murmur of the abyssal deep."
     },
     {
       "id": "relic-variant-0195",

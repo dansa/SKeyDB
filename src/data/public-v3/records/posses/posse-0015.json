@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Psyche Deepdive: Pale Descendant",
   "realm": "CARO",
   "lineupToken": "o",
-  "descriptionTemplate": "Inflict [Arg2] {Poison} on the enemy with the highest HP, and gain [Block:Arg1] Shield. If {Devour} has been triggered this turn, trigger 50% {Poison} on that enemy. Agrippa: The next {Reluctant Alms} this turn grants Shield 2 additional times.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Inflict [Arg2] {Poison} on the enemy with the highest HP and gain [Block:Arg1] Shield. If {Devour} has triggered this turn, also trigger 50% of that enemy's {Poison}. Agrippa: The next time {Reluctant Alms} activates this turn, it grants Shield 2 additional times.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",

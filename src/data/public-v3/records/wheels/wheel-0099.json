@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0048",
   "ownerAwakenerName": "Thais",
   "lineupToken": "xS",
-  "descriptionTemplate": "{Team Unique}: After the wielder releases Exalt, they gain {STR} equal to [StateArg1]% of the wielder's ATK. If the current Realm is {Caro}, after releasing Exalt, {Embryo Fusion} +[Blood:StateArg2]. If equipped by Thais, Affinity gained from investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Carnal Desires\".",
+  "descriptionTemplate": "{Team Unique}: After the wielder releases Exalt, they gain {STR} equal to [StateArg1]% of the wielder's ATK. If the current Realm is {Caro}, after releasing Exalt, {Embryo Fusion} +[Blood:StateArg2]. If equipped by Thais, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Carnal Desires\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

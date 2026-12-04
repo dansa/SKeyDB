@@ -24,7 +24,7 @@
       "suffix": "%"
     }
   },
-  "lore": "One, two, three, four, five.",
+  "lore": "One, two, three, four, five... and silence.",
   "variants": [
     {
       "id": "relic-variant-0095",
@@ -42,7 +42,7 @@
           "suffix": "%"
         }
       },
-      "lore": "One, two, three, four, five.",
+      "lore": "One, two, three, four, five... and silence.",
       "setMemberships": [
         {
           "setId": "relic-set-caro",
@@ -65,7 +65,7 @@
           "suffix": "%"
         }
       },
-      "lore": "One, two, three, four, five.",
+      "lore": "One, two, three, four, five... and silence.",
       "setMemberships": [
         {
           "setId": "relic-set-caro",
@@ -98,7 +98,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "One, two, three, four, five."
+      "lore": "One, two, three, four, five... and silence."
     },
     {
       "id": "relic-variant-0097",
@@ -116,7 +116,7 @@
           "suffix": "%"
         }
       },
-      "lore": "One, two, three, four, five."
+      "lore": "One, two, three, four, five... and silence."
     },
     {
       "id": "relic-variant-0098",
@@ -133,7 +133,7 @@
           "suffix": "%"
         }
       },
-      "lore": "One, two, three, four, five."
+      "lore": "One, two, three, four, five... and silence."
     }
   ]
 }

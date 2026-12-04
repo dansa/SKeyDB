@@ -30,7 +30,7 @@
       "value": "100"
     }
   },
-  "lore": "They were together in the past, and they will always be together in the future. They are a close-knit and loving family.",
+  "lore": "Bound together through the past, so shall they remain for eternity—an inseparable, lovingly entangled family.",
   "variants": [
     {
       "id": "relic-variant-0390",
@@ -54,7 +54,7 @@
           "value": "100"
         }
       },
-      "lore": "They were together in the past, and they will always be together in the future. They are a close-knit and loving family.",
+      "lore": "Bound together through the past, so shall they remain for eternity—an inseparable, lovingly entangled family.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -83,7 +83,7 @@
           "value": "200"
         }
       },
-      "lore": "They were together in the past, and they will always be together in the future. They are a close-knit and loving family.",
+      "lore": "Bound together through the past, so shall they remain for eternity—an inseparable, lovingly entangled family.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -116,7 +116,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "They were together in the past, and they will always be together in the future. They are a close-knit and loving family."
+      "lore": "Bound together through the past, so shall they remain for eternity—an inseparable, lovingly entangled family."
     }
   ]
 }

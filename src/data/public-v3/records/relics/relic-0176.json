@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "The hand that prays, the fist that remains steadfast.",
+  "lore": "A hand clasped in prayer; a fist clenched in unyielding resolve.",
   "variants": [
     {
       "id": "relic-variant-0274",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The hand that prays, the fist that remains steadfast.",
+      "lore": "A hand clasped in prayer; a fist clenched in unyielding resolve.",
       "setMemberships": [
         {
           "setId": "relic-set-blood-sacrifice",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The hand that prays, the fist that remains steadfast.",
+      "lore": "A hand clasped in prayer; a fist clenched in unyielding resolve.",
       "setMemberships": [
         {
           "setId": "relic-set-blood-sacrifice",
@@ -104,7 +104,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The hand that prays, the fist that remains steadfast."
+      "lore": "A hand clasped in prayer; a fist clenched in unyielding resolve."
     }
   ]
 }

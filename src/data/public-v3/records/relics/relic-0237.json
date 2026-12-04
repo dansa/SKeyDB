@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "Gain 3 Arithmetica in the first turn of each battle.",
   "descriptionArgs": {},
-  "lore": "Memories solidified in the past, buried deep in the black depths.",
+  "lore": "Memories congealed in the forgotten past, entombed deep in the black depths.",
   "variants": [
     {
       "id": "relic-variant-0403",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "Gain 3 Arithmetica in the first turn of each battle.",
       "descriptionArgs": {},
-      "lore": "Memories solidified in the past, buried deep in the black depths."
+      "lore": "Memories congealed in the forgotten past, entombed deep in the black depths."
     }
   ]
 }

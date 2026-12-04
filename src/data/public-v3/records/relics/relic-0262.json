@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "Every {ordinal:4th} time Shield is gained, restore HP equal to 50% of the Shield.",
   "descriptionArgs": {},
-  "lore": "Apart from mermaids, the whistle can summon hurricanes, smelly boots, and sailors who haven't bathed in a hundred days.",
+  "lore": "Beyond sirens of the deep, this whistle summons tempestuous gales, foul boots, and drowned sailors unwashed for a hundred days.",
   "variants": [
     {
       "id": "relic-variant-0456",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "Every {ordinal:4th} time Shield is gained, restore HP equal to 50% of the Shield.",
       "descriptionArgs": {},
-      "lore": "Apart from mermaids, the whistle can summon hurricanes, smelly boots, and sailors who haven't bathed in a hundred days."
+      "lore": "Beyond sirens of the deep, this whistle summons tempestuous gales, foul boots, and drowned sailors unwashed for a hundred days."
     }
   ]
 }

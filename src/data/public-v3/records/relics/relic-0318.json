@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "At turn end, if there is no shield, gain 1 stack of {Barrier} that grants immunity to one instance of DMG. This effect only triggers once per battle.",
   "descriptionArgs": {},
-  "lore": "Its effect is not going to last forever.",
+  "lore": "Its potency is fleeting, never meant to endure.",
   "variants": [
     {
       "id": "relic-variant-0571",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "At turn end, if there is no shield, gain 1 stack of {Barrier} that grants immunity to one instance of DMG. This effect only triggers once per battle.",
       "descriptionArgs": {},
-      "lore": "Its effect is not going to last forever."
+      "lore": "Its potency is fleeting, never meant to endure."
     }
   ]
 }

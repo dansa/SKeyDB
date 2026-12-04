@@ -33,7 +33,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "Twinbirth is a gift from the old era, a parable for the future.",
+  "lore": "Twinbirth was a gift from an elder era—and a grim parable for the future.",
   "variants": [
     {
       "id": "relic-variant-0521",
@@ -60,7 +60,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Twinbirth is a gift from the old era, a parable for the future."
+      "lore": "Twinbirth was a gift from an elder era—and a grim parable for the future."
     }
   ]
 }

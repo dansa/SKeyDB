@@ -23,7 +23,7 @@
       "value": "10"
     }
   },
-  "lore": "Enjoy the fun, but do not eat.",
+  "lore": "Enjoy the spectacle, but on your life, do not consume it.",
   "variants": [
     {
       "id": "relic-variant-0222",
@@ -40,7 +40,7 @@
           "value": "10"
         }
       },
-      "lore": "Enjoy the fun, but do not eat.",
+      "lore": "Enjoy the spectacle, but on your life, do not consume it.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -62,7 +62,7 @@
           "value": "20"
         }
       },
-      "lore": "Enjoy the fun, but do not eat.",
+      "lore": "Enjoy the spectacle, but on your life, do not consume it.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -78,9 +78,9 @@
       "tier": "Silver",
       "category": "FADED_LEGACY",
       "rarity": "N",
-      "descriptionTemplate": "Upon pickup, choose an Awakener to {Rouse}. Their {Rouse} card's Arithmetica Cost is permanently reduced by 1.",
+      "descriptionTemplate": "Upon pickup, choose an Awakener to {Rouse}. Their {Rouse} Card's Arithmetica Cost is permanently reduced by 1.",
       "descriptionArgs": {},
-      "lore": "Enjoy the fun, but do not eat."
+      "lore": "Enjoy the spectacle, but on your life, do not consume it."
     }
   ]
 }

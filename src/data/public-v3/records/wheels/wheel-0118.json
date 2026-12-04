@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0054",
   "ownerAwakenerName": "Xu",
   "lineupToken": "yO",
-  "descriptionTemplate": "{Team Unique}: The wielder's Fixed {Poison} Infliction and {Poison} Trigger +[StateArg1]%. The wielder gains [StateArg2] Aliemus the first time they trigger {Resonance} each turn. If equipped by Xu, Affinity gained from investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Huangpu Whispers\".",
+  "descriptionTemplate": "{Team Unique}: The wielder's Fixed {Poison} Infliction and {Poison} Trigger +[StateArg1]%. The wielder gains [StateArg2] Aliemus the first time they trigger {Resonance} each turn. If equipped by Xu, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Huangpu Whispers\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

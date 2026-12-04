@@ -33,7 +33,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "Exquisite, expensive, yet not very practical.",
+  "lore": "Exquisite and ruinously expensive, yet utterly devoid of practical use.",
   "variants": [
     {
       "id": "relic-variant-0220",
@@ -60,7 +60,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Exquisite, expensive, yet not very practical."
+      "lore": "Exquisite and ruinously expensive, yet utterly devoid of practical use."
     }
   ]
 }

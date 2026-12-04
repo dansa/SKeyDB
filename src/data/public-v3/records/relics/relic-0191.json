@@ -17,7 +17,7 @@
   "aliases": [],
   "descriptionTemplate": "\"Strike\" gains 2 Arithmetica and discards 1 random card; \"Defense\" draws 2 cards and loses 1 Arithmetica. Can be triggered up to 3 times per turn.",
   "descriptionArgs": {},
-  "lore": "A record of the famous violinist's final performance.\nSince then, it has been able to summon flames.",
+  "lore": "The vinyl recording of the renowned violinist's final performance.\nEver since, its melodies have possessed the power to summon flame.",
   "variants": [
     {
       "id": "relic-variant-0308",
@@ -28,7 +28,7 @@
       "category": "FADED_LEGACY",
       "descriptionTemplate": "\"Strike\" gains 2 Arithmetica and discards 1 random card; \"Defense\" draws 2 cards and loses 1 Arithmetica. Can be triggered up to 3 times per turn.",
       "descriptionArgs": {},
-      "lore": "A record of the famous violinist's final performance.\nSince then, it has been able to summon flames."
+      "lore": "The vinyl recording of the renowned violinist's final performance.\nEver since, its melodies have possessed the power to summon flame."
     }
   ]
 }

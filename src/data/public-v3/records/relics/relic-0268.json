@@ -18,7 +18,7 @@
   "aliases": ["Signal Relay +β", "Signal Relay+"],
   "descriptionTemplate": "At battle start, place 1 {derived:derived.global.echoes-of-lost-shadows-70|Echoes of Lost Shadows} into hand. If it is a Boss Battle, gain an additional 1 {derived:derived.global.echoes-of-lost-shadows-70|Echoes of Lost Shadows}.",
   "descriptionArgs": {},
-  "lore": "Anticipate or dread the moment it chimes.",
+  "lore": "Await with bated breath—or quiet dread—the moment it chimes.",
   "variants": [
     {
       "id": "relic-variant-0468",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "At battle start, place 1 {derived:derived.global.echoes-of-lost-shadows-70|Echoes of Lost Shadows} into hand. If it is a Boss Battle, gain an additional 1 {derived:derived.global.echoes-of-lost-shadows-70|Echoes of Lost Shadows}.",
       "descriptionArgs": {},
-      "lore": "Anticipate or dread the moment it chimes."
+      "lore": "Await with bated breath—or quiet dread—the moment it chimes."
     },
     {
       "id": "relic-variant-0467",
@@ -42,7 +42,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "At battle start, all Awakeners gain 50 Aliemus. Put 2 copies of {derived:derived.global.echoes-of-lost-shadows-70|Echoes of Lost Shadows} into hand.",
       "descriptionArgs": {},
-      "lore": "Anticipate or dread the moment it chimes."
+      "lore": "Await with bated breath—or quiet dread—the moment it chimes."
     },
     {
       "id": "relic-variant-0577",
@@ -54,7 +54,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "When picked up, all Awakeners gain 50 Aliemus, and place 2 {derived:derived.global.echoes-of-lost-shadows-70|Echoes of Lost Shadows} into hand.",
       "descriptionArgs": {},
-      "lore": "Anticipate or dread the moment it chimes."
+      "lore": "Await with bated breath—or quiet dread—the moment it chimes."
     }
   ]
 }

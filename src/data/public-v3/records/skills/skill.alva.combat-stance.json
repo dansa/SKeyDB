@@ -11,7 +11,7 @@
   "slot": "Skill1",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Gain [Block:Arg1] Shield. If this is in your Hand at the end of the turn, the next time you play it, it grants Shield 1 additional time. Dispel all Awakener {Sealed} States. This Card is unaffected by {Sealed}.",
+  "descriptionTemplate": "Gain [Block:Arg1] Shield. If this is in your hand at the end of the turn, the next time you play it, it grants Shield 1 additional time. Dispel all Awakener {Sealed} States. This card is unaffected by {Sealed}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -37,7 +37,7 @@
       "ownerAwakenerId": "awakener-0004",
       "ownerAwakenerName": "Alva",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. If this is in your Hand at the end of the turn, the next time you play it, it grants Shield 1 additional time. Dispel all Awakener {Sealed} States. This Card is considered \"Defense\" and is unaffected by {Sealed}.",
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. If this is in your hand at the end of the turn, the next time you play it, it grants Shield 1 additional time. Dispel all Awakener {Sealed} States. This card is considered \"Defense\" and is unaffected by {Sealed}.",
         "countsAs": ["defense"]
       }
     }

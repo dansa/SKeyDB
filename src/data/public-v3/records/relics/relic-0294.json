@@ -30,7 +30,7 @@
       "value": "100"
     }
   },
-  "lore": "Some kind of homemade ointment for external injuries. Do not use without a doctor's guidance.",
+  "lore": "A crude ointment concocted for external wounds. Apply it not without a physician's guidance.",
   "variants": [
     {
       "id": "relic-variant-0525",
@@ -54,7 +54,7 @@
           "value": "100"
         }
       },
-      "lore": "Some kind of homemade ointment for external injuries. Do not use without a doctor's guidance.",
+      "lore": "A crude ointment concocted for external wounds. Apply it not without a physician's guidance.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -83,7 +83,7 @@
           "value": "200"
         }
       },
-      "lore": "Some kind of homemade ointment for external injuries. Do not use without a doctor's guidance.",
+      "lore": "A crude ointment concocted for external wounds. Apply it not without a physician's guidance.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -109,7 +109,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Some kind of homemade ointment for external injuries. Do not use without a doctor's guidance."
+      "lore": "A crude ointment concocted for external wounds. Apply it not without a physician's guidance."
     }
   ]
 }

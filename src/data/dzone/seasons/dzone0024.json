@@ -1081,8 +1081,7 @@
                   "level": 51,
                   "hp": 7738,
                   "hpBars": 3,
-                  "hpBarValues": [7738, 15476, 4179],
-                  "effectiveHp": 27393,
+                  "hpBarValues": [7738, 15476, 2322],
                   "hpBarPhases": [
                     {
                       "bar": 1,
@@ -1099,13 +1098,15 @@
                     },
                     {
                       "bar": 3,
-                      "hp": 4179,
+                      "hp": 2322,
                       "kind": "maxHpMultiplierPartialRevive",
                       "maxHp": 15476,
                       "maxHpMultiplier": 2,
-                      "healPercent": 0.27
+                      "healPercent": 0.15,
+                      "reviveCondition": "soulblightActive"
                     }
                   ],
+                  "effectiveHp": 25536,
                   "hpBarSource": "beforeDeathCommandHp"
                 }
               ]
@@ -1119,8 +1120,7 @@
                   "level": 61,
                   "hp": 16312,
                   "hpBars": 3,
-                  "hpBarValues": [16312, 32624, 8809],
-                  "effectiveHp": 57745,
+                  "hpBarValues": [16312, 32624, 4894],
                   "hpBarPhases": [
                     {
                       "bar": 1,
@@ -1137,13 +1137,15 @@
                     },
                     {
                       "bar": 3,
-                      "hp": 8809,
+                      "hp": 4894,
                       "kind": "maxHpMultiplierPartialRevive",
                       "maxHp": 32624,
                       "maxHpMultiplier": 2,
-                      "healPercent": 0.27
+                      "healPercent": 0.15,
+                      "reviveCondition": "soulblightActive"
                     }
                   ],
+                  "effectiveHp": 53830,
                   "hpBarSource": "beforeDeathCommandHp"
                 }
               ]
@@ -1157,8 +1159,7 @@
                   "level": 71,
                   "hp": 30788,
                   "hpBars": 3,
-                  "hpBarValues": [30788, 61576, 16626],
-                  "effectiveHp": 108990,
+                  "hpBarValues": [30788, 61576, 9237],
                   "hpBarPhases": [
                     {
                       "bar": 1,
@@ -1175,13 +1176,15 @@
                     },
                     {
                       "bar": 3,
-                      "hp": 16626,
+                      "hp": 9237,
                       "kind": "maxHpMultiplierPartialRevive",
                       "maxHp": 61576,
                       "maxHpMultiplier": 2,
-                      "healPercent": 0.27
+                      "healPercent": 0.15,
+                      "reviveCondition": "soulblightActive"
                     }
                   ],
+                  "effectiveHp": 101601,
                   "hpBarSource": "beforeDeathCommandHp"
                 }
               ]
@@ -1195,8 +1198,7 @@
                   "level": 77,
                   "hp": 71455,
                   "hpBars": 3,
-                  "hpBarValues": [71455, 142910, 38586],
-                  "effectiveHp": 252951,
+                  "hpBarValues": [71455, 142910, 21437],
                   "hpBarPhases": [
                     {
                       "bar": 1,
@@ -1213,13 +1215,15 @@
                     },
                     {
                       "bar": 3,
-                      "hp": 38586,
+                      "hp": 21437,
                       "kind": "maxHpMultiplierPartialRevive",
                       "maxHp": 142910,
                       "maxHpMultiplier": 2,
-                      "healPercent": 0.27
+                      "healPercent": 0.15,
+                      "reviveCondition": "soulblightActive"
                     }
                   ],
+                  "effectiveHp": 235802,
                   "hpBarSource": "beforeDeathCommandHp"
                 }
               ]

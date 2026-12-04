@@ -45,7 +45,7 @@
       "ownerAwakenerId": "awakener-0004",
       "ownerAwakenerName": "Alva",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. Discard all State Cards and Symptom Cards in your Hand. For each Card discarded, Shield multiplier increases by 20%, then draw cards equal to the number discarded +1. Inflict {Vulnerable} on all enemies for 1 turn. Alva gains 50% Temporary Crit. Rate and Crit. DMG.",
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. Discard all State Cards and Symptom Cards in your hand. For each card discarded, Shield multiplier increases by 20%, then draw cards equal to the number discarded +1. Inflict {Vulnerable} on all enemies for 1 turn. Alva gains 50% Temporary Crit. Rate and Crit. DMG.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

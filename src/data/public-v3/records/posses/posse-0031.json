@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Psyche Deepdive: Coronation Day",
   "realm": "AEQUOR",
   "lineupToken": "K",
-  "descriptionTemplate": "Choose {Slumber} or {Arouse}. \"Tulu\": For each stack of {Stellar Protection} consumed when choosing {Arouse}, the next {Abyss Order} played this turn gains +50% Command Tentacle multiplier, stacking up to 5 times.",
+  "descriptionTemplate": "Choose {Slumber} or {Arouse}. Tulu: When you choose {Arouse}, each stack of {Stellar Protection} consumed increases the Tentacle Command multiplier of the next {Abyss Order} activation this turn by 50%. This bonus stacks up to 5 times.",
   "descriptionArgs": {},
   "lore": "He chose that Crown, and that Crown also chose him.\nThe soul of the new king resonated with the ancient god in an instant. An overwhelming shadow appeared behind him, bringing eternal peace to the nation."
 }

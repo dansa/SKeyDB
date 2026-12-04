@@ -30,7 +30,7 @@
       "value": "100"
     }
   },
-  "lore": "\"How foolish humans are, blindly believing simply because it's antiquated.\"",
+  "lore": "\"How foolish mortals are—believing blindly merely because an idea is antiquated.\"",
   "variants": [
     {
       "id": "relic-variant-0251",
@@ -54,7 +54,7 @@
           "value": "100"
         }
       },
-      "lore": "\"How foolish humans are, blindly believing simply because it's antiquated.\"",
+      "lore": "\"How foolish mortals are—believing blindly merely because an idea is antiquated.\"",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -83,7 +83,7 @@
           "value": "200"
         }
       },
-      "lore": "\"How foolish humans are, blindly believing simply because it's antiquated.\"",
+      "lore": "\"How foolish mortals are—believing blindly merely because an idea is antiquated.\"",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -109,7 +109,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "\"How foolish humans are, blindly believing simply because it's antiquated.\""
+      "lore": "\"How foolish mortals are—believing blindly merely because an idea is antiquated.\""
     }
   ]
 }

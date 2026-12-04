@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0014",
   "ownerAwakenerName": "Doresain",
   "lineupToken": "yI",
-  "descriptionTemplate": "{Team Unique}: The wielder's Base DMG +[StateArg1]%. If the current Realm is {Caro}, whenever the wielder kills an enemy, accumulate {Crimson Furnace} equal to [StateArg2]% of the wielder's ATK. If equipped by Doresain, Affinity gained from investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Necrotic Aesthetics\".",
+  "descriptionTemplate": "{Team Unique}: The wielder's Base DMG +[StateArg1]%. If the current Realm is {Caro}, whenever the wielder kills an enemy, accumulate {Crimson Furnace} equal to [StateArg2]% of the wielder's ATK. If equipped by Doresain, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Necrotic Aesthetics\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

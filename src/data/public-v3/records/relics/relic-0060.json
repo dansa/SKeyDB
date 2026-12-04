@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "At the start of exploration, Relic Capacity +1, and the {Aequor} Awakener gains its \"Dimensional Image\". For each {Aequor} Awakener in the team, Relic Capacity +1.",
   "descriptionArgs": {},
-  "lore": "The sleepers in the abyssal ocean begin to show the forgotten authority to the world.",
+  "lore": "The slumberers of the abyssal ocean begin to reveal their forgotten authority to the world.",
   "variants": [
     {
       "id": "relic-variant-0060",
@@ -30,7 +30,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "At the start of exploration, Relic Capacity +1, and the {Aequor} Awakener gains its \"Dimensional Image\". For each {Aequor} Awakener in the team, Relic Capacity +1.",
       "descriptionArgs": {},
-      "lore": "The sleepers in the abyssal ocean begin to show the forgotten authority to the world."
+      "lore": "The slumberers of the abyssal ocean begin to reveal their forgotten authority to the world."
     }
   ]
 }

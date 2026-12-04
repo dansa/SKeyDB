@@ -27,7 +27,7 @@
       "value": "5"
     }
   },
-  "lore": "One of the most sinister inventions in human history.",
+  "lore": "Among the most sinister instruments ever conceived in human history.",
   "variants": [
     {
       "id": "relic-variant-0186",
@@ -48,7 +48,7 @@
           "value": "5"
         }
       },
-      "lore": "One of the most sinister inventions in human history.",
+      "lore": "Among the most sinister instruments ever conceived in human history.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -74,7 +74,7 @@
           "value": "10"
         }
       },
-      "lore": "One of the most sinister inventions in human history.",
+      "lore": "Among the most sinister instruments ever conceived in human history.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -92,7 +92,7 @@
       "rarity": "N",
       "descriptionTemplate": "When playing consecutive cards of the same Awakener, that Awakener gains 8 Aliemus.",
       "descriptionArgs": {},
-      "lore": "One of the most sinister inventions in human history."
+      "lore": "Among the most sinister instruments ever conceived in human history."
     }
   ]
 }

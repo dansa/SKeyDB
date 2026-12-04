@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Special Ops: Tribute to the Rose",
   "realm": "CARO",
   "lineupToken": "u",
-  "descriptionTemplate": "Gain [Arg1] Temporary {STR} and draw 2 cards. If the current Realm is {Caro}, lose 10% of your current HP to gain an additional [Arg2] Temporary {STR}, and gain an additional [Arg2] Temporary {STR} for each {Embryo} in your hand. Sorel: The next {Elegance of Rose} this turn deals 4 additional instances of DMG.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Gain [Arg1] Temp. {STR} and draw 2 cards. If the current Realm is {Caro}, lose 10% of your current HP and gain an additional [Arg2] Temp. {STR}, plus another [Arg2] Temp. {STR} for each {Embryo} in your hand. Sorel: The next time {Elegance of Rose} activates this turn, it hits 4 additional times.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",

@@ -23,7 +23,7 @@
       "value": "1"
     }
   },
-  "lore": "A measurable amount of time.",
+  "lore": "A finite fragment of measured time.",
   "variants": [
     {
       "id": "relic-variant-0335",
@@ -40,7 +40,7 @@
           "value": "1"
         }
       },
-      "lore": "A measurable amount of time.",
+      "lore": "A finite fragment of measured time.",
       "setMemberships": [
         {
           "setId": "relic-set-ultra",
@@ -62,7 +62,7 @@
           "value": "2"
         }
       },
-      "lore": "A measurable amount of time.",
+      "lore": "A finite fragment of measured time.",
       "setMemberships": [
         {
           "setId": "relic-set-ultra",
@@ -80,7 +80,7 @@
       "rarity": "N",
       "descriptionTemplate": "Upon entering the {Ultra Round}, gain 3 Arithmetica.",
       "descriptionArgs": {},
-      "lore": "A measurable amount of time."
+      "lore": "A finite fragment of measured time."
     }
   ]
 }

@@ -137,6 +137,27 @@ describe('D-zone database popover entries', () => {
       {label: 'HP bars', value: '51.3K › 102.6K › 27.7K'},
       {label: 'Rouse', value: 'Bar 2 max HP ×2; Bar 3 revives at 27%'},
     ])
+
+    const conditional = buildDzoneMonsterPopoverEntry({
+      monster: {
+        ...monster,
+        alertStats: {
+          ...monster.alertStats,
+          hpBarValues: [51307, 102614, 15393],
+          effectiveHp: 169314,
+          hpBarPhases: monster.alertStats.hpBarPhases.map((phase) =>
+            phase.bar === 3
+              ? {...phase, hp: 15393, healPercent: 0.15, reviveCondition: 'soulblightActive'}
+              : phase,
+          ),
+        },
+      },
+    })
+    expect(conditional.label).toBe('Level 75 · HP 169.3K total with Soulblight · 3 bars')
+    expect(conditional.attributeRows).toContainEqual({
+      label: 'Rouse',
+      value: 'Bar 2 max HP ×2; Bar 3 revives at 15%, only while Soulblight is active',
+    })
   })
 
   it('uses the exact D-Zone relic variant effect and marks lore as flavor text', () => {

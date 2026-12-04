@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "Unable to identify the liquid that has been contaminated.",
+  "lore": "The contaminated liquid defies all identification.",
   "variants": [
     {
       "id": "relic-variant-0369",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Unable to identify the liquid that has been contaminated.",
+      "lore": "The contaminated liquid defies all identification.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-damage",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Unable to identify the liquid that has been contaminated.",
+      "lore": "The contaminated liquid defies all identification.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-damage",
@@ -104,7 +104,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Unable to identify the liquid that has been contaminated."
+      "lore": "The contaminated liquid defies all identification."
     }
   ]
 }

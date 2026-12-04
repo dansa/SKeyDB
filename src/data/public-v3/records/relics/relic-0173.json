@@ -33,7 +33,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "When you're lost, open it. But be cautious—its corona must not be exposed to sunlight.",
+  "lore": "When you lose your way, open it. But beware: its shimmering corona must never be exposed to sunlight.",
   "variants": [
     {
       "id": "relic-variant-0266",
@@ -60,7 +60,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "When you're lost, open it. But be cautious—its corona must not be exposed to sunlight."
+      "lore": "When you lose your way, open it. But beware: its shimmering corona must never be exposed to sunlight."
     }
   ]
 }

@@ -28,7 +28,7 @@
       "value": "1"
     }
   },
-  "lore": "A briefcase symbolizing the identity of a doctor, very heavy.\nOpening it does not guarantee it belongs to a true doctor.",
+  "lore": "A heavy briefcase bearing the outward mark of a physician.\nYet prying it open offers no guarantee its owner ever was a true healer.",
   "variants": [
     {
       "id": "relic-variant-0217",
@@ -50,7 +50,7 @@
           "value": "1"
         }
       },
-      "lore": "A briefcase symbolizing the identity of a doctor, very heavy.\nOpening it does not guarantee it belongs to a true doctor.",
+      "lore": "A heavy briefcase bearing the outward mark of a physician.\nYet prying it open offers no guarantee its owner ever was a true healer.",
       "setMemberships": [
         {
           "setId": "relic-set-blood-sacrifice",
@@ -77,7 +77,7 @@
           "value": "2"
         }
       },
-      "lore": "A briefcase symbolizing the identity of a doctor, very heavy.\nOpening it does not guarantee it belongs to a true doctor.",
+      "lore": "A heavy briefcase bearing the outward mark of a physician.\nYet prying it open offers no guarantee its owner ever was a true healer.",
       "setMemberships": [
         {
           "setId": "relic-set-blood-sacrifice",
@@ -103,7 +103,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "A briefcase symbolizing the identity of a doctor, very heavy.\nOpening it does not guarantee it belongs to a true doctor."
+      "lore": "A heavy briefcase bearing the outward mark of a physician.\nYet prying it open offers no guarantee its owner ever was a true healer."
     }
   ]
 }

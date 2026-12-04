@@ -32,7 +32,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "Want a deep kiss? The kind that takes your life.",
+  "lore": "Do you yearn for a deep kiss? The kind that gently steals away your life.",
   "variants": [
     {
       "id": "relic-variant-0314",
@@ -58,7 +58,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Want a deep kiss? The kind that takes your life."
+      "lore": "Do you yearn for a deep kiss? The kind that gently steals away your life."
     },
     {
       "id": "relic-variant-0316",

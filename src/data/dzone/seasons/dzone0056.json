@@ -726,31 +726,7 @@
                   "monsterId": "dzone-monster-0163",
                   "level": 44,
                   "hp": 4669,
-                  "hpBars": 3,
-                  "hpBarValues": [4669, 4669, 1401],
-                  "effectiveHp": 10739,
-                  "hpBarPhases": [
-                    {
-                      "bar": 1,
-                      "hp": 4669,
-                      "kind": "base",
-                      "maxHp": 4669
-                    },
-                    {
-                      "bar": 2,
-                      "hp": 4669,
-                      "kind": "flatRepeat",
-                      "maxHp": 4669
-                    },
-                    {
-                      "bar": 3,
-                      "hp": 1401,
-                      "kind": "partialRevive",
-                      "maxHp": 4669,
-                      "healPercent": 0.3
-                    }
-                  ],
-                  "hpBarSource": "beforeDeathCommandHp"
+                  "hpBars": 3
                 }
               ]
             },
@@ -762,31 +738,7 @@
                   "monsterId": "dzone-monster-0163",
                   "level": 57,
                   "hp": 11222,
-                  "hpBars": 3,
-                  "hpBarValues": [11222, 11222, 3367],
-                  "effectiveHp": 25811,
-                  "hpBarPhases": [
-                    {
-                      "bar": 1,
-                      "hp": 11222,
-                      "kind": "base",
-                      "maxHp": 11222
-                    },
-                    {
-                      "bar": 2,
-                      "hp": 11222,
-                      "kind": "flatRepeat",
-                      "maxHp": 11222
-                    },
-                    {
-                      "bar": 3,
-                      "hp": 3367,
-                      "kind": "partialRevive",
-                      "maxHp": 11222,
-                      "healPercent": 0.3
-                    }
-                  ],
-                  "hpBarSource": "beforeDeathCommandHp"
+                  "hpBars": 3
                 }
               ]
             },
@@ -798,31 +750,7 @@
                   "monsterId": "dzone-monster-0163",
                   "level": 67,
                   "hp": 30361,
-                  "hpBars": 3,
-                  "hpBarValues": [30361, 30361, 9109],
-                  "effectiveHp": 69831,
-                  "hpBarPhases": [
-                    {
-                      "bar": 1,
-                      "hp": 30361,
-                      "kind": "base",
-                      "maxHp": 30361
-                    },
-                    {
-                      "bar": 2,
-                      "hp": 30361,
-                      "kind": "flatRepeat",
-                      "maxHp": 30361
-                    },
-                    {
-                      "bar": 3,
-                      "hp": 9109,
-                      "kind": "partialRevive",
-                      "maxHp": 30361,
-                      "healPercent": 0.3
-                    }
-                  ],
-                  "hpBarSource": "beforeDeathCommandHp"
+                  "hpBars": 3
                 }
               ]
             },
@@ -834,31 +762,7 @@
                   "monsterId": "dzone-monster-0163",
                   "level": 75,
                   "hp": 75849,
-                  "hpBars": 3,
-                  "hpBarValues": [75849, 75849, 22755],
-                  "effectiveHp": 174453,
-                  "hpBarPhases": [
-                    {
-                      "bar": 1,
-                      "hp": 75849,
-                      "kind": "base",
-                      "maxHp": 75849
-                    },
-                    {
-                      "bar": 2,
-                      "hp": 75849,
-                      "kind": "flatRepeat",
-                      "maxHp": 75849
-                    },
-                    {
-                      "bar": 3,
-                      "hp": 22755,
-                      "kind": "partialRevive",
-                      "maxHp": 75849,
-                      "healPercent": 0.3
-                    }
-                  ],
-                  "hpBarSource": "beforeDeathCommandHp"
+                  "hpBars": 3
                 }
               ]
             },
@@ -870,31 +774,7 @@
                   "monsterId": "dzone-monster-0163",
                   "level": 80,
                   "hp": 200408,
-                  "hpBars": 3,
-                  "hpBarValues": [200408, 200408, 60123],
-                  "effectiveHp": 460939,
-                  "hpBarPhases": [
-                    {
-                      "bar": 1,
-                      "hp": 200408,
-                      "kind": "base",
-                      "maxHp": 200408
-                    },
-                    {
-                      "bar": 2,
-                      "hp": 200408,
-                      "kind": "flatRepeat",
-                      "maxHp": 200408
-                    },
-                    {
-                      "bar": 3,
-                      "hp": 60123,
-                      "kind": "partialRevive",
-                      "maxHp": 200408,
-                      "healPercent": 0.3
-                    }
-                  ],
-                  "hpBarSource": "beforeDeathCommandHp"
+                  "hpBars": 3
                 }
               ]
             }

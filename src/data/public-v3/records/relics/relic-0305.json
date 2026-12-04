@@ -23,7 +23,7 @@
       "value": "1"
     }
   },
-  "lore": "This little yellow snail hails from a noble background, with a perfect and impeccable origin.",
+  "lore": "This little yellow snail hails from noble lineage, its pedigree pristine and immaculate.",
   "variants": [
     {
       "id": "relic-variant-0552",
@@ -40,7 +40,7 @@
           "value": "1"
         }
       },
-      "lore": "This little yellow snail hails from a noble background, with a perfect and impeccable origin.",
+      "lore": "This little yellow snail hails from noble lineage, its pedigree pristine and immaculate.",
       "setMemberships": [
         {
           "setId": "relic-set-aequor",
@@ -62,7 +62,7 @@
           "value": "2"
         }
       },
-      "lore": "This little yellow snail hails from a noble background, with a perfect and impeccable origin.",
+      "lore": "This little yellow snail hails from noble lineage, its pedigree pristine and immaculate.",
       "setMemberships": [
         {
           "setId": "relic-set-aequor",
@@ -80,7 +80,7 @@
       "rarity": "N",
       "descriptionTemplate": "Gain 1 Tentacle at the start of the battle.",
       "descriptionArgs": {},
-      "lore": "This little yellow snail hails from a noble background, with a perfect and impeccable origin."
+      "lore": "This little yellow snail hails from noble lineage, its pedigree pristine and immaculate."
     }
   ]
 }

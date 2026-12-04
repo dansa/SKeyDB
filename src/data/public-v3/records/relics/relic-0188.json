@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "A thick and sturdy lock, difficult to open without a key.\nOf course, this is nothing difficult to a certain master thief.",
+  "lore": "A thick, sturdy lock, unyielding without its key.\nTo a certain master thief, of course, it poses no obstacle at all.",
   "variants": [
     {
       "id": "relic-variant-0299",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "A thick and sturdy lock, difficult to open without a key.\nOf course, this is nothing difficult to a certain master thief.",
+      "lore": "A thick, sturdy lock, unyielding without its key.\nTo a certain master thief, of course, it poses no obstacle at all.",
       "setMemberships": [
         {
           "setId": "relic-set-execution",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "A thick and sturdy lock, difficult to open without a key.\nOf course, this is nothing difficult to a certain master thief.",
+      "lore": "A thick, sturdy lock, unyielding without its key.\nTo a certain master thief, of course, it poses no obstacle at all.",
       "setMemberships": [
         {
           "setId": "relic-set-execution",
@@ -97,7 +97,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "A thick and sturdy lock, difficult to open without a key.\nOf course, this is nothing difficult to a certain master thief."
+      "lore": "A thick, sturdy lock, unyielding without its key.\nTo a certain master thief, of course, it poses no obstacle at all."
     },
     {
       "id": "relic-variant-0301",
@@ -117,7 +117,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "A thick and sturdy lock, difficult to open without a key.\nOf course, this is nothing difficult to a certain master thief."
+      "lore": "A thick, sturdy lock, unyielding without its key.\nTo a certain master thief, of course, it poses no obstacle at all."
     },
     {
       "id": "relic-variant-0302",
@@ -136,7 +136,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "A thick and sturdy lock, difficult to open without a key.\nOf course, this is nothing difficult to a certain master thief."
+      "lore": "A thick, sturdy lock, unyielding without its key.\nTo a certain master thief, of course, it poses no obstacle at all."
     }
   ]
 }

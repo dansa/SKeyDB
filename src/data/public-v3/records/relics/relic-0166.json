@@ -23,7 +23,7 @@
       "value": "100"
     }
   },
-  "lore": "Preserve the beauty of fleeting moments forever.",
+  "lore": "Preserving the frail splendor of fleeting moments for eternity.",
   "variants": [
     {
       "id": "relic-variant-0242",
@@ -40,7 +40,7 @@
           "value": "100"
         }
       },
-      "lore": "Preserve the beauty of fleeting moments forever.",
+      "lore": "Preserving the frail splendor of fleeting moments for eternity.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -62,7 +62,7 @@
           "value": "200"
         }
       },
-      "lore": "Preserve the beauty of fleeting moments forever.",
+      "lore": "Preserving the frail splendor of fleeting moments for eternity.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -80,7 +80,7 @@
       "rarity": "N",
       "descriptionTemplate": "All \"Strike\" Crit. DMG increased by 20%. At battle start, add 1 {derived:Fleeting Beauty} to your hand.",
       "descriptionArgs": {},
-      "lore": "Preserve the beauty of fleeting moments forever."
+      "lore": "Preserving the frail splendor of fleeting moments for eternity."
     }
   ]
 }

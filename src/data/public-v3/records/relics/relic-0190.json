@@ -26,7 +26,7 @@
       "value": "2"
     }
   },
-  "lore": "This imprint endures for millennia without decay.",
+  "lore": "An imprint that has endured through millennia, untouched by decay.",
   "variants": [
     {
       "id": "relic-variant-0307",
@@ -46,7 +46,7 @@
           "value": "2"
         }
       },
-      "lore": "This imprint endures for millennia without decay.",
+      "lore": "An imprint that has endured through millennia, untouched by decay.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -63,7 +63,7 @@
       "category": "FADED_LEGACY",
       "descriptionTemplate": "After the battle, gain an extra 75 Black Sigils and 1 Symptom Card.",
       "descriptionArgs": {},
-      "lore": "This imprint endures for millennia without decay."
+      "lore": "An imprint that has endured through millennia, untouched by decay."
     },
     {
       "id": "relic-variant-0306",

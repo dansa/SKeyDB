@@ -38,7 +38,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "{Backwater}: At the Start of each turn, for every 1% Max HP lost, Final DMG is Temporarily Boosted by 5%. If {Death Resistance} was triggered last turn, this Effect is doubled.\n{Supreme}: All enemies' Max HP is Boosted by 300%.",
+      "descriptionTemplate": "{Last Cry}: At the Start of each turn, for every 1% Max HP lost, Final DMG is Temporarily Boosted by 5%. If {Death Resistance} was triggered last turn, this effect is doubled.\n{Supreme}: All enemies' Max HP is Boosted by 300%.",
       "descriptionArgs": {}
     }
   ]

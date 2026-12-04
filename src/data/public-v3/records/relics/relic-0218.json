@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "After playing a Command Card for the first time each turn, place a \"Strike\" corresponding to the Awakener into hand, and grant it {Fleeting} and {Exhaust}.",
   "descriptionArgs": {},
-  "lore": "Ride from the countryside to the city, from calamity to rebirth.",
+  "lore": "A journey from the desolate countryside to the city—from calamity into grim rebirth.",
   "variants": [
     {
       "id": "relic-variant-0356",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "After playing a Command Card for the first time each turn, place a \"Strike\" corresponding to the Awakener into hand, and grant it {Fleeting} and {Exhaust}.",
       "descriptionArgs": {},
-      "lore": "Ride from the countryside to the city, from calamity to rebirth."
+      "lore": "A journey from the desolate countryside to the city—from calamity into grim rebirth."
     }
   ]
 }

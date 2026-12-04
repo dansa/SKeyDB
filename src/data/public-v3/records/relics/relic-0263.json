@@ -35,7 +35,7 @@
       "suffix": "%"
     }
   },
-  "lore": "A part of the sacred.\nEven when separated from the body, its warmth can still be felt.",
+  "lore": "A severed remnant of the sacred.\nEven torn from the flesh, its unnatural warmth may still be felt.",
   "variants": [
     {
       "id": "relic-variant-0458",
@@ -64,7 +64,7 @@
           "suffix": "%"
         }
       },
-      "lore": "A part of the sacred.\nEven when separated from the body, its warmth can still be felt.",
+      "lore": "A severed remnant of the sacred.\nEven torn from the flesh, its unnatural warmth may still be felt.",
       "setMemberships": [
         {
           "setId": "relic-set-corrosion",
@@ -103,7 +103,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "A part of the sacred.\nEven when separated from the body, its warmth can still be felt."
+      "lore": "A severed remnant of the sacred.\nEven torn from the flesh, its unnatural warmth may still be felt."
     }
   ]
 }

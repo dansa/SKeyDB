@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "The wielder gains [Arg1] fixed Aliemus and removes the {Perception Warp} effect from all Command Cards.",
+  "descriptionTemplate": "The wielder gains [Arg1] Fixed Aliemus and removes the {Perception Warp} effect from all Command Cards.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

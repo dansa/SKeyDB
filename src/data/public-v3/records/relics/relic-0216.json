@@ -15,7 +15,7 @@
   "variantCount": 4,
   "defaultVariantId": "relic-variant-0353",
   "aliases": ["Blessed: Mind Engraving", "Sinful: Mind Engraving"],
-  "descriptionTemplate": "After {Keyflare Rouse}, additionally consumes [Arg1] Keyflare to make the Arithmetica Cost of gained {Rouse} cards 0. Playing it causes the corresponding Awakener to additionally gain [Arg2] Aliemus.",
+  "descriptionTemplate": "After {Keyflare Rouse}, additionally consumes [Arg1] Keyflare to make the Arithmetica Cost of gained {Rouse} Cards 0. Playing it causes the corresponding Awakener to additionally gain [Arg2] Aliemus.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -26,7 +26,7 @@
       "value": "30"
     }
   },
-  "lore": "The ancient tribe believed that engraving special symbols on the skulls of the dead could keep their souls for eternal companionship.",
+  "lore": "The ancient tribe believed that inscribing sacred symbols upon the skulls of the dead would bind their souls in eternal companionship.",
   "variants": [
     {
       "id": "relic-variant-0353",
@@ -35,7 +35,7 @@
       "variantType": "STANDARD",
       "tier": "Cursed",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "After {Keyflare Rouse}, additionally consumes [Arg1] Keyflare to make the Arithmetica Cost of gained {Rouse} cards 0. Playing it causes the corresponding Awakener to additionally gain [Arg2] Aliemus.",
+      "descriptionTemplate": "After {Keyflare Rouse}, additionally consumes [Arg1] Keyflare to make the Arithmetica Cost of gained {Rouse} Cards 0. Playing it causes the corresponding Awakener to additionally gain [Arg2] Aliemus.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -46,7 +46,7 @@
           "value": "30"
         }
       },
-      "lore": "The ancient tribe believed that engraving special symbols on the skulls of the dead could keep their souls for eternal companionship.",
+      "lore": "The ancient tribe believed that inscribing sacred symbols upon the skulls of the dead would bind their souls in eternal companionship.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -63,7 +63,7 @@
       "category": "FADED_LEGACY",
       "descriptionTemplate": "Increase Hand Limit by 3, but draw 1 less card each turn. Discard all Symptom Cards and State Cards at turn end, keeping other cards.",
       "descriptionArgs": {},
-      "lore": "The ancient tribe believed that engraving special symbols on the skulls of the dead could keep their souls for eternal companionship."
+      "lore": "The ancient tribe believed that inscribing sacred symbols upon the skulls of the dead would bind their souls in eternal companionship."
     },
     {
       "id": "relic-variant-0352",

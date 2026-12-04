@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "At the start of exploration, Relic Capacity +1, and the {Chaos} Awakener gains its \"Dimensional Image\". For each {Chaos} Awakener in the team, Relic Capacity +1.",
   "descriptionArgs": {},
-  "lore": "Chaos is formless, chaos is intangible; chaos has merged into all things.",
+  "lore": "Chaos is formless; chaos is intangible; chaos has seeped into the marrow of all things.",
   "variants": [
     {
       "id": "relic-variant-0114",
@@ -30,7 +30,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "At the start of exploration, Relic Capacity +1, and the {Chaos} Awakener gains its \"Dimensional Image\". For each {Chaos} Awakener in the team, Relic Capacity +1.",
       "descriptionArgs": {},
-      "lore": "Chaos is formless, chaos is intangible; chaos has merged into all things."
+      "lore": "Chaos is formless; chaos is intangible; chaos has seeped into the marrow of all things."
     }
   ]
 }

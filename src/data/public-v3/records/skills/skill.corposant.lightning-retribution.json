@@ -11,7 +11,7 @@
   "slot": "Skill1",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG randomly [Arg2] {plural:[Arg2]|time|times}, with [Arg3]% {Tentacle DMG} Bonus. Each time DMG is dealt, increase the target's Tentacle Damage Taken this turn by [Arg4]%. Add [Arg5] {derived:Pilot} to your Hand. {Aftershock}: Return this Card to your Hand.",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG randomly [Arg2] {plural:[Arg2]|time|times}, with [Arg3]% {Tentacle DMG} Bonus. Each time DMG is dealt, increase the target's Tentacle Damage Taken this turn by [Arg4]%. Add [Arg5] {derived:Pilot} to your hand. {Aftershock}: Return this card to your hand.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

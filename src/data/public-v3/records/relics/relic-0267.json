@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "At battle start, inflict 1 turn of {Weakness} and {Vulnerable} on all enemies. If it is a Boss Battle, additionally inflict 2 turns of {Weakness} and {Vulnerable}.",
   "descriptionArgs": {},
-  "lore": "Not only can time cause fabric to fade, but fear and pain as well.",
+  "lore": "Time is not alone in bleaching cloth; fear and agony leach its color just the same.",
   "variants": [
     {
       "id": "relic-variant-0466",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "At battle start, inflict 1 turn of {Weakness} and {Vulnerable} on all enemies. If it is a Boss Battle, additionally inflict 2 turns of {Weakness} and {Vulnerable}.",
       "descriptionArgs": {},
-      "lore": "Not only can time cause fabric to fade, but fear and pain as well."
+      "lore": "Time is not alone in bleaching cloth; fear and agony leach its color just the same."
     }
   ]
 }

@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "Upon pickup, choose a card to permanently set its Arithmetica Cost to 1.",
   "descriptionArgs": {},
-  "lore": "An eye that is no longer pure.",
+  "lore": "An eye that has ceased to be pure.",
   "variants": [
     {
       "id": "relic-variant-0574",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "Upon pickup, choose a card to permanently set its Arithmetica Cost to 1.",
       "descriptionArgs": {},
-      "lore": "An eye that is no longer pure."
+      "lore": "An eye that has ceased to be pure."
     }
   ]
 }

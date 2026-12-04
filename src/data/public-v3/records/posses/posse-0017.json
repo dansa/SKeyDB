@@ -17,7 +17,7 @@
   "acquisitionSource": "Clear Special Ops: Phantom of the Rainy Town",
   "realm": "ULTRA",
   "lineupToken": "v",
-  "descriptionTemplate": "Gain [Arg1] {STR} and put [Arg2] {derived:Insight} into your hand. If in an {Ultra Round}, instead put [Arg3] {derived:Insight} into your hand. \"Daffodil\": The next {Skull Reaver} this turn gains [Arg4]% Final DMG.\nScaling guide: {Primordia Mastery Scaling}",
+  "descriptionTemplate": "Gain [Arg1] {STR} and add [Arg2] {derived:Insight} to your hand. During an {Ultra Round}, add [Arg3] {derived:Insight} to your hand instead. Daffodil: The next time {Skull Reaver} activates this turn, it deals [Arg4]% more Final DMG.\nScaling guide: {Primordia Mastery Scaling}",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",

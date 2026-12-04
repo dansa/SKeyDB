@@ -24,7 +24,7 @@
       "suffix": "%"
     }
   },
-  "lore": "Is this the product of hatred or the result of revenge?",
+  "lore": "Is this relic the spawn of bitter hatred, or the venomous fruit of revenge?",
   "variants": [
     {
       "id": "relic-variant-0543",
@@ -42,7 +42,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Is this the product of hatred or the result of revenge?",
+      "lore": "Is this relic the spawn of bitter hatred, or the venomous fruit of revenge?",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-damage",
@@ -65,7 +65,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Is this the product of hatred or the result of revenge?",
+      "lore": "Is this relic the spawn of bitter hatred, or the venomous fruit of revenge?",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-damage",
@@ -91,7 +91,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Is this the product of hatred or the result of revenge?"
+      "lore": "Is this relic the spawn of bitter hatred, or the venomous fruit of revenge?"
     }
   ]
 }

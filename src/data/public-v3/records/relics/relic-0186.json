@@ -23,7 +23,7 @@
       "value": "750"
     }
   },
-  "lore": "Let's take a photo together! Experience the feeling of real pain.",
+  "lore": "Let us capture a portrait together—and savor the taste of genuine agony.",
   "variants": [
     {
       "id": "relic-variant-0295",
@@ -40,7 +40,7 @@
           "value": "750"
         }
       },
-      "lore": "Let's take a photo together! Experience the feeling of real pain.",
+      "lore": "Let us capture a portrait together—and savor the taste of genuine agony.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -62,7 +62,7 @@
           "value": "350"
         }
       },
-      "lore": "Let's take a photo together! Experience the feeling of real pain.",
+      "lore": "Let us capture a portrait together—and savor the taste of genuine agony.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -80,7 +80,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "Every {ordinal:6th} Command Card played returns it from the Discard Pile to your hand.",
       "descriptionArgs": {},
-      "lore": "Let's take a photo together! Experience the feeling of real pain."
+      "lore": "Let us capture a portrait together—and savor the taste of genuine agony."
     }
   ]
 }

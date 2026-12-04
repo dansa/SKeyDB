@@ -27,7 +27,7 @@
       "value": "100"
     }
   },
-  "lore": "Quantified nostalgia.",
+  "lore": "Nostalgia, measured out drop by drop.",
   "variants": [
     {
       "id": "relic-variant-0245",
@@ -48,7 +48,7 @@
           "value": "100"
         }
       },
-      "lore": "Quantified nostalgia.",
+      "lore": "Nostalgia, measured out drop by drop.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -74,7 +74,7 @@
           "value": "200"
         }
       },
-      "lore": "Quantified nostalgia.",
+      "lore": "Nostalgia, measured out drop by drop.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -92,7 +92,7 @@
       "rarity": "N",
       "descriptionTemplate": "Whenever a Buff Card, Symptom Card, or State Card is played, the Awakener with the lowest Aliemus gains 10 Aliemus.",
       "descriptionArgs": {},
-      "lore": "Quantified nostalgia."
+      "lore": "Nostalgia, measured out drop by drop."
     }
   ]
 }

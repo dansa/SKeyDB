@@ -52,6 +52,7 @@ const dzoneAlertMonsterSchema = z.object({
         kind: hpBarPhaseKindSchema,
         maxHpMultiplier: z.number().positive().optional(),
         healPercent: z.number().positive().optional(),
+        reviveCondition: z.literal('soulblightActive').optional(),
       }),
     )
     .optional(),

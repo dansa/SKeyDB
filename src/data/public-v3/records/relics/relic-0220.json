@@ -23,7 +23,7 @@
       "value": "1"
     }
   },
-  "lore": "His voice faded into the wind.",
+  "lore": "His fading voice was swallowed by the cold wind.",
   "variants": [
     {
       "id": "relic-variant-0359",
@@ -40,7 +40,7 @@
           "value": "1"
         }
       },
-      "lore": "His voice faded into the wind.",
+      "lore": "His fading voice was swallowed by the cold wind.",
       "setMemberships": [
         {
           "setId": "relic-set-apoptosis",
@@ -62,7 +62,7 @@
           "value": "2"
         }
       },
-      "lore": "His voice faded into the wind.",
+      "lore": "His fading voice was swallowed by the cold wind.",
       "setMemberships": [
         {
           "setId": "relic-set-apoptosis",
@@ -80,7 +80,7 @@
       "rarity": "N",
       "descriptionTemplate": "When a Command Card you first played each turn enters the Discard Pile, shuffle a Temporary copy of it with its Arithmetica Cost reduced by 1 into the Draw Pile.",
       "descriptionArgs": {},
-      "lore": "His voice faded into the wind."
+      "lore": "His fading voice was swallowed by the cold wind."
     }
   ]
 }

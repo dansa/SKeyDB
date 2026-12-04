@@ -11,7 +11,7 @@
   "slot": "Skill2",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG [Arg3] {plural:[Arg3]|time|times} and inflict an equal amount of {Poison}. Whenever {Devour} is triggered, put {Colorless Spiral} from the Discard pile into your Hand.",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG [Arg3] {plural:[Arg3]|time|times} and inflict an equal amount of {Poison}. Whenever {Devour} is triggered, put {Colorless Spiral} from the Discard pile into your hand.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -37,7 +37,7 @@
       "ownerAwakenerId": "awakener-0002",
       "ownerAwakenerName": "Agrippa",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG [Arg3] {plural:[Arg3]|time|times} and inflict an equal amount of {Poison}. {Embryo Fusion} +[Blood:Arg2]. Whenever {Devour} is triggered, put {Colorless Spiral} from the Discard pile into your Hand.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG [Arg3] {plural:[Arg3]|time|times} and inflict an equal amount of {Poison}. {Embryo Fusion} +[Blood:Arg2]. Whenever {Devour} is triggered, put {Colorless Spiral} from the Discard pile into your hand.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

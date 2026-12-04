@@ -23,7 +23,7 @@
       "value": "5"
     }
   },
-  "lore": "Portable hope.",
+  "lore": "A fragile vial of portable hope.",
   "variants": [
     {
       "id": "relic-variant-0413",
@@ -40,7 +40,7 @@
           "value": "5"
         }
       },
-      "lore": "Portable hope.",
+      "lore": "A fragile vial of portable hope.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -62,7 +62,7 @@
           "value": "10"
         }
       },
-      "lore": "Portable hope.",
+      "lore": "A fragile vial of portable hope.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -80,7 +80,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "At turn end, all Awakeners gain 5 Aliemus. For every remaining Arithmetica, all Awakeners gain an additional 3 Aliemus.",
       "descriptionArgs": {},
-      "lore": "Portable hope."
+      "lore": "A fragile vial of portable hope."
     }
   ]
 }

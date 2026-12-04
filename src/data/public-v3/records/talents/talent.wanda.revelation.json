@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0052",
   "family": "passive",
-  "descriptionTemplate": "·At the start of each turn, gain 1 stack of {Dreamlure}.\nFor each stack of {Dreamlure} consumed, the {Counter} gained from {Keeper of the Lost} and {Necropolis of Dreams} during this battle increases by 5% ATK.\nFor each 1% DMG Amplification provided by Wanda, her Wheel of Destiny, and Covenant, the {Counter} gained from {Necropolis of Dreams} increases by 1.25%.",
+  "descriptionTemplate": "At the start of each turn, gain 1 stack of {Dreamlure}.\nFor each stack of {Dreamlure} consumed, the {Counter} gained from {Keeper of the Lost} and {Necropolis of Dreams} during this battle increases by 5% ATK.\nFor each 1% DMG Amplification provided by Wanda, her Wheel of Destiny, and Covenant, the {Counter} gained from {Necropolis of Dreams} increases by 1.25%.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Wanda"
 }

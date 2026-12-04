@@ -24,7 +24,7 @@
       "suffix": "%"
     }
   },
-  "lore": "Not so lucky for the rabbit.",
+  "lore": "A token of fortune—though hardly so lucky for the hare.",
   "variants": [
     {
       "id": "relic-variant-0330",
@@ -42,7 +42,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Not so lucky for the rabbit.",
+      "lore": "A token of fortune—though hardly so lucky for the hare.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -65,7 +65,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Not so lucky for the rabbit.",
+      "lore": "A token of fortune—though hardly so lucky for the hare.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -83,7 +83,7 @@
       "rarity": "N",
       "descriptionTemplate": "Remove 1 Symptom Card upon pickup. Upgrade 1 random Orison to an Advanced Orison.",
       "descriptionArgs": {},
-      "lore": "Not so lucky for the rabbit."
+      "lore": "A token of fortune—though hardly so lucky for the hare."
     }
   ]
 }

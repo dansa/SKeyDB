@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0527",
   "rarity": "SSR",
   "aliases": [],
-  "descriptionTemplate": "Obtain 250 Keyflare at turn start.\nAfter using {Keyflare Rouse}, place 1 {Silver Key Gleam} into hand.\n{Discover} 1 Awakener Support card at turn start.",
+  "descriptionTemplate": "Obtain 250 Keyflare at turn start.\nAfter using {Keyflare Rouse}, place 1 {Silver Key Gleam} into hand.\n{Discover} 1 Awakener Support Card at turn start.",
   "descriptionArgs": {},
   "variants": [
     {
@@ -27,7 +27,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SSR",
-      "descriptionTemplate": "Obtain 250 Keyflare at turn start.\nAfter using {Keyflare Rouse}, place 1 {Silver Key Gleam} into hand.\n{Discover} 1 Awakener Support card at turn start.",
+      "descriptionTemplate": "Obtain 250 Keyflare at turn start.\nAfter using {Keyflare Rouse}, place 1 {Silver Key Gleam} into hand.\n{Discover} 1 Awakener Support Card at turn start.",
       "descriptionArgs": {}
     }
   ]

@@ -24,7 +24,7 @@
       "suffix": "%"
     }
   },
-  "lore": "Plague— an unconscious, restless manifestation of nature.",
+  "lore": "Plague: a blind, restless manifestation of nature itself.",
   "variants": [
     {
       "id": "relic-variant-0401",
@@ -42,7 +42,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Plague— an unconscious, restless manifestation of nature.",
+      "lore": "Plague: a blind, restless manifestation of nature itself.",
       "setMemberships": [
         {
           "setId": "relic-set-caro",
@@ -65,7 +65,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Plague— an unconscious, restless manifestation of nature.",
+      "lore": "Plague: a blind, restless manifestation of nature itself.",
       "setMemberships": [
         {
           "setId": "relic-set-caro",
@@ -91,7 +91,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Plague— an unconscious, restless manifestation of nature."
+      "lore": "Plague: a blind, restless manifestation of nature itself."
     }
   ]
 }

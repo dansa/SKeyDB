@@ -35,7 +35,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "He died before the rescue arrived.",
+  "lore": "His breath faded long before the rescue party arrived.",
   "variants": [
     {
       "id": "relic-variant-0481",
@@ -64,7 +64,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "He died before the rescue arrived."
+      "lore": "His breath faded long before the rescue party arrived."
     }
   ]
 }

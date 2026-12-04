@@ -27,7 +27,7 @@
       "value": "100"
     }
   },
-  "lore": "A leather wallet engraved with the emblem of Mythag University.\nIt is now empty, containing nothing.",
+  "lore": "A leather wallet embossed with the crest of Mythag University.\nIt gapes empty now, stripped of all within.",
   "variants": [
     {
       "id": "relic-variant-0101",
@@ -48,7 +48,7 @@
           "value": "100"
         }
       },
-      "lore": "A leather wallet engraved with the emblem of Mythag University.\nIt is now empty, containing nothing.",
+      "lore": "A leather wallet embossed with the crest of Mythag University.\nIt gapes empty now, stripped of all within.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -74,7 +74,7 @@
           "value": "200"
         }
       },
-      "lore": "A leather wallet engraved with the emblem of Mythag University.\nIt is now empty, containing nothing.",
+      "lore": "A leather wallet embossed with the crest of Mythag University.\nIt gapes empty now, stripped of all within.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -92,7 +92,7 @@
       "rarity": "N",
       "descriptionTemplate": "At turn start, if you played more than 3 cards last turn, draw 2 cards.",
       "descriptionArgs": {},
-      "lore": "A leather wallet engraved with the emblem of Mythag University.\nIt is now empty, containing nothing."
+      "lore": "A leather wallet embossed with the crest of Mythag University.\nIt gapes empty now, stripped of all within."
     }
   ]
 }

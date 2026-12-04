@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "Immune to death once, instantly recover 10% HP after triggering, permanently disabled after 3 triggers.",
   "descriptionArgs": {},
-  "lore": "Only eat this as an absolute last resort.",
+  "lore": "Consume this only when starvation leaves no other recourse.",
   "variants": [
     {
       "id": "relic-variant-0555",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "Immune to death once, instantly recover 10% HP after triggering, permanently disabled after 3 triggers.",
       "descriptionArgs": {},
-      "lore": "Only eat this as an absolute last resort."
+      "lore": "Consume this only when starvation leaves no other recourse."
     }
   ]
 }

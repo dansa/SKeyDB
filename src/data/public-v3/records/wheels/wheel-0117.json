@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0033",
   "ownerAwakenerName": "Mouchette",
   "lineupToken": "yG",
-  "descriptionTemplate": "{Team Unique}: After the first Posse release in each turn, there is a [StateArg1]% chance to draw 1 \"Strike\" of the wielder's. If equipped by Mouchette, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Mist-Shrouded Sacrament\".",
+  "descriptionTemplate": "{Team Unique}: After the first Posse release in each turn, there is a [StateArg1]% chance to draw 1 \"Strike\" of the wielder's. If equipped by Mouchette, Affinity gained from successful investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Mist-Shrouded Sacrament\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

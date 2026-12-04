@@ -27,7 +27,7 @@
       "value": "100"
     }
   },
-  "lore": "Badges distributed to Investigators by Mythag University. They not only symbolize the wearer's identity but also serve as tools for remote communication.",
+  "lore": "Insignia issued to Investigators by Mythag University. Beyond signifying the bearer's station, they serve as conduits for distant communion.",
   "variants": [
     {
       "id": "relic-variant-0363",
@@ -48,7 +48,7 @@
           "value": "100"
         }
       },
-      "lore": "Badges distributed to Investigators by Mythag University. They not only symbolize the wearer's identity but also serve as tools for remote communication.",
+      "lore": "Insignia issued to Investigators by Mythag University. Beyond signifying the bearer's station, they serve as conduits for distant communion.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -74,7 +74,7 @@
           "value": "200"
         }
       },
-      "lore": "Badges distributed to Investigators by Mythag University. They not only symbolize the wearer's identity but also serve as tools for remote communication.",
+      "lore": "Insignia issued to Investigators by Mythag University. Beyond signifying the bearer's station, they serve as conduits for distant communion.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -92,7 +92,7 @@
       "rarity": "N",
       "descriptionTemplate": "At turn start, if more than 3 cards remained in hand during the last turn, gain 2 Arithmetica.",
       "descriptionArgs": {},
-      "lore": "Badges distributed to Investigators by Mythag University. They not only symbolize the wearer's identity but also serve as tools for remote communication."
+      "lore": "Insignia issued to Investigators by Mythag University. Beyond signifying the bearer's station, they serve as conduits for distant communion."
     }
   ]
 }

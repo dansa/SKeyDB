@@ -23,7 +23,7 @@
       "value": "1"
     }
   },
-  "lore": "Unlike the unpredictable fate, the stars follow their own laws.",
+  "lore": "Unlike fickle fate, the stars obey laws entirely their own.",
   "variants": [
     {
       "id": "relic-variant-0062",
@@ -40,7 +40,7 @@
           "value": "1"
         }
       },
-      "lore": "Unlike the unpredictable fate, the stars follow their own laws.",
+      "lore": "Unlike fickle fate, the stars obey laws entirely their own.",
       "setMemberships": [
         {
           "setId": "relic-set-ultra",
@@ -62,7 +62,7 @@
           "value": "2"
         }
       },
-      "lore": "Unlike the unpredictable fate, the stars follow their own laws.",
+      "lore": "Unlike fickle fate, the stars obey laws entirely their own.",
       "setMemberships": [
         {
           "setId": "relic-set-ultra",
@@ -87,7 +87,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Unlike the unpredictable fate, the stars follow their own laws."
+      "lore": "Unlike fickle fate, the stars obey laws entirely their own."
     }
   ]
 }

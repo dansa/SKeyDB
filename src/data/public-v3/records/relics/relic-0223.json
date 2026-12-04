@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "Be careful not to get pricked.",
+  "lore": "Take care lest you be pricked.",
   "variants": [
     {
       "id": "relic-variant-0366",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Be careful not to get pricked.",
+      "lore": "Take care lest you be pricked.",
       "setMemberships": [
         {
           "setId": "relic-set-aequor",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Be careful not to get pricked.",
+      "lore": "Take care lest you be pricked.",
       "setMemberships": [
         {
           "setId": "relic-set-aequor",
@@ -97,7 +97,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Be careful not to get pricked."
+      "lore": "Take care lest you be pricked."
     }
   ]
 }

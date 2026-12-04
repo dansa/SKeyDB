@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "After releasing Exalt, draw 1 card. If HP is below 25%, draw an additional card.",
   "descriptionArgs": {},
-  "lore": "Please read with caution.",
+  "lore": "Read these words with utmost caution.",
   "variants": [
     {
       "id": "relic-variant-0312",
@@ -30,7 +30,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "After releasing Exalt, draw 1 card. If HP is below 25%, draw an additional card.",
       "descriptionArgs": {},
-      "lore": "Please read with caution."
+      "lore": "Read these words with utmost caution."
     }
   ]
 }

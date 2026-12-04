@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "Crit. DMG +15%. \"Strike\" Crit. Rate +40%.",
   "descriptionArgs": {},
-  "lore": "There are no secrets before it.",
+  "lore": "No secret may hide before its gaze.",
   "variants": [
     {
       "id": "relic-variant-0303",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "Crit. DMG +15%. \"Strike\" Crit. Rate +40%.",
       "descriptionArgs": {},
-      "lore": "There are no secrets before it."
+      "lore": "No secret may hide before its gaze."
     }
   ]
 }

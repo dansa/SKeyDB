@@ -10,7 +10,7 @@
   "derivedFromId": "derived.global.twilight-utopian-veil",
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Gain 2 Arithmetica. View 3 Posse, choose 1 to release immediately, dispel debuffs, and restore 25% of lost HP.",
+  "descriptionTemplate": "Gain 2 Arithmetica. View 3 Posse, choose 1 to release immediately, remove debuffs from self, and recover 25% of self's missing HP.",
   "descriptionArgs": {},
   "cardKeywords": [
     {

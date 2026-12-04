@@ -1266,10 +1266,10 @@
         "archive",
         "astral",
         "astral reign",
+        "discernment",
         "faded",
         "faded legacy",
         "gold",
-        "insight",
         "legacy",
         "n",
         "reign",
@@ -1279,7 +1279,7 @@
       "fields": {
         "name": ["Arcana Archive", "arcana-archive"],
         "alias": ["Arcana Archive+"],
-        "tag": ["Insight"],
+        "tag": ["Discernment"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -1686,7 +1686,6 @@
         "celestial",
         "celestial astrolabe",
         "dominion",
-        "dominion rouse",
         "faded",
         "faded legacy",
         "gold",
@@ -1694,13 +1693,12 @@
         "n",
         "reign",
         "relic",
-        "rouse",
         "silver"
       ],
       "fields": {
         "name": ["Celestial Astrolabe", "celestial-astrolabe"],
         "alias": ["Celestial Astrolabe+"],
-        "tag": ["Dominion", "Dominion (Rouse)"],
+        "tag": ["Dominion"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -2632,15 +2630,11 @@
       "name": "Crimson Brooch",
       "aliases": ["Crimson Brooch+"],
       "tokens": [
-        "amplification",
         "astral",
         "astral reign",
         "brooch",
         "crimson",
         "crimson brooch",
-        "dmg",
-        "dominion",
-        "dominion dmg amplification",
         "faded",
         "faded legacy",
         "gold",
@@ -2648,12 +2642,13 @@
         "n",
         "reign",
         "relic",
-        "silver"
+        "silver",
+        "supremacy"
       ],
       "fields": {
         "name": ["Crimson Brooch", "crimson-brooch"],
         "alias": ["Crimson Brooch+"],
-        "tag": ["Dominion", "Dominion (DMG Amplification)"],
+        "tag": ["Supremacy"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -2725,10 +2720,10 @@
         "chrono",
         "deceaseds",
         "deceaseds chrono",
+        "discernment",
         "faded",
         "faded legacy",
         "gold",
-        "insight",
         "legacy",
         "n",
         "reign",
@@ -2738,7 +2733,7 @@
       "fields": {
         "name": ["Deceased's Chrono", "deceaseds-chrono"],
         "alias": ["Deceased's Chrono+"],
-        "tag": ["Insight"],
+        "tag": ["Discernment"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -3081,15 +3076,11 @@
       "name": "Eerie Hook",
       "aliases": ["Blessed: Eerie Hook", "Sinful: Eerie Hook"],
       "tokens": [
-        "amplification",
         "astral",
         "astral reign",
         "blessed",
         "blessed eerie hook",
         "cursed",
-        "dmg",
-        "dominion",
-        "dominion dmg amplification",
         "eerie",
         "eerie hook",
         "faded",
@@ -3099,12 +3090,13 @@
         "reign",
         "relic",
         "sinful",
-        "sinful eerie hook"
+        "sinful eerie hook",
+        "supremacy"
       ],
       "fields": {
         "name": ["Eerie Hook", "eerie-hook"],
         "alias": ["Blessed: Eerie Hook", "Sinful: Eerie Hook"],
-        "tag": ["Dominion", "Dominion (DMG Amplification)"],
+        "tag": ["Supremacy"],
         "facet": ["Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Cursed", "Blessed", "Sinful"]
       },
       "facets": {
@@ -3295,7 +3287,6 @@
         "astral",
         "astral reign",
         "dominion",
-        "dominion rouse",
         "faded",
         "faded legacy",
         "foreign",
@@ -3305,14 +3296,13 @@
         "n",
         "reign",
         "relic",
-        "rouse",
         "silver",
         "stamp"
       ],
       "fields": {
         "name": ["Foreign Stamp Album", "foreign-stamp-album"],
         "alias": ["Foreign Stamp Album+"],
-        "tag": ["Dominion", "Dominion (Rouse)"],
+        "tag": ["Dominion"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -3365,7 +3355,6 @@
         "astral",
         "astral reign",
         "dominion",
-        "dominion rouse",
         "faded",
         "faded legacy",
         "forgotten",
@@ -3376,13 +3365,12 @@
         "prelude",
         "reign",
         "relic",
-        "rouse",
         "silver"
       ],
       "fields": {
         "name": ["Forgotten Prelude", "forgotten-prelude"],
         "alias": ["Forgotten Prelude+"],
-        "tag": ["Dominion", "Dominion (Rouse)"],
+        "tag": ["Dominion"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -3927,7 +3915,6 @@
         "blessed jade imprint",
         "cursed",
         "dominion",
-        "dominion rouse",
         "faded",
         "faded legacy",
         "imprint",
@@ -3936,14 +3923,13 @@
         "legacy",
         "reign",
         "relic",
-        "rouse",
         "sinful",
         "sinful jade imprint"
       ],
       "fields": {
         "name": ["Jade Imprint", "jade-imprint"],
         "alias": ["Blessed: Jade Imprint", "Sinful: Jade Imprint"],
-        "tag": ["Dominion", "Dominion (Rouse)"],
+        "tag": ["Dominion"],
         "facet": ["Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Cursed", "Blessed", "Sinful"]
       },
       "facets": {
@@ -4626,12 +4612,8 @@
       "name": "Nettle Vest",
       "aliases": ["Nettle Vest+"],
       "tokens": [
-        "amplification",
         "astral",
         "astral reign",
-        "dmg",
-        "dominion",
-        "dominion dmg amplification",
         "faded",
         "faded legacy",
         "gold",
@@ -4642,12 +4624,13 @@
         "reign",
         "relic",
         "silver",
+        "supremacy",
         "vest"
       ],
       "fields": {
         "name": ["Nettle Vest", "nettle-vest"],
         "alias": ["Nettle Vest+"],
-        "tag": ["Dominion", "Dominion (DMG Amplification)"],
+        "tag": ["Supremacy"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -4662,27 +4645,11 @@
       "id": "relic-0225",
       "name": "Neurotoxin",
       "aliases": ["Neurotoxin+"],
-      "tokens": [
-        "amplification",
-        "astral",
-        "astral reign",
-        "dmg",
-        "dominion",
-        "dominion dmg amplification",
-        "faded",
-        "faded legacy",
-        "gold",
-        "legacy",
-        "n",
-        "neurotoxin",
-        "reign",
-        "relic",
-        "silver"
-      ],
+      "tokens": ["astral", "astral reign", "faded", "faded legacy", "gold", "legacy", "n", "neurotoxin", "reign", "relic", "silver", "supremacy"],
       "fields": {
         "name": ["Neurotoxin"],
         "alias": ["Neurotoxin+"],
-        "tag": ["Dominion", "Dominion (DMG Amplification)"],
+        "tag": ["Supremacy"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -4854,28 +4821,11 @@
       "id": "relic-0232",
       "name": "Our Home",
       "aliases": ["Our Home+"],
-      "tokens": [
-        "astral",
-        "astral reign",
-        "dominion",
-        "dominion rouse",
-        "faded",
-        "faded legacy",
-        "gold",
-        "home",
-        "legacy",
-        "n",
-        "our",
-        "our home",
-        "reign",
-        "relic",
-        "rouse",
-        "silver"
-      ],
+      "tokens": ["astral", "astral reign", "dominion", "faded", "faded legacy", "gold", "home", "legacy", "n", "our", "our home", "reign", "relic", "silver"],
       "fields": {
         "name": ["Our Home", "our-home"],
         "alias": ["Our Home+"],
-        "tag": ["Dominion", "Dominion (Rouse)"],
+        "tag": ["Dominion"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -4888,11 +4838,12 @@
     {
       "kind": "relic",
       "id": "relic-0233",
-      "name": "Pallid Egg",
-      "aliases": [],
-      "tokens": ["egg", "event", "pallid", "pallid egg", "special", "sr"],
+      "name": "Pale Ovum",
+      "aliases": ["Pallid Egg"],
+      "tokens": ["egg", "event", "ovum", "pale", "pale ovum", "pallid", "pallid egg", "special", "sr"],
       "fields": {
-        "name": ["Pallid Egg", "pallid-egg"],
+        "name": ["Pale Ovum", "pallid-egg"],
+        "alias": ["Pallid Egg"],
         "facet": ["SR", "Event", "Special"]
       },
       "facets": {
@@ -4913,9 +4864,9 @@
         "blessed",
         "blessed pathwalkers remains",
         "cursed",
+        "discernment",
         "faded",
         "faded legacy",
-        "insight",
         "legacy",
         "pathwalkers",
         "pathwalkers remains",
@@ -4928,7 +4879,7 @@
       "fields": {
         "name": ["Pathwalker's Remains", "pathwalkers-remains"],
         "alias": ["Blessed: Pathwalker's Remains", "Sinful: Pathwalker's Remains"],
-        "tag": ["Insight"],
+        "tag": ["Discernment"],
         "facet": ["Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Cursed", "Blessed", "Sinful"]
       },
       "facets": {
@@ -5239,10 +5190,10 @@
       "tokens": [
         "astral",
         "astral reign",
+        "discernment",
         "faded",
         "faded legacy",
         "gold",
-        "insight",
         "legacy",
         "morning",
         "n",
@@ -5256,7 +5207,7 @@
       "fields": {
         "name": ["Putney Morning Post", "putney-morning-post"],
         "alias": ["Putney Morning Post+"],
-        "tag": ["Insight"],
+        "tag": ["Discernment"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -5294,7 +5245,6 @@
         "astral",
         "astral reign",
         "dominion",
-        "dominion rouse",
         "faded",
         "faded legacy",
         "gold",
@@ -5305,14 +5255,13 @@
         "reign",
         "relic",
         "relic of the past",
-        "rouse",
         "silver",
         "the"
       ],
       "fields": {
         "name": ["Relic of the Past", "relic-of-the-past"],
         "alias": ["Relic of the Past+"],
-        "tag": ["Dominion", "Dominion (Rouse)"],
+        "tag": ["Dominion"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -5402,10 +5351,10 @@
         "astral",
         "astral reign",
         "dagger",
+        "discernment",
         "faded",
         "faded legacy",
         "gold",
-        "insight",
         "legacy",
         "n",
         "reign",
@@ -5417,7 +5366,7 @@
       "fields": {
         "name": ["Ritual Dagger", "ritual-dagger"],
         "alias": ["Ritual Dagger+"],
-        "tag": ["Insight"],
+        "tag": ["Discernment"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -5539,10 +5488,10 @@
       "tokens": [
         "astral",
         "astral reign",
+        "discernment",
         "faded",
         "faded legacy",
         "gold",
-        "insight",
         "legacy",
         "n",
         "passage",
@@ -5555,7 +5504,7 @@
       "fields": {
         "name": ["Safe Passage", "safe-passage"],
         "alias": ["Safe Passage+"],
-        "tag": ["Insight"],
+        "tag": ["Discernment"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -5605,12 +5554,8 @@
       "name": "Serpent's Husk",
       "aliases": ["Serpent's Husk+"],
       "tokens": [
-        "amplification",
         "astral",
         "astral reign",
-        "dmg",
-        "dominion",
-        "dominion dmg amplification",
         "faded",
         "faded legacy",
         "gold",
@@ -5621,12 +5566,13 @@
         "relic",
         "serpents",
         "serpents husk",
-        "silver"
+        "silver",
+        "supremacy"
       ],
       "fields": {
         "name": ["Serpent's Husk", "serpents-husk"],
         "alias": ["Serpent's Husk+"],
-        "tag": ["Dominion", "Dominion (DMG Amplification)"],
+        "tag": ["Supremacy"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -5940,13 +5886,9 @@
       "name": "Stellar Brew",
       "aliases": ["Stellar Brew+"],
       "tokens": [
-        "amplification",
         "astral",
         "astral reign",
         "brew",
-        "dmg",
-        "dominion",
-        "dominion dmg amplification",
         "event",
         "faded",
         "faded legacy",
@@ -5958,12 +5900,13 @@
         "silver",
         "special",
         "stellar",
-        "stellar brew"
+        "stellar brew",
+        "supremacy"
       ],
       "fields": {
         "name": ["Stellar Brew", "stellar-brew"],
         "alias": ["Stellar Brew+"],
-        "tag": ["Dominion", "Dominion (DMG Amplification)"],
+        "tag": ["Supremacy"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "EVENT", "Silver", "Gold", "Special"]
       },
       "facets": {
@@ -6290,10 +6233,10 @@
       "tokens": [
         "astral",
         "astral reign",
+        "discernment",
         "faded",
         "faded legacy",
         "gold",
-        "insight",
         "legacy",
         "n",
         "reign",
@@ -6306,7 +6249,7 @@
       "fields": {
         "name": ["Truth Unbound", "truth-unbound"],
         "alias": ["Truth Unbound+"],
-        "tag": ["Insight"],
+        "tag": ["Discernment"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -6376,7 +6319,6 @@
         "astral",
         "astral reign",
         "dominion",
-        "dominion rouse",
         "faded",
         "faded legacy",
         "gold",
@@ -6384,7 +6326,6 @@
         "n",
         "reign",
         "relic",
-        "rouse",
         "salve",
         "silver",
         "uncanny",
@@ -6393,7 +6334,7 @@
       "fields": {
         "name": ["Uncanny Salve", "uncanny-salve"],
         "alias": ["Uncanny Salve+"],
-        "tag": ["Dominion", "Dominion (Rouse)"],
+        "tag": ["Dominion"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {
@@ -6601,12 +6542,8 @@
       "name": "Weeping Pipe",
       "aliases": ["Weeping Pipe+"],
       "tokens": [
-        "amplification",
         "astral",
         "astral reign",
-        "dmg",
-        "dominion",
-        "dominion dmg amplification",
         "faded",
         "faded legacy",
         "gold",
@@ -6616,13 +6553,14 @@
         "reign",
         "relic",
         "silver",
+        "supremacy",
         "weeping",
         "weeping pipe"
       ],
       "fields": {
         "name": ["Weeping Pipe", "weeping-pipe"],
         "alias": ["Weeping Pipe+"],
-        "tag": ["Dominion", "Dominion (DMG Amplification)"],
+        "tag": ["Supremacy"],
         "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
       },
       "facets": {

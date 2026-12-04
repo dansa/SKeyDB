@@ -28,7 +28,7 @@
       "value": "1"
     }
   },
-  "lore": "Here is the question: 10 monks share 6 loaves of bread. How much does each monk receive?",
+  "lore": "Consider the riddle: ten monks divide six loaves of bread. How much sustenance falls to each?",
   "variants": [
     {
       "id": "relic-variant-0432",
@@ -50,7 +50,7 @@
           "value": "1"
         }
       },
-      "lore": "Here is the question: 10 monks share 6 loaves of bread. How much does each monk receive?",
+      "lore": "Consider the riddle: ten monks divide six loaves of bread. How much sustenance falls to each?",
       "setMemberships": [
         {
           "setId": "relic-set-corrosion",
@@ -77,7 +77,7 @@
           "value": "2"
         }
       },
-      "lore": "Here is the question: 10 monks share 6 loaves of bread. How much does each monk receive?",
+      "lore": "Consider the riddle: ten monks divide six loaves of bread. How much sustenance falls to each?",
       "setMemberships": [
         {
           "setId": "relic-set-corrosion",
@@ -95,7 +95,7 @@
       "rarity": "N",
       "descriptionTemplate": "Upon pickup, choose 1 out of 3 random Adv. {Orisons} and assign it to the corresponding card.",
       "descriptionArgs": {},
-      "lore": "Here is the question: 10 monks share 6 loaves of bread. How much does each monk receive?"
+      "lore": "Consider the riddle: ten monks divide six loaves of bread. How much sustenance falls to each?"
     }
   ]
 }

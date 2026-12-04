@@ -17,7 +17,7 @@
   "realm": "NEUTRAL",
   "mainstatKey": "DMG_AMP",
   "lineupToken": "xo",
-  "descriptionTemplate": "{Team Unique}: Reduce the cost of {Rouse} cards in D-Mark Store by [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. the wielder's {Rouse} card gains {Innate}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Execution set count by 1.",
+  "descriptionTemplate": "{Team Unique}: Reduce the cost of {Rouse} Cards in D-Mark Store by [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. the wielder's {Rouse} Card gains {Innate}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Execution set count by 1.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

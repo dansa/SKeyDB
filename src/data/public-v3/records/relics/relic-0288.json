@@ -23,7 +23,7 @@
       "value": "1"
     }
   },
-  "lore": "\"The light is composed of seven colors.\"",
+  "lore": "\"The light is woven of seven colors.\"",
   "variants": [
     {
       "id": "relic-variant-0513",
@@ -40,7 +40,7 @@
           "value": "1"
         }
       },
-      "lore": "\"The light is composed of seven colors.\"",
+      "lore": "\"The light is woven of seven colors.\"",
       "setMemberships": [
         {
           "setId": "relic-set-ultra",
@@ -62,7 +62,7 @@
           "value": "2"
         }
       },
-      "lore": "\"The light is composed of seven colors.\"",
+      "lore": "\"The light is woven of seven colors.\"",
       "setMemberships": [
         {
           "setId": "relic-set-ultra",
@@ -95,7 +95,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "\"The light is composed of seven colors.\""
+      "lore": "\"The light is woven of seven colors.\""
     }
   ]
 }

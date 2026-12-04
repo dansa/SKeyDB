@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0027",
   "ownerAwakenerName": "Kathigu-Ra",
   "lineupToken": "yC",
-  "descriptionTemplate": "{Team Unique}: The wielder's Base DMG +[StateArg1]%. After playing 5 of the wielder's Command Cards, the wielder gains [StateArg2]% Temporary Crit. Rate. This effect can only trigger once per turn. If equipped by Kathigu-Ra, Affinity gained from investigations increases by [StateArg3]%. This Affinity bonus doubles during \"A Million Suns Descend\".",
+  "descriptionTemplate": "{Team Unique}: The wielder's Base DMG +[StateArg1]%. After playing 5 of the wielder's Command Cards, the wielder gains [StateArg2]% Temporary Crit. Rate. This effect can only trigger once per turn. If equipped by Kathigu-Ra, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"A Million Suns Descend\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
@@ -37,6 +37,6 @@
       "suffix": "%"
     }
   },
-  "lore": "The Sun emits over 300 sextillion joules of energy every second, a tiny fraction of which travels over 14.7 billion meters through space in the form of light and heat toward Earth.\nThis energy sustains all life on Earth, allowing all species across its complex, vast, and chaotic three domains to proliferate and evolve.\n\n\"This is the truth of the world, unchanging under any circumstances.\"\nHe constantly reminded himself of this to maintain his mental stability.\n\"But why... is it so hot, so bright?\"\nBecause that which lay 14.7 billion meters away was slowly filling his pupils.\nLight and heat radiated from his eyes, burning every inch of his noble body.\n\"I understand now, I understand now, I understand why light takes 8 minutes and 20 seconds to reach Earth.\"\n\"Because we cannot afford the cost of facing the light directly.\"\nAs he accepted everything, he began to laugh out loud.\n\"So it turns out I was closer to the Sun than Icarus ever was.\"",
+  "lore": "The Sun emits over 300 sextillion joules of energy every second, a tiny fraction of which travels over 9.1 million miles through space in the form of light and heat toward Earth.\nThis energy sustains all life on Earth, allowing all species across its complex, vast, and chaotic three domains to proliferate and evolve.\n\n\"This is the truth of the world, unchanging under any circumstances.\"\nHe constantly reminded himself of this to maintain his mental stability.\n\"But why... is it so hot, so bright?\"\nBecause that which lay 9.1 million miles away was slowly filling his pupils.\nLight and heat radiated from his eyes, burning every inch of his noble body.\n\"I understand now, I understand now, I understand why light takes 8 minutes and 20 seconds to reach Earth.\"\n\"Because we cannot afford the cost of facing the light directly.\"\nAs he accepted everything, he began to laugh out loud.\n\"So it turns out I was closer to the Sun than Icarus ever was.\"",
   "searchTags": ["Crit Rate"]
 }

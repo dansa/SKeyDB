@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "When this Relic is picked up, choose a Command Card and add a copy of it to the deck.",
   "descriptionArgs": {},
-  "lore": "Flickering light, faint hope.",
+  "lore": "A flickering light; a frail, dying hope.",
   "variants": [
     {
       "id": "relic-variant-0230",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "When this Relic is picked up, choose a Command Card and add a copy of it to the deck.",
       "descriptionArgs": {},
-      "lore": "Flickering light, faint hope."
+      "lore": "A flickering light; a frail, dying hope."
     }
   ]
 }

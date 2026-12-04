@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0211",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "{Rebirth}: Shield gained and Healing Effects +25%. When recovering HP or gaining Shield, for every 1% of Max HP recovered or Shielded, gain 10% Temporary DMG Amplification.\n{Whisper}: Each turn, gain {STR▼} equal to 10% of Max HP.",
+  "descriptionTemplate": "{Rebirth}: Shield gained and Healing effects +25%. When recovering HP or gaining Shield, for every 1% of Max HP recovered or Shielded, gain 10% Temporary DMG Amplification.\n{Whisper}: Each turn, gain {STR▼} equal to 10% of Max HP.",
   "descriptionArgs": {},
   "variants": [
     {
@@ -27,7 +27,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "{Rebirth}: Shield gained and Healing Effects +25%. When recovering HP or gaining Shield, for every 1% of Max HP recovered or Shielded, gain 10% Temporary DMG Amplification.\n{Whisper}: Each turn, gain {STR▼} equal to 10% of Max HP.",
+      "descriptionTemplate": "{Rebirth}: Shield gained and Healing effects +25%. When recovering HP or gaining Shield, for every 1% of Max HP recovered or Shielded, gain 10% Temporary DMG Amplification.\n{Whisper}: Each turn, gain {STR▼} equal to 10% of Max HP.",
       "descriptionArgs": {}
     }
   ]

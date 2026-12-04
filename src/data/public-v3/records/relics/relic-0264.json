@@ -24,7 +24,7 @@
       "suffix": "%"
     }
   },
-  "lore": "Rebirth from self-mutilation.",
+  "lore": "A gruesome rebirth wrought through self-mutilation.",
   "variants": [
     {
       "id": "relic-variant-0460",
@@ -42,7 +42,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Rebirth from self-mutilation.",
+      "lore": "A gruesome rebirth wrought through self-mutilation.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-damage",
@@ -65,7 +65,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Rebirth from self-mutilation.",
+      "lore": "A gruesome rebirth wrought through self-mutilation.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-damage",
@@ -96,7 +96,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Rebirth from self-mutilation."
+      "lore": "A gruesome rebirth wrought through self-mutilation."
     }
   ]
 }

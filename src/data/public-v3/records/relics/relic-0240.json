@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "Crit. DMG +15%. Guaranteed Critical Hit against enemies with Shield.",
   "descriptionArgs": {},
-  "lore": "Wax Sculptor: The doctor's assistant, the undertaker's patron, and the provider for the grave worms.",
+  "lore": "The Wax Sculptor: assistant to the physician, patron to the undertaker, and bountiful provider to the grave worms.",
   "variants": [
     {
       "id": "relic-variant-0408",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "Crit. DMG +15%. Guaranteed Critical Hit against enemies with Shield.",
       "descriptionArgs": {},
-      "lore": "Wax Sculptor: The doctor's assistant, the undertaker's patron, and the provider for the grave worms."
+      "lore": "The Wax Sculptor: assistant to the physician, patron to the undertaker, and bountiful provider to the grave worms."
     }
   ]
 }

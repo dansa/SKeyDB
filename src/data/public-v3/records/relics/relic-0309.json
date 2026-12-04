@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "The only path ahead of you is one of misguidance.",
+  "lore": "The sole path remaining before you is one of deception and misguidance.",
   "variants": [
     {
       "id": "relic-variant-0561",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The only path ahead of you is one of misguidance."
+      "lore": "The sole path remaining before you is one of deception and misguidance."
     }
   ]
 }

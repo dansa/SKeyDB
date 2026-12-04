@@ -28,7 +28,7 @@
       "suffix": "%"
     }
   },
-  "lore": "Amid the laughter of the night, the silhouette of the canoe glides effortlessly across the lake.",
+  "lore": "Amid the hollow laughter of the night, the silhouette of the canoe glides effortlessly across the black lake.",
   "variants": [
     {
       "id": "relic-variant-0435",
@@ -50,7 +50,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Amid the laughter of the night, the silhouette of the canoe glides effortlessly across the lake.",
+      "lore": "Amid the hollow laughter of the night, the silhouette of the canoe glides effortlessly across the black lake.",
       "setMemberships": [
         {
           "setId": "relic-set-apoptosis",
@@ -77,7 +77,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Amid the laughter of the night, the silhouette of the canoe glides effortlessly across the lake.",
+      "lore": "Amid the hollow laughter of the night, the silhouette of the canoe glides effortlessly across the black lake.",
       "setMemberships": [
         {
           "setId": "relic-set-apoptosis",
@@ -103,7 +103,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Amid the laughter of the night, the silhouette of the canoe glides effortlessly across the lake."
+      "lore": "Amid the hollow laughter of the night, the silhouette of the canoe glides effortlessly across the black lake."
     },
     {
       "id": "relic-variant-0437",
@@ -125,7 +125,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Amid the laughter of the night, the silhouette of the canoe glides effortlessly across the lake."
+      "lore": "Amid the hollow laughter of the night, the silhouette of the canoe glides effortlessly across the black lake."
     },
     {
       "id": "relic-variant-0438",
@@ -146,7 +146,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Amid the laughter of the night, the silhouette of the canoe glides effortlessly across the lake."
+      "lore": "Amid the hollow laughter of the night, the silhouette of the canoe glides effortlessly across the black lake."
     }
   ]
 }

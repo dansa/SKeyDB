@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "The perfect tool for killing, looting, and scratching.",
+  "lore": "An exquisite implement for slaughter, plunder, and scratching.",
   "variants": [
     {
       "id": "relic-variant-0398",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The perfect tool for killing, looting, and scratching.",
+      "lore": "An exquisite implement for slaughter, plunder, and scratching.",
       "setMemberships": [
         {
           "setId": "relic-set-caro",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The perfect tool for killing, looting, and scratching.",
+      "lore": "An exquisite implement for slaughter, plunder, and scratching.",
       "setMemberships": [
         {
           "setId": "relic-set-caro",
@@ -97,7 +97,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The perfect tool for killing, looting, and scratching."
+      "lore": "An exquisite implement for slaughter, plunder, and scratching."
     }
   ]
 }

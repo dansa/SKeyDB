@@ -27,7 +27,7 @@
       "value": "100"
     }
   },
-  "lore": "Silver cufflinks engraved with osmanthus leaf patterns.\nFinely crafted and gleaming, they once embodied the friendship of two children.",
+  "lore": "Silver cufflinks etched with osmanthus leaf patterns.\nFinely crafted and gleaming, they once embodied the innocent friendship of two children.",
   "variants": [
     {
       "id": "relic-variant-0318",
@@ -48,7 +48,7 @@
           "value": "100"
         }
       },
-      "lore": "Silver cufflinks engraved with osmanthus leaf patterns.\nFinely crafted and gleaming, they once embodied the friendship of two children.",
+      "lore": "Silver cufflinks etched with osmanthus leaf patterns.\nFinely crafted and gleaming, they once embodied the innocent friendship of two children.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -74,7 +74,7 @@
           "value": "200"
         }
       },
-      "lore": "Silver cufflinks engraved with osmanthus leaf patterns.\nFinely crafted and gleaming, they once embodied the friendship of two children.",
+      "lore": "Silver cufflinks etched with osmanthus leaf patterns.\nFinely crafted and gleaming, they once embodied the innocent friendship of two children.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -92,7 +92,7 @@
       "rarity": "N",
       "descriptionTemplate": "The Awakener with the lowest Aliemus gains 15 Aliemus after the turn starts.",
       "descriptionArgs": {},
-      "lore": "Silver cufflinks engraved with osmanthus leaf patterns.\nFinely crafted and gleaming, they once embodied the friendship of two children."
+      "lore": "Silver cufflinks etched with osmanthus leaf patterns.\nFinely crafted and gleaming, they once embodied the innocent friendship of two children."
     }
   ]
 }

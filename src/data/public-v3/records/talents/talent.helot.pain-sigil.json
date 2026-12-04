@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0023",
   "family": "passive",
-  "descriptionTemplate": "·For each 1% DMG Amplification Helot has, {Surviving Impasse} increases the Final DMG dealt by Helot this turn by 0.6%.",
+  "descriptionTemplate": "For each 1% DMG Amplification Helot has, {Surviving Impasse} increases the Final DMG dealt by Helot this turn by 0.6%.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Helot"
 }

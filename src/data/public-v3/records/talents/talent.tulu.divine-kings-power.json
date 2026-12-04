@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0050",
   "family": "passive",
-  "descriptionTemplate": "·For each point of Aliemus Regen Level provided by Tulu, his equipped Wheel of Destiny, and Covenant, \"Basic Strike\" gains 10% {Tentacle DMG} and {STR}, while {Abyss Order} gains 30% {Tentacle DMG} and {STR}.",
+  "descriptionTemplate": "For each point of Aliemus Regen Level provided by Tulu, his equipped Wheel of Destiny, and Covenant, \"Basic Strike\" gains 10% {Tentacle DMG} and {STR}, while {Abyss Order} gains 30% {Tentacle DMG} and {STR}.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Tulu"
 }

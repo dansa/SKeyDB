@@ -31,7 +31,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "Looks like he didn't make it out either.",
+  "lore": "It seems he, too, failed to make it out alive.",
   "variants": [
     {
       "id": "relic-variant-0454",
@@ -56,7 +56,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Looks like he didn't make it out either.",
+      "lore": "It seems he, too, failed to make it out alive.",
       "setMemberships": [
         {
           "setId": "relic-set-insight",
@@ -86,7 +86,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Looks like he didn't make it out either.",
+      "lore": "It seems he, too, failed to make it out alive.",
       "setMemberships": [
         {
           "setId": "relic-set-insight",
@@ -119,7 +119,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Looks like he didn't make it out either."
+      "lore": "It seems he, too, failed to make it out alive."
     }
   ]
 }
