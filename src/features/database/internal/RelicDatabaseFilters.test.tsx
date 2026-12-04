@@ -47,7 +47,9 @@ describe('RelicDatabaseFilters', () => {
     const advanced = screen.getByRole('button', {name: 'Advanced filters'})
     expect(advanced).toHaveAttribute('aria-expanded', 'false')
     fireEvent.click(advanced)
-    fireEvent.click(screen.getByRole('button', {name: 'Dominion (Rouse)'}))
+    expect(screen.getByRole('button', {name: 'Supremacy'})).toBeInTheDocument()
+    expect(screen.getByRole('button', {name: 'Discernment'})).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', {name: 'Dominion', exact: true}))
 
     expect(onTierFilterChange).toHaveBeenCalledWith('GOLD')
     expect(onDisplayScopeToggle).toHaveBeenCalledWith('EVENT')
