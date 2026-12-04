@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0588",
   "rarity": "N",
   "aliases": ["Thought Shuttle+"],
-  "descriptionTemplate": "{Furnace Charge}: Remove the leftmost Card in {overlay:Ultra Space}, causing the next Command Card played to trigger {overlay:Dimension Shuttle}, and add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to it and its Temporary copy.",
+  "descriptionTemplate": "{Furnace Charge}: Remove the leftmost card in {overlay:Ultra Space}, causing the next Command Card played to trigger {overlay:Dimension Shuttle}, and add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to it and its Temporary copy.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,7 +33,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "{Furnace Charge}: Remove the leftmost Card in {overlay:Ultra Space}, causing the next Command Card played to trigger {overlay:Dimension Shuttle}, and add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to it and its Temporary copy.",
+      "descriptionTemplate": "{Furnace Charge}: Remove the leftmost card in {overlay:Ultra Space}, causing the next Command Card played to trigger {overlay:Dimension Shuttle}, and add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to it and its Temporary copy.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -55,7 +55,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "{Furnace Charge}: Remove the leftmost Card in {overlay:Ultra Space}, causing the next Command Card played to trigger {overlay:Dimension Shuttle}, and add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to it and its Temporary copy.",
+      "descriptionTemplate": "{Furnace Charge}: Remove the leftmost card in {overlay:Ultra Space}, causing the next Command Card played to trigger {overlay:Dimension Shuttle}, and add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to it and its Temporary copy.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

@@ -12,7 +12,7 @@
   "cardFamily": "command",
   "cardTypes": ["skill"],
   "countsAs": ["strike"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG, considered a \"Strike\". For each stack of {Endure}, increase DMG by 2. Trigger [Arg3]% of the target's {Poison} Effect. For every 1% of Max HP worth of {Endure}, increase the {Poison} multiplier triggered by +0.5%, up to an additional +100%. Remove {Endure} after playing this.",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG, considered a \"Strike\". For each stack of {Endure}, increase DMG by 2. Trigger [Arg3]% of the target's {Poison} effect. For every 1% of Max HP worth of {Endure}, increase the {Poison} multiplier triggered by +0.5%, up to an additional +100%. Remove {Endure} after playing this.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -47,7 +47,7 @@
       "ownerAwakenerId": "awakener-0029",
       "ownerAwakenerName": "Lily",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG, considered a \"Strike\". For each stack of {Endure}, increase DMG by 2. Trigger [Arg3]% of the target's {Poison} Effect. For every 1% of Max HP worth of {Endure}, increase the {Poison} multiplier triggered by +0.5%, up to an additional +100%. This Card's Crit. Rate increases by 20%. Remove {Endure} after playing this.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG, considered a \"Strike\". For each stack of {Endure}, increase DMG by 2. Trigger [Arg3]% of the target's {Poison} effect. For every 1% of Max HP worth of {Endure}, increase the {Poison} multiplier triggered by +0.5%, up to an additional +100%. This card's Crit. Rate increases by 20%. Remove {Endure} after playing this.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",
@@ -81,7 +81,7 @@
       "ownerAwakenerId": "awakener-0029",
       "ownerAwakenerName": "Lily",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG, considered a \"Strike\". For each stack of {Endure}, increase DMG by 2. Trigger [Arg3]% of the target's {Poison} Effect. For every 1% of Max HP worth of {Endure}, increase the {Poison} multiplier triggered by +0.5%, up to an additional +100%. This Card's Crit. Rate increases by 20%. Remove half of {Endure} after playing this.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG, considered a \"Strike\". For each stack of {Endure}, increase DMG by 2. Trigger [Arg3]% of the target's {Poison} effect. For every 1% of Max HP worth of {Endure}, increase the {Poison} multiplier triggered by +0.5%, up to an additional +100%. This card's Crit. Rate increases by 20%. Remove half of {Endure} after playing this.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0062",
   "ownerAwakenerName": "Vivian",
   "lineupToken": "ze",
-  "descriptionTemplate": "{Team Unique}: The wielder's Fixed {Corrosion} effects +[StateArg1]%, and Fixed HP Recovery from Exalt +[StateArg2]%. If equipped by Vivian, Affinity gained from investigations increases by [StateArg3]%. This Affinity bonus doubles during \"And Then There Were None\".",
+  "descriptionTemplate": "{Team Unique}: The wielder's Fixed {Corrosion} effects +[StateArg1]%, and Fixed HP Recovery from Exalt +[StateArg2]%. If equipped by Vivian, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"And Then There Were None\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

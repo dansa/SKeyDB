@@ -24,7 +24,7 @@
       "suffix": "%"
     }
   },
-  "lore": "Not suitable for sectioning live tissue.",
+  "lore": "Ill-suited for the dissection of living tissue.",
   "variants": [
     {
       "id": "relic-variant-0449",
@@ -42,7 +42,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Not suitable for sectioning live tissue.",
+      "lore": "Ill-suited for the dissection of living tissue.",
       "setMemberships": [
         {
           "setId": "relic-set-execution",
@@ -65,7 +65,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Not suitable for sectioning live tissue.",
+      "lore": "Ill-suited for the dissection of living tissue.",
       "setMemberships": [
         {
           "setId": "relic-set-execution",
@@ -91,7 +91,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Not suitable for sectioning live tissue."
+      "lore": "Ill-suited for the dissection of living tissue."
     }
   ]
 }

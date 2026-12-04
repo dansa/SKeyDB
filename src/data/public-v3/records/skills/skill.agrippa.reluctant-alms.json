@@ -37,7 +37,7 @@
       "ownerAwakenerId": "awakener-0002",
       "ownerAwakenerName": "Agrippa",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield [Arg3] {plural:[Arg3]|time|times}. Double current {Embryo Fusion}. Reduce the Arithmetica Cost of the 1 card with the highest Arithmetica Cost in your Hand by 1 this turn."
+        "descriptionTemplate": "Gain [Block:Arg1] Shield [Arg3] {plural:[Arg3]|time|times}. Double current {Embryo Fusion}. Reduce the Arithmetica Cost of the 1 card with the highest Arithmetica Cost in your hand by 1 this turn."
       }
     }
   ],

@@ -25,7 +25,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "The embers still glow.",
+  "lore": "The embers still smolder with a quiet glow.",
   "variants": [
     {
       "id": "relic-variant-0088",
@@ -44,7 +44,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The embers still glow."
+      "lore": "The embers still smolder with a quiet glow."
     }
   ]
 }

@@ -11,7 +11,7 @@
   "slot": "Skill1",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Restore [Heal:Arg1] HP. Gain [Arg2] Arithmetica and dispel the {Stagnation} State from your Hand. Command 1 Tentacle to attack an enemy, dealing [Arg3]% {Tentacle DMG}.",
+  "descriptionTemplate": "Restore [Heal:Arg1] HP. Gain [Arg2] Arithmetica and dispel the {Stagnation} State from your hand. Command 1 Tentacle to attack an enemy, dealing [Arg3]% {Tentacle DMG}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

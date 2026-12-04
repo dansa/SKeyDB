@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "For every 1 Arithmetica consumed, the corresponding Awakener gains 2 Aliemus.",
   "descriptionArgs": {},
-  "lore": "The ribbon found at the crime scene was torn into two pieces by force.\nOne piece floated down from high above and landed in the girl's palm.",
+  "lore": "The ribbon found at the crime scene had been violently torn in two.\nOne piece drifted down from high above, coming to rest in the young girl's palm.",
   "variants": [
     {
       "id": "relic-variant-0472",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "For every 1 Arithmetica consumed, the corresponding Awakener gains 2 Aliemus.",
       "descriptionArgs": {},
-      "lore": "The ribbon found at the crime scene was torn into two pieces by force.\nOne piece floated down from high above and landed in the girl's palm."
+      "lore": "The ribbon found at the crime scene had been violently torn in two.\nOne piece drifted down from high above, coming to rest in the young girl's palm."
     }
   ]
 }

@@ -27,7 +27,7 @@
       "value": "1"
     }
   },
-  "lore": "It is said that inedible animals like whelks absorb around 80% of the ocean's nutrients.",
+  "lore": "It is whispered that inedible creatures such as whelks absorb nearly eighty percent of the ocean's nutrients.",
   "variants": [
     {
       "id": "relic-variant-0112",
@@ -48,7 +48,7 @@
           "value": "1"
         }
       },
-      "lore": "It is said that inedible animals like whelks absorb around 80% of the ocean's nutrients.",
+      "lore": "It is whispered that inedible creatures such as whelks absorb nearly eighty percent of the ocean's nutrients.",
       "setMemberships": [
         {
           "setId": "relic-set-aequor",
@@ -74,7 +74,7 @@
           "value": "2"
         }
       },
-      "lore": "It is said that inedible animals like whelks absorb around 80% of the ocean's nutrients.",
+      "lore": "It is whispered that inedible creatures such as whelks absorb nearly eighty percent of the ocean's nutrients.",
       "setMemberships": [
         {
           "setId": "relic-set-aequor",
@@ -100,7 +100,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It is said that inedible animals like whelks absorb around 80% of the ocean's nutrients."
+      "lore": "It is whispered that inedible creatures such as whelks absorb nearly eighty percent of the ocean's nutrients."
     }
   ]
 }

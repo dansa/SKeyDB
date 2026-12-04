@@ -32,7 +32,7 @@
       "inputs": ["accountLevel"]
     }
   },
-  "lore": "Entwine, Symbiosis, Swarm; Fear, Unknown, Control.",
+  "lore": "Entwinement, Symbiosis, Swarm; Terror, the Unknown, Dominion.",
   "variants": [
     {
       "id": "relic-variant-0498",
@@ -58,7 +58,7 @@
           "inputs": ["accountLevel"]
         }
       },
-      "lore": "Entwine, Symbiosis, Swarm; Fear, Unknown, Control.",
+      "lore": "Entwinement, Symbiosis, Swarm; Terror, the Unknown, Dominion.",
       "setMemberships": [
         {
           "setId": "relic-set-ultra",
@@ -90,7 +90,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Entwine, Symbiosis, Swarm; Fear, Unknown, Control."
+      "lore": "Entwinement, Symbiosis, Swarm; Terror, the Unknown, Dominion."
     },
     {
       "id": "relic-variant-0497",
@@ -142,7 +142,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Entwine, Symbiosis, Swarm; Fear, Unknown, Control."
+      "lore": "Entwinement, Symbiosis, Swarm; Terror, the Unknown, Dominion."
     }
   ]
 }

@@ -23,7 +23,7 @@
       "value": "1"
     }
   },
-  "lore": "Wandering among the stars.",
+  "lore": "Drifting eternally among cold stars.",
   "variants": [
     {
       "id": "relic-variant-0489",
@@ -40,7 +40,7 @@
           "value": "1"
         }
       },
-      "lore": "Wandering among the stars.",
+      "lore": "Drifting eternally among cold stars.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-damage",
@@ -62,7 +62,7 @@
           "value": "2"
         }
       },
-      "lore": "Wandering among the stars.",
+      "lore": "Drifting eternally among cold stars.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-damage",
@@ -80,7 +80,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "Every {ordinal:8th} Command Card you play will take effect twice.",
       "descriptionArgs": {},
-      "lore": "Wandering among the stars."
+      "lore": "Drifting eternally among cold stars."
     },
     {
       "id": "relic-variant-0487",
@@ -97,7 +97,7 @@
           "value": "5"
         }
       },
-      "lore": "Wandering among the stars."
+      "lore": "Drifting eternally among cold stars."
     }
   ]
 }

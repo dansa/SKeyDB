@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "The violin of the renowned violinist Eric Eckstein.\nNow, it can no longer be played.",
+  "lore": "The violin of the renowned virtuoso Eric Eckstein.\nNow, its strings can sing no longer.",
   "variants": [
     {
       "id": "relic-variant-0470",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The violin of the renowned violinist Eric Eckstein.\nNow, it can no longer be played.",
+      "lore": "The violin of the renowned virtuoso Eric Eckstein.\nNow, its strings can sing no longer.",
       "setMemberships": [
         {
           "setId": "relic-set-execution",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The violin of the renowned violinist Eric Eckstein.\nNow, it can no longer be played.",
+      "lore": "The violin of the renowned virtuoso Eric Eckstein.\nNow, its strings can sing no longer.",
       "setMemberships": [
         {
           "setId": "relic-set-execution",
@@ -89,7 +89,7 @@
       "rarity": "N",
       "descriptionTemplate": "After playing a Command Card for the first time each turn, add one \"Defense\" card corresponding to the Awakener to your hand and attach {Fleeting} and {Exhaust}.",
       "descriptionArgs": {},
-      "lore": "The violin of the renowned violinist Eric Eckstein.\nNow, it can no longer be played."
+      "lore": "The violin of the renowned virtuoso Eric Eckstein.\nNow, its strings can sing no longer."
     }
   ]
 }

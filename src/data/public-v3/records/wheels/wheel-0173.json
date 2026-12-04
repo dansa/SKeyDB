@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0059",
   "ownerAwakenerName": "Lotan: Cetarchon",
   "lineupToken": "y6",
-  "descriptionTemplate": "{Team Unique}: The wielder's \"Strike\" Crit. DMG +[StateArg1]%. If equipped by Lotan: Cetarchon, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Leviathan's Game\".",
+  "descriptionTemplate": "{Team Unique}: The wielder's \"Strike\" Crit. DMG +[StateArg1]%. If equipped by Lotan: Cetarchon, Affinity gained from successful investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Leviathan's Game\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

@@ -23,7 +23,7 @@
       "value": "20"
     }
   },
-  "lore": "Do not look directly at the gods.",
+  "lore": "Gaze not directly upon the countenance of the gods.",
   "variants": [
     {
       "id": "relic-variant-0529",
@@ -40,7 +40,7 @@
           "value": "20"
         }
       },
-      "lore": "Do not look directly at the gods.",
+      "lore": "Gaze not directly upon the countenance of the gods.",
       "setMemberships": [
         {
           "setId": "relic-set-blood-sacrifice",
@@ -62,7 +62,7 @@
           "value": "40"
         }
       },
-      "lore": "Do not look directly at the gods.",
+      "lore": "Gaze not directly upon the countenance of the gods.",
       "setMemberships": [
         {
           "setId": "relic-set-blood-sacrifice",
@@ -88,7 +88,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Do not look directly at the gods."
+      "lore": "Gaze not directly upon the countenance of the gods."
     }
   ]
 }

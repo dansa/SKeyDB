@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0606",
   "rarity": "N",
   "aliases": ["Tarantula+"],
-  "descriptionTemplate": "After a {Caro} Awakener Unleashes Exalt, {Ultra} Awakeners gain [Arg1] {Crimson Frenzy}. If this Exalt triggered {Devour}, the Effect is doubled.",
+  "descriptionTemplate": "After a {Caro} Awakener Unleashes Exalt, {Ultra} Awakeners gain [Arg1] {Crimson Frenzy}. If this Exalt triggered {Devour}, the effect is doubled.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,7 +33,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "After a {Caro} Awakener Unleashes Exalt, {Ultra} Awakeners gain [Arg1] {Crimson Frenzy}. If this Exalt triggered {Devour}, the Effect is doubled.",
+      "descriptionTemplate": "After a {Caro} Awakener Unleashes Exalt, {Ultra} Awakeners gain [Arg1] {Crimson Frenzy}. If this Exalt triggered {Devour}, the effect is doubled.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -55,7 +55,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "After a {Caro} Awakener Unleashes Exalt, {Ultra} Awakeners gain [Arg1] {Crimson Frenzy}. If this Exalt triggered {Devour}, the Effect is doubled.",
+      "descriptionTemplate": "After a {Caro} Awakener Unleashes Exalt, {Ultra} Awakeners gain [Arg1] {Crimson Frenzy}. If this Exalt triggered {Devour}, the effect is doubled.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

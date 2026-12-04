@@ -10,7 +10,7 @@
   "derivedFromId": "derived.global.cocoon-of-revival",
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Restore 30% Max HP. Become {Vulnerable} for 1 turn.",
+  "descriptionTemplate": "Restore 30% Max HP. Self becomes {Vulnerable} for 1 turn.",
   "descriptionArgs": {},
   "cardKeywords": []
 }

@@ -23,7 +23,7 @@
       "value": "3"
     }
   },
-  "lore": "\"It changed history.\"",
+  "lore": "\"It rewrote the bloody course of history.\"",
   "variants": [
     {
       "id": "relic-variant-0204",
@@ -40,7 +40,7 @@
           "value": "3"
         }
       },
-      "lore": "\"It changed history.\"",
+      "lore": "\"It rewrote the bloody course of history.\"",
       "setMemberships": [
         {
           "setId": "relic-set-blood-sacrifice",
@@ -62,7 +62,7 @@
           "value": "6"
         }
       },
-      "lore": "\"It changed history.\"",
+      "lore": "\"It rewrote the bloody course of history.\"",
       "setMemberships": [
         {
           "setId": "relic-set-blood-sacrifice",
@@ -80,7 +80,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "When the last 1 Arithmetica is depleted, gain 2 Arithmetica. Triggers up to twice per turn.",
       "descriptionArgs": {},
-      "lore": "\"It changed history.\""
+      "lore": "\"It rewrote the bloody course of history.\""
     }
   ]
 }

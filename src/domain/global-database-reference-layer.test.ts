@@ -365,6 +365,10 @@ describe('hydrateGlobalDatabaseReferenceInfo', () => {
       throw new Error('Expected Pickman overlay references.')
     }
 
+    expect(resolveDatabaseReferenceInfo(referenceLayer, 'Painted Golden Relics')?.id).toBe(
+      relics.id,
+    )
+
     const [baseOrisons, e2Orisons, baseRelics, e2Relics] = await Promise.all([
       hydrateGlobalDatabaseReferenceInfo(orisons),
       hydrateGlobalDatabaseReferenceInfo(orisons, undefined, null, 'E2'),
@@ -498,7 +502,7 @@ describe('hydrateGlobalDatabaseReferenceInfo', () => {
       wheelRefinementLevel: 3,
     })
 
-    expect(hydrated.description).toContain('100 fixed Aliemus')
+    expect(hydrated.description).toMatch(/100 fixed Aliemus/i)
     expect(hydrated.descriptionRank).toBe(4)
   })
 

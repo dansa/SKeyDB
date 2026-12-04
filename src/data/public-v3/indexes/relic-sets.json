@@ -114,7 +114,7 @@
       ]
     },
     "relic-set-dominion-damage": {
-      "name": "Dominion",
+      "name": "Supremacy",
       "sortOrder": 2,
       "bonuses": [
         {
@@ -127,8 +127,7 @@
           "descriptionTemplate": "DMG Amplification +100%.",
           "descriptionArgs": {}
         }
-      ],
-      "qualifier": "DMG Amplification"
+      ]
     },
     "relic-set-dominion-rouse": {
       "name": "Dominion",
@@ -144,8 +143,7 @@
           "descriptionTemplate": "The first 3 {Gnosis Rouse} uses each battle grant the corresponding Awakener's next Exalt this turn {Ascension}.",
           "descriptionArgs": {}
         }
-      ],
-      "qualifier": "Rouse"
+      ]
     },
     "relic-set-execution": {
       "name": "Execution",
@@ -180,7 +178,7 @@
       ]
     },
     "relic-set-insight": {
-      "name": "Insight",
+      "name": "Discernment",
       "sortOrder": 7,
       "bonuses": [
         {

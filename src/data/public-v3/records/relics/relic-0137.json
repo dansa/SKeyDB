@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "A hint of fresh crimson seeps through.",
+  "lore": "A faint trace of fresh crimson seeps through.",
   "variants": [
     {
       "id": "relic-variant-0192",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "A hint of fresh crimson seeps through.",
+      "lore": "A faint trace of fresh crimson seeps through.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-damage",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "A hint of fresh crimson seeps through.",
+      "lore": "A faint trace of fresh crimson seeps through.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-damage",
@@ -97,7 +97,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "A hint of fresh crimson seeps through."
+      "lore": "A faint trace of fresh crimson seeps through."
     }
   ]
 }

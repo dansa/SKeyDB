@@ -40,7 +40,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "The withered corpse let out a screech.",
+  "lore": "The withered corpse let out a piercing shriek.",
   "variants": [
     {
       "id": "relic-variant-0384",
@@ -74,7 +74,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The withered corpse let out a screech.",
+      "lore": "The withered corpse let out a piercing shriek.",
       "setMemberships": [
         {
           "setId": "relic-set-execution",
@@ -106,7 +106,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The withered corpse let out a screech."
+      "lore": "The withered corpse let out a piercing shriek."
     },
     {
       "id": "relic-variant-0383",

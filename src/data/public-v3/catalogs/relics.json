@@ -6217,7 +6217,7 @@
     {
       "kind": "relic",
       "id": "relic-0233",
-      "name": "Pallid Egg",
+      "name": "Pale Ovum",
       "route": {
         "slug": "pallid-egg",
         "canonicalPath": "/database/relics/pallid-egg"
@@ -6230,7 +6230,7 @@
       "categories": ["EVENT"],
       "variantCount": 1,
       "defaultVariantId": "relic-variant-0392",
-      "aliases": [],
+      "aliases": ["Pallid Egg"],
       "variantTiers": ["Special"],
       "variantCategoryTiers": [
         {

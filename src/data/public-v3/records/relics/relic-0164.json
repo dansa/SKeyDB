@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "It's probably just ordinary agate patterns. Perhaps.",
+  "lore": "Merely ordinary agate striations, most likely. Or perhaps... not.",
   "variants": [
     {
       "id": "relic-variant-0236",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It's probably just ordinary agate patterns. Perhaps.",
+      "lore": "Merely ordinary agate striations, most likely. Or perhaps... not.",
       "setMemberships": [
         {
           "setId": "relic-set-execution",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It's probably just ordinary agate patterns. Perhaps.",
+      "lore": "Merely ordinary agate striations, most likely. Or perhaps... not.",
       "setMemberships": [
         {
           "setId": "relic-set-execution",
@@ -97,7 +97,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It's probably just ordinary agate patterns. Perhaps."
+      "lore": "Merely ordinary agate striations, most likely. Or perhaps... not."
     },
     {
       "id": "relic-variant-0238",
@@ -117,7 +117,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It's probably just ordinary agate patterns. Perhaps."
+      "lore": "Merely ordinary agate striations, most likely. Or perhaps... not."
     },
     {
       "id": "relic-variant-0239",
@@ -136,7 +136,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It's probably just ordinary agate patterns. Perhaps."
+      "lore": "Merely ordinary agate striations, most likely. Or perhaps... not."
     }
   ]
 }

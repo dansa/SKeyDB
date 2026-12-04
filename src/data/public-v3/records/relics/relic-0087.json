@@ -33,7 +33,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "Healthy eating starts with you and me.",
+  "lore": "A wholesome meal begins with oneself... and one's neighbor.",
   "variants": [
     {
       "id": "relic-variant-0110",
@@ -60,7 +60,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Healthy eating starts with you and me."
+      "lore": "A wholesome meal begins with oneself... and one's neighbor."
     }
   ]
 }

@@ -33,7 +33,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "Logic is like a cocktail; too much of it diminishes its benefits.",
+  "lore": "Logic is much like a heady cocktail; indulged to excess, its virtues turn to poison.",
   "variants": [
     {
       "id": "relic-variant-0342",
@@ -60,7 +60,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Logic is like a cocktail; too much of it diminishes its benefits."
+      "lore": "Logic is much like a heady cocktail; indulged to excess, its virtues turn to poison."
     }
   ]
 }

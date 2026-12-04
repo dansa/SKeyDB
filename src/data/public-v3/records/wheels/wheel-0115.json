@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0040",
   "ownerAwakenerName": "Pickman",
   "lineupToken": "yr",
-  "descriptionTemplate": "{Team Unique}: After the wielder unleashes Exalt, they gain 1 stack of {Collaboration}. The next Exalt of other Awakeners this turn can consume {Collaboration}, increasing its Crit. Rate by [StateArg1]%, and the Awakener consuming {Collaboration} gains Aliemus equal to [StateArg1]% the wielder's Aliemus Regen. If equipped by Pickman, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Dark Side of the Canvas\".",
+  "descriptionTemplate": "{Team Unique}: After the wielder unleashes Exalt, they gain 1 stack of {Collaboration}. The next Exalt of other Awakeners this turn can consume {Collaboration}, increasing its Crit. Rate by [StateArg1]%, and the Awakener consuming {Collaboration} gains Aliemus equal to [StateArg1]% the wielder's Aliemus Regen. If equipped by Pickman, Affinity gained from successful investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Dark Side of the Canvas\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

@@ -23,7 +23,7 @@
       "value": "500"
     }
   },
-  "lore": "An offering once presented.",
+  "lore": "A solemn offering once presented to forgotten gods.",
   "variants": [
     {
       "id": "relic-variant-0429",
@@ -40,7 +40,7 @@
           "value": "500"
         }
       },
-      "lore": "An offering once presented.",
+      "lore": "A solemn offering once presented to forgotten gods.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -62,7 +62,7 @@
           "value": "1000"
         }
       },
-      "lore": "An offering once presented.",
+      "lore": "A solemn offering once presented to forgotten gods.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -80,7 +80,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "At the start of turn 3, increase the Crit. Rate in this battle by 15%, and add 1 {derived:Echoes of the Past} to your hand.",
       "descriptionArgs": {},
-      "lore": "An offering once presented."
+      "lore": "A solemn offering once presented to forgotten gods."
     }
   ]
 }

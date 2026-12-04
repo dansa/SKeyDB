@@ -24,7 +24,7 @@
       "suffix": "%"
     }
   },
-  "lore": "Someone once discovered the truth through it.",
+  "lore": "Through its lens, an inquisitive soul once uncovered the terrible truth.",
   "variants": [
     {
       "id": "relic-variant-0532",
@@ -42,7 +42,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Someone once discovered the truth through it.",
+      "lore": "Through its lens, an inquisitive soul once uncovered the terrible truth.",
       "setMemberships": [
         {
           "setId": "relic-set-apoptosis",
@@ -65,7 +65,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Someone once discovered the truth through it.",
+      "lore": "Through its lens, an inquisitive soul once uncovered the terrible truth.",
       "setMemberships": [
         {
           "setId": "relic-set-apoptosis",
@@ -83,7 +83,7 @@
       "rarity": "N",
       "descriptionTemplate": "Your every {ordinal:5th} Active or {Tentacle DMG} always deals a Critical Hit.",
       "descriptionArgs": {},
-      "lore": "Someone once discovered the truth through it."
+      "lore": "Through its lens, an inquisitive soul once uncovered the terrible truth."
     }
   ]
 }

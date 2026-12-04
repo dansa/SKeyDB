@@ -24,7 +24,7 @@
       "suffix": "%"
     }
   },
-  "lore": "What you think and see are all illusions.",
+  "lore": "All that you perceive and comprehend is nothing more than illusion.",
   "variants": [
     {
       "id": "relic-variant-0310",
@@ -42,7 +42,7 @@
           "suffix": "%"
         }
       },
-      "lore": "What you think and see are all illusions.",
+      "lore": "All that you perceive and comprehend is nothing more than illusion.",
       "setMemberships": [
         {
           "setId": "relic-set-apoptosis",
@@ -65,7 +65,7 @@
           "suffix": "%"
         }
       },
-      "lore": "What you think and see are all illusions.",
+      "lore": "All that you perceive and comprehend is nothing more than illusion.",
       "setMemberships": [
         {
           "setId": "relic-set-apoptosis",
@@ -83,7 +83,7 @@
       "rarity": "N",
       "descriptionTemplate": "Realm Mastery +50. When picked up, choose a Relic and change it to a random one.",
       "descriptionArgs": {},
-      "lore": "What you think and see are all illusions."
+      "lore": "All that you perceive and comprehend is nothing more than illusion."
     }
   ]
 }

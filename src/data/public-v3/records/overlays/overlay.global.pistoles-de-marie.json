@@ -9,6 +9,6 @@
   },
   "overlayType": "mechanic",
   "aliases": [],
-  "descriptionTemplate": "May gain or lose Aliemus, HP, Keyflare, Arithmetica, and Card Draws. May also gain {STR} or reduce {STR▼}.",
+  "descriptionTemplate": "May gain or lose Aliemus, HP, Keyflare, Arithmetica, and card Draws. May also gain {STR} or reduce {STR▼}.",
   "descriptionArgs": {}
 }

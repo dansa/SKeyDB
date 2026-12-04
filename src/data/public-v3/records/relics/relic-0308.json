@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "When you play a card with an Arithmetica Cost of 3 or more, draw 1 card and gain 1 Arithmetica.",
   "descriptionArgs": {},
-  "lore": "No one remembers her beauty anymore.",
+  "lore": "No one among the living recalls the radiant beauty she once possessed.",
   "variants": [
     {
       "id": "relic-variant-0557",
@@ -30,7 +30,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "When you play a card with an Arithmetica Cost of 3 or more, draw 1 card and gain 1 Arithmetica.",
       "descriptionArgs": {},
-      "lore": "No one remembers her beauty anymore."
+      "lore": "No one among the living recalls the radiant beauty she once possessed."
     }
   ]
 }

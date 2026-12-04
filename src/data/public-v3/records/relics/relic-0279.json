@@ -24,7 +24,7 @@
       "suffix": "%"
     }
   },
-  "lore": "Dreams are the stars and the sea!",
+  "lore": "Dreams encompass both the distant stars and the fathomless deep.",
   "variants": [
     {
       "id": "relic-variant-0492",
@@ -42,7 +42,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Dreams are the stars and the sea!",
+      "lore": "Dreams encompass both the distant stars and the fathomless deep.",
       "setMemberships": [
         {
           "setId": "relic-set-aequor",
@@ -65,7 +65,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Dreams are the stars and the sea!",
+      "lore": "Dreams encompass both the distant stars and the fathomless deep.",
       "setMemberships": [
         {
           "setId": "relic-set-aequor",
@@ -83,7 +83,7 @@
       "rarity": "N",
       "descriptionTemplate": "Gain 3 Temporary Tentacles every 3 turns.",
       "descriptionArgs": {},
-      "lore": "Dreams are the stars and the sea!"
+      "lore": "Dreams encompass both the distant stars and the fathomless deep."
     }
   ]
 }

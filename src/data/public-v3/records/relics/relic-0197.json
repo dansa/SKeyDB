@@ -23,7 +23,7 @@
       "value": "1"
     }
   },
-  "lore": "The Lord of Eternal Slumber awaits you in your dreams.",
+  "lore": "The Lord of Eternal Slumber awaits you within your dreams.",
   "variants": [
     {
       "id": "relic-variant-0321",
@@ -40,7 +40,7 @@
           "value": "1"
         }
       },
-      "lore": "The Lord of Eternal Slumber awaits you in your dreams.",
+      "lore": "The Lord of Eternal Slumber awaits you within your dreams.",
       "setMemberships": [
         {
           "setId": "relic-set-aequor",
@@ -62,7 +62,7 @@
           "value": "2"
         }
       },
-      "lore": "The Lord of Eternal Slumber awaits you in your dreams.",
+      "lore": "The Lord of Eternal Slumber awaits you within your dreams.",
       "setMemberships": [
         {
           "setId": "relic-set-aequor",
@@ -88,7 +88,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The Lord of Eternal Slumber awaits you in your dreams."
+      "lore": "The Lord of Eternal Slumber awaits you within your dreams."
     }
   ]
 }

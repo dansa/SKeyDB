@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "After releasing Exalt 4 times, reduce Arithmetica Cost for all cards in hand by 1.",
   "descriptionArgs": {},
-  "lore": "\"After boarding, please first locate the nearest emergency exit to your cabin.\"",
+  "lore": "\"Upon boarding, passengers are advised to locate the nearest emergency exit to their cabin.\"",
   "variants": [
     {
       "id": "relic-variant-0563",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "After releasing Exalt 4 times, reduce Arithmetica Cost for all cards in hand by 1.",
       "descriptionArgs": {},
-      "lore": "\"After boarding, please first locate the nearest emergency exit to your cabin.\""
+      "lore": "\"Upon boarding, passengers are advised to locate the nearest emergency exit to their cabin.\""
     }
   ]
 }

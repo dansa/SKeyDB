@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "When picked up, choose a Command Card to grant {Innate}, {Retain}, and \"Draw 1 card after being played\".",
   "descriptionArgs": {},
-  "lore": "Shh, this is a secret deal between you and me.",
+  "lore": "\"Shh... this bargain remains a secret between you and me.\"",
   "variants": [
     {
       "id": "relic-variant-0219",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "When picked up, choose a Command Card to grant {Innate}, {Retain}, and \"Draw 1 card after being played\".",
       "descriptionArgs": {},
-      "lore": "Shh, this is a secret deal between you and me."
+      "lore": "\"Shh... this bargain remains a secret between you and me.\""
     }
   ]
 }

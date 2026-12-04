@@ -33,7 +33,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "\"Wear it, and you're a member of the Londinium Chamber of Commerce.\"",
+  "lore": "\"Don this, and you are christened a member of the Londinium Chamber of Commerce.\"",
   "variants": [
     {
       "id": "relic-variant-0576",
@@ -60,7 +60,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "\"Wear it, and you're a member of the Londinium Chamber of Commerce.\""
+      "lore": "\"Don this, and you are christened a member of the Londinium Chamber of Commerce.\""
     }
   ]
 }

@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0057",
   "ownerAwakenerName": "Saya",
   "lineupToken": "yR",
-  "descriptionTemplate": "{Team Unique}: {Furnace Charge}: the wielder gains Aliemus equal to [StateArg1]% of Base Aliemus. If equipped by Saya, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Inverted Rebirth\".",
+  "descriptionTemplate": "{Team Unique}: {Furnace Charge}: the wielder gains Aliemus equal to [StateArg1]% of Base Aliemus. If equipped by Saya, Affinity gained from successful investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Inverted Rebirth\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

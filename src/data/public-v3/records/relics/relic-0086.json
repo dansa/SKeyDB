@@ -28,7 +28,7 @@
       "value": "100"
     }
   },
-  "lore": "The wonders of the universe.",
+  "lore": "The fathomless splendors of the cosmos.",
   "variants": [
     {
       "id": "relic-variant-0108",
@@ -50,7 +50,7 @@
           "value": "100"
         }
       },
-      "lore": "The wonders of the universe.",
+      "lore": "The fathomless splendors of the cosmos.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -77,7 +77,7 @@
           "value": "200"
         }
       },
-      "lore": "The wonders of the universe.",
+      "lore": "The fathomless splendors of the cosmos.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-rouse",
@@ -95,7 +95,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "Crit. Rate +15%. If HP is below 25% at the start of a turn, Crit. Rate further +30% for that turn.",
       "descriptionArgs": {},
-      "lore": "The wonders of the universe."
+      "lore": "The fathomless splendors of the cosmos."
     }
   ]
 }

@@ -29,7 +29,7 @@
       "suffix": "%"
     }
   },
-  "lore": "A dagger with a curved blade, commonly used in sacrificial rituals.",
+  "lore": "A curved ritual dagger, long accustomed to sacrificial slaughter.",
   "variants": [
     {
       "id": "relic-variant-0440",
@@ -52,7 +52,7 @@
           "suffix": "%"
         }
       },
-      "lore": "A dagger with a curved blade, commonly used in sacrificial rituals.",
+      "lore": "A curved ritual dagger, long accustomed to sacrificial slaughter.",
       "setMemberships": [
         {
           "setId": "relic-set-insight",
@@ -80,7 +80,7 @@
           "suffix": "%"
         }
       },
-      "lore": "A dagger with a curved blade, commonly used in sacrificial rituals.",
+      "lore": "A curved ritual dagger, long accustomed to sacrificial slaughter.",
       "setMemberships": [
         {
           "setId": "relic-set-insight",
@@ -106,7 +106,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "A dagger with a curved blade, commonly used in sacrificial rituals."
+      "lore": "A curved ritual dagger, long accustomed to sacrificial slaughter."
     }
   ]
 }

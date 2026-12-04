@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "At the end of each turn, when playing the first Command Card with the corresponding Awakener, gain 20 Aliemus. If also possessing the Relic {Devoted Heart}, other Awakeners also gain 5 Aliemus.",
   "descriptionArgs": {},
-  "lore": "\"I'll give you anything, whatever you want, please let him go.\"",
+  "lore": "\"I shall give you anything—whatever you desire—if only you will let him go.\"",
   "variants": [
     {
       "id": "relic-variant-0357",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "At the end of each turn, when playing the first Command Card with the corresponding Awakener, gain 20 Aliemus. If also possessing the Relic {Devoted Heart}, other Awakeners also gain 5 Aliemus.",
       "descriptionArgs": {},
-      "lore": "\"I'll give you anything, whatever you want, please let him go.\""
+      "lore": "\"I shall give you anything—whatever you desire—if only you will let him go.\""
     }
   ]
 }

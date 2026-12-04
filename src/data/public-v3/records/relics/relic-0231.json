@@ -30,7 +30,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "It is not a demon, but It indeed conveys whispers from beyond the mortal realm.",
+  "lore": "Though no demon, It nonetheless conveys whispers from far beyond the mortal realm.",
   "variants": [
     {
       "id": "relic-variant-0387",
@@ -54,7 +54,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It is not a demon, but It indeed conveys whispers from beyond the mortal realm.",
+      "lore": "Though no demon, It nonetheless conveys whispers from far beyond the mortal realm.",
       "setMemberships": [
         {
           "setId": "relic-set-corrosion",
@@ -83,7 +83,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It is not a demon, but It indeed conveys whispers from beyond the mortal realm.",
+      "lore": "Though no demon, It nonetheless conveys whispers from far beyond the mortal realm.",
       "setMemberships": [
         {
           "setId": "relic-set-corrosion",
@@ -101,7 +101,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "Each time you release an Exalt, gain 1 {Toxic Infusion}. If you have 3 {Toxic Infusion} in your hand, synthesize into a {Toxic Outbreak} that triggers {Poison}.",
       "descriptionArgs": {},
-      "lore": "It is not a demon, but It indeed conveys whispers from beyond the mortal realm."
+      "lore": "Though no demon, It nonetheless conveys whispers from far beyond the mortal realm."
     }
   ]
 }

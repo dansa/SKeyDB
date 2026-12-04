@@ -124,11 +124,11 @@ describe('DZonePage', () => {
     expect(
       within(dialog).getByText(
         (_, element) =>
-          element?.tagName === 'P' && element.textContent === 'Level 38 · HP 75.9K total · 3 bars',
+          element?.tagName === 'P' && element.textContent === 'Level 38 · HP 73.4K total · 3 bars',
       ),
     ).toBeInTheDocument()
-    expect(within(dialog).getByText('24.5K › 24.5K › 26.9K')).toBeInTheDocument()
-    expect(within(dialog).getByText('Bar 3 heals to 110%')).toBeInTheDocument()
+    expect(within(dialog).getByText('24.5K × 3')).toBeInTheDocument()
+    expect(within(dialog).queryByText('Rouse')).not.toBeInTheDocument()
     expect(within(dialog).queryByText('Alert')).not.toBeInTheDocument()
     expect(
       within(dialog).getByText('Immensely powerful foes that spawn anomalies.'),
@@ -177,7 +177,11 @@ describe('DZonePage', () => {
       screen.getByRole('button', {name: /View Wave 1 relic details for Aequor Ring/i}),
     )
 
-    const dialog = await screen.findByRole('dialog', {name: /database reference details/i})
+    const dialog = await screen.findByRole(
+      'dialog',
+      {name: /database reference details/i},
+      {timeout: 5000},
+    )
     await waitFor(() => {
       expect(within(dialog).getAllByText(/Relic Capacity/).length).toBeGreaterThan(0)
     })

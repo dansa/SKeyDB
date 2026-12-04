@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0008",
   "ownerAwakenerName": "Castor",
   "lineupToken": "yo",
-  "descriptionTemplate": "{Team Unique}: The wielder's Shield Generation +[StateArg1]%. At turn end, gain Shield equal to [StateArg2]% of the wielder's DEF, which +2% of the wielder's DEF per turn. If equipped by Castor, Affinity gained from investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Mirrored Prisoner\".",
+  "descriptionTemplate": "{Team Unique}: The wielder's Shield Generation +[StateArg1]%. At turn end, gain Shield equal to [StateArg2]% of the wielder's DEF, which +2% of the wielder's DEF per turn. If equipped by Castor, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Mirrored Prisoner\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

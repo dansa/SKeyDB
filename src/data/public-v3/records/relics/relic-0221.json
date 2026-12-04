@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "They have been stained with countless blood, tears, and mold.",
+  "lore": "They are steeped in rivers of blood, bitter tears, and encroaching mold.",
   "variants": [
     {
       "id": "relic-variant-0361",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "They have been stained with countless blood, tears, and mold."
+      "lore": "They are steeped in rivers of blood, bitter tears, and encroaching mold."
     }
   ]
 }

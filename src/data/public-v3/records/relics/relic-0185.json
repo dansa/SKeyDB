@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "\"Oops, the pocket watch has stopped.\"",
+  "lore": "\"Alas... the pocket watch has ceased to tick.\"",
   "variants": [
     {
       "id": "relic-variant-0292",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "\"Oops, the pocket watch has stopped.\"",
+      "lore": "\"Alas... the pocket watch has ceased to tick.\"",
       "setMemberships": [
         {
           "setId": "relic-set-ultra",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "\"Oops, the pocket watch has stopped.\"",
+      "lore": "\"Alas... the pocket watch has ceased to tick.\"",
       "setMemberships": [
         {
           "setId": "relic-set-ultra",
@@ -89,7 +89,7 @@
       "rarity": "N",
       "descriptionTemplate": "Enter the {Ultra Round} to remove {Weakness} and {Fragile} state from self, and inflict {Weakness} and {Vulnerable} state to all enemies for 3 turns. This turn, all Awakener Final DMG +15%.",
       "descriptionArgs": {},
-      "lore": "\"Oops, the pocket watch has stopped.\""
+      "lore": "\"Alas... the pocket watch has ceased to tick.\""
     }
   ]
 }

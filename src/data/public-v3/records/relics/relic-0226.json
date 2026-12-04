@@ -22,7 +22,7 @@
       "value": "500"
     }
   },
-  "lore": "Watch out, indulgent deep sleep will devour everything without you noticing.",
+  "lore": "Beware: surrendering to deep slumber will devour everything before you take notice.",
   "variants": [
     {
       "id": "relic-variant-0377",
@@ -38,7 +38,7 @@
           "value": "500"
         }
       },
-      "lore": "Watch out, indulgent deep sleep will devour everything without you noticing.",
+      "lore": "Beware: surrendering to deep slumber will devour everything before you take notice.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -55,7 +55,7 @@
       "category": "FADED_LEGACY",
       "descriptionTemplate": "All Awakeners gain 10 Aliemus at turn start. Reduce Max HP by 30% upon pickup.",
       "descriptionArgs": {},
-      "lore": "Watch out, indulgent deep sleep will devour everything without you noticing."
+      "lore": "Beware: surrendering to deep slumber will devour everything before you take notice."
     },
     {
       "id": "relic-variant-0376",

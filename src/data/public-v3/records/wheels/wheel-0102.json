@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0034",
   "ownerAwakenerName": "Murphy",
   "lineupToken": "x4",
-  "descriptionTemplate": "{Team Unique}: The wielder's Shield Generation +[StateArg1]%. After unleashing Posse, all Awakeners gain [StateArg2]% Temporary Crit. Rate and Crit. DMG, but incur a {Sacrifice} of 3% of Max HP. If the current Realm is {Aequor}, unleashing Posse also increases {Tentacle DMG} by [StateArg3]% of the wielder's ATK. If equipped by Murphy, Affinity gained from investigations increases by [StateArg4]%. This Affinity bonus doubles during \"The Stars Are Right\".",
+  "descriptionTemplate": "{Team Unique}: The wielder's Shield Generation +[StateArg1]%. After unleashing Posse, all Awakeners gain [StateArg2]% Temporary Crit. Rate and Crit. DMG, but incur a {Sacrifice} of 3% of Max HP. If the current Realm is {Aequor}, unleashing Posse also increases {Tentacle DMG} by [StateArg3]% of the wielder's ATK. If equipped by Murphy, Affinity gained from successful investigations increases by [StateArg4]%. This Affinity bonus doubles during \"The Stars Are Right\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

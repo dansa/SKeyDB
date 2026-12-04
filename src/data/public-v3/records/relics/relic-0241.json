@@ -33,7 +33,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "It grants your wish.",
+  "lore": "It shall grant your deepest wish.",
   "variants": [
     {
       "id": "relic-variant-0410",
@@ -60,7 +60,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It grants your wish.",
+      "lore": "It shall grant your deepest wish.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -92,7 +92,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It grants your wish.",
+      "lore": "It shall grant your deepest wish.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -110,7 +110,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "Draw 1 card at the start of your turn, and you may choose to keep 1 card in your hand at the end of your turn.",
       "descriptionArgs": {},
-      "lore": "It grants your wish."
+      "lore": "It shall grant your deepest wish."
     }
   ]
 }

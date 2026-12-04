@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0055",
   "ownerAwakenerName": "Vortice",
   "lineupToken": "yU",
-  "descriptionTemplate": "{Team Unique}: {Raging Waves Charge}: gain Temporary Realm Mastery equal to [StateArg1]% of your current Realm Mastery. This {Raging Waves} activation also benefits from the increase. If equipped by Vortice, investigation Affinity gain increases by [StateArg2]%. This Affinity bonus doubles during \"Call of the Moskstraumen\".",
+  "descriptionTemplate": "{Team Unique}: {Raging Waves Charge}: gain Temporary Realm Mastery equal to [StateArg1]% of your current Realm Mastery. This {Raging Waves} activation also benefits from the increase. If equipped by Vortice, Affinity gained from successful investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Call of the Moskstraumen\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

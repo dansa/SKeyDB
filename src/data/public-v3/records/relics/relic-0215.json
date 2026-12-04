@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "Crit. Rate increased by 15%. Each card played increases Temporary Crit. Rate by 5%.",
   "descriptionArgs": {},
-  "lore": "\"What did you see within?\"",
+  "lore": "\"What did you behold within?\"",
   "variants": [
     {
       "id": "relic-variant-0349",
@@ -30,7 +30,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "Crit. Rate increased by 15%. Each card played increases Temporary Crit. Rate by 5%.",
       "descriptionArgs": {},
-      "lore": "\"What did you see within?\""
+      "lore": "\"What did you behold within?\""
     }
   ]
 }

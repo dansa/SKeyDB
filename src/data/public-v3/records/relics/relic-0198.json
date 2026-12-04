@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "A must-have for explorers. Relying on it too much will make it a part of you.",
+  "lore": "An essential relic for explorers. Depend upon it too deeply, however, and it will become a part of your very flesh.",
   "variants": [
     {
       "id": "relic-variant-0323",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "A must-have for explorers. Relying on it too much will make it a part of you."
+      "lore": "An essential relic for explorers. Depend upon it too deeply, however, and it will become a part of your very flesh."
     }
   ]
 }

@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "Carrying memories and sorrow, moving toward the unknown.",
+  "lore": "Laden with sorrowful memories, it drifts steadily toward the unknown.",
   "variants": [
     {
       "id": "relic-variant-0200",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Carrying memories and sorrow, moving toward the unknown.",
+      "lore": "Laden with sorrowful memories, it drifts steadily toward the unknown.",
       "setMemberships": [
         {
           "setId": "relic-set-insight",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Carrying memories and sorrow, moving toward the unknown.",
+      "lore": "Laden with sorrowful memories, it drifts steadily toward the unknown.",
       "setMemberships": [
         {
           "setId": "relic-set-insight",
@@ -97,7 +97,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Carrying memories and sorrow, moving toward the unknown."
+      "lore": "Laden with sorrowful memories, it drifts steadily toward the unknown."
     }
   ]
 }

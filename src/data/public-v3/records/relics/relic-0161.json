@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "The blurry photo carries a blurry Memory, or perhaps—it's the incompleteness of Memory that leads to the photo's fading.",
+  "lore": "The blurred photograph harbors a faded Memory—or perhaps it is the decay of Memory itself that causes the portrait to fade.",
   "variants": [
     {
       "id": "relic-variant-0232",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The blurry photo carries a blurry Memory, or perhaps—it's the incompleteness of Memory that leads to the photo's fading."
+      "lore": "The blurred photograph harbors a faded Memory—or perhaps it is the decay of Memory itself that causes the portrait to fade."
     },
     {
       "id": "relic-variant-0233",
@@ -66,7 +66,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The blurry photo carries a blurry Memory, or perhaps—it's the incompleteness of Memory that leads to the photo's fading."
+      "lore": "The blurred photograph harbors a faded Memory—or perhaps it is the decay of Memory itself that causes the portrait to fade."
     }
   ]
 }

@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0621",
   "rarity": "N",
   "aliases": ["Causality+"],
-  "descriptionTemplate": "After an {Ultra} Awakener's Command Card triggers {overlay:Dimension Shuttle}, the next 1 Command Card played by a {Caro} Awakener this turn takes Effect [Arg1] {plural:[Arg1]|additional time|additional times}. Cooldown: [Arg2] {plural:[Arg2]|turn|turns}.",
+  "descriptionTemplate": "After an {Ultra} Awakener's Command Card triggers {overlay:Dimension Shuttle}, the next 1 Command Card played by a {Caro} Awakener this turn takes effect [Arg1] {plural:[Arg1]|additional time|additional times}. Cooldown: [Arg2] {plural:[Arg2]|turn|turns}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -37,7 +37,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "After an {Ultra} Awakener's Command Card triggers {overlay:Dimension Shuttle}, the next 1 Command Card played by a {Caro} Awakener this turn takes Effect [Arg1] {plural:[Arg1]|additional time|additional times}. Cooldown: [Arg2] {plural:[Arg2]|turn|turns}.",
+      "descriptionTemplate": "After an {Ultra} Awakener's Command Card triggers {overlay:Dimension Shuttle}, the next 1 Command Card played by a {Caro} Awakener this turn takes effect [Arg1] {plural:[Arg1]|additional time|additional times}. Cooldown: [Arg2] {plural:[Arg2]|turn|turns}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -63,7 +63,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "After an {Ultra} Awakener's Command Card triggers {overlay:Dimension Shuttle}, the next 1 Command Card played by a {Caro} Awakener this turn takes Effect [Arg1] {plural:[Arg1]|additional time|additional times}. Cooldown: [Arg2] {plural:[Arg2]|turn|turns}.",
+      "descriptionTemplate": "After an {Ultra} Awakener's Command Card triggers {overlay:Dimension Shuttle}, the next 1 Command Card played by a {Caro} Awakener this turn takes effect [Arg1] {plural:[Arg1]|additional time|additional times}. Cooldown: [Arg2] {plural:[Arg2]|turn|turns}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

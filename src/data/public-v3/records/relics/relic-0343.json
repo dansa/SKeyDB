@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0609",
   "rarity": "N",
   "aliases": ["Engine Room Telegraph+"],
-  "descriptionTemplate": "After playing {Ultra} Awakener Command Cards for the first 3 times each turn, add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to all {Aequor} Awakener Command Cards in your Hand. If {overlay:Dimension Shuttle} is triggered, the {Singularity Beacon} gained is tripled.",
+  "descriptionTemplate": "After playing {Ultra} Awakener Command Cards for the first 3 times each turn, add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to all {Aequor} Awakener Command Cards in your hand. If {overlay:Dimension Shuttle} is triggered, the {Singularity Beacon} gained is tripled.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,7 +33,7 @@
       "tier": "Silver",
       "category": "ASTRAL_REIGN",
       "rarity": "N",
-      "descriptionTemplate": "After playing {Ultra} Awakener Command Cards for the first 3 times each turn, add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to all {Aequor} Awakener Command Cards in your Hand. If {overlay:Dimension Shuttle} is triggered, the {Singularity Beacon} gained is tripled.",
+      "descriptionTemplate": "After playing {Ultra} Awakener Command Cards for the first 3 times each turn, add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to all {Aequor} Awakener Command Cards in your hand. If {overlay:Dimension Shuttle} is triggered, the {Singularity Beacon} gained is tripled.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -55,7 +55,7 @@
       "variantType": "STANDARD",
       "tier": "Gold",
       "category": "ASTRAL_REIGN",
-      "descriptionTemplate": "After playing {Ultra} Awakener Command Cards for the first 3 times each turn, add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to all {Aequor} Awakener Command Cards in your Hand. If {overlay:Dimension Shuttle} is triggered, the {Singularity Beacon} gained is tripled.",
+      "descriptionTemplate": "After playing {Ultra} Awakener Command Cards for the first 3 times each turn, add [Arg1] {plural:[Arg1]|stack|stacks} of {Singularity Beacon} to all {Aequor} Awakener Command Cards in your hand. If {overlay:Dimension Shuttle} is triggered, the {Singularity Beacon} gained is tripled.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

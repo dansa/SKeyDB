@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "The end of fate.",
+  "lore": "The final terminus of fate.",
   "variants": [
     {
       "id": "relic-variant-0070",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The end of fate.",
+      "lore": "The final terminus of fate.",
       "setMemberships": [
         {
           "setId": "relic-set-corrosion",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The end of fate.",
+      "lore": "The final terminus of fate.",
       "setMemberships": [
         {
           "setId": "relic-set-corrosion",
@@ -89,7 +89,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "At turn start, the Awakener with the lowest Aliemus gains 15 Aliemus. When 2 cards are played consecutively with a lower Arithmetica Cost than the previous card, the Awakener with the lowest Aliemus gains 15 Aliemus.",
       "descriptionArgs": {},
-      "lore": "The end of fate."
+      "lore": "The final terminus of fate."
     }
   ]
 }

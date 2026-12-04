@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "Some say this is the devil's blood, but hey, give it a try!",
+  "lore": "Some whisper this is the devil's own blood—yet come, partake of a draught!",
   "variants": [
     {
       "id": "relic-variant-0288",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Some say this is the devil's blood, but hey, give it a try!"
+      "lore": "Some whisper this is the devil's own blood—yet come, partake of a draught!"
     }
   ]
 }

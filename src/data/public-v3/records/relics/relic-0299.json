@@ -30,7 +30,7 @@
       "value": "100"
     }
   },
-  "lore": "It blossomed in the lightless land.",
+  "lore": "It blossomed in a sunless, lightless land.",
   "variants": [
     {
       "id": "relic-variant-0538",
@@ -54,7 +54,7 @@
           "value": "100"
         }
       },
-      "lore": "It blossomed in the lightless land.",
+      "lore": "It blossomed in a sunless, lightless land.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -83,7 +83,7 @@
           "value": "200"
         }
       },
-      "lore": "It blossomed in the lightless land.",
+      "lore": "It blossomed in a sunless, lightless land.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -109,7 +109,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It blossomed in the lightless land."
+      "lore": "It blossomed in a sunless, lightless land."
     }
   ]
 }

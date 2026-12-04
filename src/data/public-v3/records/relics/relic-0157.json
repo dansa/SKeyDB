@@ -27,7 +27,7 @@
       "value": "5"
     }
   },
-  "lore": "A species that is difficult to identify.",
+  "lore": "A creature whose bizarre taxonomy defies identification.",
   "variants": [
     {
       "id": "relic-variant-0228",
@@ -48,7 +48,7 @@
           "value": "5"
         }
       },
-      "lore": "A species that is difficult to identify.",
+      "lore": "A creature whose bizarre taxonomy defies identification.",
       "setMemberships": [
         {
           "setId": "relic-set-dominion-damage",
@@ -65,7 +65,7 @@
       "category": "FADED_LEGACY",
       "descriptionTemplate": "Crit. Rate increased by 50%, but when the battle begins, {Fragile} self for 3 turns.",
       "descriptionArgs": {},
-      "lore": "A species that is difficult to identify."
+      "lore": "A creature whose bizarre taxonomy defies identification."
     },
     {
       "id": "relic-variant-0227",

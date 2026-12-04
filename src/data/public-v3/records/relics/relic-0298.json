@@ -23,7 +23,7 @@
       "value": "1"
     }
   },
-  "lore": "Twitching is also a form of vitality.",
+  "lore": "A convulsive twitch, too, is a lingering form of vitality.",
   "variants": [
     {
       "id": "relic-variant-0535",
@@ -40,7 +40,7 @@
           "value": "1"
         }
       },
-      "lore": "Twitching is also a form of vitality.",
+      "lore": "A convulsive twitch, too, is a lingering form of vitality.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -62,7 +62,7 @@
           "value": "2"
         }
       },
-      "lore": "Twitching is also a form of vitality.",
+      "lore": "A convulsive twitch, too, is a lingering form of vitality.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -80,7 +80,7 @@
       "rarity": "N",
       "descriptionTemplate": "Max Arithmetica increased by 1.",
       "descriptionArgs": {},
-      "lore": "Twitching is also a form of vitality."
+      "lore": "A convulsive twitch, too, is a lingering form of vitality."
     }
   ]
 }

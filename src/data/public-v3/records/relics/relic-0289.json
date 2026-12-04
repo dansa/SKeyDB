@@ -23,7 +23,7 @@
       "value": "1"
     }
   },
-  "lore": "The indication is not a direction, but rather a magnetic field.",
+  "lore": "It indicates no mere direction, but rather the uncanny distortion of a magnetic field.",
   "variants": [
     {
       "id": "relic-variant-0516",
@@ -40,7 +40,7 @@
           "value": "1"
         }
       },
-      "lore": "The indication is not a direction, but rather a magnetic field.",
+      "lore": "It indicates no mere direction, but rather the uncanny distortion of a magnetic field.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -62,7 +62,7 @@
           "value": "2"
         }
       },
-      "lore": "The indication is not a direction, but rather a magnetic field.",
+      "lore": "It indicates no mere direction, but rather the uncanny distortion of a magnetic field.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -80,7 +80,7 @@
       "rarity": "N",
       "descriptionTemplate": "Draw 1 card at turn start.",
       "descriptionArgs": {},
-      "lore": "The indication is not a direction, but rather a magnetic field."
+      "lore": "It indicates no mere direction, but rather the uncanny distortion of a magnetic field."
     }
   ]
 }

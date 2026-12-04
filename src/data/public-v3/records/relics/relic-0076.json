@@ -33,7 +33,7 @@
       "suffix": "%"
     }
   },
-  "lore": "Burn in clarity, fall into illusion.",
+  "lore": "Burn in unyielding clarity, or succumb to intoxicating illusion.",
   "variants": [
     {
       "id": "relic-variant-0087",
@@ -60,7 +60,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Burn in clarity, fall into illusion.",
+      "lore": "Burn in unyielding clarity, or succumb to intoxicating illusion.",
       "setMemberships": [
         {
           "setId": "relic-set-apoptosis",
@@ -77,7 +77,7 @@
       "category": "FADED_LEGACY",
       "descriptionTemplate": "Max Arithmetica +2. Each time the deck is reset, add 1 {Stagger} to the Draw Pile.",
       "descriptionArgs": {},
-      "lore": "Burn in clarity, fall into illusion."
+      "lore": "Burn in unyielding clarity, or succumb to intoxicating illusion."
     },
     {
       "id": "relic-variant-0086",

@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "At battle start, the current HP of Elite and Boss enemies -20%.",
   "descriptionArgs": {},
-  "lore": "Come home, my old sailor.",
+  "lore": "\"Come home to the deep, my weary sailor.\"",
   "variants": [
     {
       "id": "relic-variant-0573",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "At battle start, the current HP of Elite and Boss enemies -20%.",
       "descriptionArgs": {},
-      "lore": "Come home, my old sailor."
+      "lore": "\"Come home to the deep, my weary sailor.\""
     }
   ]
 }

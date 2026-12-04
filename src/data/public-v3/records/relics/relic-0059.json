@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "In the desolate outskirts, a phone rings in the lonely booth.\n\"Darkness... hiss... endless... hissing... darkness...\"",
+  "lore": "In the desolate outskirts, a telephone rings within the lonely booth.\n\"Darkness... hiss... endless... hissing... darkness...\"",
   "variants": [
     {
       "id": "relic-variant-0059",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "In the desolate outskirts, a phone rings in the lonely booth.\n\"Darkness... hiss... endless... hissing... darkness...\""
+      "lore": "In the desolate outskirts, a telephone rings within the lonely booth.\n\"Darkness... hiss... endless... hissing... darkness...\""
     }
   ]
 }

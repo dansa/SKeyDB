@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0052",
   "ownerAwakenerName": "Wanda",
   "lineupToken": "xN",
-  "descriptionTemplate": "{Team Unique}: The wielder's Shield Generation and {Counter} Generation +[StateArg1]%. When attacked, there is a [StateArg2]% chance for all Awakeners to gain 1 Aliemus. If equipped by Wanda, Affinity gained from investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Feast of Flames\".",
+  "descriptionTemplate": "{Team Unique}: The wielder's Shield Generation and {Counter} Generation +[StateArg1]%. When attacked, there is a [StateArg2]% chance for all Awakeners to gain 1 Aliemus. If equipped by Wanda, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Feast of Flames\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

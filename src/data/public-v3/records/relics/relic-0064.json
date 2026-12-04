@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "The flow of fate.",
+  "lore": "The inexorable flow of fate.",
   "variants": [
     {
       "id": "relic-variant-0067",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The flow of fate.",
+      "lore": "The inexorable flow of fate.",
       "setMemberships": [
         {
           "setId": "relic-set-insight",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The flow of fate.",
+      "lore": "The inexorable flow of fate.",
       "setMemberships": [
         {
           "setId": "relic-set-insight",
@@ -89,7 +89,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "Max Arithmetica +1. When 2 cards with Arithmetica Costs higher than the previous card are played in succession, gain 1 Arithmetica.",
       "descriptionArgs": {},
-      "lore": "The flow of fate."
+      "lore": "The inexorable flow of fate."
     }
   ]
 }

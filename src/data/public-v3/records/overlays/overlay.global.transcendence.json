@@ -15,12 +15,14 @@
     "DescArg1": {
       "kind": "fixed",
       "value": "50",
-      "suffix": "%"
+      "suffix": "%",
+      "omitsCombatScaling": true
     },
     "DescArg2": {
       "kind": "fixed",
       "value": "100",
-      "suffix": "%"
+      "suffix": "%",
+      "omitsCombatScaling": true
     }
   }
 }

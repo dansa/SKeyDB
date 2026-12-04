@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "No matter how you look at it, it's just ordinary.",
+  "lore": "Examine it as you will, it bears only the guise of the ordinary.",
   "variants": [
     {
       "id": "relic-variant-0081",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "No matter how you look at it, it's just ordinary."
+      "lore": "Examine it as you will, it bears only the guise of the ordinary."
     }
   ]
 }

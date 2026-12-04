@@ -23,7 +23,7 @@
       "value": "3"
     }
   },
-  "lore": "No longer symbolizes justice.",
+  "lore": "It has long ceased to symbolize justice.",
   "variants": [
     {
       "id": "relic-variant-0501",
@@ -40,7 +40,7 @@
           "value": "3"
         }
       },
-      "lore": "No longer symbolizes justice.",
+      "lore": "It has long ceased to symbolize justice.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -62,7 +62,7 @@
           "value": "6"
         }
       },
-      "lore": "No longer symbolizes justice.",
+      "lore": "It has long ceased to symbolize justice.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -80,7 +80,7 @@
       "rarity": "N",
       "descriptionTemplate": "At turn end, for each unplayed card in hand, all Awakeners gain 2 Aliemus.",
       "descriptionArgs": {},
-      "lore": "No longer symbolizes justice."
+      "lore": "It has long ceased to symbolize justice."
     }
   ]
 }

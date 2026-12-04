@@ -37,7 +37,7 @@
       "ownerAwakenerId": "awakener-0060",
       "ownerAwakenerName": "Caraboo",
       "patch": {
-        "descriptionTemplate": "Deals [Damage:Arg1] DMG. Caraboo gains [Energy:Arg2] Aliemus. Every {ordinal:7th} time a \"Strike\" or \"Defense\" is played, gains 1 stack of {Offering}, and {Discovers} [Arg4] {derived:Caraboo's Blessing} with different {Prices}, choosing 1 to add to Hand.",
+        "descriptionTemplate": "Deals [Damage:Arg1] DMG. Caraboo gains [Energy:Arg2] Aliemus. Every {ordinal:7th} time a \"Strike\" or \"Defense\" is played, gains 1 stack of {Offering}, and {Discovers} [Arg4] {derived:Caraboo's Blessing} with different {Prices}, choosing 1 to add to hand.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",
@@ -65,7 +65,7 @@
       "ownerAwakenerId": "awakener-0060",
       "ownerAwakenerName": "Caraboo",
       "patch": {
-        "descriptionTemplate": "Deals [Damage:Arg1] DMG. Caraboo gains [Energy:Arg2] Aliemus. Every {ordinal:7th} time a \"Strike\" or \"Defense\" is played, gains 1 stack of {Offering}, and {Discovers} [Arg4] {derived:Caraboo's Blessing} with different {Prices}, choosing 1 to add to Hand.",
+        "descriptionTemplate": "Deals [Damage:Arg1] DMG. Caraboo gains [Energy:Arg2] Aliemus. Every {ordinal:7th} time a \"Strike\" or \"Defense\" is played, gains 1 stack of {Offering}, and {Discovers} [Arg4] {derived:Caraboo's Blessing} with different {Prices}, choosing 1 to add to hand.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

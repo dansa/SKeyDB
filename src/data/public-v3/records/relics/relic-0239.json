@@ -30,7 +30,7 @@
       "value": "100"
     }
   },
-  "lore": "To this day, he is still deeply loved by someone.",
+  "lore": "Even to this day, he remains deeply and obsessively loved.",
   "variants": [
     {
       "id": "relic-variant-0406",
@@ -54,7 +54,7 @@
           "value": "100"
         }
       },
-      "lore": "To this day, he is still deeply loved by someone.",
+      "lore": "Even to this day, he remains deeply and obsessively loved.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -83,7 +83,7 @@
           "value": "200"
         }
       },
-      "lore": "To this day, he is still deeply loved by someone.",
+      "lore": "Even to this day, he remains deeply and obsessively loved.",
       "setMemberships": [
         {
           "setId": "relic-set-potential",
@@ -116,7 +116,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "To this day, he is still deeply loved by someone."
+      "lore": "Even to this day, he remains deeply and obsessively loved."
     }
   ]
 }

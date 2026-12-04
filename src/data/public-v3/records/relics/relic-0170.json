@@ -29,7 +29,7 @@
       "suffix": "%"
     }
   },
-  "lore": "Gradually melting away.",
+  "lore": "Slowly melting away into nothingness.",
   "variants": [
     {
       "id": "relic-variant-0254",
@@ -52,7 +52,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Gradually melting away.",
+      "lore": "Slowly melting away into nothingness.",
       "setMemberships": [
         {
           "setId": "relic-set-apoptosis",
@@ -80,7 +80,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Gradually melting away.",
+      "lore": "Slowly melting away into nothingness.",
       "setMemberships": [
         {
           "setId": "relic-set-apoptosis",
@@ -98,7 +98,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "After releasing 2 Exalts each turn, all Awakeners gain 8 Aliemus. After releasing 3 Exalts, all Awakeners gain an additional 8 Aliemus.",
       "descriptionArgs": {},
-      "lore": "Gradually melting away."
+      "lore": "Slowly melting away into nothingness."
     }
   ]
 }

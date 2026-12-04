@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "Hehehe, hehehe. It's you who owes me, right?",
+  "lore": "Hehehe... hehehe. Surely you are the one indebted to me, yes?",
   "variants": [
     {
       "id": "relic-variant-0486",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Hehehe, hehehe. It's you who owes me, right?"
+      "lore": "Hehehe... hehehe. Surely you are the one indebted to me, yes?"
     }
   ]
 }

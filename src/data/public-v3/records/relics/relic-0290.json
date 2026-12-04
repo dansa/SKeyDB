@@ -28,7 +28,7 @@
       "suffix": "%"
     }
   },
-  "lore": "It conveys countless secrets, whether spoken actively or passively.",
+  "lore": "It whispers countless secrets, whether surrendered willingly or torn from trembling lips.",
   "variants": [
     {
       "id": "relic-variant-0519",
@@ -50,7 +50,7 @@
           "suffix": "%"
         }
       },
-      "lore": "It conveys countless secrets, whether spoken actively or passively.",
+      "lore": "It whispers countless secrets, whether surrendered willingly or torn from trembling lips.",
       "setMemberships": [
         {
           "setId": "relic-set-insight",
@@ -77,7 +77,7 @@
           "suffix": "%"
         }
       },
-      "lore": "It conveys countless secrets, whether spoken actively or passively.",
+      "lore": "It whispers countless secrets, whether surrendered willingly or torn from trembling lips.",
       "setMemberships": [
         {
           "setId": "relic-set-insight",
@@ -103,7 +103,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It conveys countless secrets, whether spoken actively or passively."
+      "lore": "It whispers countless secrets, whether surrendered willingly or torn from trembling lips."
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "kind": "relic",
   "id": "relic-0233",
-  "name": "Pallid Egg",
+  "name": "Pale Ovum",
   "route": {
     "slug": "pallid-egg",
     "canonicalPath": "/database/relics/pallid-egg"
@@ -15,14 +15,14 @@
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0392",
   "rarity": "SR",
-  "aliases": [],
+  "aliases": ["Pallid Egg"],
   "descriptionTemplate": "At turn start, both sides gain one stack of {overlay:overlay.global.pallid-egg-elation|Elation}. Each stack of {overlay:overlay.global.pallid-egg-elation|Elation} causes Active and {Tentacle DMG} dealt to inflict {Bleed} equal to 10% of the DMG dealt.\nFor every 20% of Boss HP reduced, all Awakeners gain 10 Aliemus.\nAt battle start, shuffle {Inspire Offsprings} and {Protect Offsprings} into the Draw Pile.",
   "descriptionArgs": {},
   "lore": "Pulses when the pale child is about to be born.\nBe careful, they are coming soon.",
   "variants": [
     {
       "id": "relic-variant-0392",
-      "name": "Pallid Egg",
+      "name": "Pale Ovum",
       "label": "Event - Special",
       "variantType": "EVENT",
       "tier": "Special",

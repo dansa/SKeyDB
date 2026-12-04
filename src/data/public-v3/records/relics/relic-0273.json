@@ -27,7 +27,7 @@
       "value": "1"
     }
   },
-  "lore": "Guess, is it black or white?",
+  "lore": "Guess, then: is it shroud-white, or midnight-black?",
   "variants": [
     {
       "id": "relic-variant-0479",
@@ -48,7 +48,7 @@
           "value": "1"
         }
       },
-      "lore": "Guess, is it black or white?",
+      "lore": "Guess, then: is it shroud-white, or midnight-black?",
       "setMemberships": [
         {
           "setId": "relic-set-blood-sacrifice",
@@ -74,7 +74,7 @@
           "value": "2"
         }
       },
-      "lore": "Guess, is it black or white?",
+      "lore": "Guess, then: is it shroud-white, or midnight-black?",
       "setMemberships": [
         {
           "setId": "relic-set-blood-sacrifice",
@@ -92,7 +92,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "At the end of odd turns, if there is remaining Arithmetica, draw 2 extra cards next turn; at the end of even turns, if there are remaining cards, gain 2 extra Arithmetica next turn.",
       "descriptionArgs": {},
-      "lore": "Guess, is it black or white?"
+      "lore": "Guess, then: is it shroud-white, or midnight-black?"
     },
     {
       "id": "relic-variant-0477",
@@ -104,7 +104,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "At turn end, if there is remaining Arithmetica, draw 2 extra cards next turn; if there are remaining cards in hand, gain 2 extra Arithmetica next turn.",
       "descriptionArgs": {},
-      "lore": "Guess, is it black or white?"
+      "lore": "Guess, then: is it shroud-white, or midnight-black?"
     }
   ]
 }

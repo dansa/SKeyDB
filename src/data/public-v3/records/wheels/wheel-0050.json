@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0050",
   "ownerAwakenerName": "Tulu",
   "lineupToken": "B",
-  "descriptionTemplate": "{Team Unique}: The wielder's Command Tentacle Effect is increased by [StateArg4]%, and they gain [StateArg1] Aliemus at the start of battle. Whenever another Awakener unleashes Exalt, the wielder gains [StateArg2] Aliemus. If the current Realm is {Aequor} after the wielder unleashes Exalt, they deal {Tentacle DMG} equal to [StateArg3]% of their ATK.",
+  "descriptionTemplate": "{Team Unique}: The wielder's Command Tentacle effect is increased by [StateArg4]%, and they gain [StateArg1] Aliemus at the start of battle. Whenever another Awakener unleashes Exalt, the wielder gains [StateArg2] Aliemus. If the current Realm is {Aequor} after the wielder unleashes Exalt, they deal {Tentacle DMG} equal to [StateArg3]% of their ATK.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

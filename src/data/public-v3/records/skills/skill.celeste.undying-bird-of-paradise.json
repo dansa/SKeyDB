@@ -38,7 +38,7 @@
       "ownerAwakenerId": "awakener-0009",
       "ownerAwakenerName": "Celeste",
       "patch": {
-        "descriptionTemplate": "Dispels own {Blighten} state, restores [Heal:Arg1] HP and gains 1 Arithmetica. Revives upon receiving lethal DMG during this battle, restores [Arg2]% HP and grants all Awakeners [Energy:Arg4] Aliemus. This revive Effect can only be triggered again after 6 turns.",
+        "descriptionTemplate": "Dispels own {Blighten} state, restores [Heal:Arg1] HP and gains 1 Arithmetica. Revives upon receiving lethal DMG during this battle, restores [Arg2]% HP and grants all Awakeners [Energy:Arg4] Aliemus. This revive effect can only be triggered again after 6 turns.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

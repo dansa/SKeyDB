@@ -24,7 +24,7 @@
       "suffix": "%"
     }
   },
-  "lore": "Medicine of unknown composition.\nIt is said that the renowned violinist Eric has a particular fondness for it.",
+  "lore": "A medicine of unknown, dubious composition.\nIt is whispered that the renowned violinist Eric harbored a peculiar fondness for it.",
   "variants": [
     {
       "id": "relic-variant-0278",
@@ -42,7 +42,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Medicine of unknown composition.\nIt is said that the renowned violinist Eric has a particular fondness for it.",
+      "lore": "A medicine of unknown, dubious composition.\nIt is whispered that the renowned violinist Eric harbored a peculiar fondness for it.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -65,7 +65,7 @@
           "suffix": "%"
         }
       },
-      "lore": "Medicine of unknown composition.\nIt is said that the renowned violinist Eric has a particular fondness for it.",
+      "lore": "A medicine of unknown, dubious composition.\nIt is whispered that the renowned violinist Eric harbored a peculiar fondness for it.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -91,7 +91,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "Medicine of unknown composition.\nIt is said that the renowned violinist Eric has a particular fondness for it."
+      "lore": "A medicine of unknown, dubious composition.\nIt is whispered that the renowned violinist Eric harbored a peculiar fondness for it."
     }
   ]
 }

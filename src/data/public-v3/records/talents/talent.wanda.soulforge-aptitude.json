@@ -10,7 +10,7 @@
   "ownerAwakenerId": "awakener-0052",
   "family": "soulforge_aptitude",
   "maxLevel": 10,
-  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAll teammates' {STR} Reduction effect +[Arg3]%.\nAfter another Awakener plays a Card that inflicts {STR▼}, reduce the Arithmetica Cost of the next {Keeper of the Lost} by 1.\nEach time you are attacked, gain a {Counter} equal to [Arg4]% of your ATK, stacking up to 50 times. This Effect lasts for the entire exploration.",
+  "descriptionTemplate": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAll teammates' {STR} Reduction effect +[Arg3]%.\nAfter another Awakener plays a card that inflicts {STR▼}, reduce the Arithmetica Cost of the next {Keeper of the Lost} by 1.\nEach time you are attacked, gain a {Counter} equal to [Arg4]% of your ATK, stacking up to 50 times. This effect lasts for the entire exploration.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "linear",

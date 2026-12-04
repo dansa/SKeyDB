@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "At the start of exploration, Relic Capacity +1, and the {Caro} Awakener gains its \"Dimensional Image\". For each {Caro} Awakener in the team, Relic Capacity +1.",
   "descriptionArgs": {},
-  "lore": "From unyielding suffering, ascension has been achieved.",
+  "lore": "Through unyielding suffering, sublime ascension has been achieved.",
   "variants": [
     {
       "id": "relic-variant-0105",
@@ -30,7 +30,7 @@
       "rarity": "SSR",
       "descriptionTemplate": "At the start of exploration, Relic Capacity +1, and the {Caro} Awakener gains its \"Dimensional Image\". For each {Caro} Awakener in the team, Relic Capacity +1.",
       "descriptionArgs": {},
-      "lore": "From unyielding suffering, ascension has been achieved."
+      "lore": "Through unyielding suffering, sublime ascension has been achieved."
     }
   ]
 }

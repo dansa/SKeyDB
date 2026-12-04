@@ -26,7 +26,7 @@
       "value": "2"
     }
   },
-  "lore": "Welcome to Miss Casiah's Wonderland Circus! Be careful, don't touch the magic items. If you get bitten, it could be bad.\nLast time it tasted blood, the outcome was terrible.\n\nThe top hat winked as if ready to emerge.",
+  "lore": "Welcome to Miss Casiah's Wonderland Circus! Take care, and touch not the enchanted curios. A single bite may prove your undoing.\nThe last time it tasted blood, the outcome was gruesome beyond words.\n\nThe top hat winked, as though something coiled within were preparing to emerge.",
   "variants": [
     {
       "id": "relic-variant-0511",
@@ -46,7 +46,7 @@
           "value": "2"
         }
       },
-      "lore": "Welcome to Miss Casiah's Wonderland Circus! Be careful, don't touch the magic items. If you get bitten, it could be bad.\nLast time it tasted blood, the outcome was terrible.\n\nThe top hat winked as if ready to emerge.",
+      "lore": "Welcome to Miss Casiah's Wonderland Circus! Take care, and touch not the enchanted curios. A single bite may prove your undoing.\nThe last time it tasted blood, the outcome was gruesome beyond words.\n\nThe top hat winked, as though something coiled within were preparing to emerge.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -63,7 +63,7 @@
       "category": "FADED_LEGACY",
       "descriptionTemplate": "At turn start, draw 2 cards and gain 2 Arithmetica. Whenever you draw a Command Card or experience {Rouse}, randomly alter its Arithmetica Cost. (0-4)",
       "descriptionArgs": {},
-      "lore": "Welcome to Miss Casiah's Wonderland Circus! Be careful, don't touch the magic items. If you get bitten, it could be bad.\nLast time it tasted blood, the outcome was terrible.\n\nThe top hat winked as if ready to emerge."
+      "lore": "Welcome to Miss Casiah's Wonderland Circus! Take care, and touch not the enchanted curios. A single bite may prove your undoing.\nThe last time it tasted blood, the outcome was gruesome beyond words.\n\nThe top hat winked, as though something coiled within were preparing to emerge."
     }
   ]
 }

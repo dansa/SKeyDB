@@ -6823,6 +6823,12 @@
         "id": "relic-0174"
       }
     ],
+    "painted golden relics": [
+      {
+        "kind": "overlay",
+        "id": "overlay.pickman.painted-relics"
+      }
+    ],
     "painted iron lock": [
       {
         "kind": "relic",
@@ -6893,6 +6899,12 @@
       {
         "kind": "wheel",
         "id": "wheel-0007"
+      }
+    ],
+    "pale ovum": [
+      {
+        "kind": "relic",
+        "id": "relic-0233"
       }
     ],
     "palette": [

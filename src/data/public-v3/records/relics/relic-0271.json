@@ -23,7 +23,7 @@
       "value": "100"
     }
   },
-  "lore": "Not only merchants are eloquent, but also the devout.",
+  "lore": "Silver tongues belong not solely to merchants, but to the devout as well.",
   "variants": [
     {
       "id": "relic-variant-0474",
@@ -40,7 +40,7 @@
           "value": "100"
         }
       },
-      "lore": "Not only merchants are eloquent, but also the devout.",
+      "lore": "Silver tongues belong not solely to merchants, but to the devout as well.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -62,7 +62,7 @@
           "value": "200"
         }
       },
-      "lore": "Not only merchants are eloquent, but also the devout.",
+      "lore": "Silver tongues belong not solely to merchants, but to the devout as well.",
       "setMemberships": [
         {
           "setId": "relic-set-argent",
@@ -80,7 +80,7 @@
       "rarity": "N",
       "descriptionTemplate": "All Relic prices reduced by 20.",
       "descriptionArgs": {},
-      "lore": "Not only merchants are eloquent, but also the devout."
+      "lore": "Silver tongues belong not solely to merchants, but to the devout as well."
     }
   ]
 }

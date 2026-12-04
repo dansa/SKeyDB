@@ -26,7 +26,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "It is sweet and mellow, with a fragrance of roses.",
+  "lore": "It tastes cloyingly sweet and mellow, perfumed with the scent of withered roses.",
   "variants": [
     {
       "id": "relic-variant-0090",
@@ -46,7 +46,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It is sweet and mellow, with a fragrance of roses.",
+      "lore": "It tastes cloyingly sweet and mellow, perfumed with the scent of withered roses.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -71,7 +71,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It is sweet and mellow, with a fragrance of roses.",
+      "lore": "It tastes cloyingly sweet and mellow, perfumed with the scent of withered roses.",
       "setMemberships": [
         {
           "setId": "relic-set-origin",
@@ -104,7 +104,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It is sweet and mellow, with a fragrance of roses."
+      "lore": "It tastes cloyingly sweet and mellow, perfumed with the scent of withered roses."
     },
     {
       "id": "relic-variant-0092",
@@ -124,7 +124,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It is sweet and mellow, with a fragrance of roses."
+      "lore": "It tastes cloyingly sweet and mellow, perfumed with the scent of withered roses."
     },
     {
       "id": "relic-variant-0093",
@@ -143,7 +143,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "It is sweet and mellow, with a fragrance of roses."
+      "lore": "It tastes cloyingly sweet and mellow, perfumed with the scent of withered roses."
     }
   ]
 }

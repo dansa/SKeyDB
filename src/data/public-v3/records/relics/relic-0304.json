@@ -22,7 +22,7 @@
       "value": "100"
     }
   },
-  "lore": "Entwined around the neck.",
+  "lore": "Coiled intimately about the throat.",
   "variants": [
     {
       "id": "relic-variant-0550",
@@ -38,7 +38,7 @@
           "value": "100"
         }
       },
-      "lore": "Entwined around the neck.",
+      "lore": "Coiled intimately about the throat.",
       "setMemberships": [
         {
           "setId": "relic-set-caro",
@@ -55,7 +55,7 @@
       "category": "FADED_LEGACY",
       "descriptionTemplate": "At turn start, {Embryo Fusion}+30. All your {Devour} effects become {Infinite Devour}.",
       "descriptionArgs": {},
-      "lore": "Entwined around the neck."
+      "lore": "Coiled intimately about the throat."
     }
   ]
 }

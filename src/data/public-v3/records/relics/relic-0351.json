@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0623",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "At the start of battle, choose 1 Awakener to gain {Transcendence}. Whenever Awakeners in {Abyss} have collectively unleashed Exalt [Arg7] {plural:[Arg7]|time|times}, gain 1 {Spiral} (max. 1 In Hand).",
+  "descriptionTemplate": "At the start of battle, choose 1 Awakener to gain {Transcendence}. Whenever Awakeners in {Abyss} have collectively unleashed Exalt [Arg7] {plural:[Arg7]|time|times}, gain 1 {Spiral} (max. 1 In hand).",
   "descriptionArgs": {
     "Arg7": {
       "kind": "fixed",
@@ -33,7 +33,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SR",
-      "descriptionTemplate": "At the start of battle, choose 1 Awakener to gain {Transcendence}. Whenever Awakeners in {Abyss} have collectively unleashed Exalt [Arg7] {plural:[Arg7]|time|times}, gain 1 {Spiral} (max. 1 In Hand).",
+      "descriptionTemplate": "At the start of battle, choose 1 Awakener to gain {Transcendence}. Whenever Awakeners in {Abyss} have collectively unleashed Exalt [Arg7] {plural:[Arg7]|time|times}, gain 1 {Spiral} (max. 1 In hand).",
       "descriptionArgs": {
         "Arg7": {
           "kind": "fixed",

@@ -79,6 +79,15 @@ describe('buildRelicDatabaseViewResult', () => {
     expect(matches.find(({name}) => name === 'Lady Ian')).toBeDefined()
   })
 
+  it.each([
+    ['Supremacy', 'relic-0137'],
+    ['Discernment', 'relic-0064'],
+  ])('searches the renamed %s set', (query, expectedId) => {
+    const matches = buildRelicDatabaseViewResult(relics, {...defaults, query}).relics
+
+    expect(matches.some(({id}) => id === expectedId)).toBe(true)
+  })
+
   it('filters families by variant tier without flattening variants', () => {
     const fixture = relics.find((relic) => relic.name === 'Malignant Child')
     expect(fixture).toBeDefined()

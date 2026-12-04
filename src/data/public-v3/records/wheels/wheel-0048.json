@@ -17,7 +17,7 @@
   "realm": "NEUTRAL",
   "mainstatKey": "KEYFLARE_REGEN",
   "lineupToken": "x0",
-  "descriptionTemplate": "{Team Unique}: If the wielder is \"Ramona\" the Affinity gained from investigations +[StateArg1]%.",
+  "descriptionTemplate": "{Team Unique}: If the wielder is \"Ramona\" the Affinity gained from successful investigations +[StateArg1]%.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "fixed",

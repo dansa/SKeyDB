@@ -18,7 +18,7 @@
   "aliases": [],
   "descriptionTemplate": "At the end of each turn, the corresponding Awakener who played the last Command Card gains 20 Aliemus. If they also possess the Relic {Mother Effigy}, other Awakeners gain 5 Aliemus as well.",
   "descriptionArgs": {},
-  "lore": "\"I'll give you anything, anything at all. Please spare me.\"",
+  "lore": "\"I shall give you anything, anything at all... I beg you, spare my life!\"",
   "variants": [
     {
       "id": "relic-variant-0203",
@@ -30,7 +30,7 @@
       "rarity": "N",
       "descriptionTemplate": "At the end of each turn, the corresponding Awakener who played the last Command Card gains 20 Aliemus. If they also possess the Relic {Mother Effigy}, other Awakeners gain 5 Aliemus as well.",
       "descriptionArgs": {},
-      "lore": "\"I'll give you anything, anything at all. Please spare me.\""
+      "lore": "\"I shall give you anything, anything at all... I beg you, spare my life!\""
     }
   ]
 }

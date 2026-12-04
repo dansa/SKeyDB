@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0010",
   "ownerAwakenerName": "Clementine",
   "lineupToken": "x9",
-  "descriptionTemplate": "{Team Unique}: Increases the wielder's Keyflare Regen by [StateArg1]%. At the start of the first battle, inflict 1 stack of {Weakness} and {Vulnerable} on all enemies. If equipped by Clementine, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Buried in Memory\".",
+  "descriptionTemplate": "{Team Unique}: Increases the wielder's Keyflare Regen by [StateArg1]%. At the start of the first battle, inflict 1 stack of {Weakness} and {Vulnerable} on all enemies. If equipped by Clementine, Affinity gained from successful investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Buried in Memory\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

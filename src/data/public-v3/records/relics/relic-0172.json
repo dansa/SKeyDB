@@ -33,7 +33,7 @@
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
-  "lore": "The final work of a mentally disturbed artist, said to reveal his terrified visage.",
+  "lore": "The final work of a deranged painter, rumored to reveal his own horror-stricken visage.",
   "variants": [
     {
       "id": "relic-variant-0265",
@@ -60,7 +60,7 @@
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       },
-      "lore": "The final work of a mentally disturbed artist, said to reveal his terrified visage."
+      "lore": "The final work of a deranged painter, rumored to reveal his own horror-stricken visage."
     }
   ]
 }

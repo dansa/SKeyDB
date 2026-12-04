@@ -67,7 +67,8 @@ function buildDzoneMonsterAlertMetaSegments(stats: DzoneMonsterAlertStats) {
   ]
 
   if (displayHp !== stats.hp) {
-    segments.push({text: ' total'})
+    const conditional = stats.hpBarPhases?.some((phase) => phase.reviveCondition !== undefined)
+    segments.push({text: conditional ? ' total with Soulblight' : ' total'})
   }
 
   if (hpBarCount) {
@@ -147,6 +148,9 @@ function buildDzoneMonsterRouseText(stats: DzoneMonsterAlertStats): string | und
       details.push(
         `${phase.healPercent < 1 ? 'revives at' : 'heals to'} ${formatPercent(phase.healPercent)}`,
       )
+    }
+    if (phase.reviveCondition === 'soulblightActive') {
+      details.push('only while Soulblight is active')
     }
     if (maxHpMultiplier !== undefined) {
       previousMultiplier = maxHpMultiplier
