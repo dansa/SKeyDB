@@ -49,7 +49,7 @@ describe('RelicDatabaseFilters', () => {
     fireEvent.click(advanced)
     expect(screen.getByRole('button', {name: 'Supremacy'})).toBeInTheDocument()
     expect(screen.getByRole('button', {name: 'Discernment'})).toBeInTheDocument()
-    fireEvent.click(screen.getByRole('button', {name: 'Dominion', exact: true}))
+    fireEvent.click(screen.getByRole('button', {name: 'Dominion'}))
 
     expect(onTierFilterChange).toHaveBeenCalledWith('GOLD')
     expect(onDisplayScopeToggle).toHaveBeenCalledWith('EVENT')
