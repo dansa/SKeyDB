@@ -4366,6 +4366,90 @@
           "src/assets/monster-preview/Portrait_Minihead_EnemyAwaker_D14_AF.png"
         ]
       }
+    },
+    "asset-dzone-monster-0346-preview": {
+      "id": "asset-dzone-monster-0346-preview",
+      "slot": "preview",
+      "kind": "dzoneMonster",
+      "ownerId": "dzone-monster-0346",
+      "assetName": "Portrait_Small_Monster_S2C0501_AT",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/monster-preview/Portrait_Small_Monster_S2C0501_AT.webp",
+        "candidates": ["src/assets/monster-preview/Portrait_Small_Monster_S2C0501_AT.webp", "src/assets/monster-preview/Portrait_Small_Monster_S2C0501_AT.png"]
+      }
+    },
+    "asset-dzone-monster-0326-preview": {
+      "id": "asset-dzone-monster-0326-preview",
+      "slot": "preview",
+      "kind": "dzoneMonster",
+      "ownerId": "dzone-monster-0326",
+      "assetName": "Portrait_Small_Monster_S2C0501_AT",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/monster-preview/Portrait_Small_Monster_S2C0501_AT.webp",
+        "candidates": ["src/assets/monster-preview/Portrait_Small_Monster_S2C0501_AT.webp", "src/assets/monster-preview/Portrait_Small_Monster_S2C0501_AT.png"]
+      }
+    },
+    "asset-dzone-monster-0349-preview": {
+      "id": "asset-dzone-monster-0349-preview",
+      "slot": "preview",
+      "kind": "dzoneMonster",
+      "ownerId": "dzone-monster-0349",
+      "assetName": "Portrait_Small_Monster_S2C0501_AT",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/monster-preview/Portrait_Small_Monster_S2C0501_AT.webp",
+        "candidates": ["src/assets/monster-preview/Portrait_Small_Monster_S2C0501_AT.webp", "src/assets/monster-preview/Portrait_Small_Monster_S2C0501_AT.png"]
+      }
+    },
+    "asset-dzone-monster-0350-preview": {
+      "id": "asset-dzone-monster-0350-preview",
+      "slot": "preview",
+      "kind": "dzoneMonster",
+      "ownerId": "dzone-monster-0350",
+      "assetName": "Portrait_Small_Monster_S2C0601_BT",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/monster-preview/Portrait_Small_Monster_S2C0601_BT.webp",
+        "candidates": ["src/assets/monster-preview/Portrait_Small_Monster_S2C0601_BT.webp", "src/assets/monster-preview/Portrait_Small_Monster_S2C0601_BT.png"]
+      }
+    },
+    "asset-dzone-monster-0351-preview": {
+      "id": "asset-dzone-monster-0351-preview",
+      "slot": "preview",
+      "kind": "dzoneMonster",
+      "ownerId": "dzone-monster-0351",
+      "assetName": "Portrait_Small_Monster_S2C0603_AT",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/monster-preview/Portrait_Small_Monster_S2C0603_AT.webp",
+        "candidates": ["src/assets/monster-preview/Portrait_Small_Monster_S2C0603_AT.webp", "src/assets/monster-preview/Portrait_Small_Monster_S2C0603_AT.png"]
+      }
+    },
+    "asset-dzone-monster-0347-preview": {
+      "id": "asset-dzone-monster-0347-preview",
+      "slot": "preview",
+      "kind": "dzoneMonster",
+      "ownerId": "dzone-monster-0347",
+      "assetName": "Portrait_Small_Monster_S2C0501_BT",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/monster-preview/Portrait_Small_Monster_S2C0501_BT.webp",
+        "candidates": ["src/assets/monster-preview/Portrait_Small_Monster_S2C0501_BT.webp", "src/assets/monster-preview/Portrait_Small_Monster_S2C0501_BT.png"]
+      }
+    },
+    "asset-dzone-monster-0348-preview": {
+      "id": "asset-dzone-monster-0348-preview",
+      "slot": "preview",
+      "kind": "dzoneMonster",
+      "ownerId": "dzone-monster-0348",
+      "assetName": "Portrait_Small_Monster_S2C0501_BT",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/monster-preview/Portrait_Small_Monster_S2C0501_BT.webp",
+        "candidates": ["src/assets/monster-preview/Portrait_Small_Monster_S2C0501_BT.webp", "src/assets/monster-preview/Portrait_Small_Monster_S2C0501_BT.png"]
+      }
     }
   },
   "entities": {
@@ -5388,6 +5472,27 @@
     },
     "dzone-monster-0338": {
       "preview": "asset-dzone-monster-0338-preview"
+    },
+    "dzone-monster-0346": {
+      "preview": "asset-dzone-monster-0346-preview"
+    },
+    "dzone-monster-0326": {
+      "preview": "asset-dzone-monster-0326-preview"
+    },
+    "dzone-monster-0349": {
+      "preview": "asset-dzone-monster-0349-preview"
+    },
+    "dzone-monster-0350": {
+      "preview": "asset-dzone-monster-0350-preview"
+    },
+    "dzone-monster-0351": {
+      "preview": "asset-dzone-monster-0351-preview"
+    },
+    "dzone-monster-0347": {
+      "preview": "asset-dzone-monster-0347-preview"
+    },
+    "dzone-monster-0348": {
+      "preview": "asset-dzone-monster-0348-preview"
     }
   }
 }
