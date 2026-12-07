@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "scope": "monsters",
-  "recordCount": 340,
+  "recordCount": 347,
   "records": [
     {
       "id": "dzone-monster-0264",
@@ -952,6 +952,13 @@
       "assetName": "Portrait_Small_Monster_S2C0501_AT"
     },
     {
+      "id": "dzone-monster-0346",
+      "name": "Abyssal Spider",
+      "characteristicIds": ["enemy-characteristic-0010", "enemy-characteristic-0014", "enemy-characteristic-0006"],
+      "descriptionTemplate": "Fragments of a broken fate cast into the Abyssal Prison, coalesced into arachnid forms by the will of Nefraea.",
+      "assetName": "Portrait_Small_Monster_S2C0501_AT"
+    },
+    {
       "id": "dzone-monster-0006",
       "name": "Abyssal Spider Cluster",
       "characteristicIds": ["enemy-characteristic-0010", "enemy-characteristic-0014", "enemy-characteristic-0006"],
@@ -1564,6 +1571,22 @@
       "badges": ["Boss"]
     },
     {
+      "id": "dzone-monster-0326",
+      "name": "Fractured Matriarch",
+      "characteristicIds": ["enemy-characteristic-0011", "enemy-characteristic-0014", "enemy-characteristic-0006"],
+      "descriptionTemplate": "The core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive.",
+      "assetName": "Portrait_Small_Monster_S2C0501_AT",
+      "badges": ["Elite"]
+    },
+    {
+      "id": "dzone-monster-0349",
+      "name": "Fractured Matriarch",
+      "characteristicIds": ["enemy-characteristic-0011", "enemy-characteristic-0014", "enemy-characteristic-0006"],
+      "descriptionTemplate": "The core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive.",
+      "assetName": "Portrait_Small_Monster_S2C0501_AT",
+      "badges": ["Elite"]
+    },
+    {
       "id": "dzone-monster-0130",
       "name": "Frenzied Wild Dog",
       "characteristicIds": ["enemy-characteristic-0011", "enemy-characteristic-0006"],
@@ -1610,6 +1633,13 @@
     },
     {
       "id": "dzone-monster-0330",
+      "name": "Hati",
+      "characteristicIds": ["enemy-characteristic-0010", "enemy-characteristic-0016", "enemy-characteristic-0006", "enemy-characteristic-0005"],
+      "descriptionTemplate": "The hound that chases the moon shall be sealed in ice and snow.",
+      "assetName": "Portrait_Small_Monster_S2C0601_BT"
+    },
+    {
+      "id": "dzone-monster-0350",
       "name": "Hati",
       "characteristicIds": ["enemy-characteristic-0010", "enemy-characteristic-0016", "enemy-characteristic-0006", "enemy-characteristic-0005"],
       "descriptionTemplate": "The hound that chases the moon shall be sealed in ice and snow.",
@@ -1740,6 +1770,13 @@
       "assetName": "Portrait_Small_Monster_S2C0603_AT"
     },
     {
+      "id": "dzone-monster-0351",
+      "name": "Lantern Wendigo",
+      "characteristicIds": ["enemy-characteristic-0011", "enemy-characteristic-0006", "enemy-characteristic-0016"],
+      "descriptionTemplate": "No matter how desperately you search, the embers of old cannot be rekindled. It yields nothing but lies.",
+      "assetName": "Portrait_Small_Monster_S2C0603_AT"
+    },
+    {
       "id": "dzone-monster-0201",
       "name": "Lantern: Commander",
       "characteristicIds": ["enemy-characteristic-0011", "enemy-characteristic-0015", "enemy-characteristic-0002", "enemy-characteristic-0016"],
@@ -1775,6 +1812,13 @@
       "name": "Leng Spider",
       "characteristicIds": ["enemy-characteristic-0010", "enemy-characteristic-0014", "enemy-characteristic-0006"],
       "descriptionTemplate": "The arachnid forms of Arachne’s Maids, once human. They carry the strands of destiny, weaving a boundless web for their mistress.",
+      "assetName": "Portrait_Small_Monster_S2C0501_BT"
+    },
+    {
+      "id": "dzone-monster-0347",
+      "name": "Leng Spider",
+      "characteristicIds": ["enemy-characteristic-0010", "enemy-characteristic-0014", "enemy-characteristic-0006"],
+      "descriptionTemplate": "The arachnid forms of Arachne's Maids, once human. They carry the strands of destiny, weaving a boundless web for their mistress.",
       "assetName": "Portrait_Small_Monster_S2C0501_BT"
     },
     {
@@ -2170,6 +2214,14 @@
       "descriptionTemplate": "Test subjects have no parents, yet still long for someone to take on the role of \"mother\"—even if she is unqualified.",
       "assetName": "Portrait_Small_Monster_C0803",
       "badges": ["Boss"]
+    },
+    {
+      "id": "dzone-monster-0348",
+      "name": "Silkwraith Matriarch",
+      "characteristicIds": ["enemy-characteristic-0011", "enemy-characteristic-0014", "enemy-characteristic-0006"],
+      "descriptionTemplate": "The core of a Leng Spider swarm. Acting as an anchor, it absorbs scattered Dimensional Embers to spawn new Leng Spiders. On rare occasions, Arachne bestows upon it a complete Thread of Fate—the highest grace a Leng Spider can receive.",
+      "assetName": "Portrait_Small_Monster_S2C0501_BT",
+      "badges": ["Elite"]
     },
     {
       "id": "dzone-monster-0162",

@@ -1,0 +1,2267 @@
+{
+  "schemaVersion": 3,
+  "scope": "dzone-season",
+  "recordCount": 1,
+  "records": [
+    {
+      "id": "dzone-0075",
+      "period": 75,
+      "name": "Dissoluted Abyss",
+      "start": "2026-12-07T01:00:00Z",
+      "end": "2026-12-21T00:59:58Z",
+      "stageEffect": "Astral Reign",
+      "waves": [
+        {
+          "id": "wave-1",
+          "name": "Zone 1",
+          "initialRelicIds": ["relic-0065", "relic-0089"],
+          "initialRelicVariantIds": ["relic-variant-0071", "relic-variant-0114"],
+          "monsterIds": [
+            "dzone-monster-0290",
+            "dzone-monster-0020",
+            "dzone-monster-0025",
+            "dzone-monster-0084",
+            "dzone-monster-0294",
+            "dzone-monster-0289",
+            "dzone-monster-0105",
+            "dzone-monster-0115",
+            "dzone-monster-0178",
+            "dzone-monster-0028"
+          ],
+          "alerts": [
+            {
+              "id": "alert-1",
+              "name": "Threat Level C",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0290",
+                  "level": 41,
+                  "hp": 26078,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0020",
+                  "level": 38,
+                  "hp": 721,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0025",
+                  "level": 38,
+                  "hp": 828,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0084",
+                  "level": 38,
+                  "hp": 1267,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0294",
+                  "level": 38,
+                  "hp": 765,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0289",
+                  "level": 38,
+                  "hp": 828,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0105",
+                  "level": 38,
+                  "hp": 924,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0115",
+                  "level": 38,
+                  "hp": 1206,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0178",
+                  "level": 38,
+                  "hp": 1651,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0028",
+                  "level": 38,
+                  "hp": 1265,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-2",
+              "name": "Threat Level B",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0290",
+                  "level": 55,
+                  "hp": 79168,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0020",
+                  "level": 52,
+                  "hp": 2270,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0025",
+                  "level": 52,
+                  "hp": 2606,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0084",
+                  "level": 52,
+                  "hp": 3988,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0294",
+                  "level": 52,
+                  "hp": 2407,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0289",
+                  "level": 52,
+                  "hp": 2606,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0105",
+                  "level": 52,
+                  "hp": 2908,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0115",
+                  "level": 52,
+                  "hp": 3795,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0178",
+                  "level": 52,
+                  "hp": 5194,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0028",
+                  "level": 52,
+                  "hp": 3979,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-3",
+              "name": "Threat Level A",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0290",
+                  "level": 65,
+                  "hp": 200361,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0020",
+                  "level": 62,
+                  "hp": 6716,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0025",
+                  "level": 62,
+                  "hp": 7713,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0084",
+                  "level": 62,
+                  "hp": 11801,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0294",
+                  "level": 62,
+                  "hp": 7122,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0289",
+                  "level": 62,
+                  "hp": 7713,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0105",
+                  "level": 62,
+                  "hp": 8604,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0115",
+                  "level": 62,
+                  "hp": 11231,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0178",
+                  "level": 62,
+                  "hp": 15371,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0028",
+                  "level": 62,
+                  "hp": 11775,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-4",
+              "name": "Threat Level S",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0290",
+                  "level": 75,
+                  "hp": 490617,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0020",
+                  "level": 72,
+                  "hp": 16972,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0025",
+                  "level": 72,
+                  "hp": 19492,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0084",
+                  "level": 72,
+                  "hp": 29824,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0294",
+                  "level": 72,
+                  "hp": 18000,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0289",
+                  "level": 72,
+                  "hp": 19492,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0105",
+                  "level": 72,
+                  "hp": 21744,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0115",
+                  "level": 72,
+                  "hp": 28384,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0178",
+                  "level": 72,
+                  "hp": 38848,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0028",
+                  "level": 72,
+                  "hp": 29760,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-5",
+              "name": "Threat Level SS",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0290",
+                  "level": 85,
+                  "hp": 1199770,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0020",
+                  "level": 82,
+                  "hp": 42942,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0025",
+                  "level": 82,
+                  "hp": 49318,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0084",
+                  "level": 82,
+                  "hp": 75460,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0294",
+                  "level": 82,
+                  "hp": 45543,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0289",
+                  "level": 82,
+                  "hp": 49318,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0105",
+                  "level": 82,
+                  "hp": 55016,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0115",
+                  "level": 82,
+                  "hp": 71816,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0178",
+                  "level": 82,
+                  "hp": 98292,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0028",
+                  "level": 82,
+                  "hp": 75298,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-6",
+              "name": "Threat Level SSS",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0290",
+                  "level": 94,
+                  "hp": 2932029,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0020",
+                  "level": 91,
+                  "hp": 100591,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0025",
+                  "level": 91,
+                  "hp": 119469,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0084",
+                  "level": 91,
+                  "hp": 176938,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0294",
+                  "level": 91,
+                  "hp": 106559,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0289",
+                  "level": 91,
+                  "hp": 119469,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0105",
+                  "level": 91,
+                  "hp": 131891,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0115",
+                  "level": 91,
+                  "hp": 168413,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0178",
+                  "level": 91,
+                  "hp": 233967,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0028",
+                  "level": 91,
+                  "hp": 173977,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-7",
+              "name": "▼",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0290",
+                  "level": 99,
+                  "hp": 7315559,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0020",
+                  "level": 96,
+                  "hp": 228836,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0025",
+                  "level": 96,
+                  "hp": 295657,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0084",
+                  "level": 96,
+                  "hp": 403580,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0294",
+                  "level": 96,
+                  "hp": 241660,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0289",
+                  "level": 96,
+                  "hp": 295657,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0105",
+                  "level": 96,
+                  "hp": 318316,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0115",
+                  "level": 96,
+                  "hp": 384247,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0178",
+                  "level": 96,
+                  "hp": 554788,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0028",
+                  "level": 96,
+                  "hp": 381216,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wave-2",
+          "name": "Zone 2",
+          "initialRelicIds": ["relic-0089", "relic-0155", "relic-0315"],
+          "initialRelicVariantIds": ["relic-variant-0114", "relic-variant-0223", "relic-variant-0569"],
+          "monsterIds": [
+            "dzone-monster-0094",
+            "dzone-monster-0332",
+            "dzone-monster-0098",
+            "dzone-monster-0216",
+            "dzone-monster-0350",
+            "dzone-monster-0023",
+            "dzone-monster-0180",
+            "dzone-monster-0112",
+            "dzone-monster-0351",
+            "dzone-monster-0208"
+          ],
+          "alerts": [
+            {
+              "id": "alert-1",
+              "name": "Threat Level C",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0094",
+                  "level": 44,
+                  "hp": 25590,
+                  "hpBars": 2,
+                  "hpBarValues": [25590, 38385],
+                  "effectiveHp": 63975,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 25590,
+                      "kind": "base",
+                      "maxHp": 25590
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 38385,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 38385,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0332",
+                  "level": 43,
+                  "hp": 26775,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0098",
+                  "level": 41,
+                  "hp": 1752,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0216",
+                  "level": 41,
+                  "hp": 1896,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0350",
+                  "level": 41,
+                  "hp": 1603,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0023",
+                  "level": 41,
+                  "hp": 1531,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0180",
+                  "level": 41,
+                  "hp": 1933,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0112",
+                  "level": 42,
+                  "hp": 11502,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0351",
+                  "level": 42,
+                  "hp": 18317,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0208",
+                  "level": 41,
+                  "hp": 915,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-2",
+              "name": "Threat Level B",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0094",
+                  "level": 57,
+                  "hp": 72422,
+                  "hpBars": 2,
+                  "hpBarValues": [72422, 108633],
+                  "effectiveHp": 181055,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 72422,
+                      "kind": "base",
+                      "maxHp": 72422
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 108633,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 108633,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0332",
+                  "level": 56,
+                  "hp": 73605,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0098",
+                  "level": 54,
+                  "hp": 5627,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0216",
+                  "level": 54,
+                  "hp": 6091,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0350",
+                  "level": 54,
+                  "hp": 5150,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0023",
+                  "level": 54,
+                  "hp": 4918,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0180",
+                  "level": 54,
+                  "hp": 6211,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0112",
+                  "level": 55,
+                  "hp": 31341,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0351",
+                  "level": 55,
+                  "hp": 49910,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0208",
+                  "level": 54,
+                  "hp": 2939,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-3",
+              "name": "Threat Level A",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0094",
+                  "level": 67,
+                  "hp": 182062,
+                  "hpBars": 2,
+                  "hpBarValues": [182062, 273093],
+                  "effectiveHp": 455155,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 182062,
+                      "kind": "base",
+                      "maxHp": 182062
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 273093,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 273093,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0332",
+                  "level": 66,
+                  "hp": 176620,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0098",
+                  "level": 64,
+                  "hp": 15811,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0216",
+                  "level": 64,
+                  "hp": 17116,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0350",
+                  "level": 64,
+                  "hp": 14471,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0023",
+                  "level": 64,
+                  "hp": 13818,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0180",
+                  "level": 64,
+                  "hp": 17452,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0112",
+                  "level": 65,
+                  "hp": 82371,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0351",
+                  "level": 65,
+                  "hp": 131173,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0208",
+                  "level": 64,
+                  "hp": 8258,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-4",
+              "name": "Threat Level S",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0094",
+                  "level": 77,
+                  "hp": 468532,
+                  "hpBars": 2,
+                  "hpBarValues": [468532, 702798],
+                  "effectiveHp": 1171330,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 468532,
+                      "kind": "base",
+                      "maxHp": 468532
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 702798,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 702798,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0332",
+                  "level": 76,
+                  "hp": 446253,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0098",
+                  "level": 74,
+                  "hp": 42165,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0216",
+                  "level": 74,
+                  "hp": 45644,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0350",
+                  "level": 74,
+                  "hp": 38592,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0023",
+                  "level": 74,
+                  "hp": 36850,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0180",
+                  "level": 74,
+                  "hp": 46543,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0112",
+                  "level": 75,
+                  "hp": 208376,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0351",
+                  "level": 75,
+                  "hp": 331834,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0208",
+                  "level": 74,
+                  "hp": 22021,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-5",
+              "name": "Threat Level SS",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0094",
+                  "level": 87,
+                  "hp": 1127773,
+                  "hpBars": 2,
+                  "hpBarValues": [1127773, 1691660],
+                  "effectiveHp": 2819433,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 1127773,
+                      "kind": "base",
+                      "maxHp": 1127773
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 1691660,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 1691660,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0332",
+                  "level": 86,
+                  "hp": 1089591,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0098",
+                  "level": 84,
+                  "hp": 104277,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0216",
+                  "level": 84,
+                  "hp": 112881,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0350",
+                  "level": 84,
+                  "hp": 95440,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0023",
+                  "level": 84,
+                  "hp": 91132,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0180",
+                  "level": 84,
+                  "hp": 115102,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0112",
+                  "level": 85,
+                  "hp": 506561,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0351",
+                  "level": 85,
+                  "hp": 806685,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0208",
+                  "level": 84,
+                  "hp": 54459,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-6",
+              "name": "Threat Level SSS",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0094",
+                  "level": 95,
+                  "hp": 2696939,
+                  "hpBars": 2,
+                  "hpBarValues": [2696939, 4045409],
+                  "effectiveHp": 6742348,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 2696939,
+                      "kind": "base",
+                      "maxHp": 2696939
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 4045409,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 4045409,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0332",
+                  "level": 94,
+                  "hp": 2525479,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0098",
+                  "level": 92,
+                  "hp": 245439,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0216",
+                  "level": 92,
+                  "hp": 262950,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0350",
+                  "level": 92,
+                  "hp": 220895,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0023",
+                  "level": 92,
+                  "hp": 210924,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0180",
+                  "level": 92,
+                  "hp": 278675,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0112",
+                  "level": 93,
+                  "hp": 1189823,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0351",
+                  "level": 93,
+                  "hp": 1872732,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0208",
+                  "level": 92,
+                  "hp": 128381,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-7",
+              "name": "▼",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0094",
+                  "level": 100,
+                  "hp": 6299399,
+                  "hpBars": 2,
+                  "hpBarValues": [6299399, 9449099],
+                  "effectiveHp": 15748498,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 6299399,
+                      "kind": "base",
+                      "maxHp": 6299399
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 9449099,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 9449099,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0332",
+                  "level": 99,
+                  "hp": 5716145,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0098",
+                  "level": 97,
+                  "hp": 567694,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0216",
+                  "level": 97,
+                  "hp": 600718,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0350",
+                  "level": 97,
+                  "hp": 500706,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0023",
+                  "level": 97,
+                  "hp": 478105,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0180",
+                  "level": 97,
+                  "hp": 665739,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0112",
+                  "level": 98,
+                  "hp": 2728698,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0351",
+                  "level": 98,
+                  "hp": 4234571,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0208",
+                  "level": 97,
+                  "hp": 297490,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wave-3",
+          "name": "Zone 3",
+          "initialRelicIds": ["relic-0207", "relic-0089"],
+          "initialRelicVariantIds": ["relic-variant-0339", "relic-variant-0114"],
+          "monsterIds": ["dzone-monster-0191"],
+          "alerts": [
+            {
+              "id": "alert-1",
+              "name": "Threat Level C",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0191",
+                  "level": 47,
+                  "hp": 9262,
+                  "hpBars": 2,
+                  "name": "\"N\"",
+                  "descriptionTemplate": "A mist of chaos that lurks throughout the world, delighting in the suffering and despair of humanity.",
+                  "assetName": "Portrait_Small_Monster_DCB04_01_BOSSSIZE",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0019", "enemy-characteristic-0020"],
+                  "hpBarValues": [9262, 18524],
+                  "effectiveHp": 27786,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 9262,
+                      "kind": "base",
+                      "maxHp": 9262
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 18524,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 18524,
+                      "maxHpMultiplier": 2
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                }
+              ]
+            },
+            {
+              "id": "alert-2",
+              "name": "Threat Level B",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0191",
+                  "level": 59,
+                  "hp": 29935,
+                  "hpBars": 2,
+                  "name": "\"N\"",
+                  "descriptionTemplate": "A mist of chaos that lurks throughout the world, delighting in the suffering and despair of humanity.",
+                  "assetName": "Portrait_Small_Monster_DCB04_01_BOSSSIZE",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0019", "enemy-characteristic-0020"],
+                  "hpBarValues": [29935, 59870],
+                  "effectiveHp": 89805,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 29935,
+                      "kind": "base",
+                      "maxHp": 29935
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 59870,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 59870,
+                      "maxHpMultiplier": 2
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                }
+              ]
+            },
+            {
+              "id": "alert-3",
+              "name": "Threat Level A",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0191",
+                  "level": 69,
+                  "hp": 79307,
+                  "hpBars": 2,
+                  "name": "\"N\"",
+                  "descriptionTemplate": "A mist of chaos that lurks throughout the world, delighting in the suffering and despair of humanity.",
+                  "assetName": "Portrait_Small_Monster_DCB04_01_BOSSSIZE",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0019", "enemy-characteristic-0020"],
+                  "hpBarValues": [79307, 158614],
+                  "effectiveHp": 237921,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 79307,
+                      "kind": "base",
+                      "maxHp": 79307
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 158614,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 158614,
+                      "maxHpMultiplier": 2
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                }
+              ]
+            },
+            {
+              "id": "alert-4",
+              "name": "Threat Level S",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0191",
+                  "level": 79,
+                  "hp": 207256,
+                  "hpBars": 2,
+                  "name": "\"N\"",
+                  "descriptionTemplate": "A mist of chaos that lurks throughout the world, delighting in the suffering and despair of humanity.",
+                  "assetName": "Portrait_Small_Monster_DCB04_01_BOSSSIZE",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0019", "enemy-characteristic-0020"],
+                  "hpBarValues": [207256, 414512],
+                  "effectiveHp": 621768,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 207256,
+                      "kind": "base",
+                      "maxHp": 207256
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 414512,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 414512,
+                      "maxHpMultiplier": 2
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                }
+              ]
+            },
+            {
+              "id": "alert-5",
+              "name": "Threat Level SS",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0191",
+                  "level": 89,
+                  "hp": 514591,
+                  "hpBars": 2,
+                  "name": "\"N\"",
+                  "descriptionTemplate": "A mist of chaos that lurks throughout the world, delighting in the suffering and despair of humanity.",
+                  "assetName": "Portrait_Small_Monster_DCB04_01_BOSSSIZE",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0019", "enemy-characteristic-0020"],
+                  "hpBarValues": [514591, 1029182],
+                  "effectiveHp": 1543773,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 514591,
+                      "kind": "base",
+                      "maxHp": 514591
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 1029182,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 1029182,
+                      "maxHpMultiplier": 2
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                }
+              ]
+            },
+            {
+              "id": "alert-6",
+              "name": "Threat Level SSS",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0191",
+                  "level": 96,
+                  "hp": 1260139,
+                  "hpBars": 2,
+                  "name": "\"N\"",
+                  "descriptionTemplate": "A mist of chaos that lurks throughout the world, delighting in the suffering and despair of humanity.",
+                  "assetName": "Portrait_Small_Monster_DCB04_01_BOSSSIZE",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0019", "enemy-characteristic-0020"],
+                  "hpBarValues": [1260139, 2520278],
+                  "effectiveHp": 3780417,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 1260139,
+                      "kind": "base",
+                      "maxHp": 1260139
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 2520278,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 2520278,
+                      "maxHpMultiplier": 2
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                }
+              ]
+            },
+            {
+              "id": "alert-7",
+              "name": "▼",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0191",
+                  "level": 101,
+                  "hp": 2970643,
+                  "hpBars": 2,
+                  "name": "\"N\"",
+                  "descriptionTemplate": "A mist of chaos that lurks throughout the world, delighting in the suffering and despair of humanity.",
+                  "assetName": "Portrait_Small_Monster_DCB04_01_BOSSSIZE",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0019", "enemy-characteristic-0020"],
+                  "hpBarValues": [2970643, 5941286],
+                  "effectiveHp": 8911929,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 2970643,
+                      "kind": "base",
+                      "maxHp": 2970643
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 5941286,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 5941286,
+                      "maxHpMultiplier": 2
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wave-4",
+          "name": "Zone 4",
+          "initialRelicIds": ["relic-0232", "relic-0089"],
+          "initialRelicVariantIds": ["relic-variant-0391", "relic-variant-0114"],
+          "monsterIds": ["dzone-monster-0085", "dzone-monster-0258", "dzone-monster-0082"],
+          "alerts": [
+            {
+              "id": "alert-1",
+              "name": "Threat Level C",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0085",
+                  "level": 50,
+                  "hp": 29711,
+                  "hpBars": 2,
+                  "hpBarValues": [29711, 44567],
+                  "effectiveHp": 74278,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 29711,
+                      "kind": "base",
+                      "maxHp": 29711
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 44567,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 44567,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0258",
+                  "level": 49,
+                  "hp": 13583,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0082",
+                  "level": 49,
+                  "hp": 13121,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-2",
+              "name": "Threat Level B",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0085",
+                  "level": 61,
+                  "hp": 84018,
+                  "hpBars": 2,
+                  "hpBarValues": [84018, 126027],
+                  "effectiveHp": 210045,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 84018,
+                      "kind": "base",
+                      "maxHp": 84018
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 126027,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 126027,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0258",
+                  "level": 60,
+                  "hp": 48829,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0082",
+                  "level": 60,
+                  "hp": 47170,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-3",
+              "name": "Threat Level A",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0085",
+                  "level": 71,
+                  "hp": 225941,
+                  "hpBars": 2,
+                  "hpBarValues": [225941, 338912],
+                  "effectiveHp": 564853,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 225941,
+                      "kind": "base",
+                      "maxHp": 225941
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 338912,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 338912,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0258",
+                  "level": 70,
+                  "hp": 134348,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0082",
+                  "level": 70,
+                  "hp": 129782,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-4",
+              "name": "Threat Level S",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0085",
+                  "level": 81,
+                  "hp": 563342,
+                  "hpBars": 2,
+                  "hpBarValues": [563342, 845013],
+                  "effectiveHp": 1408355,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 563342,
+                      "kind": "base",
+                      "maxHp": 563342
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 845013,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 845013,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0258",
+                  "level": 80,
+                  "hp": 330660,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0082",
+                  "level": 80,
+                  "hp": 319421,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-5",
+              "name": "Threat Level SS",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0085",
+                  "level": 91,
+                  "hp": 1323578,
+                  "hpBars": 2,
+                  "hpBarValues": [1323578, 1985367],
+                  "effectiveHp": 3308945,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 1323578,
+                      "kind": "base",
+                      "maxHp": 1323578
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 1985367,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 1985367,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0258",
+                  "level": 90,
+                  "hp": 788517,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0082",
+                  "level": 90,
+                  "hp": 761717,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-6",
+              "name": "Threat Level SSS",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0085",
+                  "level": 97,
+                  "hp": 3369894,
+                  "hpBars": 2,
+                  "hpBarValues": [3369894, 5054841],
+                  "effectiveHp": 8424735,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 3369894,
+                      "kind": "base",
+                      "maxHp": 3369894
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 5054841,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 5054841,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0258",
+                  "level": 96,
+                  "hp": 1807868,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0082",
+                  "level": 96,
+                  "hp": 1720455,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-7",
+              "name": "▼",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0085",
+                  "level": 102,
+                  "hp": 8203730,
+                  "hpBars": 2,
+                  "hpBarValues": [8203730, 12305595],
+                  "effectiveHp": 20509325,
+                  "hpBarPhases": [
+                    {
+                      "bar": 1,
+                      "hp": 8203730,
+                      "kind": "base",
+                      "maxHp": 8203730
+                    },
+                    {
+                      "bar": 2,
+                      "hp": 12305595,
+                      "kind": "maxHpMultiplier",
+                      "maxHp": 12305595,
+                      "maxHpMultiplier": 1.5
+                    }
+                  ],
+                  "hpBarSource": "beforeDeathCommandHp"
+                },
+                {
+                  "monsterId": "dzone-monster-0258",
+                  "level": 101,
+                  "hp": 4175699,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0082",
+                  "level": 101,
+                  "hp": 3939054,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wave-5",
+          "name": "Zone 5",
+          "initialRelicIds": ["relic-0089", "relic-0278"],
+          "initialRelicVariantIds": ["relic-variant-0114", "relic-variant-0490"],
+          "monsterIds": [
+            "dzone-monster-0142",
+            "dzone-monster-0326",
+            "dzone-monster-0349",
+            "dzone-monster-0348",
+            "dzone-monster-0190",
+            "dzone-monster-0347",
+            "dzone-monster-0318",
+            "dzone-monster-0346",
+            "dzone-monster-0021",
+            "dzone-monster-0004",
+            "dzone-monster-0127",
+            "dzone-monster-0179"
+          ],
+          "alerts": [
+            {
+              "id": "alert-1",
+              "name": "Threat Level C",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0142",
+                  "level": 53,
+                  "hp": 57020,
+                  "hpBars": 2,
+                  "name": "\"The Sorcerer\"",
+                  "descriptionTemplate": "\"Oh no! Where's my \"Londinium Crime Records\"? I went through all that trouble to borrow it from the police!\" While the librarian wails, Casiah the great magician is absorbing new \"emotions\" from the sea of knowledge.",
+                  "assetName": "Portrait_Minihead_EnemyAwaker_D09_AF",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0008", "enemy-characteristic-0014", "enemy-characteristic-0020"]
+                },
+                {
+                  "monsterId": "dzone-monster-0326",
+                  "level": 52,
+                  "hp": 5842,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0349",
+                  "level": 52,
+                  "hp": 5355,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0348",
+                  "level": 52,
+                  "hp": 4869,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0190",
+                  "level": 50,
+                  "hp": 1312,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0347",
+                  "level": 50,
+                  "hp": 3893,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0318",
+                  "level": 50,
+                  "hp": 1854,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0346",
+                  "level": 50,
+                  "hp": 3893,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0021",
+                  "level": 50,
+                  "hp": 1553,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0004",
+                  "level": 51,
+                  "hp": 19877,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0127",
+                  "level": 51,
+                  "hp": 12004,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0179",
+                  "level": 50,
+                  "hp": 2710,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-2",
+              "name": "Threat Level B",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0142",
+                  "level": 63,
+                  "hp": 160004,
+                  "hpBars": 2,
+                  "name": "\"The Sorcerer\"",
+                  "descriptionTemplate": "\"Oh no! Where's my \"Londinium Crime Records\"? I went through all that trouble to borrow it from the police!\" While the librarian wails, Casiah the great magician is absorbing new \"emotions\" from the sea of knowledge.",
+                  "assetName": "Portrait_Minihead_EnemyAwaker_D09_AF",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0008", "enemy-characteristic-0014", "enemy-characteristic-0020"]
+                },
+                {
+                  "monsterId": "dzone-monster-0326",
+                  "level": 62,
+                  "hp": 15747,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0349",
+                  "level": 62,
+                  "hp": 14435,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0348",
+                  "level": 62,
+                  "hp": 13123,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0190",
+                  "level": 60,
+                  "hp": 4740,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0347",
+                  "level": 60,
+                  "hp": 14071,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0318",
+                  "level": 60,
+                  "hp": 6701,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0346",
+                  "level": 60,
+                  "hp": 14071,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0021",
+                  "level": 60,
+                  "hp": 5614,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0004",
+                  "level": 61,
+                  "hp": 58883,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0127",
+                  "level": 61,
+                  "hp": 35561,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0179",
+                  "level": 60,
+                  "hp": 9794,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-3",
+              "name": "Threat Level A",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0142",
+                  "level": 73,
+                  "hp": 404765,
+                  "hpBars": 2,
+                  "name": "\"The Sorcerer\"",
+                  "descriptionTemplate": "\"Oh no! Where's my \"Londinium Crime Records\"? I went through all that trouble to borrow it from the police!\" While the librarian wails, Casiah the great magician is absorbing new \"emotions\" from the sea of knowledge.",
+                  "assetName": "Portrait_Minihead_EnemyAwaker_D09_AF",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0008", "enemy-characteristic-0014", "enemy-characteristic-0020"]
+                },
+                {
+                  "monsterId": "dzone-monster-0326",
+                  "level": 72,
+                  "hp": 39244,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0349",
+                  "level": 72,
+                  "hp": 35973,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0348",
+                  "level": 72,
+                  "hp": 32703,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0190",
+                  "level": 70,
+                  "hp": 12131,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0347",
+                  "level": 70,
+                  "hp": 36011,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0318",
+                  "level": 70,
+                  "hp": 17148,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0346",
+                  "level": 70,
+                  "hp": 36011,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0021",
+                  "level": 70,
+                  "hp": 14367,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0004",
+                  "level": 71,
+                  "hp": 146993,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0127",
+                  "level": 71,
+                  "hp": 88771,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0179",
+                  "level": 70,
+                  "hp": 25065,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-4",
+              "name": "Threat Level S",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0142",
+                  "level": 83,
+                  "hp": 954682,
+                  "hpBars": 2,
+                  "name": "\"The Sorcerer\"",
+                  "descriptionTemplate": "\"Oh no! Where's my \"Londinium Crime Records\"? I went through all that trouble to borrow it from the police!\" While the librarian wails, Casiah the great magician is absorbing new \"emotions\" from the sea of knowledge.",
+                  "assetName": "Portrait_Minihead_EnemyAwaker_D09_AF",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0008", "enemy-characteristic-0014", "enemy-characteristic-0020"]
+                },
+                {
+                  "monsterId": "dzone-monster-0326",
+                  "level": 82,
+                  "hp": 90079,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0349",
+                  "level": 82,
+                  "hp": 82572,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0348",
+                  "level": 82,
+                  "hp": 75066,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0190",
+                  "level": 80,
+                  "hp": 28807,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0347",
+                  "level": 80,
+                  "hp": 85514,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0318",
+                  "level": 80,
+                  "hp": 40721,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0346",
+                  "level": 80,
+                  "hp": 85514,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0021",
+                  "level": 80,
+                  "hp": 34116,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0004",
+                  "level": 81,
+                  "hp": 336232,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0127",
+                  "level": 81,
+                  "hp": 203055,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0179",
+                  "level": 80,
+                  "hp": 59521,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-5",
+              "name": "Threat Level SS",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0142",
+                  "level": 93,
+                  "hp": 2221060,
+                  "hpBars": 2,
+                  "name": "\"The Sorcerer\"",
+                  "descriptionTemplate": "\"Oh no! Where's my \"Londinium Crime Records\"? I went through all that trouble to borrow it from the police!\" While the librarian wails, Casiah the great magician is absorbing new \"emotions\" from the sea of knowledge.",
+                  "assetName": "Portrait_Minihead_EnemyAwaker_D09_AF",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0008", "enemy-characteristic-0014", "enemy-characteristic-0020"]
+                },
+                {
+                  "monsterId": "dzone-monster-0326",
+                  "level": 92,
+                  "hp": 216137,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0349",
+                  "level": 92,
+                  "hp": 198126,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0348",
+                  "level": 92,
+                  "hp": 180114,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0190",
+                  "level": 90,
+                  "hp": 69066,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0347",
+                  "level": 90,
+                  "hp": 205026,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0318",
+                  "level": 90,
+                  "hp": 97632,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0346",
+                  "level": 90,
+                  "hp": 205026,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0021",
+                  "level": 90,
+                  "hp": 81794,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0004",
+                  "level": 91,
+                  "hp": 807019,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0127",
+                  "level": 91,
+                  "hp": 487368,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0179",
+                  "level": 90,
+                  "hp": 142705,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-6",
+              "name": "Threat Level SSS",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0142",
+                  "level": 98,
+                  "hp": 5465793,
+                  "hpBars": 2,
+                  "name": "\"The Sorcerer\"",
+                  "descriptionTemplate": "\"Oh no! Where's my \"Londinium Crime Records\"? I went through all that trouble to borrow it from the police!\" While the librarian wails, Casiah the great magician is absorbing new \"emotions\" from the sea of knowledge.",
+                  "assetName": "Portrait_Minihead_EnemyAwaker_D09_AF",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0008", "enemy-characteristic-0014", "enemy-characteristic-0020"]
+                },
+                {
+                  "monsterId": "dzone-monster-0326",
+                  "level": 97,
+                  "hp": 495790,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0349",
+                  "level": 97,
+                  "hp": 454474,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0348",
+                  "level": 97,
+                  "hp": 413158,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0190",
+                  "level": 95,
+                  "hp": 172038,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0347",
+                  "level": 95,
+                  "hp": 469752,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0318",
+                  "level": 95,
+                  "hp": 223692,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0346",
+                  "level": 95,
+                  "hp": 469752,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0021",
+                  "level": 95,
+                  "hp": 259959,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0004",
+                  "level": 96,
+                  "hp": 1901753,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0127",
+                  "level": 96,
+                  "hp": 1183015,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0179",
+                  "level": 95,
+                  "hp": 357640,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "id": "alert-7",
+              "name": "▼",
+              "monsters": [
+                {
+                  "monsterId": "dzone-monster-0142",
+                  "level": 103,
+                  "hp": 12731542,
+                  "hpBars": 2,
+                  "name": "\"The Sorcerer\"",
+                  "descriptionTemplate": "\"Oh no! Where's my \"Londinium Crime Records\"? I went through all that trouble to borrow it from the police!\" While the librarian wails, Casiah the great magician is absorbing new \"emotions\" from the sea of knowledge.",
+                  "assetName": "Portrait_Minihead_EnemyAwaker_D09_AF",
+                  "badges": ["Boss"],
+                  "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0008", "enemy-characteristic-0014", "enemy-characteristic-0020"]
+                },
+                {
+                  "monsterId": "dzone-monster-0326",
+                  "level": 102,
+                  "hp": 1121121,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0349",
+                  "level": 102,
+                  "hp": 1027695,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0348",
+                  "level": 102,
+                  "hp": 934268,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0190",
+                  "level": 100,
+                  "hp": 405330,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0347",
+                  "level": 100,
+                  "hp": 1063254,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0318",
+                  "level": 100,
+                  "hp": 506311,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0346",
+                  "level": 100,
+                  "hp": 1063254,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0021",
+                  "level": 100,
+                  "hp": 672188,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0004",
+                  "level": 101,
+                  "hp": 4354674,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0127",
+                  "level": 101,
+                  "hp": 2747666,
+                  "hpBars": 1
+                },
+                {
+                  "monsterId": "dzone-monster-0179",
+                  "level": 100,
+                  "hp": 844922,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
