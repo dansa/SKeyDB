@@ -16,20 +16,20 @@
   "defaultVariantId": "relic-variant-0148",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "After releasing an Exalt, apply [Arg1] {Poison} to a random enemy. For each Command Card played, gain [Arg2] Temporary {Counter}. At the end of every 4 turns, deal DMG to all enemies equal to the sum of their {Poison} stacks and your {Counter} stacks.",
+  "descriptionTemplate": "After releasing an Exalt, apply [Arg1] {Poison} to a random enemy. Whenever you play a Command Card, gain [Arg2] Temporary {Counter}. At the end of each even-numbered turn, deal DMG to each enemy equal to its {Poison} stacks plus your {Counter} stacks.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "occultResearchDepth",
-      "multiplier": 0.1,
+      "multiplier": 0.2,
       "inputs": ["accountLevel", "ownedPosseCount"]
     },
     "Arg2": {
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "occultResearchDepth",
-      "multiplier": 0.03,
+      "multiplier": 0.12,
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
@@ -42,20 +42,20 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "After releasing an Exalt, apply [Arg1] {Poison} to a random enemy. For each Command Card played, gain [Arg2] Temporary {Counter}. At the end of every 4 turns, deal DMG to all enemies equal to the sum of their {Poison} stacks and your {Counter} stacks.",
+      "descriptionTemplate": "After releasing an Exalt, apply [Arg1] {Poison} to a random enemy. Whenever you play a Command Card, gain [Arg2] Temporary {Counter}. At the end of each even-numbered turn, deal DMG to each enemy equal to its {Poison} stacks plus your {Counter} stacks.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "occultResearchDepth",
-          "multiplier": 0.1,
+          "multiplier": 0.2,
           "inputs": ["accountLevel", "ownedPosseCount"]
         },
         "Arg2": {
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "occultResearchDepth",
-          "multiplier": 0.03,
+          "multiplier": 0.12,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       }

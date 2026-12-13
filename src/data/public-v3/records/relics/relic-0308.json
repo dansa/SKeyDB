@@ -10,8 +10,8 @@
   "assets": {
     "icon": "asset-relic-0308-icon"
   },
-  "relicType": "Relic",
-  "categories": ["OTHER"],
+  "relicType": "Event",
+  "categories": ["EVENT"],
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0557",
   "rarity": "SSR",
@@ -23,10 +23,10 @@
     {
       "id": "relic-variant-0557",
       "name": "☆Beauty in Loss☆",
-      "label": "Other - Special",
-      "variantType": "OTHER",
+      "label": "Event - Special",
+      "variantType": "EVENT",
       "tier": "Special",
-      "category": "OTHER",
+      "category": "EVENT",
       "rarity": "SSR",
       "descriptionTemplate": "When you play a card with an Arithmetica Cost of 3 or more, draw 1 card and gain 1 Arithmetica.",
       "descriptionArgs": {},

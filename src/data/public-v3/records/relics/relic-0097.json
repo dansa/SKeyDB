@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0122",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "Crit. Rate +25%; double the first Active or {Tentacle DMG} dealt each turn.",
+  "descriptionTemplate": "Crit. Rate +50%. The first 3 instances of Active or {Tentacle DMG} you deal each turn have their final DMG increased by 100%.",
   "descriptionArgs": {},
   "variants": [
     {
@@ -27,7 +27,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "Crit. Rate +25%; double the first Active or {Tentacle DMG} dealt each turn.",
+      "descriptionTemplate": "Crit. Rate +50%. The first 3 instances of Active or {Tentacle DMG} you deal each turn have their final DMG increased by 100%.",
       "descriptionArgs": {}
     }
   ]

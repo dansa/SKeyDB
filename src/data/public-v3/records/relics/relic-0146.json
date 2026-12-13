@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0208",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "{Awaken}: After unleashing Exalt for the first time each turn, reset that Awakener's Exalt cooldown and grant them 50 Aliemus, generating temporary copies of all \"Skills\" with an Arithmetica Cost of 0.\n{Seal}: After unleashing Exalt for the first time each turn, seal other Awakeners.",
+  "descriptionTemplate": "<Bold:Awaken:> After unleashing Exalt for the first time each turn, reset that Awakener's Exalt cooldown and grant them 50 Aliemus, generating temporary copies of all \"Skills\" with an Arithmetica Cost of 0.\n<Bold:Seal:> After unleashing Exalt for the first time each turn, seal other Awakeners.",
   "descriptionArgs": {},
   "variants": [
     {
@@ -27,7 +27,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "{Awaken}: After unleashing Exalt for the first time each turn, reset that Awakener's Exalt cooldown and grant them 50 Aliemus, generating temporary copies of all \"Skills\" with an Arithmetica Cost of 0.\n{Seal}: After unleashing Exalt for the first time each turn, seal other Awakeners.",
+      "descriptionTemplate": "<Bold:Awaken:> After unleashing Exalt for the first time each turn, reset that Awakener's Exalt cooldown and grant them 50 Aliemus, generating temporary copies of all \"Skills\" with an Arithmetica Cost of 0.\n<Bold:Seal:> After unleashing Exalt for the first time each turn, seal other Awakeners.",
       "descriptionArgs": {}
     },
     {
@@ -38,7 +38,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "{Last Cry}: At the Start of each turn, for every 1% Max HP lost, Final DMG is Temporarily Boosted by 5%. If {Death Resistance} was triggered last turn, this effect is doubled.\n{Supreme}: All enemies' Max HP is Boosted by 300%.",
+      "descriptionTemplate": "<Bold:Last Cry:> At the Start of each turn, for every 1% Max HP lost, Final DMG is Temporarily Boosted by 5%. If {Death Resistance} was triggered last turn, this effect is doubled.\n<Bold:Supreme:> All enemies' Max HP is Boosted by 300%.",
       "descriptionArgs": {}
     }
   ]

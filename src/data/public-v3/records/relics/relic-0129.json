@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0175",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "\"Strike\" and \"Defense\" generate +50 Keyflare. Every time a card with an Arithmetica Cost of 2 or more is played, draw a card with an Arithmetica Cost of 1 and reduce its cost to 0, up to 3 times per turn.",
+  "descriptionTemplate": "\"Strike\" and \"Defense\" generate 100 additional Keyflare. When you play a card that costs 2 or more Arithmetica, draw a card that costs 1 Arithmetica and reduce its cost to 0. This can occur up to 3 times per turn.",
   "descriptionArgs": {},
   "variants": [
     {
@@ -27,7 +27,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "\"Strike\" and \"Defense\" generate +50 Keyflare. Every time a card with an Arithmetica Cost of 2 or more is played, draw a card with an Arithmetica Cost of 1 and reduce its cost to 0, up to 3 times per turn.",
+      "descriptionTemplate": "\"Strike\" and \"Defense\" generate 100 additional Keyflare. When you play a card that costs 2 or more Arithmetica, draw a card that costs 1 Arithmetica and reduce its cost to 0. This can occur up to 3 times per turn.",
       "descriptionArgs": {}
     }
   ]

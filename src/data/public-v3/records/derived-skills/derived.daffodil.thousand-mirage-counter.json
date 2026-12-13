@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "kind": "derivedSkill",
   "id": "derived.daffodil.thousand-mirage-counter",
-  "name": "Thousand Mirage – Mirror",
+  "name": "Mirror: Thousand Mirage",
   "route": {
     "slug": "thousand-mirage-counter",
     "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-counter"

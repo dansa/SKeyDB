@@ -17,6 +17,7 @@
   "realm": "NEUTRAL",
   "mainstatKey": "CRIT_RATE",
   "lineupToken": "zf",
+  "searchTags": ["Discover"],
   "descriptionTemplate": "{Team Unique}: At the start of exploration, add 1 {derived:Imago's Clinic} to the deck. {derived:Insect Taxidermy}",
   "descriptionArgs": {
     "StateArg1": {

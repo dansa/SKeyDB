@@ -20,7 +20,7 @@
   "releaseDate": "2026-05-30",
   "faction": "Among the Stars",
   "aliases": ["saya"],
-  "searchTags": ["Discard", "Corrosion", "Divine Realm", "Self-Damage"],
+  "searchTags": ["Discard", "Corrosion", "Divine Realm", "Draw", "Self-Damage"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 25,
@@ -65,7 +65,7 @@
         "kind": "introduction",
         "title": "Basic Information",
         "unlockCondition": "Awakener Level 1",
-        "content": "When all things are eroded by twisted flesh, when the everyday life is overturned, a dandelion drifts down upon this wasteland amid the keening noise. \n\nReach out your hand. Take hold of her. Love will break through the surface, and anchor you to the one you love once more."
+        "content": "When all things are eroded by twisted flesh, when everyday life is overturned, a dandelion drifts down upon this wasteland amid the keening noise. \n\nReach out your hand. Take hold of her. Love will break through the surface, and anchor you to the one you love once more."
       },
       {
         "kind": "story",

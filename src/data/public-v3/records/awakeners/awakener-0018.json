@@ -20,7 +20,7 @@
   "releaseDate": "2025-02-10",
   "faction": "Among the Stars",
   "aliases": ["doll: inferno", "g-doll"],
-  "searchTags": ["Weakness", "Vulnerable", "Poison", "Arithmetica", "Draw", "Heal", "Max HP DMG", "Self-Damage"],
+  "searchTags": ["Weakness", "Vulnerable", "Poison", "STR Down", "Arithmetica", "Draw", "Heal", "Max HP DMG", "Self-Damage"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 24,
@@ -89,7 +89,7 @@
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "All meaning scatters like sand, the world's false curtain falls away before her eyes, and everything returns to the first darkness.  \nIn the last performance on that lightless stage, the dancer of science goes on dancing with everything she has.  \nShe no longer minds that Dissolution is slowly eating her, because the ending of the piece was written before it began.  \nAs always, she will give the world every ounce of her genius, by the method that comes closest to truth.  \nPress her a little and she will insist she still loves humanity and the world—that she means to end all suffering here, and bring people home to where they truly began."
+        "content": "All meaning scatters like sand, the world's false curtain falls away before her eyes, and everything returns to the first darkness. \nIn the last performance on that lightless stage, the dancer of science goes on dancing with everything she has. \nShe no longer minds that Dissolution is slowly eating her, because the ending of the piece was written before it began. \nAs always, she will give the world every ounce of her genius, by the method that comes closest to truth. \nPress her a little and she will insist she still loves humanity and the world—that she means to end all suffering here, and bring people home to where they truly began."
       }
     ],
     "voiceLines": {

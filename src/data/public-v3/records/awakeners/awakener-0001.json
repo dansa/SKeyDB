@@ -31,8 +31,10 @@
     "Tentacle DMG",
     "Pierce DMG",
     "Arithmetica",
+    "Draw",
     "Hand Limit",
-    "Keyflare"
+    "Keyflare",
+    "Tentacle Generation"
   ],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
@@ -102,7 +104,7 @@
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "On a snowy day that November, 24 fell ill.\n\nAfter a week of grueling work, she came down with a severe fever and lay in bed for days on end.\n\nIn her daze, she seemed to hear little mice whimpering near her ears. After an unknown stretch of time, someone was standing at her bedside.\n\nShe recognized those eyes—it was the child from the sewer. Covered in mud, the child held out a grimy little pill to 24.\n\n\"For you. Take it,\" the child said bluntly, her voice surprisingly pleasant—so it turned out she was a girl.\n\n24 looked at the scrapes on her elbow and face but did not ask where the pill had come from. She simply held the girl's hand tightly.\n\nThe girl mumbled awkwardly, then said in a cool tone,\"I won't leave. I'll go once you're better.\"\n\nEven when I'm better—don't leave.\n\n24 answered silently, in her heart.\n\nThe first snow of winter fell over Londinium for an entire week. On the day it finally stopped, 24 was very happy—because not only had her fever broken, but she had also gained a sister."
+        "content": "On a snowy day that November, 24 fell ill.\n\nAfter a week of grueling work, she came down with a severe fever and lay in bed for days on end.\n\nIn her daze, she seemed to hear little mice whimpering near her ears. After an unknown stretch of time, someone was standing at her bedside.\n\nShe recognized those eyes—it was the child from the sewer. Covered in mud, the child held out a grimy little pill to 24.\n\n\"For you. Take it,\" the child said bluntly, her voice surprisingly pleasant—so it turned out she was a girl.\n\n24 looked at the scrapes on her elbow and face but did not ask where the pill had come from. She simply held the girl's hand tightly.\n\nThe girl mumbled awkwardly, then said in a cool tone, \"I won't leave. I'll go once you're better.\"\n\nEven when I'm better—don't leave.\n\n24 answered silently, in her heart.\n\nThe first snow of winter fell over Londinium for an entire week. On the day it finally stopped, 24 was very happy—because not only had her fever broken, but she had also gained a sister."
       }
     ],
     "voiceLines": {

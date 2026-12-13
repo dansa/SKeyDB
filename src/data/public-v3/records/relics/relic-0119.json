@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0153",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "All Awakener's Keyflare Regen +30. After unleashing Posse, shuffle 3 {derived:Insight} into the deck.",
+  "descriptionTemplate": "All Awakeners gain 50 Keyflare Regen. After releasing Posse, shuffle 3 {derived:Insight} cards into your deck, up to twice per turn.",
   "descriptionArgs": {},
   "variants": [
     {
@@ -27,7 +27,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "All Awakener's Keyflare Regen +30. After unleashing Posse, shuffle 3 {derived:Insight} into the deck.",
+      "descriptionTemplate": "All Awakeners gain 50 Keyflare Regen. After releasing Posse, shuffle 3 {derived:Insight} cards into your deck, up to twice per turn.",
       "descriptionArgs": {}
     },
     {

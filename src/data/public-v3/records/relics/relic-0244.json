@@ -89,7 +89,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, {Rouse} all Awakeners, place {derived:Twilight: Heart of Mutation} into hand. At turn start, you can choose to discard any number of cards in hand and draw the same amount. Gain [Arg1] Temporary {STR} in odd-numbered turns, and place \"{Unyielding Will β} into hand. Gain [Arg2] Temporary {Alert} in even-numbered turns, and place {Hideβ} into hand",
+      "descriptionTemplate": "At battle start, {Rouse} all Awakeners, place {derived:Twilight: Heart of Mutation} into hand. At turn start, you can choose to discard any number of cards in hand and draw the same amount. Gain [Arg1] Temporary {STR} in odd-numbered turns, and place {derived:derived.global.unyielding-will-beta|Unyielding Will β} into hand. Gain [Arg2] Temporary {Alert} in even-numbered turns, and place {derived:derived.global.hide-beta|Hideβ} into hand",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",

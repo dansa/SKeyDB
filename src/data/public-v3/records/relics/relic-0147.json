@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0210",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "{Might}: All Awakeners' {STR} is +50%. Gain [Arg2] Temporary {STR} for each instance of DMG dealt.\n{Formless}: At the Start of battle, all enemies gain 50 stacks of {Barrier}.",
+  "descriptionTemplate": "<Bold:Might:> All Awakeners' {STR} is +50%. Gain [Arg2] Temporary {STR} for each instance of DMG dealt.\n<Bold:Formless:> At the Start of battle, all enemies gain 50 stacks of {Barrier}.",
   "descriptionArgs": {
     "Arg2": {
       "kind": "computed",
@@ -35,7 +35,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "{Might}: All Awakeners' {STR} is +50%. Gain [Arg2] Temporary {STR} for each instance of DMG dealt.\n{Formless}: At the Start of battle, all enemies gain 50 stacks of {Barrier}.",
+      "descriptionTemplate": "<Bold:Might:> All Awakeners' {STR} is +50%. Gain [Arg2] Temporary {STR} for each instance of DMG dealt.\n<Bold:Formless:> At the Start of battle, all enemies gain 50 stacks of {Barrier}.",
       "descriptionArgs": {
         "Arg2": {
           "kind": "computed",

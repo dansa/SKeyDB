@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0354",
+  "name": "Horla's Pen and Ink",
+  "route": {
+    "slug": "horlas-pen-and-ink",
+    "canonicalPath": "/database/relics/horlas-pen-and-ink"
+  },
+  "assets": {
+    "icon": "asset-relic-0354-icon"
+  },
+  "relicType": "Event",
+  "categories": ["EVENT"],
+  "variantCount": 3,
+  "defaultVariantId": "relic-variant-0627",
+  "rarity": "SR",
+  "aliases": [],
+  "descriptionTemplate": "Gain [Arg1] {plural:[Arg1]|stack|stacks} of \"Ink\" after battle. When \"Ink\" reaches 2 stacks, consume it to randomly place 1 \"Imagery\" card into the deck.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "1"
+    }
+  },
+  "lore": "The ancient sins are engraved here.",
+  "variants": [
+    {
+      "id": "relic-variant-0627",
+      "name": "Horla's Pen and Ink",
+      "label": "Poetry's Bud",
+      "variantType": "EVENT",
+      "tier": "Special",
+      "category": "EVENT",
+      "rarity": "SR",
+      "descriptionTemplate": "Gain [Arg1] {plural:[Arg1]|stack|stacks} of \"Ink\" after battle. When \"Ink\" reaches 2 stacks, consume it to randomly place 1 \"Imagery\" card into the deck.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "1"
+        }
+      },
+      "lore": "The ancient sins are engraved here."
+    },
+    {
+      "id": "relic-variant-0628",
+      "name": "Horla's Pen and Ink",
+      "label": "Whimsy",
+      "variantType": "EVENT",
+      "tier": "Special",
+      "category": "EVENT",
+      "rarity": "SR",
+      "descriptionTemplate": "Gain [Arg1] {plural:[Arg1]|stack|stacks} of \"Ink\" after battle. When \"Ink\" reaches 2 stacks, consume it to choose 1 \"Imagery\" card to place into the deck.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "1"
+        }
+      },
+      "lore": "The ancient sins are engraved here."
+    },
+    {
+      "id": "relic-variant-0629",
+      "name": "Horla's Pen and Ink",
+      "label": "Garden Folio",
+      "variantType": "EVENT",
+      "tier": "Special",
+      "category": "EVENT",
+      "rarity": "SR",
+      "descriptionTemplate": "Hand Limit +2, draw 1 card at the start of your turn. After the battle, gain [Arg1] {plural:[Arg1]|stack|stacks} of \"Ink.\" Once \"Ink\" reaches 2 stacks, it will be consumed to choose 1 \"Imagery\" to place into your deck.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "2"
+        }
+      },
+      "lore": "The ancient sins are engraved here."
+    }
+  ]
+}

@@ -11,7 +11,7 @@
   "slot": "Rouse",
   "cardFamily": "rouse",
   "cardTypes": ["rouse"],
-  "descriptionTemplate": "Pickman gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 stack of {Fantasia}. For each stack of {Creativity} Pickman gains, {Embryo Fusion}+ [Arg2].",
+  "descriptionTemplate": "Pickman gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 stack of {Fantasia}. For each stack of {Creativity} Pickman gains, {Embryo Fusion} +[Arg2].",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -43,7 +43,7 @@
       "ownerAwakenerId": "awakener-0040",
       "ownerAwakenerName": "Pickman",
       "patch": {
-        "descriptionTemplate": "Pickman gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 stack of {Fantasia}. For each stack of {Creativity} Pickman gains, {Embryo Fusion}+ [Arg2]. The duration of the Painted Golden Relic created by {Lifelike Rendition} is increased from 1 turn to 2 turns."
+        "descriptionTemplate": "Pickman gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 stack of {Fantasia}. For each stack of {Creativity} Pickman gains, {Embryo Fusion} +[Arg2]. The duration of the Painted Golden Relic created by {Lifelike Rendition} is increased from 1 turn to 2 turns."
       }
     }
   ],

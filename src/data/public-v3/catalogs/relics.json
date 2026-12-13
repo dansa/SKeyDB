@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "relics",
   "kind": "relic",
-  "recordCount": 333,
+  "recordCount": 335,
   "records": [
     {
       "kind": "relic",
@@ -4335,8 +4335,8 @@
       },
       "rarity": "N",
       "relicType": "Relic",
-      "categories": ["ASTRAL_REIGN", "FADED_LEGACY"],
-      "variantCount": 3,
+      "categories": ["ASTRAL_REIGN", "FADED_LEGACY", "EVENT"],
+      "variantCount": 4,
       "defaultVariantId": "relic-variant-0242",
       "aliases": ["Fleeting Beauty+"],
       "variantTiers": ["Silver", "Gold"],
@@ -4353,6 +4353,10 @@
         },
         {
           "category": "FADED_LEGACY",
+          "tier": "Silver"
+        },
+        {
+          "category": "EVENT",
           "tier": "Silver"
         }
       ]
@@ -4876,7 +4880,7 @@
     {
       "kind": "relic",
       "id": "relic-0183",
-      "name": "Hyperstring Abyssal Elixir",
+      "name": "Ultra Aequor Serum",
       "route": {
         "slug": "hyperstring-abyssal-elixir",
         "canonicalPath": "/database/relics/hyperstring-abyssal-elixir"
@@ -4889,7 +4893,7 @@
       "categories": ["EVENT"],
       "variantCount": 1,
       "defaultVariantId": "relic-variant-0289",
-      "aliases": [],
+      "aliases": ["Hyperstring Abyssal Elixir"],
       "variantTiers": ["Special"],
       "variantCategoryTiers": [
         {
@@ -4901,7 +4905,7 @@
     {
       "kind": "relic",
       "id": "relic-0184",
-      "name": "Hyperstring Blood Rot Serum",
+      "name": "Ultra Caro Serum",
       "route": {
         "slug": "hyperstring-blood-rot-serum",
         "canonicalPath": "/database/relics/hyperstring-blood-rot-serum"
@@ -4914,7 +4918,7 @@
       "categories": ["EVENT"],
       "variantCount": 1,
       "defaultVariantId": "relic-variant-0290",
-      "aliases": [],
+      "aliases": ["Hyperstring Blood Rot Serum"],
       "variantTiers": ["Special"],
       "variantCategoryTiers": [
         {
@@ -5687,10 +5691,10 @@
         "icon": "asset-relic-0216-icon"
       },
       "relicType": "Relic",
-      "categories": ["ASTRAL_REIGN", "FADED_LEGACY"],
-      "variantCount": 4,
+      "categories": ["ASTRAL_REIGN", "FADED_LEGACY", "EVENT"],
+      "variantCount": 5,
       "defaultVariantId": "relic-variant-0353",
-      "aliases": ["Blessed: Mind Engraving", "Sinful: Mind Engraving"],
+      "aliases": ["Blessed: Mind Engraving", "Blessed: Mind Engraving β", "Sinful: Mind Engraving"],
       "variantTiers": ["Cursed", "Blessed", "Sinful"],
       "variantCategoryTiers": [
         {
@@ -5709,6 +5713,10 @@
         {
           "category": "FADED_LEGACY",
           "tier": "Sinful"
+        },
+        {
+          "category": "EVENT",
+          "tier": "Blessed"
         }
       ]
     },
@@ -6003,10 +6011,10 @@
         "icon": "asset-relic-0226-icon"
       },
       "relicType": "Relic",
-      "categories": ["ASTRAL_REIGN", "FADED_LEGACY"],
-      "variantCount": 4,
+      "categories": ["ASTRAL_REIGN", "FADED_LEGACY", "EVENT"],
+      "variantCount": 5,
       "defaultVariantId": "relic-variant-0377",
-      "aliases": ["Blessed: Nightmare Manifest", "Sinful: Nightmare Manifest"],
+      "aliases": ["Blessed: Nightmare Manifest", "Blessed: Nightmare Manifest β", "Sinful: Nightmare Manifest"],
       "variantTiers": ["Cursed", "Blessed", "Sinful"],
       "variantCategoryTiers": [
         {
@@ -6025,6 +6033,10 @@
         {
           "category": "FADED_LEGACY",
           "tier": "Sinful"
+        },
+        {
+          "category": "EVENT",
+          "tier": "Blessed"
         }
       ]
     },
@@ -6359,14 +6371,18 @@
       },
       "rarity": "N",
       "relicType": "Relic",
-      "categories": ["FADED_LEGACY"],
-      "variantCount": 1,
+      "categories": ["FADED_LEGACY", "EVENT"],
+      "variantCount": 2,
       "defaultVariantId": "relic-variant-0403",
       "aliases": [],
       "variantTiers": ["Silver"],
       "variantCategoryTiers": [
         {
           "category": "FADED_LEGACY",
+          "tier": "Silver"
+        },
+        {
+          "category": "EVENT",
           "tier": "Silver"
         }
       ]
@@ -6805,7 +6821,7 @@
     {
       "kind": "relic",
       "id": "relic-0257",
-      "name": "Rotting Blood Abyss Serum",
+      "name": "Caro Aequor Serum",
       "route": {
         "slug": "rotting-blood-abyss-serum",
         "canonicalPath": "/database/relics/rotting-blood-abyss-serum"
@@ -6818,7 +6834,7 @@
       "categories": ["EVENT"],
       "variantCount": 1,
       "defaultVariantId": "relic-variant-0442",
-      "aliases": [],
+      "aliases": ["Rotting Blood Abyss Serum"],
       "variantTiers": ["Special"],
       "variantCategoryTiers": [
         {
@@ -7096,7 +7112,7 @@
     {
       "kind": "relic",
       "id": "relic-0266",
-      "name": "Shapeshifter's Invitation",
+      "name": "Shapeshifter's Invite",
       "route": {
         "slug": "shapeshifters-invitation",
         "canonicalPath": "/database/relics/shapeshifters-invitation"
@@ -7109,7 +7125,7 @@
       "categories": ["EVENT"],
       "variantCount": 1,
       "defaultVariantId": "relic-variant-0465",
-      "aliases": [],
+      "aliases": ["Shapeshifter's Invitation"],
       "variantTiers": ["Special"],
       "variantCategoryTiers": [
         {
@@ -7131,14 +7147,18 @@
       },
       "rarity": "N",
       "relicType": "Relic",
-      "categories": ["FADED_LEGACY"],
-      "variantCount": 1,
+      "categories": ["FADED_LEGACY", "EVENT"],
+      "variantCount": 2,
       "defaultVariantId": "relic-variant-0466",
       "aliases": [],
       "variantTiers": ["Silver"],
       "variantCategoryTiers": [
         {
           "category": "FADED_LEGACY",
+          "tier": "Silver"
+        },
+        {
+          "category": "EVENT",
           "tier": "Silver"
         }
       ]
@@ -7157,13 +7177,17 @@
       "rarity": "N",
       "relicType": "Relic",
       "categories": ["FADED_LEGACY", "EVENT"],
-      "variantCount": 3,
+      "variantCount": 4,
       "defaultVariantId": "relic-variant-0468",
       "aliases": ["Signal Relay +β", "Signal Relay+"],
       "variantTiers": ["Silver", "Special"],
       "variantCategoryTiers": [
         {
           "category": "FADED_LEGACY",
+          "tier": "Silver"
+        },
+        {
+          "category": "EVENT",
           "tier": "Silver"
         },
         {
@@ -7979,7 +8003,7 @@
     {
       "kind": "relic",
       "id": "relic-0295",
-      "name": "Unified Evolution Reagent",
+      "name": "Unified Evolution Serum",
       "route": {
         "slug": "unified-evolution-reagent",
         "canonicalPath": "/database/relics/unified-evolution-reagent"
@@ -7992,7 +8016,7 @@
       "categories": ["EVENT"],
       "variantCount": 1,
       "defaultVariantId": "relic-variant-0527",
-      "aliases": [],
+      "aliases": ["Unified Evolution Reagent"],
       "variantTiers": ["Special"],
       "variantCategoryTiers": [
         {
@@ -8379,15 +8403,15 @@
         "icon": "asset-relic-0308-icon"
       },
       "rarity": "SSR",
-      "relicType": "Relic",
-      "categories": ["OTHER"],
+      "relicType": "Event",
+      "categories": ["EVENT"],
       "variantCount": 1,
       "defaultVariantId": "relic-variant-0557",
       "aliases": [],
       "variantTiers": ["Special"],
       "variantCategoryTiers": [
         {
-          "category": "OTHER",
+          "category": "EVENT",
           "tier": "Special"
         }
       ]
@@ -9604,6 +9628,56 @@
         {
           "category": "DIMENSIONAL_IMAGE",
           "tier": "Unique"
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0353",
+      "name": "Damaged Stele: Past",
+      "route": {
+        "slug": "damaged-stele-past",
+        "canonicalPath": "/database/relics/damaged-stele-past"
+      },
+      "assets": {
+        "icon": "asset-relic-0353-icon"
+      },
+      "rarity": "SR",
+      "relicType": "Event",
+      "categories": ["EVENT"],
+      "variantCount": 1,
+      "defaultVariantId": "relic-variant-0626",
+      "aliases": [],
+      "variantTiers": ["Special"],
+      "variantCategoryTiers": [
+        {
+          "category": "EVENT",
+          "tier": "Special"
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0354",
+      "name": "Horla's Pen and Ink",
+      "route": {
+        "slug": "horlas-pen-and-ink",
+        "canonicalPath": "/database/relics/horlas-pen-and-ink"
+      },
+      "assets": {
+        "icon": "asset-relic-0354-icon"
+      },
+      "rarity": "SR",
+      "relicType": "Event",
+      "categories": ["EVENT"],
+      "variantCount": 3,
+      "defaultVariantId": "relic-variant-0627",
+      "aliases": [],
+      "variantTiers": ["Special"],
+      "variantCategoryTiers": [
+        {
+          "category": "EVENT",
+          "tier": "Special"
         }
       ]
     }

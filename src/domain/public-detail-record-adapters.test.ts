@@ -227,7 +227,7 @@ describe('public-detail-record-adapters', () => {
       mainstatSeriesKey: 'SR:KEYFLARE_REGEN',
       rarity: 'SR',
       realm: 'NEUTRAL',
-      searchTags: ['Tentacle DMG', 'Shield', 'Crit Rate', 'Crit DMG'],
+      searchTags: ['Tentacle DMG', 'Shield', 'Sacrifice', 'Crit Rate', 'Crit DMG'],
     })
   })
 

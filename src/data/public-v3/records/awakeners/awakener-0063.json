@@ -20,19 +20,7 @@
   "releaseDate": "2026-11-30",
   "faction": "Out of the Aeon",
   "aliases": ["gtulu", "g-tulu"],
-  "searchTags": [
-    "Weakness",
-    "Vulnerable",
-    "STR Down",
-    "Tentacle DMG",
-    "Stun",
-    "Fixed DMG",
-    "Prepare",
-    "Divine Realm",
-    "Self-Damage",
-    "Lemurian",
-    "Tentacle Generation"
-  ],
+  "searchTags": ["Weakness", "Vulnerable", "Tentacle DMG", "Prepare", "Divine Realm", "Self-Damage", "Lemurian", "Tentacle Generation"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 39,
@@ -90,7 +78,7 @@
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "Available records show no prior indication of this adult-presenting version of Tulu maintaining a continuous presence on the Mythag campus. What we know of Him comes chiefly from the Keeper's spiritual link and field reports.\n\nTulu is well acquainted with Mythag. He knows the Keeper's origins, the catastrophe Kadath once faced, and what His visitors most urgently desire. Yet He dislikes being treated as an old friend, and refuses any sympathy on account of His circumstances.\n\nHe hears a question out with patience, then points out where it is naive. Should the asker persist, He ceases to answer, rests His chin on His hand, and lets them talk on.\n\nThe little octopus at His side is among the few who openly complain about the Godking. It sleeps on the throne, accuses its master of idleness, and is frequently rebuked for its loose tongue.\n\nThe king appears thoroughly weary of it, yet always keeps it within arm's reach.\n\nAccording to the Keeper, the little octopus occasionally petitions for a raise, or for richer fare: plump fresh shrimp, meaty crab, tender shellfish...\n\nThe king then inquires what its nap on the throne just now ought to cost.\n\nThe octopus jester always has a great deal to say in its defense. The king is in no hurry to hear it out. He simply reaches over, as ever, to stroke its slippery head.\n\nKeeper %player% attributes this to long solitude, and a need for company."
+        "content": "Available records show no prior indication of this adult-presenting version of Tulu maintaining a continuous presence on the Mythag campus. What we know of Him comes chiefly from the Keeper's spiritual link and field reports.\n\nTulu is well acquainted with Mythag. He knows the Keeper's origins, the catastrophe Kadath once faced, and what His visitors most urgently desire. Yet He dislikes being treated as an old friend, and refuses any sympathy on account of His circumstances.\n\nHe hears a question out with patience, then points out where it is naive. Should the asker persist, He ceases to answer, rests His chin on His hand, and lets them talk on.\n\nThe little octopus at His side is among the few who openly complain about the Godking. He sleeps on the throne, accuses his master of idleness, and is frequently rebuked for his loose tongue.\n\nThe king appears thoroughly weary of him, yet always keeps him within arm's reach.\n\nAccording to the Keeper, the little octopus occasionally petitions for a raise, or for richer fare: plump fresh shrimp, meaty crab, tender shellfish...\n\nThe king then inquires what his nap on the throne just now ought to cost.\n\nThe octopus jester always has a great deal to say in his defense. The king is in no hurry to hear him out. He simply reaches over, as ever, to stroke his slippery head.\n\nKeeper %player% attributes this to long solitude, and a need for company."
       },
       {
         "kind": "story",
@@ -102,7 +90,7 @@
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "Sleep. That is all He wants.\n\nOne night of it. And to wake with the temple where it was, His subjects still alive, no new names waiting to be carved, no barren world waiting to be rebuilt.\n\nHe once called this wish laziness. He called His believers' prayers greed, and His own promise a vicious curse. He seemed to have grown weary of everything, hope included.\n\nYet He still left the throne to carve the names of servants who had died. He still blessed those with a breath left in them, so they could walk out of the temple with hope. He still bowed His head amid trembling prayers, and looked His subjects in the eye.\n\nThey called on Him, and not only because He held power.\n\nHe answered them, and not only because He was a king.\n\nOnce the Divine Realm came, He no longer had to stay awake. He told Lemuria's residing High Priestess she could travel, could leave, could build a home again wherever she liked.\n\nAs for Himself, there is already a soft enough bed in His chambers.\n\nThis time, if the king closes His eyes, there is no need to wake Him."
+        "content": "Sleep. That is all He wants.\n\nOne night of it. And to wake with the temple where it was, His subjects still alive, no new names waiting to be carved, no barren world waiting to be rebuilt.\n\nHe once called this wish laziness. He called His believers' prayers greed, and His own promise a vicious curse. He seemed to have grown weary of everything, hope included.\n\nYet He still left the throne to carve the names of squires who had died. He still blessed those with a breath left in them, so they could walk out of the temple with hope. He still bowed His head amid trembling prayers, and looked His subjects in the eye.\n\nThey called on Him, and not only because He held power.\n\nHe answered them, and not only because He was a king.\n\nOnce the Divine Realm came, He no longer had to stay awake. He told Lemuria's residing High Priestess she could travel, could leave, could build a home again wherever she liked.\n\nAs for Himself, there is already a soft enough bed in His chambers.\n\nThis time, if the king closes His eyes, there is no need to wake Him."
       }
     ],
     "voiceLines": {

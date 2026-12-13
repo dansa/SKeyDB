@@ -3264,6 +3264,12 @@
         "order": 190
       },
       {
+        "value": "alert",
+        "label": "Alert",
+        "section": "affix",
+        "order": 205
+      },
+      {
         "value": "str-up",
         "label": "STR Up",
         "section": "affix",
@@ -3288,6 +3294,18 @@
         "order": 240
       },
       {
+        "value": "fixed-dmg",
+        "label": "Fixed DMG",
+        "section": "mechanic",
+        "order": 255
+      },
+      {
+        "value": "discover",
+        "label": "Discover",
+        "section": "mechanic",
+        "order": 265
+      },
+      {
         "value": "arithmetica",
         "label": "Arithmetica",
         "section": "archetype",
@@ -3304,6 +3322,12 @@
         "label": "Discard",
         "section": "archetype",
         "order": 920
+      },
+      {
+        "value": "corrosion",
+        "label": "Corrosion",
+        "section": "affix",
+        "order": 925
       },
       {
         "value": "draw",
@@ -3352,6 +3376,18 @@
         "label": "Defense",
         "section": "archetype",
         "order": 1015
+      },
+      {
+        "value": "tentacles",
+        "label": "Tentacle Generation",
+        "section": "archetype",
+        "order": 1020
+      },
+      {
+        "value": "sacrifice",
+        "label": "Sacrifice",
+        "section": "mechanic",
+        "order": 1030
       },
       {
         "value": "crit-rate",

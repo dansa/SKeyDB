@@ -198,6 +198,7 @@ const definitions = new Map<string, RewardArtDefinition>([
   ['Prototype Horizon', {file: 'prototype-horizon.webp'}],
   ['Pure Core', {file: 'pure-core.webp'}],
   ['Rose Scrip', {file: 'rose-scrip.webp'}],
+  ['EXP', {file: 'exp.webp'}],
   ['Silver', {file: 'silver.webp'}],
   ['Timeloop Copy', {file: 'timeloop-copy.webp'}],
 ])

@@ -20,7 +20,7 @@
   "releaseDate": "2023-11-29",
   "faction": "Out of the Aeon",
   "aliases": ["tulu"],
-  "searchTags": ["STR Up", "STR Down", "Tentacle DMG", "Pierce DMG", "Aftershock", "Dispel", "Lemurian", "Tentacle Generation"],
+  "searchTags": ["STR Up", "STR Down", "Tentacle DMG", "Pierce DMG", "Aftershock", "Dispel", "Discard", "Lemurian", "Tentacle Generation"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 36,
@@ -84,7 +84,7 @@
         "kind": "story",
         "title": "Story: III",
         "unlockCondition": "Affinity Level 7",
-        "content": "When he was chosen from among thousands of children and placed on the throne, Tulu was not even as tall as the lapis lazuli throne itself.\nYet no one dared to criticize his indifference or his prolonged slumber; everyone knew these were signs that the king was listening to divine revelations.\nThe wise young king's decisions invariably resolved difficulties, and his prophecies never failed to come true.\nTulu accepted this life: entering the dreams of a \"god,\" meeting a being beyond comprehension, governing his nation through divine revelations, and sinking once more into sleep...\nThe workings of this civilization were determined by the god's will. He needed only to follow its course and play his part as the sole \"messenger.\"\nYet there was one prophecy Tulu never voiced: the nation would be destroyed by a flood, and its civilization would be buried beneath the sea.\nPrecisely because he understood everything, he knew all the more clearly that this destruction could not be averted. But at least in the time they had left, he would not let his people live in fear and uncertainty.\nThis was a decision he made as a king, not as the \"Divine Envoy.\""
+        "content": "When he was chosen from among thousands of children and placed on the throne, Tulu was not even as tall as the lapis lazuli throne itself.\nYet no one dared to criticize his indifference or his prolonged slumber; everyone knew these were signs that the king was listening to divine revelations.\nThe wise young king's decisions invariably resolved difficulties, and his prophecies never failed to come true.\nTulu accepted this life: entering the dreams of a \"god,\" meeting a being beyond comprehension, governing his nation through divine revelations, and sinking once more into sleep...\nThe workings of this civilization were determined by the god's will. He needed only to follow its course and play his part as the sole \"messenger.\"\nYet there was one prophecy Tulu never voiced: the nation would be destroyed by a flood, and its civilization would be buried beneath the sea.\nPrecisely because he understood everything, he knew all the more clearly that this destruction could not be averted. But at least in the time they had left, he would not let his people live in fear and uncertainty.\nThis was a decision he made as a king, not as the \"Divine Emissary.\""
       },
       {
         "kind": "story",

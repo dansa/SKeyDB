@@ -20,7 +20,7 @@
   "releaseDate": "2023-11-29",
   "faction": "Outlanders",
   "aliases": ["karen"],
-  "searchTags": ["Weakness", "Vulnerable", "Poison", "Prepare", "Dispel", "Arithmetica", "Draw", "Heal", "Keyflare"],
+  "searchTags": ["Weakness", "Vulnerable", "Poison", "Prepare", "Dispel", "Arithmetica", "Heal", "Keyflare"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 30,
@@ -89,7 +89,7 @@
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "Ruby earrings, sapphire necklaces, beautiful hair accessories woven from garnet and malachite... How dazzling, how beautiful, how utterly irresistible! Wherever they appear, people flock to them.\nThese jewels and pendants are not mere \"accessories,\" no, they are the true stars of the world. Noble ladies wearing turquoise necklaces are immortalized in songs by poets; elderly ladies adorned with emeralds are seen as symbols of nobility. Even those lowborn girls, with a cheap bracelet on their wrist, can earn the endearing title of \"Pearl Girl,\" attracting countless gazes.\nEven dry branches and putrid bones can become objects of everyone's desire when adorned with a string of beautiful jewels.\n\nIf only she, too, could wear those necklaces and earrings, those bracelets and hair ornaments, surely all eyes would turn to her."
+        "content": "Ruby earrings, sapphire necklaces, beautiful hair accessories woven from garnet and malachite... How dazzling, how beautiful, how utterly irresistible! Wherever they appear, people flock to them.\nThese jewels and pendants are not mere \"accessories.\" No, they are the true stars of the world. Noble ladies wearing turquoise necklaces are immortalized in songs by poets; elderly ladies adorned with emeralds are seen as symbols of nobility. Even those lowborn girls, with a cheap bracelet on their wrist, can earn the endearing title of \"Pearl Girl,\" attracting countless gazes.\nEven dry branches and putrid bones can become objects of everyone's desire when adorned with a string of beautiful jewels.\n\nIf only she, too, could wear those necklaces and earrings, those bracelets and hair ornaments, surely all eyes would turn to her."
       }
     ],
     "voiceLines": {

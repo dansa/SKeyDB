@@ -1363,6 +1363,12 @@
         "id": "overlay.global.caro"
       }
     ],
+    "caro aequor serum": [
+      {
+        "kind": "relic",
+        "id": "relic-0257"
+      }
+    ],
     "caro ring": [
       {
         "kind": "relic",
@@ -2089,6 +2095,12 @@
         "id": "enlighten.karen.creamy-frosting"
       }
     ],
+    "created imagery": [
+      {
+        "kind": "overlay",
+        "id": "overlay.pickman.constructed-imagery"
+      }
+    ],
     "creativity": [
       {
         "kind": "overlay",
@@ -2237,6 +2249,12 @@
       {
         "kind": "talent",
         "id": "talent.nautila.daily-maintenance"
+      }
+    ],
+    "damaged stele past": [
+      {
+        "kind": "relic",
+        "id": "relic-0353"
       }
     ],
     "dance of the gibbous moon": [
@@ -4747,6 +4765,12 @@
         "id": "relic-0181"
       }
     ],
+    "history fragment": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.history-fragment"
+      }
+    ],
     "history of changes": [
       {
         "kind": "relic",
@@ -4835,6 +4859,12 @@
       {
         "kind": "awakenerBuild",
         "id": "awakener-build-0024"
+      }
+    ],
+    "horlas pen and ink": [
+      {
+        "kind": "relic",
+        "id": "relic-0354"
       }
     ],
     "host ladys privilege": [
@@ -6025,6 +6055,12 @@
         "id": "overlay.horla.metaphor"
       }
     ],
+    "miasma thousand mirage": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.daffodil.thousand-mirage-poison"
+      }
+    ],
     "mice assemble": [
       {
         "kind": "skill",
@@ -6107,6 +6143,12 @@
       {
         "kind": "orison",
         "id": "orison-0008"
+      }
+    ],
+    "mirror thousand mirage": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.daffodil.thousand-mirage-counter"
       }
     ],
     "miryam": [
@@ -8323,6 +8365,12 @@
         "id": "enlighten.sanga.sculpted-like-a-song"
       }
     ],
+    "scythe thousand mirage": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.daffodil.thousand-mirage-damage"
+      }
+    ],
     "sea of primordial essence": [
       {
         "kind": "skill",
@@ -8468,6 +8516,12 @@
       }
     ],
     "shapeshifters invitation": [
+      {
+        "kind": "relic",
+        "id": "relic-0266"
+      }
+    ],
+    "shapeshifters invite": [
       {
         "kind": "relic",
         "id": "relic-0266"
@@ -9763,28 +9817,10 @@
         "id": "derived.daffodil.thousand-mirage-extra-effects"
       }
     ],
-    "thousand mirage miasma": [
-      {
-        "kind": "derivedSkill",
-        "id": "derived.daffodil.thousand-mirage-poison"
-      }
-    ],
-    "thousand mirage mirror": [
-      {
-        "kind": "derivedSkill",
-        "id": "derived.daffodil.thousand-mirage-counter"
-      }
-    ],
     "thousand mirage poison": [
       {
         "kind": "derivedSkill",
         "id": "derived.daffodil.thousand-mirage-poison"
-      }
-    ],
-    "thousand mirage scythe": [
-      {
-        "kind": "derivedSkill",
-        "id": "derived.daffodil.thousand-mirage-damage"
       }
     ],
     "threefold vow": [
@@ -10117,6 +10153,18 @@
         "id": "overlay.global.ultra"
       }
     ],
+    "ultra aequor serum": [
+      {
+        "kind": "relic",
+        "id": "relic-0183"
+      }
+    ],
+    "ultra caro serum": [
+      {
+        "kind": "relic",
+        "id": "relic-0184"
+      }
+    ],
     "ultra mastery": [
       {
         "kind": "overlay",
@@ -10232,6 +10280,12 @@
       }
     ],
     "unified evolution reagent": [
+      {
+        "kind": "relic",
+        "id": "relic-0295"
+      }
+    ],
+    "unified evolution serum": [
       {
         "kind": "relic",
         "id": "relic-0295"

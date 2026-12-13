@@ -1883,6 +1883,7 @@
     "derived.global.hanafubuki": {},
     "derived.global.harbored-rest": {},
     "derived.global.hide-beta": {},
+    "derived.global.history-fragment": {},
     "derived.global.ichigo-ichie": {},
     "derived.global.imagos-clinic": {},
     "derived.global.infinite-silver-vault": {},
@@ -2957,6 +2958,8 @@
     "relic-0350": {},
     "relic-0351": {},
     "relic-0352": {},
+    "relic-0353": {},
+    "relic-0354": {},
     "skill.24.aberrant-vivisection": {},
     "skill.24.defense": {},
     "skill.24.frenzied-slash": {},
@@ -4278,6 +4281,7 @@
     "derived.global.hanafubuki": {},
     "derived.global.harbored-rest": {},
     "derived.global.hide-beta": {},
+    "derived.global.history-fragment": {},
     "derived.global.ichigo-ichie": {},
     "derived.global.imagos-clinic": {},
     "derived.global.infinite-silver-vault": {},
@@ -6508,6 +6512,8 @@
     "relic-0352": {
       "ownerAwakenerId": "awakener-0063"
     },
+    "relic-0353": {},
+    "relic-0354": {},
     "skill.24.aberrant-vivisection": {
       "ownerAwakenerId": "awakener-0001"
     },

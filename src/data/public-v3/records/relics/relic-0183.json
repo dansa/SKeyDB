@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "kind": "relic",
   "id": "relic-0183",
-  "name": "Hyperstring Abyssal Elixir",
+  "name": "Ultra Aequor Serum",
   "route": {
     "slug": "hyperstring-abyssal-elixir",
     "canonicalPath": "/database/relics/hyperstring-abyssal-elixir"
@@ -15,13 +15,13 @@
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0289",
   "rarity": "SSR",
-  "aliases": [],
+  "aliases": ["Hyperstring Abyssal Elixir"],
   "descriptionTemplate": "The first Command Card each turn takes effect 1 additional time.\nGenerate 1 Tentacle when {Annihilation} occurs.\nAfter switching the Tentacle into {Raging Waves} stance, the next Command Card's {Leap} effect is guaranteed to activate and place its 2 Base Copies into {Ultra Space}, with a 3-turn cooldown.",
   "descriptionArgs": {},
   "variants": [
     {
       "id": "relic-variant-0289",
-      "name": "Hyperstring Abyssal Elixir",
+      "name": "Ultra Aequor Serum",
       "label": "Event - Special",
       "variantType": "EVENT",
       "tier": "Special",

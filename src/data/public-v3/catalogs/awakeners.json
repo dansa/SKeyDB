@@ -69,8 +69,10 @@
         "Tentacle DMG",
         "Pierce DMG",
         "Arithmetica",
+        "Draw",
         "Hand Limit",
-        "Keyflare"
+        "Keyflare",
+        "Tentacle Generation"
       ]
     },
     {
@@ -126,7 +128,7 @@
       },
       "lineupToken": "R",
       "aliases": ["agrippa"],
-      "searchTags": ["Poison", "Alert", "STR Up", "Draw", "Spider"]
+      "searchTags": ["Poison", "Alert", "STR Up", "Spider"]
     },
     {
       "kind": "awakener",
@@ -181,7 +183,7 @@
       },
       "lineupToken": "I",
       "aliases": ["aigis"],
-      "searchTags": ["Vulnerable", "Stun", "Draw", "Keyflare"]
+      "searchTags": ["Vulnerable", "Stun", "Keyflare"]
     },
     {
       "kind": "awakener",
@@ -568,7 +570,7 @@
       },
       "lineupToken": "8",
       "aliases": ["clementine"],
-      "searchTags": ["Bleed", "STR Up", "STR Down", "Prepare", "Dispel", "Keyflare"]
+      "searchTags": ["Bleed", "STR Up", "STR Down", "Prepare", "Heal", "Keyflare"]
     },
     {
       "kind": "awakener",
@@ -680,7 +682,7 @@
       },
       "lineupToken": "H",
       "aliases": ["daffodil"],
-      "searchTags": ["Weakness", "Vulnerable", "Poison", "Counter", "STR Up", "Pierce DMG", "Arithmetica", "Draw", "Keyflare"]
+      "searchTags": ["Weakness", "Vulnerable", "Poison", "Counter", "STR Up", "STR Down", "Pierce DMG", "Arithmetica", "Draw", "Keyflare"]
     },
     {
       "kind": "awakener",
@@ -791,7 +793,7 @@
       },
       "lineupToken": "xf",
       "aliases": ["doresain"],
-      "searchTags": ["Vulnerable", "STR Up", "Pierce DMG", "Self-Damage"]
+      "searchTags": ["Vulnerable", "STR Up", "Pierce DMG", "Heal", "Self-Damage"]
     },
     {
       "kind": "awakener",
@@ -1012,7 +1014,7 @@
       },
       "lineupToken": "T",
       "aliases": ["doll: inferno", "g-doll"],
-      "searchTags": ["Weakness", "Vulnerable", "Poison", "Arithmetica", "Draw", "Heal", "Max HP DMG", "Self-Damage"]
+      "searchTags": ["Weakness", "Vulnerable", "Poison", "STR Down", "Arithmetica", "Draw", "Heal", "Max HP DMG", "Self-Damage"]
     },
     {
       "kind": "awakener",
@@ -1068,7 +1070,7 @@
       },
       "lineupToken": "h",
       "aliases": ["helot: catena", "g-helot"],
-      "searchTags": ["Bleed", "STR Up", "Prepare", "Draw", "Hand Limit", "Heal", "Self-Damage", "Strike"]
+      "searchTags": ["Bleed", "STR Up", "Prepare", "Hand Limit", "Heal", "Self-Damage", "Strike"]
     },
     {
       "kind": "awakener",
@@ -1123,7 +1125,7 @@
       },
       "lineupToken": "i",
       "aliases": ["ramona: timeworn", "g-ramona"],
-      "searchTags": ["STR Up", "STR Down", "Arithmetica", "Draw", "Keyflare"]
+      "searchTags": ["STR Up", "STR Down", "Arithmetica", "Keyflare"]
     },
     {
       "kind": "awakener",
@@ -1234,7 +1236,7 @@
       },
       "lineupToken": "X",
       "aliases": ["hameln"],
-      "searchTags": ["Weakness", "Vulnerable", "Poison", "Bleed", "STR Up", "STR Down", "Steal STR", "Pierce DMG", "Prepare", "Arithmetica"]
+      "searchTags": ["Weakness", "Vulnerable", "Poison", "Bleed", "STR Up", "STR Down", "Steal STR", "Pierce DMG", "Prepare", "Arithmetica", "Draw"]
     },
     {
       "kind": "awakener",
@@ -1289,7 +1291,7 @@
       },
       "lineupToken": "E",
       "aliases": ["helot"],
-      "searchTags": ["Dispel", "Discard", "Draw", "Hand Limit", "Self-Damage", "Strike"]
+      "searchTags": ["Bleed", "Dispel", "Discard", "Draw", "Hand Limit", "Self-Damage", "Strike"]
     },
     {
       "kind": "awakener",
@@ -1455,7 +1457,7 @@
       },
       "lineupToken": "l",
       "aliases": ["karen"],
-      "searchTags": ["Weakness", "Vulnerable", "Poison", "Prepare", "Dispel", "Arithmetica", "Draw", "Heal", "Keyflare"]
+      "searchTags": ["Weakness", "Vulnerable", "Poison", "Prepare", "Dispel", "Arithmetica", "Heal", "Keyflare"]
     },
     {
       "kind": "awakener",
@@ -1511,7 +1513,7 @@
       },
       "lineupToken": "Z",
       "aliases": ["kathigu-ra", "kathigura"],
-      "searchTags": ["STR Up", "Pierce DMG", "Dispel", "Discard", "Draw"]
+      "searchTags": ["STR Up", "Pierce DMG", "Dispel", "Arithmetica"]
     },
     {
       "kind": "awakener",
@@ -1798,7 +1800,6 @@
         "Pierce DMG",
         "Prepare",
         "Arithmetica",
-        "Draw",
         "Heal",
         "Lemurian",
         "Tentacle Generation"
@@ -2147,7 +2148,7 @@
       },
       "lineupToken": "C",
       "aliases": ["ogier"],
-      "searchTags": ["Vulnerable", "STR Up", "Pierce DMG", "Dispel"]
+      "searchTags": ["Vulnerable", "STR Up", "Pierce DMG", "Dispel", "Death Resistance"]
     },
     {
       "kind": "awakener",
@@ -2258,7 +2259,7 @@
       },
       "lineupToken": "9",
       "aliases": ["pickman"],
-      "searchTags": ["Weakness", "Vulnerable", "STR Up", "Steal STR", "Discover", "Arithmetica", "Draw"]
+      "searchTags": ["Weakness", "Vulnerable", "STR Up", "Steal STR", "Discover", "Dispel", "Arithmetica", "Draw"]
     },
     {
       "kind": "awakener",
@@ -2314,7 +2315,7 @@
       },
       "lineupToken": "2",
       "aliases": ["pollux"],
-      "searchTags": ["Bleed", "Prepare", "Discard", "Draw"]
+      "searchTags": ["Bleed", "Prepare", "Draw"]
     },
     {
       "kind": "awakener",
@@ -2369,7 +2370,7 @@
       },
       "lineupToken": "M",
       "aliases": ["ramona"],
-      "searchTags": ["Weakness", "Vulnerable", "STR Up", "STR Down", "Arithmetica", "Discard", "Draw", "Keyflare"]
+      "searchTags": ["Weakness", "Vulnerable", "STR Up", "STR Down", "Aftershock", "Arithmetica", "Keyflare"]
     },
     {
       "kind": "awakener",
@@ -2648,7 +2649,20 @@
       },
       "lineupToken": "W",
       "aliases": ["tawil"],
-      "searchTags": ["Barrier", "STR Up", "Pierce DMG", "Prepare", "Arithmetica", "Discard", "Draw", "Keyflare", "Max HP DMG"]
+      "searchTags": [
+        "Barrier",
+        "STR Up",
+        "Steal STR",
+        "Pierce DMG",
+        "Prepare",
+        "Discover",
+        "Arithmetica",
+        "Death Resistance",
+        "Discard",
+        "Draw",
+        "Keyflare",
+        "Max HP DMG"
+      ]
     },
     {
       "kind": "awakener",
@@ -2759,7 +2773,7 @@
       },
       "lineupToken": "o",
       "aliases": ["tinct"],
-      "searchTags": ["STR Up", "Steal STR", "Dispel", "Arithmetica", "Draw", "Strike"]
+      "searchTags": ["STR Up", "Steal STR", "Dispel", "Arithmetica", "Strike"]
     },
     {
       "kind": "awakener",
@@ -2815,7 +2829,7 @@
       },
       "lineupToken": "d",
       "aliases": ["tulu"],
-      "searchTags": ["STR Up", "STR Down", "Tentacle DMG", "Pierce DMG", "Aftershock", "Dispel", "Lemurian", "Tentacle Generation"]
+      "searchTags": ["STR Up", "STR Down", "Tentacle DMG", "Pierce DMG", "Aftershock", "Dispel", "Discard", "Lemurian", "Tentacle Generation"]
     },
     {
       "kind": "awakener",
@@ -2981,7 +2995,7 @@
       },
       "lineupToken": "t",
       "aliases": ["winkle"],
-      "searchTags": ["Counter", "Dispel", "Discard", "Draw", "Keyflare"]
+      "searchTags": ["Weakness", "Counter", "Dispel", "Discard", "Draw", "Keyflare"]
     },
     {
       "kind": "awakener",
@@ -3093,7 +3107,7 @@
       },
       "lineupToken": "xi",
       "aliases": ["vortice"],
-      "searchTags": ["Tentacle DMG", "Pursuit", "Fixed DMG", "Aftershock", "Dispel", "Divine Realm"]
+      "searchTags": ["Tentacle DMG", "Pursuit", "Fixed DMG", "Aftershock", "Dispel", "Divine Realm", "Max HP DMG"]
     },
     {
       "kind": "awakener",
@@ -3205,7 +3219,7 @@
       },
       "lineupToken": "xh",
       "aliases": ["saya"],
-      "searchTags": ["Discard", "Corrosion", "Divine Realm", "Self-Damage"]
+      "searchTags": ["Discard", "Corrosion", "Divine Realm", "Draw", "Self-Damage"]
     },
     {
       "kind": "awakener",
@@ -3261,7 +3275,7 @@
       },
       "lineupToken": "xn",
       "aliases": ["pontos"],
-      "searchTags": ["STR Down", "Tentacle DMG", "Fixed DMG", "Prepare", "Dispel", "Divine Realm"]
+      "searchTags": ["STR Down", "Tentacle DMG", "Fixed DMG", "Aftershock", "Prepare", "Dispel", "Divine Realm"]
     },
     {
       "kind": "awakener",
@@ -3317,7 +3331,7 @@
       },
       "lineupToken": "xp",
       "aliases": ["lotan cetarchon", "cetarchon", "glotan", "rotan"],
-      "searchTags": ["STR Up", "Pursuit", "Divine Realm"]
+      "searchTags": ["STR Up", "Pursuit", "Divine Realm", "Draw"]
     },
     {
       "kind": "awakener",
@@ -3373,7 +3387,7 @@
       },
       "lineupToken": "4",
       "aliases": ["caraboo"],
-      "searchTags": ["Weakness", "STR Up", "STR Down", "Fixed DMG", "Prepare", "Dispel", "Corrosion", "Divine Realm"]
+      "searchTags": ["Weakness", "STR Up", "STR Down", "Fixed DMG", "Prepare", "Discover", "Dispel", "Arithmetica", "Corrosion", "Divine Realm", "Keyflare"]
     },
     {
       "kind": "awakener",
@@ -3429,7 +3443,7 @@
       },
       "lineupToken": "xr",
       "aliases": ["ogier oathbound", "genesis ogier", "gogier", "g-ogier"],
-      "searchTags": ["STR Up", "STR Down", "Corrosion", "Divine Realm"]
+      "searchTags": ["STR Up", "STR Down", "Corrosion", "Divine Realm", "Draw"]
     },
     {
       "kind": "awakener",
@@ -3485,7 +3499,7 @@
       },
       "lineupToken": "xs",
       "aliases": ["vivian"],
-      "searchTags": ["STR Up", "Corrosion", "Divine Realm"]
+      "searchTags": ["STR Up", "Dispel", "Arithmetica", "Corrosion", "Divine Realm", "Draw", "Heal"]
     },
     {
       "kind": "awakener",
@@ -3542,19 +3556,7 @@
       },
       "lineupToken": "xt",
       "aliases": ["gtulu", "g-tulu"],
-      "searchTags": [
-        "Weakness",
-        "Vulnerable",
-        "STR Down",
-        "Tentacle DMG",
-        "Stun",
-        "Fixed DMG",
-        "Prepare",
-        "Divine Realm",
-        "Self-Damage",
-        "Lemurian",
-        "Tentacle Generation"
-      ]
+      "searchTags": ["Weakness", "Vulnerable", "Tentacle DMG", "Prepare", "Divine Realm", "Self-Damage", "Lemurian", "Tentacle Generation"]
     }
   ]
 }

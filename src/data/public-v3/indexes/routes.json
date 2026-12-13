@@ -1830,6 +1830,12 @@
         "canonicalSlug": "cursed-stele",
         "canonicalPath": "/database/relics/cursed-stele"
       },
+      "damaged-stele-past": {
+        "kind": "relic",
+        "id": "relic-0353",
+        "canonicalSlug": "damaged-stele-past",
+        "canonicalPath": "/database/relics/damaged-stele-past"
+      },
       "dearest-babe": {
         "kind": "relic",
         "id": "relic-0139",
@@ -2495,6 +2501,12 @@
         "id": "relic-0182",
         "canonicalSlug": "honeyed-ink",
         "canonicalPath": "/database/relics/honeyed-ink"
+      },
+      "horlas-pen-and-ink": {
+        "kind": "relic",
+        "id": "relic-0354",
+        "canonicalSlug": "horlas-pen-and-ink",
+        "canonicalPath": "/database/relics/horlas-pen-and-ink"
       },
       "hyperspectrum": {
         "kind": "relic",
@@ -6694,17 +6706,47 @@
         "canonicalSlug": "infinite-threads",
         "canonicalPath": "/database/awakeners/arachne/derived-skills/infinite-threads"
       },
+      "archor-off": {
+        "kind": "derivedSkill",
+        "id": "derived.global.archor-off",
+        "canonicalSlug": "archor-off",
+        "canonicalPath": "/database/derived-skills/archor-off"
+      },
       "arouse": {
         "kind": "derivedSkill",
         "id": "derived.global.arouse",
         "canonicalSlug": "arouse",
         "canonicalPath": "/database/derived-skills/arouse"
       },
+      "arouse-sovereigns-power": {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-arouse",
+        "canonicalSlug": "arouse-sovereigns-power",
+        "canonicalPath": "/database/derived-skills/arouse-sovereigns-power"
+      },
       "assemble": {
         "kind": "derivedSkill",
         "id": "derived.global.assemble",
         "canonicalSlug": "assemble",
         "canonicalPath": "/database/derived-skills/assemble"
+      },
+      "awakening-i": {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-awakening-i",
+        "canonicalSlug": "awakening-i",
+        "canonicalPath": "/database/derived-skills/awakening-i"
+      },
+      "awakening-ii": {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-awakening-ii",
+        "canonicalSlug": "awakening-ii",
+        "canonicalPath": "/database/derived-skills/awakening-ii"
+      },
+      "awakening-iii": {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-awakening-iii",
+        "canonicalSlug": "awakening-iii",
+        "canonicalPath": "/database/derived-skills/awakening-iii"
       },
       "barbed-trident": {
         "kind": "derivedSkill",
@@ -6831,6 +6873,18 @@
         "id": "derived.global.event-cauldron",
         "canonicalSlug": "cauldron",
         "canonicalPath": "/database/derived-skills/cauldron"
+      },
+      "cheek-nuzzles": {
+        "kind": "derivedSkill",
+        "id": "derived.global.cheek-nuzzles",
+        "canonicalSlug": "cheek-nuzzles",
+        "canonicalPath": "/database/derived-skills/cheek-nuzzles"
+      },
+      "chin-scritches": {
+        "kind": "derivedSkill",
+        "id": "derived.global.chin-scritches",
+        "canonicalSlug": "chin-scritches",
+        "canonicalPath": "/database/derived-skills/chin-scritches"
       },
       "clementine/conversion-phobic-fixation": {
         "kind": "derivedSkill",
@@ -7138,6 +7192,12 @@
         "canonicalSlug": "echoes-of-lost-shadows",
         "canonicalPath": "/database/derived-skills/echoes-of-lost-shadows"
       },
+      "echoes-of-lost-shadows-70-aliemus": {
+        "kind": "derivedSkill",
+        "id": "derived.global.echoes-of-lost-shadows-70",
+        "canonicalSlug": "echoes-of-lost-shadows-70-aliemus",
+        "canonicalPath": "/database/derived-skills/echoes-of-lost-shadows-70-aliemus"
+      },
       "echoes-of-the-past": {
         "kind": "derivedSkill",
         "id": "derived.global.echoes-of-the-past",
@@ -7173,6 +7233,12 @@
         "id": "derived.global.falling-upward",
         "canonicalSlug": "falling-upward",
         "canonicalPath": "/database/derived-skills/falling-upward"
+      },
+      "feed-the-otter": {
+        "kind": "derivedSkill",
+        "id": "derived.global.feed-the-otter",
+        "canonicalSlug": "feed-the-otter",
+        "canonicalPath": "/database/derived-skills/feed-the-otter"
       },
       "fleeting-beauty": {
         "kind": "derivedSkill",
@@ -7270,6 +7336,12 @@
         "canonicalSlug": "hanafubuki",
         "canonicalPath": "/database/derived-skills/hanafubuki"
       },
+      "harbored-rest": {
+        "kind": "derivedSkill",
+        "id": "derived.global.harbored-rest",
+        "canonicalSlug": "harbored-rest",
+        "canonicalPath": "/database/derived-skills/harbored-rest"
+      },
       "helot-catena/bloodthirsty-flail": {
         "kind": "derivedSkill",
         "id": "derived.helot-catena.bloodthirsty-flail",
@@ -7294,11 +7366,23 @@
         "canonicalSlug": "hide-beta",
         "canonicalPath": "/database/derived-skills/hide-beta"
       },
+      "history-fragment": {
+        "kind": "derivedSkill",
+        "id": "derived.global.history-fragment",
+        "canonicalSlug": "history-fragment",
+        "canonicalPath": "/database/derived-skills/history-fragment"
+      },
       "ichigo-ichie": {
         "kind": "derivedSkill",
         "id": "derived.global.ichigo-ichie",
         "canonicalSlug": "ichigo-ichie",
         "canonicalPath": "/database/derived-skills/ichigo-ichie"
+      },
+      "illusions-end-finale-research": {
+        "kind": "derivedSkill",
+        "id": "derived.global.finale-research-illusions-end",
+        "canonicalSlug": "illusions-end-finale-research",
+        "canonicalPath": "/database/derived-skills/illusions-end-finale-research"
       },
       "imagos-clinic": {
         "kind": "derivedSkill",
@@ -7510,6 +7594,12 @@
         "canonicalSlug": "dramatic-encounter",
         "canonicalPath": "/database/awakeners/mouchette/derived-skills/dramatic-encounter"
       },
+      "navigators-dilemma": {
+        "kind": "derivedSkill",
+        "id": "derived.global.navigators-dilemma",
+        "canonicalSlug": "navigators-dilemma",
+        "canonicalPath": "/database/derived-skills/navigators-dilemma"
+      },
       "next-time-it-rains": {
         "kind": "derivedSkill",
         "id": "derived.global.next-time-it-rains",
@@ -7521,6 +7611,12 @@
         "id": "derived.global.one-way",
         "canonicalSlug": "one-way",
         "canonicalPath": "/database/derived-skills/one-way"
+      },
+      "otters-dilemma": {
+        "kind": "derivedSkill",
+        "id": "derived.global.otters-dilemma",
+        "canonicalSlug": "otters-dilemma",
+        "canonicalPath": "/database/derived-skills/otters-dilemma"
       },
       "palette": {
         "kind": "derivedSkill",
@@ -7708,6 +7804,12 @@
         "canonicalSlug": "slumber",
         "canonicalPath": "/database/derived-skills/slumber"
       },
+      "slumber-sovereigns-power": {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-slumber",
+        "canonicalSlug": "slumber-sovereigns-power",
+        "canonicalPath": "/database/derived-skills/slumber-sovereigns-power"
+      },
       "solidify": {
         "kind": "derivedSkill",
         "id": "derived.global.solidify",
@@ -7725,6 +7827,12 @@
         "id": "derived.global.soul-synchronization",
         "canonicalSlug": "soul-synchronization",
         "canonicalPath": "/database/derived-skills/soul-synchronization"
+      },
+      "sovereign": {
+        "kind": "derivedSkill",
+        "id": "derived.global.sovereigns-power-sovereign",
+        "canonicalSlug": "sovereign",
+        "canonicalPath": "/database/derived-skills/sovereign"
       },
       "spiral": {
         "kind": "derivedSkill",
@@ -7755,6 +7863,66 @@
         "id": "derived.global.suspicion",
         "canonicalSlug": "suspicion",
         "canonicalPath": "/database/derived-skills/suspicion"
+      },
+      "symptom-claustrophobia": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-claustrophobia",
+        "canonicalSlug": "symptom-claustrophobia",
+        "canonicalPath": "/database/derived-skills/symptom-claustrophobia"
+      },
+      "symptom-delusions": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-delusions",
+        "canonicalSlug": "symptom-delusions",
+        "canonicalPath": "/database/derived-skills/symptom-delusions"
+      },
+      "symptom-epilepsy": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-epilepsy",
+        "canonicalSlug": "symptom-epilepsy",
+        "canonicalPath": "/database/derived-skills/symptom-epilepsy"
+      },
+      "symptom-hysteria": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-hysteria",
+        "canonicalSlug": "symptom-hysteria",
+        "canonicalPath": "/database/derived-skills/symptom-hysteria"
+      },
+      "symptom-madness": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-madness",
+        "canonicalSlug": "symptom-madness",
+        "canonicalPath": "/database/derived-skills/symptom-madness"
+      },
+      "symptom-somniloquy": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-somniloquy",
+        "canonicalSlug": "symptom-somniloquy",
+        "canonicalPath": "/database/derived-skills/symptom-somniloquy"
+      },
+      "symptom-trauma": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-trauma",
+        "canonicalSlug": "symptom-trauma",
+        "canonicalPath": "/database/derived-skills/symptom-trauma"
+      },
+      "symptom-weakness": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptom-weakness",
+        "canonicalSlug": "symptom-weakness",
+        "canonicalPath": "/database/derived-skills/symptom-weakness"
+      },
+      "symptoms": {
+        "kind": "derivedSkill",
+        "id": "derived.global.symptoms",
+        "canonicalSlug": "symptoms",
+        "canonicalPath": "/database/derived-skills/symptoms"
+      },
+      "taboo-trade": {
+        "kind": "derivedSkill",
+        "id": "derived.global.taboo-trade",
+        "canonicalSlug": "taboo-trade",
+        "canonicalPath": "/database/derived-skills/taboo-trade"
       },
       "tawil/echoes-of-the-past": {
         "kind": "derivedSkill",
@@ -7959,156 +8127,6 @@
         "id": "derived.xu.enthrall",
         "canonicalSlug": "enthrall",
         "canonicalPath": "/database/awakeners/xu/derived-skills/enthrall"
-      },
-      "archor-off": {
-        "kind": "derivedSkill",
-        "id": "derived.global.archor-off",
-        "canonicalSlug": "archor-off",
-        "canonicalPath": "/database/derived-skills/archor-off"
-      },
-      "cheek-nuzzles": {
-        "kind": "derivedSkill",
-        "id": "derived.global.cheek-nuzzles",
-        "canonicalSlug": "cheek-nuzzles",
-        "canonicalPath": "/database/derived-skills/cheek-nuzzles"
-      },
-      "chin-scritches": {
-        "kind": "derivedSkill",
-        "id": "derived.global.chin-scritches",
-        "canonicalSlug": "chin-scritches",
-        "canonicalPath": "/database/derived-skills/chin-scritches"
-      },
-      "feed-the-otter": {
-        "kind": "derivedSkill",
-        "id": "derived.global.feed-the-otter",
-        "canonicalSlug": "feed-the-otter",
-        "canonicalPath": "/database/derived-skills/feed-the-otter"
-      },
-      "harbored-rest": {
-        "kind": "derivedSkill",
-        "id": "derived.global.harbored-rest",
-        "canonicalSlug": "harbored-rest",
-        "canonicalPath": "/database/derived-skills/harbored-rest"
-      },
-      "navigators-dilemma": {
-        "kind": "derivedSkill",
-        "id": "derived.global.navigators-dilemma",
-        "canonicalSlug": "navigators-dilemma",
-        "canonicalPath": "/database/derived-skills/navigators-dilemma"
-      },
-      "otters-dilemma": {
-        "kind": "derivedSkill",
-        "id": "derived.global.otters-dilemma",
-        "canonicalSlug": "otters-dilemma",
-        "canonicalPath": "/database/derived-skills/otters-dilemma"
-      },
-      "symptom-claustrophobia": {
-        "kind": "derivedSkill",
-        "id": "derived.global.symptom-claustrophobia",
-        "canonicalSlug": "symptom-claustrophobia",
-        "canonicalPath": "/database/derived-skills/symptom-claustrophobia"
-      },
-      "symptom-delusions": {
-        "kind": "derivedSkill",
-        "id": "derived.global.symptom-delusions",
-        "canonicalSlug": "symptom-delusions",
-        "canonicalPath": "/database/derived-skills/symptom-delusions"
-      },
-      "symptom-epilepsy": {
-        "kind": "derivedSkill",
-        "id": "derived.global.symptom-epilepsy",
-        "canonicalSlug": "symptom-epilepsy",
-        "canonicalPath": "/database/derived-skills/symptom-epilepsy"
-      },
-      "symptom-hysteria": {
-        "kind": "derivedSkill",
-        "id": "derived.global.symptom-hysteria",
-        "canonicalSlug": "symptom-hysteria",
-        "canonicalPath": "/database/derived-skills/symptom-hysteria"
-      },
-      "symptom-madness": {
-        "kind": "derivedSkill",
-        "id": "derived.global.symptom-madness",
-        "canonicalSlug": "symptom-madness",
-        "canonicalPath": "/database/derived-skills/symptom-madness"
-      },
-      "symptom-somniloquy": {
-        "kind": "derivedSkill",
-        "id": "derived.global.symptom-somniloquy",
-        "canonicalSlug": "symptom-somniloquy",
-        "canonicalPath": "/database/derived-skills/symptom-somniloquy"
-      },
-      "symptom-trauma": {
-        "kind": "derivedSkill",
-        "id": "derived.global.symptom-trauma",
-        "canonicalSlug": "symptom-trauma",
-        "canonicalPath": "/database/derived-skills/symptom-trauma"
-      },
-      "symptom-weakness": {
-        "kind": "derivedSkill",
-        "id": "derived.global.symptom-weakness",
-        "canonicalSlug": "symptom-weakness",
-        "canonicalPath": "/database/derived-skills/symptom-weakness"
-      },
-      "symptoms": {
-        "kind": "derivedSkill",
-        "id": "derived.global.symptoms",
-        "canonicalSlug": "symptoms",
-        "canonicalPath": "/database/derived-skills/symptoms"
-      },
-      "taboo-trade": {
-        "kind": "derivedSkill",
-        "id": "derived.global.taboo-trade",
-        "canonicalSlug": "taboo-trade",
-        "canonicalPath": "/database/derived-skills/taboo-trade"
-      },
-      "echoes-of-lost-shadows-70-aliemus": {
-        "kind": "derivedSkill",
-        "id": "derived.global.echoes-of-lost-shadows-70",
-        "canonicalSlug": "echoes-of-lost-shadows-70-aliemus",
-        "canonicalPath": "/database/derived-skills/echoes-of-lost-shadows-70-aliemus"
-      },
-      "illusions-end-finale-research": {
-        "kind": "derivedSkill",
-        "id": "derived.global.finale-research-illusions-end",
-        "canonicalSlug": "illusions-end-finale-research",
-        "canonicalPath": "/database/derived-skills/illusions-end-finale-research"
-      },
-      "arouse-sovereigns-power": {
-        "kind": "derivedSkill",
-        "id": "derived.global.sovereigns-power-arouse",
-        "canonicalSlug": "arouse-sovereigns-power",
-        "canonicalPath": "/database/derived-skills/arouse-sovereigns-power"
-      },
-      "awakening-i": {
-        "kind": "derivedSkill",
-        "id": "derived.global.sovereigns-power-awakening-i",
-        "canonicalSlug": "awakening-i",
-        "canonicalPath": "/database/derived-skills/awakening-i"
-      },
-      "awakening-ii": {
-        "kind": "derivedSkill",
-        "id": "derived.global.sovereigns-power-awakening-ii",
-        "canonicalSlug": "awakening-ii",
-        "canonicalPath": "/database/derived-skills/awakening-ii"
-      },
-      "awakening-iii": {
-        "kind": "derivedSkill",
-        "id": "derived.global.sovereigns-power-awakening-iii",
-        "canonicalSlug": "awakening-iii",
-        "canonicalPath": "/database/derived-skills/awakening-iii"
-      },
-      "slumber-sovereigns-power": {
-        "kind": "derivedSkill",
-        "id": "derived.global.sovereigns-power-slumber",
-        "canonicalSlug": "slumber-sovereigns-power",
-        "canonicalPath": "/database/derived-skills/slumber-sovereigns-power"
-      },
-      "sovereign": {
-        "kind": "derivedSkill",
-        "id": "derived.global.sovereigns-power-sovereign",
-        "canonicalSlug": "sovereign",
-        "canonicalPath": "/database/derived-skills/sovereign"
       }
     },
     "talents": {
@@ -11620,6 +11638,12 @@
         "canonicalSlug": "charge-unto-glory",
         "canonicalPath": "/database/overlays/charge-unto-glory"
       },
+      "clear-memory": {
+        "kind": "overlay",
+        "id": "overlay.global.clear-memory",
+        "canonicalSlug": "clear-memory",
+        "canonicalPath": "/database/overlays/clear-memory"
+      },
       "clementine/phobic-fixation": {
         "kind": "overlay",
         "id": "overlay.clementine.phobic-fixation",
@@ -11637,6 +11661,12 @@
         "id": "overlay.clementine.symbiosis",
         "canonicalSlug": "symbiosis",
         "canonicalPath": "/database/awakeners/clementine/overlays/symbiosis"
+      },
+      "color": {
+        "kind": "overlay",
+        "id": "overlay.global.primary-color",
+        "canonicalSlug": "color",
+        "canonicalPath": "/database/overlays/color"
       },
       "corrosion": {
         "kind": "overlay",
@@ -11661,6 +11691,12 @@
         "id": "overlay.global.crimson-furnace",
         "canonicalSlug": "crimson-furnace",
         "canonicalPath": "/database/overlays/crimson-furnace"
+      },
+      "crumble": {
+        "kind": "overlay",
+        "id": "overlay.global.psyche-analysis-crumble",
+        "canonicalSlug": "crumble",
+        "canonicalPath": "/database/overlays/crumble"
       },
       "death-resistance": {
         "kind": "overlay",
@@ -11782,6 +11818,12 @@
         "canonicalSlug": "echo",
         "canonicalPath": "/database/overlays/echo"
       },
+      "elation-pallid-egg": {
+        "kind": "overlay",
+        "id": "overlay.global.pallid-egg-elation",
+        "canonicalSlug": "elation-pallid-egg",
+        "canonicalPath": "/database/overlays/elation-pallid-egg"
+      },
       "embryo-fusion": {
         "kind": "overlay",
         "id": "overlay.global.embryo-fusion",
@@ -11865,6 +11907,12 @@
         "id": "overlay.global.fragile",
         "canonicalSlug": "fragile",
         "canonicalPath": "/database/overlays/fragile"
+      },
+      "freeze": {
+        "kind": "overlay",
+        "id": "overlay.global.freeze",
+        "canonicalSlug": "freeze",
+        "canonicalPath": "/database/overlays/freeze"
       },
       "fullness": {
         "kind": "overlay",
@@ -11998,6 +12046,12 @@
         "canonicalSlug": "endure",
         "canonicalPath": "/database/awakeners/lily/overlays/endure"
       },
+      "lost": {
+        "kind": "overlay",
+        "id": "overlay.global.lamp-of-salvation-lost",
+        "canonicalSlug": "lost",
+        "canonicalPath": "/database/overlays/lost"
+      },
       "madness": {
         "kind": "overlay",
         "id": "overlay.global.madness",
@@ -12009,6 +12063,12 @@
         "id": "overlay.global.mental-interference",
         "canonicalSlug": "mental-interference",
         "canonicalPath": "/database/overlays/mental-interference"
+      },
+      "mind-barrier-psyche-analysis": {
+        "kind": "overlay",
+        "id": "overlay.global.psyche-analysis-mind-barrier",
+        "canonicalSlug": "mind-barrier-psyche-analysis",
+        "canonicalPath": "/database/overlays/mind-barrier-psyche-analysis"
       },
       "miryam/ritual": {
         "kind": "overlay",
@@ -12027,6 +12087,12 @@
         "id": "overlay.miryam.vanitys-collapse",
         "canonicalSlug": "vanitys-collapse",
         "canonicalPath": "/database/awakeners/miryam/overlays/vanitys-collapse"
+      },
+      "moored-off": {
+        "kind": "overlay",
+        "id": "overlay.global.moored-off",
+        "canonicalSlug": "moored-off",
+        "canonicalPath": "/database/overlays/moored-off"
       },
       "murphy-fauxborn/birth-ritual": {
         "kind": "overlay",
@@ -12057,6 +12123,12 @@
         "id": "overlay.global.over-exalt",
         "canonicalSlug": "over-exalt",
         "canonicalPath": "/database/overlays/over-exalt"
+      },
+      "paintover": {
+        "kind": "overlay",
+        "id": "overlay.global.paintover",
+        "canonicalSlug": "paintover",
+        "canonicalPath": "/database/overlays/paintover"
       },
       "perception": {
         "kind": "overlay",
@@ -12285,6 +12357,18 @@
         "id": "overlay.global.sealed",
         "canonicalSlug": "sealed",
         "canonicalPath": "/database/overlays/sealed"
+      },
+      "sealed-argent-return": {
+        "kind": "overlay",
+        "id": "overlay.global.argent-return-sealed",
+        "canonicalSlug": "sealed-argent-return",
+        "canonicalPath": "/database/overlays/sealed-argent-return"
+      },
+      "set-sail": {
+        "kind": "overlay",
+        "id": "overlay.global.set-sail",
+        "canonicalSlug": "set-sail",
+        "canonicalPath": "/database/overlays/set-sail"
       },
       "singularity-annihilation": {
         "kind": "overlay",
@@ -12561,72 +12645,6 @@
         "id": "overlay.xu.spellbound",
         "canonicalSlug": "spellbound",
         "canonicalPath": "/database/awakeners/xu/overlays/spellbound"
-      },
-      "clear-memory": {
-        "kind": "overlay",
-        "id": "overlay.global.clear-memory",
-        "canonicalSlug": "clear-memory",
-        "canonicalPath": "/database/overlays/clear-memory"
-      },
-      "moored-off": {
-        "kind": "overlay",
-        "id": "overlay.global.moored-off",
-        "canonicalSlug": "moored-off",
-        "canonicalPath": "/database/overlays/moored-off"
-      },
-      "set-sail": {
-        "kind": "overlay",
-        "id": "overlay.global.set-sail",
-        "canonicalSlug": "set-sail",
-        "canonicalPath": "/database/overlays/set-sail"
-      },
-      "color": {
-        "kind": "overlay",
-        "id": "overlay.global.primary-color",
-        "canonicalSlug": "color",
-        "canonicalPath": "/database/overlays/color"
-      },
-      "crumble": {
-        "kind": "overlay",
-        "id": "overlay.global.psyche-analysis-crumble",
-        "canonicalSlug": "crumble",
-        "canonicalPath": "/database/overlays/crumble"
-      },
-      "elation-pallid-egg": {
-        "kind": "overlay",
-        "id": "overlay.global.pallid-egg-elation",
-        "canonicalSlug": "elation-pallid-egg",
-        "canonicalPath": "/database/overlays/elation-pallid-egg"
-      },
-      "freeze": {
-        "kind": "overlay",
-        "id": "overlay.global.freeze",
-        "canonicalSlug": "freeze",
-        "canonicalPath": "/database/overlays/freeze"
-      },
-      "lost": {
-        "kind": "overlay",
-        "id": "overlay.global.lamp-of-salvation-lost",
-        "canonicalSlug": "lost",
-        "canonicalPath": "/database/overlays/lost"
-      },
-      "mind-barrier-psyche-analysis": {
-        "kind": "overlay",
-        "id": "overlay.global.psyche-analysis-mind-barrier",
-        "canonicalSlug": "mind-barrier-psyche-analysis",
-        "canonicalPath": "/database/overlays/mind-barrier-psyche-analysis"
-      },
-      "paintover": {
-        "kind": "overlay",
-        "id": "overlay.global.paintover",
-        "canonicalSlug": "paintover",
-        "canonicalPath": "/database/overlays/paintover"
-      },
-      "sealed-argent-return": {
-        "kind": "overlay",
-        "id": "overlay.global.argent-return-sealed",
-        "canonicalSlug": "sealed-argent-return",
-        "canonicalPath": "/database/overlays/sealed-argent-return"
       }
     },
     "awakener-builds": {

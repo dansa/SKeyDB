@@ -20,7 +20,7 @@
   "releaseDate": "2023-11-29",
   "faction": "Outlanders",
   "aliases": ["agrippa"],
-  "searchTags": ["Poison", "Alert", "STR Up", "Draw", "Spider"],
+  "searchTags": ["Poison", "Alert", "STR Up", "Spider"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 35,
@@ -77,7 +77,7 @@
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "Arithmetic: 0. Even Aurita managed to score 2 points.\nEnglish: Fail. She took a long time to understand the difference between \"shift\" and \"shit.\"\n...\nHistory: Fail. Claimed Caligula was the most outstanding Roman emperor because he built many arenas.\n\nDanger Rating: C. Shows a degree of aggression when interacting with other Awakeners. Not a serious threat; no special attention needed.\nNotes: This student has almost no ability to care for herself (another person corrupted by the institution of slavery) and requires constant attention. She must not be allowed to use cold cream as toothpaste again.\n—Excerpt from <Italic:Mythag Annual Student Profile>, A.F. 313"
+        "content": "Arithmetic: 0. Even Aurita managed to score 2 points.\nEnglish: Fail. She took a long time to understand the difference between \"shift\" and \"shit.\"\n...\nHistory: Fail. Claimed Caligura was the most outstanding Roman emperor because he built many arenas.\n\nDanger Rating: C. Shows a degree of aggression when interacting with other Awakeners. Not a serious threat; no special attention needed.\nNotes: This student has almost no ability to care for herself (another person corrupted by the institution of slavery) and requires constant attention. She must not be allowed to use cold cream as toothpaste again.\n—Excerpt from <Italic:Mythag Annual Student Profile>, A.F. 313"
       },
       {
         "kind": "story",

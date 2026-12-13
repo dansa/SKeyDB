@@ -3252,6 +3252,7 @@
         "astral",
         "astral reign",
         "beauty",
+        "event",
         "faded",
         "faded legacy",
         "fleeting",
@@ -3268,12 +3269,12 @@
         "name": ["Fleeting Beauty", "fleeting-beauty"],
         "alias": ["Fleeting Beauty+"],
         "tag": ["Potential"],
-        "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Silver", "Gold"]
+        "facet": ["N", "Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "EVENT", "Silver", "Gold"]
       },
       "facets": {
         "rarity": "N",
         "relicType": "Relic",
-        "categories": ["ASTRAL_REIGN", "FADED_LEGACY"],
+        "categories": ["ASTRAL_REIGN", "FADED_LEGACY", "EVENT"],
         "variantTiers": ["Silver", "Gold"]
       }
     },
@@ -3733,11 +3734,12 @@
     {
       "kind": "relic",
       "id": "relic-0183",
-      "name": "Hyperstring Abyssal Elixir",
-      "aliases": [],
-      "tokens": ["abyssal", "elixir", "event", "hyperstring", "hyperstring abyssal elixir", "special", "ssr"],
+      "name": "Ultra Aequor Serum",
+      "aliases": ["Hyperstring Abyssal Elixir"],
+      "tokens": ["abyssal", "aequor", "elixir", "event", "hyperstring", "hyperstring abyssal elixir", "serum", "special", "ssr", "ultra", "ultra aequor serum"],
       "fields": {
-        "name": ["Hyperstring Abyssal Elixir", "hyperstring-abyssal-elixir"],
+        "name": ["Ultra Aequor Serum", "hyperstring-abyssal-elixir"],
+        "alias": ["Hyperstring Abyssal Elixir"],
         "facet": ["SSR", "Event", "Special"]
       },
       "facets": {
@@ -3750,11 +3752,12 @@
     {
       "kind": "relic",
       "id": "relic-0184",
-      "name": "Hyperstring Blood Rot Serum",
-      "aliases": [],
-      "tokens": ["blood", "event", "hyperstring", "hyperstring blood rot serum", "rot", "serum", "special", "ssr"],
+      "name": "Ultra Caro Serum",
+      "aliases": ["Hyperstring Blood Rot Serum"],
+      "tokens": ["blood", "caro", "event", "hyperstring", "hyperstring blood rot serum", "rot", "serum", "special", "ssr", "ultra", "ultra caro serum"],
       "fields": {
-        "name": ["Hyperstring Blood Rot Serum", "hyperstring-blood-rot-serum"],
+        "name": ["Ultra Caro Serum", "hyperstring-blood-rot-serum"],
+        "alias": ["Hyperstring Blood Rot Serum"],
         "facet": ["SSR", "Event", "Special"]
       },
       "facets": {
@@ -4404,7 +4407,7 @@
       "kind": "relic",
       "id": "relic-0216",
       "name": "Mind Engraving",
-      "aliases": ["Blessed: Mind Engraving", "Sinful: Mind Engraving"],
+      "aliases": ["Blessed: Mind Engraving", "Blessed: Mind Engraving β", "Sinful: Mind Engraving"],
       "tokens": [
         "astral",
         "astral reign",
@@ -4412,6 +4415,7 @@
         "blessed mind engraving",
         "cursed",
         "engraving",
+        "event",
         "faded",
         "faded legacy",
         "legacy",
@@ -4425,13 +4429,13 @@
       ],
       "fields": {
         "name": ["Mind Engraving", "mind-engraving"],
-        "alias": ["Blessed: Mind Engraving", "Sinful: Mind Engraving"],
+        "alias": ["Blessed: Mind Engraving", "Blessed: Mind Engraving β", "Sinful: Mind Engraving"],
         "tag": ["Potential"],
-        "facet": ["Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Cursed", "Blessed", "Sinful"]
+        "facet": ["Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "EVENT", "Cursed", "Blessed", "Sinful"]
       },
       "facets": {
         "relicType": "Relic",
-        "categories": ["ASTRAL_REIGN", "FADED_LEGACY"],
+        "categories": ["ASTRAL_REIGN", "FADED_LEGACY", "EVENT"],
         "variantTiers": ["Cursed", "Blessed", "Sinful"]
       }
     },
@@ -4663,7 +4667,7 @@
       "kind": "relic",
       "id": "relic-0226",
       "name": "Nightmare Manifest",
-      "aliases": ["Blessed: Nightmare Manifest", "Sinful: Nightmare Manifest"],
+      "aliases": ["Blessed: Nightmare Manifest", "Blessed: Nightmare Manifest β", "Sinful: Nightmare Manifest"],
       "tokens": [
         "argent",
         "astral",
@@ -4671,6 +4675,7 @@
         "blessed",
         "blessed nightmare manifest",
         "cursed",
+        "event",
         "faded",
         "faded legacy",
         "legacy",
@@ -4684,13 +4689,13 @@
       ],
       "fields": {
         "name": ["Nightmare Manifest", "nightmare-manifest"],
-        "alias": ["Blessed: Nightmare Manifest", "Sinful: Nightmare Manifest"],
+        "alias": ["Blessed: Nightmare Manifest", "Blessed: Nightmare Manifest β", "Sinful: Nightmare Manifest"],
         "tag": ["Argent"],
-        "facet": ["Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "Cursed", "Blessed", "Sinful"]
+        "facet": ["Relic", "ASTRAL_REIGN", "Astral Reign", "FADED_LEGACY", "Faded Legacy", "EVENT", "Cursed", "Blessed", "Sinful"]
       },
       "facets": {
         "relicType": "Relic",
-        "categories": ["ASTRAL_REIGN", "FADED_LEGACY"],
+        "categories": ["ASTRAL_REIGN", "FADED_LEGACY", "EVENT"],
         "variantTiers": ["Cursed", "Blessed", "Sinful"]
       }
     },
@@ -4961,15 +4966,15 @@
       "id": "relic-0237",
       "name": "Pocketwatch Mirror",
       "aliases": [],
-      "tokens": ["faded", "faded legacy", "legacy", "mirror", "n", "pocketwatch", "pocketwatch mirror", "relic", "silver"],
+      "tokens": ["event", "faded", "faded legacy", "legacy", "mirror", "n", "pocketwatch", "pocketwatch mirror", "relic", "silver"],
       "fields": {
         "name": ["Pocketwatch Mirror", "pocketwatch-mirror"],
-        "facet": ["N", "Relic", "FADED_LEGACY", "Faded Legacy", "Silver"]
+        "facet": ["N", "Relic", "FADED_LEGACY", "Faded Legacy", "EVENT", "Silver"]
       },
       "facets": {
         "rarity": "N",
         "relicType": "Relic",
-        "categories": ["FADED_LEGACY"],
+        "categories": ["FADED_LEGACY", "EVENT"],
         "variantTiers": ["Silver"]
       }
     },
@@ -5379,11 +5384,12 @@
     {
       "kind": "relic",
       "id": "relic-0257",
-      "name": "Rotting Blood Abyss Serum",
-      "aliases": [],
-      "tokens": ["abyss", "blood", "event", "rotting", "rotting blood abyss serum", "serum", "special", "ssr"],
+      "name": "Caro Aequor Serum",
+      "aliases": ["Rotting Blood Abyss Serum"],
+      "tokens": ["abyss", "aequor", "blood", "caro", "caro aequor serum", "event", "rotting", "rotting blood abyss serum", "serum", "special", "ssr"],
       "fields": {
-        "name": ["Rotting Blood Abyss Serum", "rotting-blood-abyss-serum"],
+        "name": ["Caro Aequor Serum", "rotting-blood-abyss-serum"],
+        "alias": ["Rotting Blood Abyss Serum"],
         "facet": ["SSR", "Event", "Special"]
       },
       "facets": {
@@ -5621,11 +5627,12 @@
     {
       "kind": "relic",
       "id": "relic-0266",
-      "name": "Shapeshifter's Invitation",
-      "aliases": [],
-      "tokens": ["event", "invitation", "shapeshifters", "shapeshifters invitation", "special", "sr"],
+      "name": "Shapeshifter's Invite",
+      "aliases": ["Shapeshifter's Invitation"],
+      "tokens": ["event", "invitation", "invite", "shapeshifters", "shapeshifters invitation", "shapeshifters invite", "special", "sr"],
       "fields": {
-        "name": ["Shapeshifter's Invitation", "shapeshifters-invitation"],
+        "name": ["Shapeshifter's Invite", "shapeshifters-invitation"],
+        "alias": ["Shapeshifter's Invitation"],
         "facet": ["SR", "Event", "Special"]
       },
       "facets": {
@@ -5640,15 +5647,15 @@
       "id": "relic-0267",
       "name": "Shifting Straitjacket",
       "aliases": [],
-      "tokens": ["faded", "faded legacy", "legacy", "n", "relic", "shifting", "shifting straitjacket", "silver", "straitjacket"],
+      "tokens": ["event", "faded", "faded legacy", "legacy", "n", "relic", "shifting", "shifting straitjacket", "silver", "straitjacket"],
       "fields": {
         "name": ["Shifting Straitjacket", "shifting-straitjacket"],
-        "facet": ["N", "Relic", "FADED_LEGACY", "Faded Legacy", "Silver"]
+        "facet": ["N", "Relic", "FADED_LEGACY", "Faded Legacy", "EVENT", "Silver"]
       },
       "facets": {
         "rarity": "N",
         "relicType": "Relic",
-        "categories": ["FADED_LEGACY"],
+        "categories": ["FADED_LEGACY", "EVENT"],
         "variantTiers": ["Silver"]
       }
     },
@@ -6347,11 +6354,12 @@
     {
       "kind": "relic",
       "id": "relic-0295",
-      "name": "Unified Evolution Reagent",
-      "aliases": [],
-      "tokens": ["event", "evolution", "reagent", "special", "ssr", "unified", "unified evolution reagent"],
+      "name": "Unified Evolution Serum",
+      "aliases": ["Unified Evolution Reagent"],
+      "tokens": ["event", "evolution", "reagent", "serum", "special", "ssr", "unified", "unified evolution reagent", "unified evolution serum"],
       "fields": {
-        "name": ["Unified Evolution Reagent", "unified-evolution-reagent"],
+        "name": ["Unified Evolution Serum", "unified-evolution-reagent"],
+        "alias": ["Unified Evolution Reagent"],
         "facet": ["SSR", "Event", "Special"]
       },
       "facets": {
@@ -6691,15 +6699,15 @@
       "id": "relic-0308",
       "name": "☆Beauty in Loss☆",
       "aliases": [],
-      "tokens": ["beauty", "beauty in loss", "in", "loss", "other", "relic", "special", "ssr"],
+      "tokens": ["beauty", "beauty in loss", "event", "in", "loss", "special", "ssr"],
       "fields": {
         "name": ["☆Beauty in Loss☆", "beauty-in-loss"],
-        "facet": ["SSR", "Relic", "OTHER", "Special"]
+        "facet": ["SSR", "Event", "Special"]
       },
       "facets": {
         "rarity": "SSR",
-        "relicType": "Relic",
-        "categories": ["OTHER"],
+        "relicType": "Event",
+        "categories": ["EVENT"],
         "variantTiers": ["Special"]
       }
     },
@@ -7637,6 +7645,40 @@
         "categories": ["DIMENSIONAL_IMAGE"],
         "variantTiers": ["Unique"],
         "owner": "awakener-0063"
+      }
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0353",
+      "name": "Damaged Stele: Past",
+      "aliases": [],
+      "tokens": ["damaged", "damaged stele past", "event", "past", "special", "sr", "stele"],
+      "fields": {
+        "name": ["Damaged Stele: Past", "damaged-stele-past"],
+        "facet": ["SR", "Event", "Special"]
+      },
+      "facets": {
+        "rarity": "SR",
+        "relicType": "Event",
+        "categories": ["EVENT"],
+        "variantTiers": ["Special"]
+      }
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0354",
+      "name": "Horla's Pen and Ink",
+      "aliases": [],
+      "tokens": ["and", "event", "horlas", "horlas pen and ink", "ink", "pen", "special", "sr"],
+      "fields": {
+        "name": ["Horla's Pen and Ink", "horlas-pen-and-ink"],
+        "facet": ["SR", "Event", "Special"]
+      },
+      "facets": {
+        "rarity": "SR",
+        "relicType": "Event",
+        "categories": ["EVENT"],
+        "variantTiers": ["Special"]
       }
     }
   ]

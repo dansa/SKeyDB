@@ -128,7 +128,7 @@
       "ownerAwakenerId": "awakener-0019",
       "ownerAwakenerName": "Helot: Catena",
       "lineupToken": "xY",
-      "searchTags": ["Draw", "Hand Limit", "Crit DMG"]
+      "searchTags": ["Hand Limit", "Crit DMG"]
     },
     {
       "kind": "wheel",
@@ -568,7 +568,7 @@
       "ownerAwakenerId": "awakener-0047",
       "ownerAwakenerName": "Tawil",
       "lineupToken": "xV",
-      "searchTags": ["Shield", "Hand Limit", "Keyflare", "Aliemus"]
+      "searchTags": ["Shield", "Hand Limit", "Keyflare", "Aliemus", "Crit Rate", "Crit DMG"]
     },
     {
       "kind": "wheel",
@@ -757,7 +757,7 @@
       "ownerAwakenerId": "awakener-0025",
       "ownerAwakenerName": "Jenkin",
       "lineupToken": "2",
-      "searchTags": ["Arithmetica", "Draw"]
+      "searchTags": ["Arithmetica"]
     },
     {
       "kind": "wheel",
@@ -778,7 +778,7 @@
       "ownerAwakenerId": "awakener-0015",
       "ownerAwakenerName": "Erica",
       "lineupToken": "s",
-      "searchTags": ["STR Up", "Shield", "Strike", "Defense"]
+      "searchTags": ["Alert", "STR Up", "Shield", "Strike", "Defense"]
     },
     {
       "kind": "wheel",
@@ -1160,7 +1160,7 @@
       "ownerAwakenerId": "awakener-0032",
       "ownerAwakenerName": "Miryam",
       "lineupToken": "xK",
-      "searchTags": ["Poison", "Aliemus", "Crit DMG"]
+      "searchTags": ["Poison", "Aliemus", "Tentacle Generation", "Crit DMG"]
     },
     {
       "kind": "wheel",
@@ -1300,7 +1300,7 @@
       "hasShopSource": false,
       "mainstatKey": "CRIT_RATE",
       "lineupToken": "xq",
-      "searchTags": ["Draw", "Aliemus"]
+      "searchTags": ["Aliemus"]
     },
     {
       "kind": "wheel",
@@ -1997,7 +1997,7 @@
       "ownerAwakenerId": "awakener-0024",
       "ownerAwakenerName": "Horla",
       "lineupToken": "xR",
-      "searchTags": ["Arithmetica", "Death Resistance", "Draw"]
+      "searchTags": ["Arithmetica", "Death Resistance"]
     },
     {
       "kind": "wheel",
@@ -2038,7 +2038,7 @@
       "ownerAwakenerId": "awakener-0034",
       "ownerAwakenerName": "Murphy",
       "lineupToken": "x4",
-      "searchTags": ["Tentacle DMG", "Shield", "Crit Rate", "Crit DMG"]
+      "searchTags": ["Tentacle DMG", "Shield", "Sacrifice", "Crit Rate", "Crit DMG"]
     },
     {
       "kind": "wheel",
@@ -2331,7 +2331,7 @@
       "ownerAwakenerId": "awakener-0033",
       "ownerAwakenerName": "Mouchette",
       "lineupToken": "yG",
-      "searchTags": ["Draw", "Strike"]
+      "searchTags": ["Strike"]
     },
     {
       "kind": "wheel",
@@ -2505,8 +2505,7 @@
       "availabilityType": "EVENT",
       "hasShopSource": true,
       "mainstatKey": "REALM_MASTERY",
-      "lineupToken": "yL",
-      "searchTags": ["Draw"]
+      "lineupToken": "yL"
     },
     {
       "kind": "wheel",
@@ -2666,7 +2665,7 @@
       "hasShopSource": true,
       "mainstatKey": "SIGIL_YIELD",
       "lineupToken": "yY",
-      "searchTags": ["Arithmetica", "Heal", "Sigil Yield"]
+      "searchTags": ["Heal", "Sigil Yield"]
     },
     {
       "kind": "wheel",
@@ -2687,7 +2686,7 @@
       "ownerAwakenerId": "awakener-0057",
       "ownerAwakenerName": "Saya",
       "lineupToken": "yS",
-      "searchTags": ["Arithmetica", "Embryo Fusion"]
+      "searchTags": ["Arithmetica", "Corrosion", "Embryo Fusion"]
     },
     {
       "kind": "wheel",
@@ -2729,7 +2728,7 @@
       "ownerAwakenerId": "awakener-0058",
       "ownerAwakenerName": "Pontos",
       "lineupToken": "yZ",
-      "searchTags": ["Crit DMG"]
+      "searchTags": ["STR Down", "Crit DMG"]
     },
     {
       "kind": "wheel",
@@ -2771,7 +2770,7 @@
       "ownerAwakenerId": "awakener-0058",
       "ownerAwakenerName": "Pontos",
       "lineupToken": "y1",
-      "searchTags": ["Aliemus", "Crit DMG"]
+      "searchTags": ["STR Down", "Aliemus", "Crit DMG"]
     },
     {
       "kind": "wheel",
@@ -2792,7 +2791,7 @@
       "ownerAwakenerId": "awakener-0059",
       "ownerAwakenerName": "Lotan: Cetarchon",
       "lineupToken": "y7",
-      "searchTags": ["Aliemus", "Strike", "Crit DMG"]
+      "searchTags": ["Strike", "Crit DMG"]
     },
     {
       "kind": "wheel",
@@ -2831,7 +2830,8 @@
       "availabilityType": "EVENT",
       "hasShopSource": false,
       "mainstatKey": "REALM_MASTERY",
-      "lineupToken": "y5"
+      "lineupToken": "y5",
+      "searchTags": ["Corrosion", "Aliemus"]
     },
     {
       "kind": "wheel",
@@ -2892,7 +2892,7 @@
       "hasShopSource": false,
       "mainstatKey": "SIGIL_YIELD",
       "lineupToken": "y0",
-      "searchTags": ["Arithmetica", "Heal"]
+      "searchTags": ["Arithmetica", "Heal", "Aliemus"]
     },
     {
       "kind": "wheel",
@@ -2953,7 +2953,7 @@
       "hasShopSource": false,
       "mainstatKey": "CRIT_RATE",
       "lineupToken": "zc",
-      "searchTags": ["Draw", "Aliemus", "Strike"]
+      "searchTags": ["Aliemus", "Strike"]
     },
     {
       "kind": "wheel",
@@ -2974,7 +2974,7 @@
       "ownerAwakenerId": "awakener-0062",
       "ownerAwakenerName": "Vivian",
       "lineupToken": "zd",
-      "searchTags": ["STR Up", "Heal"]
+      "searchTags": ["STR Up", "Corrosion", "Heal"]
     },
     {
       "kind": "wheel",
@@ -2995,7 +2995,7 @@
       "ownerAwakenerId": "awakener-0062",
       "ownerAwakenerName": "Vivian",
       "lineupToken": "ze",
-      "searchTags": ["Heal"]
+      "searchTags": ["Corrosion", "Heal"]
     },
     {
       "kind": "wheel",
@@ -3013,7 +3013,8 @@
       "availabilityType": "EVENT",
       "hasShopSource": false,
       "mainstatKey": "CRIT_RATE",
-      "lineupToken": "zf"
+      "lineupToken": "zf",
+      "searchTags": ["Discover"]
     },
     {
       "kind": "wheel",
@@ -3032,7 +3033,7 @@
       "hasShopSource": false,
       "mainstatKey": "REALM_MASTERY",
       "lineupToken": "zk",
-      "searchTags": ["Draw", "Sigil Gain"]
+      "searchTags": ["Sigil Gain"]
     },
     {
       "kind": "wheel",
@@ -3053,7 +3054,7 @@
       "ownerAwakenerId": "awakener-0063",
       "ownerAwakenerName": "Tulu: Godking",
       "lineupToken": "zh",
-      "searchTags": ["Arithmetica"]
+      "searchTags": ["Fixed DMG", "Arithmetica"]
     },
     {
       "kind": "wheel",
@@ -3092,7 +3093,7 @@
       "hasShopSource": false,
       "mainstatKey": "CRIT_RATE",
       "lineupToken": "zl",
-      "searchTags": ["Crit DMG"]
+      "searchTags": ["Keyflare", "Crit DMG"]
     }
   ]
 }

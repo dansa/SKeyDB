@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "kind": "relic",
   "id": "relic-0257",
-  "name": "Rotting Blood Abyss Serum",
+  "name": "Caro Aequor Serum",
   "route": {
     "slug": "rotting-blood-abyss-serum",
     "canonicalPath": "/database/relics/rotting-blood-abyss-serum"
@@ -15,7 +15,7 @@
   "variantCount": 1,
   "defaultVariantId": "relic-variant-0442",
   "rarity": "SSR",
-  "aliases": [],
+  "aliases": ["Rotting Blood Abyss Serum"],
   "descriptionTemplate": "Increase Realm Mastery by 200.\nWhen consuming {Crimson Furnace}, increase {Tentacle DMG} by 15% of the consumed amount.\nAccumulate [Arg3] {plural:[Arg3]|Crimson Furnace point|Crimson Furnace points} each time a Tentacle attacks.",
   "descriptionArgs": {
     "Arg3": {
@@ -29,7 +29,7 @@
   "variants": [
     {
       "id": "relic-variant-0442",
-      "name": "Rotting Blood Abyss Serum",
+      "name": "Caro Aequor Serum",
       "label": "Event - Special",
       "variantType": "EVENT",
       "tier": "Special",

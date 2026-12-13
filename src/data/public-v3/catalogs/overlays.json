@@ -2112,7 +2112,7 @@
     {
       "kind": "overlay",
       "id": "overlay.pickman.constructed-imagery",
-      "name": "Constructed Imagery",
+      "name": "Created Imagery",
       "route": {
         "slug": "constructed-imagery",
         "canonicalPath": "/database/awakeners/pickman/overlays/constructed-imagery"
@@ -2121,7 +2121,7 @@
       "ownerAwakenerName": "Pickman",
       "overlayType": "mechanic",
       "textColor": "misc",
-      "aliases": []
+      "aliases": ["Constructed Imagery"]
     },
     {
       "kind": "overlay",

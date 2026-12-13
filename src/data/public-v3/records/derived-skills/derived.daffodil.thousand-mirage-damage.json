@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "kind": "derivedSkill",
   "id": "derived.daffodil.thousand-mirage-damage",
-  "name": "Thousand Mirage – Scythe",
+  "name": "Scythe: Thousand Mirage",
   "route": {
     "slug": "thousand-mirage-damage",
     "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-damage"
