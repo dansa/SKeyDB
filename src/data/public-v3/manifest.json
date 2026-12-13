@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "gameDataVersion": "2.7.0.9",
-  "generatedAt": "2026-12-13T21:49:20Z",
-  "buildId": "public-v3-sha256-b7246eae2cc43efe",
+  "generatedAt": "2026-12-13T22:14:50Z",
+  "buildId": "public-v3-sha256-982f989e0394fa66",
   "build": {
     "gameDataVersion": "2.7.0.9",
     "recordCount": 2202,
@@ -3607,8 +3607,8 @@
       "sha256": "d5c8876264430545c1ade1c85f7f7360ea435c0d3b143c57a17695678c65c73f"
     },
     "records/overlays/overlay.global.icefields.json": {
-      "bytes": 541,
-      "sha256": "0b3b6081fbeff54723ade97bf109944d376ddb6a3e2f0e692e4cda39ffc15f44"
+      "bytes": 415,
+      "sha256": "70d0ae76c72cd34e27eba004c01baa0e554577ec86862654150f0c5d917905ab"
     },
     "records/overlays/overlay.global.infinite-devour.json": {
       "bytes": 476,

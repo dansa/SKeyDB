@@ -9,6 +9,6 @@
   },
   "overlayType": "mechanic",
   "aliases": [],
-  "descriptionTemplate": "Both variants of {Crystal Globe} enable the terrain bonus for Caraboo’s {skill:skill.caraboo.snowy-hex|Snowy Hex} when she has Soulforge Aptitude. Only the Hyperborea variant applies {Stagnation} and {overlay:overlay.global.freeze|Freeze}.",
+  "descriptionTemplate": "A terrain condition that enables additional effects on certain abilities. {Crystal Globe} establishes this terrain.",
   "descriptionArgs": {}
 }
