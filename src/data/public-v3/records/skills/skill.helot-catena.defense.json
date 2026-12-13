@@ -37,7 +37,7 @@
       "ownerAwakenerId": "awakener-0019",
       "ownerAwakenerName": "Helot: Catena",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. Helot: Catena obtains [Energy:Arg2] Aliemus. Trigger [Arg3]% of {Bleed} for all enemies.",
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. Helot: Catena obtains [Energy:Arg2] Aliemus. Trigger [Arg3]% {Bleed} in all enemies.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

@@ -689,14 +689,14 @@
       "id": "posse-0045",
       "name": "Reunion's Wish",
       "aliases": [],
-      "tokens": ["other", "ramona", "reunion", "reunion wish", "reunions", "reunions wish", "wish"],
+      "tokens": ["chaos", "ramona", "reunion", "reunion wish", "reunions", "reunions wish", "wish"],
       "fields": {
         "name": ["Reunion's Wish", "reunion-wish"],
         "owner": ["Ramona"],
-        "facet": ["OTHER"]
+        "facet": ["CHAOS"]
       },
       "facets": {
-        "realm": "OTHER",
+        "realm": "CHAOS",
         "owner": "awakener-0042"
       }
     },

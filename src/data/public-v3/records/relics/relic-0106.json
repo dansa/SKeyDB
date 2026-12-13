@@ -22,14 +22,14 @@
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "occultResearchDepth",
-      "multiplier": 0.2,
+      "multiplier": 0.4,
       "inputs": ["accountLevel", "ownedPosseCount"]
     },
     "Arg2": {
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "occultResearchDepth",
-      "multiplier": 0.1,
+      "multiplier": 0.2,
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
@@ -48,14 +48,14 @@
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "occultResearchDepth",
-          "multiplier": 0.2,
+          "multiplier": 0.4,
           "inputs": ["accountLevel", "ownedPosseCount"]
         },
         "Arg2": {
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "occultResearchDepth",
-          "multiplier": 0.1,
+          "multiplier": 0.2,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       }

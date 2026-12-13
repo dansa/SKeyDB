@@ -252,6 +252,24 @@ describe('public-description-args', () => {
     })
   })
 
+  it('rounds Charge again after multiplying the rounded research bonus', () => {
+    const {Arg1} = publicDescriptionArgsSchema.parse({
+      Arg1: {
+        kind: 'computed',
+        formulaKey: 'scaledCeilThenMultiply',
+        baseFormula: 'esotericResearchDepth',
+        multiplier: 0.008,
+        postMultiplier: 4.5,
+        rounding: 'ceil',
+        inputs: ['accountLevel', 'ownedPosseCount'],
+      },
+    })
+    // At level 18, ceil(123 × 0.008) = 1. The second ceiling turns 4.5 into 5.
+    const context = {accountLevel: 18, ownedPosseCount: 0}
+    expect(evaluatePublicFormulaExpression(Arg1, context)).toEqual({resolved: true, value: 5})
+    expect(buildDescriptionArgHover(Arg1, {formulaContext: context})).toContain('ceil(ceil(')
+  })
+
   it('rejects malformed scaled ceil-then-multiply args at the public boundary', () => {
     const validArg = {
       kind: 'computed',

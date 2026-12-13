@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "derived-skills",
   "kind": "derivedSkill",
-  "recordCount": 246,
+  "recordCount": 247,
   "records": [
     {
       "kind": "derivedSkill",
@@ -329,7 +329,7 @@
     {
       "kind": "derivedSkill",
       "id": "derived.daffodil.thousand-mirage-counter",
-      "name": "Thousand Mirage – Mirror",
+      "name": "Mirror: Thousand Mirage",
       "route": {
         "slug": "thousand-mirage-counter",
         "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-counter"
@@ -344,7 +344,7 @@
     {
       "kind": "derivedSkill",
       "id": "derived.daffodil.thousand-mirage-damage",
-      "name": "Thousand Mirage – Scythe",
+      "name": "Scythe: Thousand Mirage",
       "route": {
         "slug": "thousand-mirage-damage",
         "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-damage"
@@ -823,7 +823,7 @@
     {
       "kind": "derivedSkill",
       "id": "derived.daffodil.thousand-mirage-poison",
-      "name": "Thousand Mirage – Miasma",
+      "name": "Miasma: Thousand Mirage",
       "route": {
         "slug": "thousand-mirage-poison",
         "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-poison"
@@ -3335,6 +3335,17 @@
       "route": {
         "slug": "sovereign",
         "canonicalPath": "/database/derived-skills/sovereign"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.history-fragment",
+      "name": "History Fragment",
+      "route": {
+        "slug": "history-fragment",
+        "canonicalPath": "/database/derived-skills/history-fragment"
       },
       "cardFamily": "buff",
       "cardTypes": ["buff"]

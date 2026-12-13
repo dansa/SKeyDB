@@ -250,7 +250,6 @@
         "critical damage",
         "damage",
         "dmg",
-        "draw",
         "drowning",
         "drowning in crimson",
         "faded",
@@ -270,7 +269,7 @@
       "fields": {
         "name": ["Drowning in Crimson", "drowning-in-crimson"],
         "owner": ["Helot: Catena", "helot-catena", "g-helot"],
-        "tag": ["draw", "hand-limit", "crit-dmg", "Hand Limit", "Crit DMG", "crit. dmg", "crit damage", "critical damage"],
+        "tag": ["hand-limit", "crit-dmg", "Hand Limit", "Crit DMG", "crit. dmg", "crit damage", "critical damage"],
         "facet": ["CARO", "SSR", "LIMITED_FADED_LEGACY", "Limited: Faded Legacy"]
       },
       "facets": {
@@ -279,7 +278,7 @@
         "mainstatKey": "DMG_AMP",
         "availabilityType": "LIMITED_FADED_LEGACY",
         "owner": "awakener-0019",
-        "tags": ["crit-dmg", "draw", "hand-limit"]
+        "tags": ["crit-dmg", "hand-limit"]
       }
     },
     {
@@ -1129,6 +1128,15 @@
         "aliemus",
         "aliemus generation",
         "chaos",
+        "crit",
+        "crit damage",
+        "crit dmg",
+        "crit rate",
+        "critical",
+        "critical damage",
+        "critical rate",
+        "damage",
+        "dmg",
         "faded",
         "generation",
         "hand",
@@ -1138,6 +1146,7 @@
         "limit",
         "limited",
         "limited faded legacy",
+        "rate",
         "shield",
         "shield generation",
         "ssr",
@@ -1149,7 +1158,24 @@
       "fields": {
         "name": ["Wheel Unseen", "wheel-unseen"],
         "owner": ["Tawil"],
-        "tag": ["shield", "hand-limit", "keyflare", "aliemus", "shield generation", "Hand Limit", "aliemus generation"],
+        "tag": [
+          "shield",
+          "hand-limit",
+          "keyflare",
+          "aliemus",
+          "crit-rate",
+          "crit-dmg",
+          "shield generation",
+          "Hand Limit",
+          "aliemus generation",
+          "Crit Rate",
+          "crit. rate",
+          "critical rate",
+          "Crit DMG",
+          "crit. dmg",
+          "crit damage",
+          "critical damage"
+        ],
         "facet": ["CHAOS", "SSR", "LIMITED_FADED_LEGACY", "Limited: Faded Legacy"]
       },
       "facets": {
@@ -1158,7 +1184,7 @@
         "mainstatKey": "KEYFLARE_REGEN",
         "availabilityType": "LIMITED_FADED_LEGACY",
         "owner": "awakener-0047",
-        "tags": ["aliemus", "hand-limit", "keyflare", "shield"]
+        "tags": ["aliemus", "crit-dmg", "crit-rate", "hand-limit", "keyflare", "shield"]
       }
     },
     {
@@ -1473,11 +1499,11 @@
       "id": "wheel-0036",
       "name": "Path Forsaken",
       "aliases": [],
-      "tokens": ["arithmetica", "draw", "forsaken", "jenkin", "jenkins", "path", "path forsaken", "permanent", "ssr", "ultra"],
+      "tokens": ["arithmetica", "forsaken", "jenkin", "jenkins", "path", "path forsaken", "permanent", "ssr", "ultra"],
       "fields": {
         "name": ["Path Forsaken", "path-forsaken"],
         "owner": ["Jenkin", "jenkins"],
-        "tag": ["arithmetica", "draw"],
+        "tag": ["arithmetica"],
         "facet": ["ULTRA", "SSR", "PERMANENT"]
       },
       "facets": {
@@ -1486,7 +1512,7 @@
         "mainstatKey": "CRIT_RATE",
         "availabilityType": "PERMANENT",
         "owner": "awakener-0025",
-        "tags": ["arithmetica", "draw"]
+        "tags": ["arithmetica"]
       }
     },
     {
@@ -1495,6 +1521,9 @@
       "name": "Core Meltdown",
       "aliases": [],
       "tokens": [
+        "alert",
+        "alert buff",
+        "buff",
         "core",
         "core meltdown",
         "defence",
@@ -1518,7 +1547,7 @@
       "fields": {
         "name": ["Core Meltdown", "core-meltdown"],
         "owner": ["Erica"],
-        "tag": ["str-up", "shield", "strike", "defense", "STR Up", "strength up", "shield generation", "defence", "defend"],
+        "tag": ["alert", "str-up", "shield", "strike", "defense", "alert buff", "STR Up", "strength up", "shield generation", "defence", "defend"],
         "facet": ["ULTRA", "SSR", "WELFARE"]
       },
       "facets": {
@@ -1527,7 +1556,7 @@
         "mainstatKey": "KEYFLARE_REGEN",
         "availabilityType": "WELFARE",
         "owner": "awakener-0015",
-        "tags": ["defense", "shield", "str-up", "strike"]
+        "tags": ["alert", "defense", "shield", "str-up", "strike"]
       }
     },
     {
@@ -2151,8 +2180,10 @@
         "damage",
         "dmg",
         "faded",
+        "gen",
         "generation",
         "legacy",
+        "limit",
         "limited",
         "limited faded legacy",
         "miryam",
@@ -2162,12 +2193,30 @@
         "power",
         "power of the pious",
         "ssr",
+        "tentacle",
+        "tentacle gen",
+        "tentacle generation",
+        "tentacle limit",
+        "tentacles",
         "the"
       ],
       "fields": {
         "name": ["Power of the Pious", "power-of-the-pious"],
         "owner": ["Miryam"],
-        "tag": ["poison", "aliemus", "crit-dmg", "aliemus generation", "Crit DMG", "crit. dmg", "crit damage", "critical damage"],
+        "tag": [
+          "poison",
+          "aliemus",
+          "tentacles",
+          "crit-dmg",
+          "aliemus generation",
+          "Tentacle Generation",
+          "tentacle gen",
+          "tentacle limit",
+          "Crit DMG",
+          "crit. dmg",
+          "crit damage",
+          "critical damage"
+        ],
         "facet": ["AEQUOR", "SSR", "LIMITED_FADED_LEGACY", "Limited: Faded Legacy"]
       },
       "facets": {
@@ -2176,7 +2225,7 @@
         "mainstatKey": "CRIT_DMG",
         "availabilityType": "LIMITED_FADED_LEGACY",
         "owner": "awakener-0032",
-        "tags": ["aliemus", "crit-dmg", "poison"]
+        "tags": ["aliemus", "crit-dmg", "poison", "tentacles"]
       }
     },
     {
@@ -2368,10 +2417,10 @@
       "id": "wheel-0063",
       "name": "Favor",
       "aliases": [],
-      "tokens": ["aliemus", "aliemus generation", "draw", "favor", "generation", "neutral", "permanent", "r"],
+      "tokens": ["aliemus", "aliemus generation", "favor", "generation", "neutral", "permanent", "r"],
       "fields": {
         "name": ["Favor"],
-        "tag": ["draw", "aliemus", "aliemus generation"],
+        "tag": ["aliemus", "aliemus generation"],
         "facet": ["NEUTRAL", "R", "PERMANENT"]
       },
       "facets": {
@@ -2379,7 +2428,7 @@
         "rarity": "R",
         "mainstatKey": "CRIT_RATE",
         "availabilityType": "PERMANENT",
-        "tags": ["aliemus", "draw"]
+        "tags": ["aliemus"]
       }
     },
     {
@@ -3367,25 +3416,11 @@
       "id": "wheel-0100",
       "name": "Poetic Bygone Days",
       "aliases": [],
-      "tokens": [
-        "arithmetica",
-        "bygone",
-        "days",
-        "death",
-        "death resistance",
-        "draw",
-        "event",
-        "horla",
-        "neutral",
-        "poetic",
-        "poetic bygone days",
-        "resistance",
-        "sr"
-      ],
+      "tokens": ["arithmetica", "bygone", "days", "death", "death resistance", "event", "horla", "neutral", "poetic", "poetic bygone days", "resistance", "sr"],
       "fields": {
         "name": ["Poetic Bygone Days", "poetic-bygone-days"],
         "owner": ["Horla"],
-        "tag": ["arithmetica", "death-resistance", "draw", "Death Resistance", "resistance"],
+        "tag": ["arithmetica", "death-resistance", "Death Resistance", "resistance"],
         "facet": ["NEUTRAL", "SR", "EVENT"]
       },
       "facets": {
@@ -3394,7 +3429,7 @@
         "mainstatKey": "DEATH_RESISTANCE",
         "availabilityType": "EVENT",
         "owner": "awakener-0024",
-        "tags": ["arithmetica", "death-resistance", "draw"]
+        "tags": ["arithmetica", "death-resistance"]
       }
     },
     {
@@ -3438,6 +3473,7 @@
         "murphy",
         "neutral",
         "rate",
+        "sacrifice",
         "shield",
         "shield generation",
         "slumber",
@@ -3454,6 +3490,7 @@
         "tag": [
           "tentacle-dmg",
           "shield",
+          "sacrifice",
           "crit-rate",
           "crit-dmg",
           "Tentacle DMG",
@@ -3475,7 +3512,7 @@
         "mainstatKey": "KEYFLARE_REGEN",
         "availabilityType": "EVENT",
         "owner": "awakener-0034",
-        "tags": ["crit-dmg", "crit-rate", "shield", "tentacle-dmg"]
+        "tags": ["crit-dmg", "crit-rate", "sacrifice", "shield", "tentacle-dmg"]
       }
     },
     {
@@ -3925,11 +3962,11 @@
       "id": "wheel-0117",
       "name": "Light of Intellect",
       "aliases": [],
-      "tokens": ["draw", "event", "intellect", "light", "light of intellect", "mouchette", "neutral", "of", "sr", "strike"],
+      "tokens": ["event", "intellect", "light", "light of intellect", "mouchette", "neutral", "of", "sr", "strike"],
       "fields": {
         "name": ["Light of Intellect", "light-of-intellect"],
         "owner": ["Mouchette"],
-        "tag": ["draw", "strike"],
+        "tag": ["strike"],
         "facet": ["NEUTRAL", "SR", "EVENT"]
       },
       "facets": {
@@ -3938,7 +3975,7 @@
         "mainstatKey": "DEATH_RESISTANCE",
         "availabilityType": "EVENT",
         "owner": "awakener-0033",
-        "tags": ["draw", "strike"]
+        "tags": ["strike"]
       }
     },
     {
@@ -4231,18 +4268,16 @@
       "id": "wheel-0126",
       "name": "We Will Meet Again",
       "aliases": [],
-      "tokens": ["again", "draw", "event", "meet", "neutral", "ssr", "we", "we will meet again", "will"],
+      "tokens": ["again", "event", "meet", "neutral", "ssr", "we", "we will meet again", "will"],
       "fields": {
         "name": ["We Will Meet Again", "we-will-meet-again"],
-        "tag": ["draw"],
         "facet": ["NEUTRAL", "SSR", "EVENT"]
       },
       "facets": {
         "realm": "NEUTRAL",
         "rarity": "SSR",
         "mainstatKey": "REALM_MASTERY",
-        "availabilityType": "EVENT",
-        "tags": ["draw"]
+        "availabilityType": "EVENT"
       }
     },
     {
@@ -4461,7 +4496,6 @@
       "name": "To the Stars",
       "aliases": [],
       "tokens": [
-        "arithmetica",
         "event",
         "heal",
         "healing",
@@ -4480,7 +4514,7 @@
       ],
       "fields": {
         "name": ["To the Stars", "to-the-stars"],
-        "tag": ["arithmetica", "heal", "sigil-yield", "healing", "hp recovery", "Sigil Yield"],
+        "tag": ["heal", "sigil-yield", "healing", "hp recovery", "Sigil Yield"],
         "facet": ["NEUTRAL", "SSR", "EVENT"]
       },
       "facets": {
@@ -4488,7 +4522,7 @@
         "rarity": "SSR",
         "mainstatKey": "SIGIL_YIELD",
         "availabilityType": "EVENT",
-        "tags": ["arithmetica", "heal", "sigil-yield"]
+        "tags": ["heal", "sigil-yield"]
       }
     },
     {
@@ -4500,6 +4534,7 @@
         "arithmetica",
         "astral",
         "caro",
+        "corrosion",
         "embryo",
         "embryo fusion",
         "fragrant",
@@ -4515,7 +4550,7 @@
       "fields": {
         "name": ["Fragrant Morphogenesis", "fragrant-morphogenesis"],
         "owner": ["Saya"],
-        "tag": ["arithmetica", "embryo-fusion", "Embryo Fusion"],
+        "tag": ["arithmetica", "corrosion", "embryo-fusion", "Embryo Fusion"],
         "facet": ["CARO", "SSR", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign"]
       },
       "facets": {
@@ -4524,7 +4559,7 @@
         "mainstatKey": "SIGIL_YIELD",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "owner": "awakener-0057",
-        "tags": ["arithmetica", "embryo-fusion"]
+        "tags": ["arithmetica", "corrosion", "embryo-fusion"]
       }
     },
     {
@@ -4563,6 +4598,7 @@
         "critical damage",
         "damage",
         "dmg",
+        "down",
         "errant",
         "event",
         "false",
@@ -4570,6 +4606,10 @@
         "north",
         "pontos",
         "sr",
+        "str",
+        "str down",
+        "strength",
+        "strength down",
         "the",
         "the errant compass",
         "to"
@@ -4577,7 +4617,7 @@
       "fields": {
         "name": ["The Errant Compass", "compass-to-false-north"],
         "owner": ["Pontos"],
-        "tag": ["crit-dmg", "Crit DMG", "crit. dmg", "crit damage", "critical damage"],
+        "tag": ["str-down", "crit-dmg", "STR Down", "strength down", "Crit DMG", "crit. dmg", "crit damage", "critical damage"],
         "facet": ["NEUTRAL", "SR", "EVENT"]
       },
       "facets": {
@@ -4586,7 +4626,7 @@
         "mainstatKey": "CRIT_DMG",
         "availabilityType": "EVENT",
         "owner": "awakener-0058",
-        "tags": ["crit-dmg"]
+        "tags": ["crit-dmg", "str-down"]
       }
     },
     {
@@ -4628,6 +4668,7 @@
         "critical damage",
         "damage",
         "dmg",
+        "down",
         "generation",
         "limited",
         "limited astral reign",
@@ -4636,13 +4677,28 @@
         "pontos",
         "reign",
         "ssr",
+        "str",
+        "str down",
+        "strength",
+        "strength down",
         "the",
         "the living cage"
       ],
       "fields": {
         "name": ["Living Cage", "the-living-cage"],
         "owner": ["Pontos"],
-        "tag": ["aliemus", "crit-dmg", "aliemus generation", "Crit DMG", "crit. dmg", "crit damage", "critical damage"],
+        "tag": [
+          "str-down",
+          "aliemus",
+          "crit-dmg",
+          "STR Down",
+          "strength down",
+          "aliemus generation",
+          "Crit DMG",
+          "crit. dmg",
+          "crit damage",
+          "critical damage"
+        ],
         "facet": ["AEQUOR", "SSR", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign"]
       },
       "facets": {
@@ -4651,7 +4707,7 @@
         "mainstatKey": "CRIT_DMG",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "owner": "awakener-0058",
-        "tags": ["aliemus", "crit-dmg"]
+        "tags": ["aliemus", "crit-dmg", "str-down"]
       }
     },
     {
@@ -4660,8 +4716,6 @@
       "name": "Cetus Occasus",
       "aliases": [],
       "tokens": [
-        "aliemus",
-        "aliemus generation",
         "astral",
         "cetarchon",
         "cetus",
@@ -4674,7 +4728,6 @@
         "critical damage",
         "damage",
         "dmg",
-        "generation",
         "glotan",
         "limited",
         "limited astral reign",
@@ -4689,7 +4742,7 @@
       "fields": {
         "name": ["Cetus Occasus", "cetus-occasus"],
         "owner": ["Lotan: Cetarchon", "lotan-cetarchon", "lotan cetarchon", "cetarchon", "glotan", "rotan"],
-        "tag": ["aliemus", "strike", "crit-dmg", "aliemus generation", "Crit DMG", "crit. dmg", "crit damage", "critical damage"],
+        "tag": ["strike", "crit-dmg", "Crit DMG", "crit. dmg", "crit damage", "critical damage"],
         "facet": ["CHAOS", "SSR", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign"]
       },
       "facets": {
@@ -4698,7 +4751,7 @@
         "mainstatKey": "SIGIL_YIELD",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "owner": "awakener-0059",
-        "tags": ["aliemus", "crit-dmg", "strike"]
+        "tags": ["crit-dmg", "strike"]
       }
     },
     {
@@ -4747,16 +4800,18 @@
       "id": "wheel-0174",
       "name": "Falling Upward",
       "aliases": [],
-      "tokens": ["event", "falling", "falling upward", "neutral", "ssr", "upward"],
+      "tokens": ["aliemus", "aliemus generation", "corrosion", "event", "falling", "falling upward", "generation", "neutral", "ssr", "upward"],
       "fields": {
         "name": ["Falling Upward", "falling-upward"],
+        "tag": ["corrosion", "aliemus", "aliemus generation"],
         "facet": ["NEUTRAL", "SSR", "EVENT"]
       },
       "facets": {
         "realm": "NEUTRAL",
         "rarity": "SSR",
         "mainstatKey": "REALM_MASTERY",
-        "availabilityType": "EVENT"
+        "availabilityType": "EVENT",
+        "tags": ["aliemus", "corrosion"]
       }
     },
     {
@@ -4826,8 +4881,11 @@
       "name": "Soul Synchronization",
       "aliases": [],
       "tokens": [
+        "aliemus",
+        "aliemus generation",
         "arithmetica",
         "event",
+        "generation",
         "heal",
         "healing",
         "hp",
@@ -4841,7 +4899,7 @@
       ],
       "fields": {
         "name": ["Soul Synchronization", "soul-synchronization"],
-        "tag": ["arithmetica", "heal", "healing", "hp recovery"],
+        "tag": ["arithmetica", "heal", "aliemus", "healing", "hp recovery", "aliemus generation"],
         "facet": ["NEUTRAL", "SSR", "EVENT"]
       },
       "facets": {
@@ -4849,7 +4907,7 @@
         "rarity": "SSR",
         "mainstatKey": "SIGIL_YIELD",
         "availabilityType": "EVENT",
-        "tags": ["arithmetica", "heal"]
+        "tags": ["aliemus", "arithmetica", "heal"]
       }
     },
     {
@@ -4953,23 +5011,10 @@
       "id": "wheel-0180",
       "name": "Darker than Darkness",
       "aliases": [],
-      "tokens": [
-        "aliemus",
-        "aliemus generation",
-        "darker",
-        "darker than darkness",
-        "darkness",
-        "draw",
-        "event",
-        "generation",
-        "neutral",
-        "ssr",
-        "strike",
-        "than"
-      ],
+      "tokens": ["aliemus", "aliemus generation", "darker", "darker than darkness", "darkness", "event", "generation", "neutral", "ssr", "strike", "than"],
       "fields": {
         "name": ["Darker than Darkness", "darker-than-darkness"],
-        "tag": ["draw", "aliemus", "strike", "aliemus generation"],
+        "tag": ["aliemus", "strike", "aliemus generation"],
         "facet": ["NEUTRAL", "SSR", "EVENT"]
       },
       "facets": {
@@ -4977,7 +5022,7 @@
         "rarity": "SSR",
         "mainstatKey": "CRIT_RATE",
         "availabilityType": "EVENT",
-        "tags": ["aliemus", "draw", "strike"]
+        "tags": ["aliemus", "strike"]
       }
     },
     {
@@ -4988,6 +5033,7 @@
       "tokens": [
         "astral",
         "chaos",
+        "corrosion",
         "heal",
         "healing",
         "hp",
@@ -5011,7 +5057,7 @@
       "fields": {
         "name": ["The Seer's Riddle", "the-seers-riddle"],
         "owner": ["Vivian"],
-        "tag": ["str-up", "heal", "STR Up", "strength up", "healing", "hp recovery"],
+        "tag": ["str-up", "corrosion", "heal", "STR Up", "strength up", "healing", "hp recovery"],
         "facet": ["CHAOS", "SSR", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign"]
       },
       "facets": {
@@ -5020,7 +5066,7 @@
         "mainstatKey": "CRIT_RATE",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "owner": "awakener-0062",
-        "tags": ["heal", "str-up"]
+        "tags": ["corrosion", "heal", "str-up"]
       }
     },
     {
@@ -5030,6 +5076,7 @@
       "aliases": [],
       "tokens": [
         "and",
+        "corrosion",
         "event",
         "heal",
         "healing",
@@ -5048,7 +5095,7 @@
       "fields": {
         "name": ["She and Her Tree Hole", "she-and-her-tree-hole"],
         "owner": ["Vivian"],
-        "tag": ["heal", "healing", "hp recovery"],
+        "tag": ["corrosion", "heal", "healing", "hp recovery"],
         "facet": ["NEUTRAL", "SR", "EVENT"]
       },
       "facets": {
@@ -5057,7 +5104,7 @@
         "mainstatKey": "CRIT_RATE",
         "availabilityType": "EVENT",
         "owner": "awakener-0062",
-        "tags": ["heal"]
+        "tags": ["corrosion", "heal"]
       }
     },
     {
@@ -5065,16 +5112,18 @@
       "id": "wheel-0183",
       "name": "Imago's Clinic",
       "aliases": [],
-      "tokens": ["clinic", "event", "imagos", "imagos clinic", "neutral", "ssr"],
+      "tokens": ["clinic", "discover", "event", "imagos", "imagos clinic", "neutral", "ssr"],
       "fields": {
         "name": ["Imago's Clinic", "imagos-clinic"],
+        "tag": ["discover"],
         "facet": ["NEUTRAL", "SSR", "EVENT"]
       },
       "facets": {
         "realm": "NEUTRAL",
         "rarity": "SSR",
         "mainstatKey": "CRIT_RATE",
-        "availabilityType": "EVENT"
+        "availabilityType": "EVENT",
+        "tags": ["discover"]
       }
     },
     {
@@ -5083,7 +5132,6 @@
       "name": "Next Time It Rains",
       "aliases": [],
       "tokens": [
-        "draw",
         "event",
         "gain",
         "generation",
@@ -5100,7 +5148,7 @@
       ],
       "fields": {
         "name": ["Next Time It Rains", "next-time-it-rains"],
-        "tag": ["draw", "sigil-gain", "Sigil Gain", "sigil generation"],
+        "tag": ["sigil-gain", "Sigil Gain", "sigil generation"],
         "facet": ["NEUTRAL", "SSR", "EVENT"]
       },
       "facets": {
@@ -5108,7 +5156,7 @@
         "rarity": "SSR",
         "mainstatKey": "REALM_MASTERY",
         "availabilityType": "EVENT",
-        "tags": ["draw", "sigil-gain"]
+        "tags": ["sigil-gain"]
       }
     },
     {
@@ -5122,6 +5170,11 @@
         "aequor",
         "arithmetica",
         "astral",
+        "damage",
+        "dmg",
+        "fixed",
+        "fixed damage",
+        "fixed dmg",
         "g",
         "g tulu",
         "godking",
@@ -5138,7 +5191,7 @@
       "fields": {
         "name": ["A Sleepless Wish", "a-sleepless-wish"],
         "owner": ["Tulu: Godking", "tulu-godking", "gtulu", "g-tulu"],
-        "tag": ["arithmetica"],
+        "tag": ["fixed-dmg", "arithmetica", "Fixed DMG", "fixed damage"],
         "facet": ["AEQUOR", "SSR", "LIMITED_ASTRAL_REIGN", "Limited: Astral Reign"]
       },
       "facets": {
@@ -5147,7 +5200,7 @@
         "mainstatKey": "ALIEMUS_REGEN",
         "availabilityType": "LIMITED_ASTRAL_REIGN",
         "owner": "awakener-0063",
-        "tags": ["arithmetica"]
+        "tags": ["arithmetica", "fixed-dmg"]
       }
     },
     {
@@ -5185,6 +5238,7 @@
         "damage",
         "dmg",
         "event",
+        "keyflare",
         "neutral",
         "shore",
         "ssr",
@@ -5192,7 +5246,7 @@
       ],
       "fields": {
         "name": ["A Shore Unreached", "a-shore-unreached"],
-        "tag": ["crit-dmg", "Crit DMG", "crit. dmg", "crit damage", "critical damage"],
+        "tag": ["keyflare", "crit-dmg", "Crit DMG", "crit. dmg", "crit damage", "critical damage"],
         "facet": ["NEUTRAL", "SSR", "EVENT"]
       },
       "facets": {
@@ -5200,7 +5254,7 @@
         "rarity": "SSR",
         "mainstatKey": "CRIT_RATE",
         "availabilityType": "EVENT",
-        "tags": ["crit-dmg"]
+        "tags": ["crit-dmg", "keyflare"]
       }
     }
   ]

@@ -268,7 +268,7 @@ function MissionRewards({
           : undefined,
     }
   })
-  const isRaidDropTable = category === 'raid' && missions.every(({dropRoll}) => dropRoll)
+  const isRaidDropTable = category === 'raid'
   const tableLabel = isRaidDropTable
     ? 'Boss Avatar drops'
     : category === 'milestone'
@@ -346,8 +346,9 @@ function MissionRewards({
     <>
       {isRaidDropTable ? (
         <p className='pb-1 text-xs leading-relaxed text-slate-400'>
-          Each victory gives the listed rewards plus one random drop. The drops are the same in both
-          fronts.
+          {missions.every(({dropRoll}) => dropRoll)
+            ? 'Each victory gives the listed rewards plus one random drop.'
+            : 'Each Avatar Drop includes all the items in its row. Rewards are the same on both fronts.'}
         </p>
       ) : null}
       {table}

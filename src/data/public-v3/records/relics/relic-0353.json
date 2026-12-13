@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0353",
+  "name": "Damaged Stele: Past",
+  "route": {
+    "slug": "damaged-stele-past",
+    "canonicalPath": "/database/relics/damaged-stele-past"
+  },
+  "assets": {
+    "icon": "asset-relic-0353-icon"
+  },
+  "relicType": "Event",
+  "categories": ["EVENT"],
+  "variantCount": 1,
+  "defaultVariantId": "relic-variant-0626",
+  "rarity": "SR",
+  "aliases": [],
+  "descriptionTemplate": "All Awakeners lose 30 Base Aliemus.\nWhen an Awakener unleashes Exalt, all other Awakeners gain 50 stacks of {Crimson Frenzy}. Add 1 {derived:derived.global.history-fragment|History Fragment} to your hand. If your hand is full, place it on top of the Draw Pile instead.",
+  "descriptionArgs": {},
+  "lore": "A fallen fragment of the Civilization Stele, inscribed with a tainted history.",
+  "variants": [
+    {
+      "id": "relic-variant-0626",
+      "name": "Damaged Stele: Past",
+      "label": "Bygone Front",
+      "variantType": "EVENT",
+      "tier": "Special",
+      "category": "EVENT",
+      "rarity": "SR",
+      "descriptionTemplate": "All Awakeners lose 30 Base Aliemus.\nWhen an Awakener unleashes Exalt, all other Awakeners gain 50 stacks of {Crimson Frenzy}. Add 1 {derived:derived.global.history-fragment|History Fragment} to your hand. If your hand is full, place it on top of the Draw Pile instead.",
+      "descriptionArgs": {},
+      "lore": "A fallen fragment of the Civilization Stele, inscribed with a tainted history."
+    }
+  ]
+}

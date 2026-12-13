@@ -20,7 +20,7 @@
   "releaseDate": "2023-11-29",
   "faction": "The Unknowable",
   "aliases": ["ramona: timeworn", "g-ramona"],
-  "searchTags": ["STR Up", "STR Down", "Arithmetica", "Draw", "Keyflare"],
+  "searchTags": ["STR Up", "STR Down", "Arithmetica", "Keyflare"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 32,
@@ -71,7 +71,7 @@
         "kind": "story",
         "title": "Story: I",
         "unlockCondition": "Affinity Level 3",
-        "content": "■ File Number: AF315-C01\n■ Awakener Codename: @2 Walker\nThis Awakener was first observed in A.F. 315, @1.\n\nDuring the initial \"Artificial Domain\" experiment, influenced by the psychic resonance of the homogenous object, the \"Artificial Domain\" based on the Spirit Realm of our university's @2-level student Ramona Dexter unexpectedly broke through dimensional boundaries.\n\nAt that time, the Keeper confirmed the existence of the world outside dimensions for the first time in that \"Artificial Domain\" and also confirmed how @2's power would affect Ramona Dexter.\n\nThereafter, researches on the \"Genesis Awakeners\" was officially launched by the Awakener Sciences Research Institute.\n\nMeanwhile, the planning of the teaching plan for new Power Control course for Ramona Dexter is also on the agenda."
+        "content": "■ File Number: AF315-C01\n■ Awakener Codename: @2 Walker\nThis Awakener was first observed in A.F. 315, @1.\n\nDuring the initial \"Artificial Domain\" experiment, influenced by the psychic resonance of the homogeneous object, the \"Artificial Domain\" based on the Spirit Realm of our university's @2-level student Ramona Dexter unexpectedly broke through dimensional boundaries.\n\nAt that time, the Keeper confirmed the existence of the world outside dimensions for the first time in that \"Artificial Domain\" and also confirmed how @2's power would affect Ramona Dexter.\n\nThereafter, research on the \"Genesis Awakeners\" was officially launched by the Awakening Research Institute.\n\nMeanwhile, a teaching plan for Ramona Dexter's new Power Control course is also on the agenda."
       },
       {
         "kind": "story",
@@ -89,7 +89,7 @@
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "While she holds Ramona's body,\"Ramona\" never walks the campus.\nLotan's bold generosity, Ogier's shy loyalty, William's cool composure, Doll's exacting rigor... no one keeps those moments closer than she does.\nBut she never forgets: none of it belongs to her anymore.\nThe woman she is now must give every scrap of her attention to guarding another person marked by fate... and through that, another world teetering on the edge, another innocent version of herself."
+        "content": "While she holds Ramona's body, \"Ramona\" never walks the campus.\nLotan's bold generosity, Ogier's shy loyalty, William's cool composure, Doll's exacting rigor... no one keeps those moments closer than she does.\nBut she never forgets: none of it belongs to her anymore.\nThe woman she is now must give every scrap of her attention to guarding another person marked by fate... and through that, another world teetering on the edge, another innocent version of herself."
       }
     ],
     "voiceLines": {

@@ -11,7 +11,7 @@
   "slot": "Strike",
   "cardFamily": "command",
   "cardTypes": ["strike"],
-  "descriptionTemplate": "Deals [Damage:Arg1] DMG. Murphy obtains [Energy:Arg2] Aliemus.",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG. Murphy obtains [Energy:Arg2] Aliemus.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

@@ -20,7 +20,7 @@
   "releaseDate": "2023-11-29",
   "faction": "Among the Stars",
   "aliases": ["winkle"],
-  "searchTags": ["Counter", "Dispel", "Discard", "Draw", "Keyflare"],
+  "searchTags": ["Weakness", "Counter", "Dispel", "Discard", "Draw", "Keyflare"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 30,
@@ -65,13 +65,13 @@
         "kind": "introduction",
         "title": "Basic Information",
         "unlockCondition": "Awakener Level 1",
-        "content": "Winkle's office is known as the North Star of Mythag University. It remains perpetually illuminated, with every corner where a shadow might lurk driven away by an array of lights—from lanterns and kerosene lamps to tungsten bulbs and candles.\n\nHer fear of darkness even causes her to avoid sleep. Thus, day and night, she can always be found huddled beneath the largest lamp, scrawling indecipherable symbols upon the draft papers scattered all over the floor."
+        "content": "Winkle's office is known as the North Star of Mythag University. It remains perpetually illuminated, with shadows driven from every corner by an array of lights—from lanterns and kerosene lamps to tungsten bulbs and candles.\n\nHer fear of darkness even causes her to avoid sleep. Thus, day and night, she can always be found huddled beneath the largest lamp, scrawling indecipherable symbols upon the draft papers scattered all over the floor."
       },
       {
         "kind": "story",
         "title": "Story: I",
         "unlockCondition": "Affinity Level 3",
-        "content": "Time: @1@2, A.F. 299\nLocation: Lab UG-C03, @2@1, @4, Londinium.\n\nParticipants: @1, @2, @4, @3\nTest Subject: W\nSubject Profile:\nThe subject's biological form is that of an adult human female, born on June 18, A.F. 280; origin unknown. While en route to her studies at @2 University, the original host succumbed to an illness and passed away. Subsequently, the extraterrestrial spiritual entity known as @1 occupied and reanimated the vessel, resuming the host's former life.\n\n@1 possesses the abilities of spiritual migration and replacement and can visually perceive Dissolution. Although human bodies cannot perceive Dissolution, the inherent abilities of @1's species allowed the subject to perceive its presence on a spiritual level. Therefore, when the subject first observed Dissolution 2 years and 8 months ago, she attempted spiritual migration to avoid further degradation.\n\nWhile @1 retains the capacity to perceive Dissolution, the subject remains unable to sever its influence, and all attempts at spiritual migration have failed. After multiple futile attempts, the subject proactively contacted @3 University, requesting to be converted into an Awakener, which directly led to this experiment.\n\n—Excerpt from <Italic:Experiment Record: The Feasibility of In-Vivo Silver Core Extraction>"
+        "content": "Time: @1@2, A.F. 299\nLocation: Lab UG-C03, @2@1, @4, Londinium.\n\nParticipants: @1, @2, @4, @3\nTest Subject: W\nSubject Profile:\nThe subject's biological form is that of an adult human female, born on June 18, A.F. 280; origin unknown. While en route to her studies at @2 University, the original host succumbed to an illness and passed away. Subsequently, the extraterrestrial spiritual entity known as @1 occupied and reanimated the vessel, resuming the host's former life.\n\n@1 possesses the abilities of spiritual migration and replacement and can visually perceive Dissolution. Although human bodies cannot perceive Dissolution, the inherent abilities of @1's species allowed the subject to perceive its presence on a spiritual level. Therefore, when the subject first observed Dissolution 2 years and 8 months ago, she attempted spiritual migration to avoid further degradation.\n\nWhile @1 retains the capacity to perceive Dissolution, the subject remains unable to sever its influence, and all attempts at spiritual migration have failed. After multiple futile attempts, the subject proactively contacted @3 University, asking @3 to turn her into an Awakener, which directly led to this experiment.\n\n—Excerpt from <Italic:Experiment Record: The Feasibility of In-Vivo Silver Core Extraction>"
       },
       {
         "kind": "story",
@@ -89,7 +89,7 @@
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "Survival is both an instinct and an unshakeable burden. In the face of a death that erases even memory, she alone is the proof that they ever existed—her parents, her friends, everything from her homeland.\n\nSo, she fled. She fled to an untainted world, to this ocean-covered planet, finding new life in the body of a deceased human girl.\n\nBut the black death has infinite patience.\n\nHuman eyes cannot see Dissolution, but she knew precisely what the chill at the edge of consciousness meant, what the darkness creeping through her mind signified—what humans call Dissolution has caught up, and without her knowing, had pinned her spirit and body together.\n\nAgain and again she tried to flee, and again and again she failed. Ultimately, utterly spent and with her mind pushed to its absolute limit, she could only drag her body toward the one place that might offer her salvation.\n\nNo matter the cost, she only wishes to live."
+        "content": "Survival is both an instinct and an unshakeable burden. In the face of a death that erases even memory, she alone is the proof that they ever existed—her parents, her friends, everything from her homeland.\n\nSo, she fled. She fled to an untainted world, to this ocean-covered planet, finding new life in the body of a deceased human girl.\n\nBut the black death has infinite patience.\n\nHuman eyes cannot see Dissolution, but she knew precisely what the chill at the edge of consciousness meant, what the darkness creeping through her mind signified—what humans call Dissolution had caught up with her and, without her knowing it, had pinned her spirit and body together.\n\nAgain and again she tried to flee, and again and again she failed. Ultimately, utterly spent and with her mind pushed to its absolute limit, she could only drag her body toward the one place that might offer her salvation.\n\nNo matter the cost, she only wishes to live."
       }
     ],
     "voiceLines": {

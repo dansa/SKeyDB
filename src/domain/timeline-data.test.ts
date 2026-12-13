@@ -53,19 +53,18 @@ describe('timeline data loading', () => {
     expect(() => loadTimelineEvents([{...event, keyDates: [{label: '', date: 'bad'}]}])).toThrow()
   })
 
-  it('keeps raid first-clear totals separate from guaranteed and random Avatar drops', () => {
+  it('keeps raid first-clear totals separate from guaranteed Avatar drops', () => {
     const raid = timelineEvents.find(({id}) => id === 'end-astral-sea-261207')
     expect(raid?.rewards?.[0]?.items).toContainEqual({name: 'Silver', amount: '×10,000'})
-    expect(raid?.missions?.map(({standard}) => standard)).toEqual(
-      ['×100', '×100', '×100', '×200'].map((amount) => [{name: 'Silver', amount}]),
-    )
+    expect(raid?.rewards?.[0]?.items).toContainEqual({name: 'EXP', amount: '×50,000'})
+    expect(raid?.missions?.every(({dropRoll}) => !dropRoll)).toBe(true)
     expect(
-      raid?.missions?.map(({dropRoll}) => dropRoll?.map(({chancePercent}) => chancePercent)),
+      raid?.missions?.map(({standard}) => standard.map(({name, amount}) => name + (amount ?? ''))),
     ).toEqual([
-      [75, 25],
-      [75, 25],
-      [75, 25],
-      [75, 25],
+      ['Silver×100', 'Gnosis Fragment×2', 'Refined Gnosis Fragment×2', 'EXP×250'],
+      ['Silver×100', 'Mimetic Crystal×60', 'Rose Scrip×1,000,000', 'EXP×250'],
+      ['Silver×100', 'Thousand Faces Seal×100', 'Remembrance Quill×20', 'EXP×250'],
+      ['Silver×200', 'Pure Core×1', 'Ethereal Core×1', 'EXP×500'],
     ])
     const rawRaid = rawEvents.find(({id}) => id === 'end-astral-sea-261207')
     if (!rawRaid) throw new Error('Missing End of the Astral Sea fixture.')

@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0119",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "Picking up grants all Awakeners 30 Aliemus. Each release of Exalt increases the Count by 1 point. After releasing the Posse, gain [Arg1] Temporary {Alert}, [Arg2] Temporary {STR}, and all Awakeners gain 6 Aliemus, consuming all Count, with each Count point taking effect 1 additional time.",
+  "descriptionTemplate": "At the start of each battle, all Awakeners gain 30 Aliemus. Each time you release an Exalt, increase the Count by 1. After releasing Posse, gain [Arg1] Temporary {Alert} and [Arg2] Temporary {STR}, and grant all Awakeners 6 Aliemus. Consume the entire Count and repeat these gains once per point consumed.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
@@ -42,7 +42,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "Picking up grants all Awakeners 30 Aliemus. Each release of Exalt increases the Count by 1 point. After releasing the Posse, gain [Arg1] Temporary {Alert}, [Arg2] Temporary {STR}, and all Awakeners gain 6 Aliemus, consuming all Count, with each Count point taking effect 1 additional time.",
+      "descriptionTemplate": "At the start of each battle, all Awakeners gain 30 Aliemus. Each time you release an Exalt, increase the Count by 1. After releasing Posse, gain [Arg1] Temporary {Alert} and [Arg2] Temporary {STR}, and grant all Awakeners 6 Aliemus. Consume the entire Count and repeat these gains once per point consumed.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",

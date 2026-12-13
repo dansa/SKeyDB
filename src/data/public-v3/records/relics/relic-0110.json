@@ -16,13 +16,13 @@
   "defaultVariantId": "relic-variant-0135",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "For each instance of Active or {Tentacle DMG} dealt, gain [Arg1] Shield. At turn start, for every 3 remaining Shield, gain 1 Temporary {STR} and {Tentacle DMG}.",
+  "descriptionTemplate": "Whenever you deal Active or {Tentacle DMG}, gain [Arg1] Shield, up to 10 times per turn. At the start of your turn, for every 3 Shield remaining, gain 1 Temporary {STR} and 1 Temporary {Tentacle DMG}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "computed",
       "formulaKey": "scaled",
       "baseFormula": "esotericResearchDepth",
-      "multiplier": 0.015,
+      "multiplier": 0.03,
       "inputs": ["accountLevel", "ownedPosseCount"]
     }
   },
@@ -35,13 +35,13 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "For each instance of Active or {Tentacle DMG} dealt, gain [Arg1] Shield. At turn start, for every 3 remaining Shield, gain 1 Temporary {STR} and {Tentacle DMG}.",
+      "descriptionTemplate": "Whenever you deal Active or {Tentacle DMG}, gain [Arg1] Shield, up to 10 times per turn. At the start of your turn, for every 3 Shield remaining, gain 1 Temporary {STR} and 1 Temporary {Tentacle DMG}.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "computed",
           "formulaKey": "scaled",
           "baseFormula": "esotericResearchDepth",
-          "multiplier": 0.015,
+          "multiplier": 0.03,
           "inputs": ["accountLevel", "ownedPosseCount"]
         }
       }

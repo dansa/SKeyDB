@@ -87,6 +87,7 @@ export const publicDescriptionArgSchema = z.discriminatedUnion('kind', [
       multiplier: z.number(),
       divisor: z.number().positive().optional(),
       postMultiplier: z.number(),
+      rounding: z.literal('ceil').optional(),
       inputs: z.array(publicFormulaKeySchema).min(1),
       channel: nonEmptyStringSchema.optional(),
       suffix: nonEmptyStringSchema.optional(),

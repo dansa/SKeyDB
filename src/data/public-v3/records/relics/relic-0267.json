@@ -11,8 +11,8 @@
     "icon": "asset-relic-0267-icon"
   },
   "relicType": "Relic",
-  "categories": ["FADED_LEGACY"],
-  "variantCount": 1,
+  "categories": ["FADED_LEGACY", "EVENT"],
+  "variantCount": 2,
   "defaultVariantId": "relic-variant-0466",
   "rarity": "N",
   "aliases": [],
@@ -29,6 +29,18 @@
       "category": "FADED_LEGACY",
       "rarity": "N",
       "descriptionTemplate": "At battle start, inflict 1 turn of {Weakness} and {Vulnerable} on all enemies. If it is a Boss Battle, additionally inflict 2 turns of {Weakness} and {Vulnerable}.",
+      "descriptionArgs": {},
+      "lore": "Time is not alone in bleaching cloth; fear and agony leach its color just the same."
+    },
+    {
+      "id": "relic-variant-0633",
+      "name": "Shifting Straitjacket",
+      "label": "Event - Silver β",
+      "variantType": "EVENT",
+      "tier": "Silver",
+      "category": "EVENT",
+      "rarity": "N",
+      "descriptionTemplate": "When picked up, inflict 1 turn of {overlay:overlay.global.weakness|Weakness} and {overlay:overlay.global.vulnerable|Vulnerable} on all enemies.",
       "descriptionArgs": {},
       "lore": "Time is not alone in bleaching cloth; fear and agony leach its color just the same."
     }

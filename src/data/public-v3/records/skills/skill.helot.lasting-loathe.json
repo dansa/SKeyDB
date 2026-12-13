@@ -12,7 +12,7 @@
   "cardFamily": "command",
   "cardTypes": ["skill"],
   "countsAs": ["strike"],
-  "descriptionTemplate": "Lose [Arg1]% Current HP. Deal [Damage:Arg2] DMG to all enemies and an equal amount of {Bleed}. Generate 2 random Awakeners' \"Strike\" cards, place them into hand, and attach {Exhaust}. This card counts as a \"Strike\".",
+  "descriptionTemplate": "Lose [Arg1]% Current HP. Deal [Damage:Arg2] DMG to all enemies and an equal amount of {Bleed}. Add 2 random Awakener \"Strike\" cards into hand with {Exhaust}. This card counts as a \"Strike\".",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",

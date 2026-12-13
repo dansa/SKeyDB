@@ -422,7 +422,8 @@ function buildScaledCeilThenMultiplyFormulaHover(
   const formatExpression = (baseValue: number) => {
     const terms = `${formatHoverFormulaNumber(baseValue)} × ${multiplierText.formulaValue}`
     const scaledTerms = divisor === 1 ? terms : `(${terms}) ÷ ${formatHoverFormulaFactor(divisor)}`
-    return `ceil(${scaledTerms}) × ${formatHoverFormulaFactor(arg.postMultiplier)}`
+    const product = `ceil(${scaledTerms}) × ${formatHoverFormulaFactor(arg.postMultiplier)}`
+    return arg.rounding === 'ceil' ? `ceil(${product})` : product
   }
 
   if (hasAstralReignResearchBonus(breakdown)) {

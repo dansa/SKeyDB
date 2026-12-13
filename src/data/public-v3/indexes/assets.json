@@ -12980,6 +12980,40 @@
         "path": "src/assets/icons/IconS_Buff_080.webp",
         "candidates": ["src/assets/icons/IconS_Buff_080.webp", "src/assets/icons/IconS_Buff_080.png"]
       }
+    },
+    "asset-relic-0353-icon": {
+      "id": "asset-relic-0353-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0353",
+      "assetId": "Icon_Creation_208",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_208.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_208.webp",
+          "src/assets/relics/Icon_Creation_208.png",
+          "src/assets/relics/portraits/Icon_Creation_208.webp",
+          "src/assets/relics/portraits/Icon_Creation_208.png"
+        ]
+      }
+    },
+    "asset-relic-0354-icon": {
+      "id": "asset-relic-0354-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0354",
+      "assetId": "Icon_Creation_129",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_129.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_129.webp",
+          "src/assets/relics/Icon_Creation_129.png",
+          "src/assets/relics/portraits/Icon_Creation_129.webp",
+          "src/assets/relics/portraits/Icon_Creation_129.png"
+        ]
+      }
     }
   },
   "entities": {
@@ -15323,6 +15357,12 @@
     },
     "overlay.xu.spellbound": {
       "icon": "asset-overlay.xu.spellbound-icon"
+    },
+    "relic-0353": {
+      "icon": "asset-relic-0353-icon"
+    },
+    "relic-0354": {
+      "icon": "asset-relic-0354-icon"
     }
   }
 }

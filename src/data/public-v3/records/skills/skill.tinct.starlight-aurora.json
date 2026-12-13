@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "Obtain [Power:Arg1] {STR}. Temporary Crit. Rate +[Arg2]%. For this battle, Tinct's Strike Base DMG +[Arg3]%. Randomly select 5 cards in hand and reduce their Arithmetica Cost by 1 until the turn ends.",
+  "descriptionTemplate": "Obtain [Power:Arg1] {STR}. Temporary Crit. Rate +[Arg2]%. For this battle, Tinct's Strike Base DMG +[Arg3]%. Reduce the Arithmetica Cost of 5 random cards in hand by 1 until turn end.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -48,7 +48,7 @@
       "ownerAwakenerId": "awakener-0049",
       "ownerAwakenerName": "Tinct",
       "patch": {
-        "descriptionTemplate": "Obtain [Power:Arg1] {STR}. Temporary Crit. Rate and Crit. DMG +[Arg2]%. For the duration of this battle, Tinct's \"Strike\" Base DMG +[Arg3]%. Reduce the Arithmetica Cost of 5 random cards in hand by 1 until turn end."
+        "descriptionTemplate": "Obtain [Power:Arg1] {STR}. Temporary Crit. Rate and Crit. DMG +[Arg2]%. For this battle, Tinct's Strike Base DMG +[Arg3]%. Reduce the Arithmetica Cost of 5 random cards in hand by 1 until turn end."
       }
     },
     {

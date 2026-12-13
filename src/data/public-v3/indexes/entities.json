@@ -2271,7 +2271,7 @@
     "derived.daffodil.thousand-mirage-counter": {
       "kind": "derivedSkill",
       "id": "derived.daffodil.thousand-mirage-counter",
-      "name": "Thousand Mirage – Mirror",
+      "name": "Mirror: Thousand Mirage",
       "route": {
         "slug": "thousand-mirage-counter",
         "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-counter"
@@ -2282,7 +2282,7 @@
     "derived.daffodil.thousand-mirage-damage": {
       "kind": "derivedSkill",
       "id": "derived.daffodil.thousand-mirage-damage",
-      "name": "Thousand Mirage – Scythe",
+      "name": "Scythe: Thousand Mirage",
       "route": {
         "slug": "thousand-mirage-damage",
         "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-damage"
@@ -2613,7 +2613,7 @@
     "derived.daffodil.thousand-mirage-poison": {
       "kind": "derivedSkill",
       "id": "derived.daffodil.thousand-mirage-poison",
-      "name": "Thousand Mirage – Miasma",
+      "name": "Miasma: Thousand Mirage",
       "route": {
         "slug": "thousand-mirage-poison",
         "canonicalPath": "/database/awakeners/daffodil/derived-skills/thousand-mirage-poison"
@@ -3120,6 +3120,15 @@
       "route": {
         "slug": "hide-beta",
         "canonicalPath": "/database/derived-skills/hide-beta"
+      }
+    },
+    "derived.global.history-fragment": {
+      "kind": "derivedSkill",
+      "id": "derived.global.history-fragment",
+      "name": "History Fragment",
+      "route": {
+        "slug": "history-fragment",
+        "canonicalPath": "/database/derived-skills/history-fragment"
       }
     },
     "derived.global.ichigo-ichie": {
@@ -10565,7 +10574,7 @@
     "overlay.pickman.constructed-imagery": {
       "kind": "overlay",
       "id": "overlay.pickman.constructed-imagery",
-      "name": "Constructed Imagery",
+      "name": "Created Imagery",
       "route": {
         "slug": "constructed-imagery",
         "canonicalPath": "/database/awakeners/pickman/overlays/constructed-imagery"
@@ -11703,7 +11712,7 @@
         "crystal": "asset-posse-0045-crystal",
         "badge": "asset-posse-0045-badge"
       },
-      "realm": "OTHER",
+      "realm": "CHAOS",
       "ownerAwakenerId": "awakener-0042",
       "ownerAwakenerName": "Ramona"
     },
@@ -14417,7 +14426,7 @@
     "relic-0183": {
       "kind": "relic",
       "id": "relic-0183",
-      "name": "Hyperstring Abyssal Elixir",
+      "name": "Ultra Aequor Serum",
       "route": {
         "slug": "hyperstring-abyssal-elixir",
         "canonicalPath": "/database/relics/hyperstring-abyssal-elixir"
@@ -14430,7 +14439,7 @@
     "relic-0184": {
       "kind": "relic",
       "id": "relic-0184",
-      "name": "Hyperstring Blood Rot Serum",
+      "name": "Ultra Caro Serum",
       "route": {
         "slug": "hyperstring-blood-rot-serum",
         "canonicalPath": "/database/relics/hyperstring-blood-rot-serum"
@@ -15215,7 +15224,7 @@
     "relic-0257": {
       "kind": "relic",
       "id": "relic-0257",
-      "name": "Rotting Blood Abyss Serum",
+      "name": "Caro Aequor Serum",
       "route": {
         "slug": "rotting-blood-abyss-serum",
         "canonicalPath": "/database/relics/rotting-blood-abyss-serum"
@@ -15330,7 +15339,7 @@
     "relic-0266": {
       "kind": "relic",
       "id": "relic-0266",
-      "name": "Shapeshifter's Invitation",
+      "name": "Shapeshifter's Invite",
       "route": {
         "slug": "shapeshifters-invitation",
         "canonicalPath": "/database/relics/shapeshifters-invitation"
@@ -15705,7 +15714,7 @@
     "relic-0295": {
       "kind": "relic",
       "id": "relic-0295",
-      "name": "Unified Evolution Reagent",
+      "name": "Unified Evolution Serum",
       "route": {
         "slug": "unified-evolution-reagent",
         "canonicalPath": "/database/relics/unified-evolution-reagent"
@@ -16459,6 +16468,32 @@
       "rarity": "SSR",
       "ownerAwakenerId": "awakener-0063",
       "ownerAwakenerName": "Tulu: Godking"
+    },
+    "relic-0353": {
+      "kind": "relic",
+      "id": "relic-0353",
+      "name": "Damaged Stele: Past",
+      "route": {
+        "slug": "damaged-stele-past",
+        "canonicalPath": "/database/relics/damaged-stele-past"
+      },
+      "assets": {
+        "icon": "asset-relic-0353-icon"
+      },
+      "rarity": "SR"
+    },
+    "relic-0354": {
+      "kind": "relic",
+      "id": "relic-0354",
+      "name": "Horla's Pen and Ink",
+      "route": {
+        "slug": "horlas-pen-and-ink",
+        "canonicalPath": "/database/relics/horlas-pen-and-ink"
+      },
+      "assets": {
+        "icon": "asset-relic-0354-icon"
+      },
+      "rarity": "SR"
     },
     "skill.24.aberrant-vivisection": {
       "kind": "skill",
@@ -27900,6 +27935,7 @@
       "derived.global.hanafubuki",
       "derived.global.harbored-rest",
       "derived.global.hide-beta",
+      "derived.global.history-fragment",
       "derived.global.ichigo-ichie",
       "derived.global.imagos-clinic",
       "derived.global.infinite-silver-vault",
@@ -28983,7 +29019,9 @@
       "relic-0349",
       "relic-0350",
       "relic-0351",
-      "relic-0352"
+      "relic-0352",
+      "relic-0353",
+      "relic-0354"
     ],
     "skills": [
       "skill.24.aberrant-vivisection",

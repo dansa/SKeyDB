@@ -33,7 +33,7 @@
       "ownerAwakenerId": "awakener-0005",
       "ownerAwakenerName": "Aurita",
       "patch": {
-        "descriptionTemplate": "{Tentacle DMG} +[TentaclePower:Arg1]. Discard all cards in hand, then draw the same amount +1 cards. Shuffle 1 {Gland Division} into the Discard Pile."
+        "descriptionTemplate": "{Tentacle DMG} +[TentaclePower:Arg1]. Discard all cards in hand, then draw that many cards plus 1 more. Shuffle 1 {Gland Division} into the Discard Pile."
       }
     }
   ],

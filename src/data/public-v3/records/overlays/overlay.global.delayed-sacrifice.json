@@ -14,7 +14,7 @@
   "aliases": [],
   "iconId": "IconS_Buff_042",
   "textColor": "shield",
-  "descriptionTemplate": "This status also counts as {Sacrifice}, gaining [Layer] {plural:[Layer]|stack|stacks} of the {Sacrifice} state at the start of next turn.",
+  "descriptionTemplate": "This status also counts as {Sacrifice}, gaining [Layer] {plural:[Layer]|stack|stacks} of the {Sacrifice} state at the start of the next turn.",
   "descriptionArgs": {
     "Layer": {
       "kind": "fixed",

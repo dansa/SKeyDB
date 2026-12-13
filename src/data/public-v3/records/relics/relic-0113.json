@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0138",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "At battle start, gain the {Weakness} Orison and {Computation} Orison along with their Adv. {Orisons}, and choose an Orison for a card.",
+  "descriptionTemplate": "At battle start, gain {orison:0002@v-0003|Computation}, {orison:0005@v-0009|Weakness}, {orison:0002@v-0004|Adv. Computation} and {orison:0005@v-0010|Adv. Weakness}. Choose a card for each Orison.",
   "descriptionArgs": {},
   "lore": "The words of the founder of Mythag linger in your ears.\n\nMay the Silver Key light your path, Mythag's keeper.",
   "variants": [
@@ -28,7 +28,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, gain the {Weakness} Orison and {Computation} Orison along with their Adv. {Orisons}, and choose an Orison for a card.",
+      "descriptionTemplate": "At battle start, gain {orison:0002@v-0003|Computation}, {orison:0005@v-0009|Weakness}, {orison:0002@v-0004|Adv. Computation} and {orison:0005@v-0010|Adv. Weakness}. Choose a card for each Orison.",
       "descriptionArgs": {},
       "lore": "The words of the founder of Mythag linger in your ears.\n\nMay the Silver Key light your path, Mythag's keeper."
     },
@@ -40,7 +40,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, gain the \"Aliemus\" Orison and {Catalyst} Orison along with their Adv. {Orisons}, and choose an Orison for a card.",
+      "descriptionTemplate": "At battle start, gain {orison:0003@v-0005|Berserk}, {orison:0016@v-0031|Catalyst}, {orison:0003@v-0006|Adv. Berserk} and {orison:0016@v-0032|Adv. Catalysis}. Choose a card for each Orison.",
       "descriptionArgs": {},
       "lore": "The words of the founder of Mythag linger in your ears.\n\nMay the Silver Key light your path, Mythag's keeper."
     },
@@ -52,7 +52,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, gain {Vulnerable} Orison and \"Burst\" Orison and their Adv. {Orisons}, choose an Orison on a card.",
+      "descriptionTemplate": "At battle start, gain {orison:0004@v-0007|Vulnerable}, {orison:0015@v-0029|Burst}, {orison:0004@v-0008|Adv. Vulnerable} and {orison:0015@v-0030|Adv. Burst}. Choose a card for each Orison.",
       "descriptionArgs": {},
       "lore": "The words of the founder of Mythag linger in your ears.\n\nMay the Silver Key light your path, Mythag's keeper."
     },
@@ -64,7 +64,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, gain the \"Might\" Orison and \"Drain\" Orison as well as their Adv. {Orisons}, and choose an Orison on a card.",
+      "descriptionTemplate": "At battle start, gain {orison:0014@v-0027|Might}, {orison:0018@v-0035|Drain}, {orison:0014@v-0028|Adv. Might} and {orison:0018@v-0036|Adv. Drain}. Choose a card for each Orison.",
       "descriptionArgs": {},
       "lore": "The words of the founder of Mythag linger in your ears.\n\nMay the Silver Key light your path, Mythag's keeper."
     },
@@ -76,7 +76,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, gain the {Finesse} Orison and {derived:Insight} Orison along with their Adv. {Orisons}, and choose an Orison to place on a card.",
+      "descriptionTemplate": "At battle start, gain {orison:0001@v-0001|Finesse}, {orison:0017@v-0033|Insight}, {orison:0001@v-0002|Adv. Finesse} and {orison:0017@v-0034|Adv. Insight}. Choose a card for each Orison.",
       "descriptionArgs": {},
       "lore": "The words of the founder of Mythag linger in your ears.\n\nMay the Silver Key light your path, Mythag's keeper."
     },
@@ -88,7 +88,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, gain \"Birth\" Orison and {Echo} Orison along with their Adv. {Orisons}, and choose an Orison on a card.",
+      "descriptionTemplate": "At battle start, gain {orison:0007@v-0013|Echo}, 2× {orison:0020@v-0039|Birth} and {orison:0007@v-0014|Adv. Echo}. Choose a card for each Orison.",
       "descriptionArgs": {},
       "lore": "The words of the founder of Mythag linger in your ears.\n\nMay the Silver Key light your path, Mythag's keeper."
     },
@@ -100,7 +100,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, gain \"Bastion\" Orison and {Finesse} Orison and their Adv. {Orisons}, and choose an Orison on a card.",
+      "descriptionTemplate": "At battle start, gain {orison:0006@v-0011|Bastion}, {orison:0001@v-0001|Finesse}, {orison:0006@v-0012|Adv. Bastion} and {orison:0001@v-0002|Adv. Finesse}. Choose a card for each Orison.",
       "descriptionArgs": {},
       "lore": "The words of the founder of Mythag linger in your ears.\n\nMay the Silver Key light your path, Mythag's keeper."
     },
@@ -112,7 +112,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, gain the {Computation} Orison and the \"Mirror\" Orison along with their Adv. {Orisons}, and choose an Orison on a card.",
+      "descriptionTemplate": "At battle start, gain {orison:0002@v-0003|Computation}, {orison:0008@v-0015|Mirror}, {orison:0002@v-0004|Adv. Computation} and {orison:0008@v-0016|Adv. Mirror}. Choose a card for each Orison.",
       "descriptionArgs": {},
       "lore": "The words of the founder of Mythag linger in your ears.\n\nMay the Silver Key light your path, Mythag's keeper."
     },
@@ -124,7 +124,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "At battle start, gain 2 \"Ensemble\" {Orisons} and their Adv. Orison, and choose an Orison for a card.",
+      "descriptionTemplate": "At battle start, gain 2× {orison:0019@v-0037|Ensemble} and 2× {orison:0019@v-0038|Adv. Ensemble}. Choose a card for each Orison.",
       "descriptionArgs": {},
       "lore": "The words of the founder of Mythag linger in your ears.\n\nMay the Silver Key light your path, Mythag's keeper."
     }

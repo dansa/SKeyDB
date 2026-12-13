@@ -41,6 +41,27 @@ describe('StageRewards', () => {
     expect(screen.getByRole('rowheader', {name: '100 Awakens'})).toBeVisible()
   })
 
+  it('labels guaranteed Avatar drops without advertising a random roll', () => {
+    render(
+      <StageRewards
+        category='raid'
+        groups={[]}
+        missions={[
+          {
+            label: 'Final Avatar',
+            standard: [
+              {name: 'Pure Core', amount: '×1'},
+              {name: 'Ethereal Core', amount: '×1'},
+            ],
+          },
+        ]}
+        priceMode='silver-prime'
+      />,
+    )
+    expect(screen.getByRole('table', {name: 'Boss Avatar drops'})).toBeVisible()
+    expect(screen.queryByText(/random drop/i)).not.toBeInTheDocument()
+  })
+
   it('separates guaranteed raid rewards from the two outcomes of one drop roll', () => {
     render(
       <StageRewards

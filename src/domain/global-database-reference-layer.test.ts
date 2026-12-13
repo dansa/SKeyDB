@@ -91,13 +91,9 @@ describe('hydrateGlobalDatabaseReferenceInfo', () => {
   it('hydrates all eight Imagery effects from the Void Hues link', async () => {
     const posse = await publicDetailRecordAdapters.loadPublicPosseDetailById('posse-0042')
     const layer = buildGlobalDatabaseReferenceLayer()
-    expect(posse?.descriptionTemplate).toContain('{overlay:Constructed Imagery}')
-    const imagery = resolveDatabaseReferenceInfoByKindAndName(
-      layer,
-      'overlay',
-      'Constructed Imagery',
-    )
-    if (!imagery) throw new Error('Missing Constructed Imagery')
+    expect(posse?.descriptionTemplate).toContain('{overlay:Created Imagery}')
+    const imagery = resolveDatabaseReferenceInfoByKindAndName(layer, 'overlay', 'Created Imagery')
+    if (!imagery) throw new Error('Missing Created Imagery')
 
     const {description} = await hydrateGlobalDatabaseReferenceInfo(imagery)
     expect(description).toContain('{Exhaust}')

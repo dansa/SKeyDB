@@ -11,7 +11,7 @@
   "slot": "Skill2",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Choose 1 other Awakeners to Gain [Energy:Arg2] Aliemus. {Ritual}: Gain [Arg4]/[Arg5]/[Arg6] Aliemus.",
+  "descriptionTemplate": "Choose 1 other Awakener to Gain [Energy:Arg2] Aliemus. {Ritual}: Gain [Arg4]/[Arg5]/[Arg6] Aliemus.",
   "descriptionArgs": {
     "Arg2": {
       "kind": "scaling",
@@ -43,7 +43,7 @@
       "ownerAwakenerId": "awakener-0032",
       "ownerAwakenerName": "Miryam",
       "patch": {
-        "descriptionTemplate": "Choose 1 other Awakeners to Gain [Energy:Arg2] Aliemus, Realm Mastery +[Arg3]. {Ritual}: Gain an additional [Arg4]/[Arg5]/[Arg6] Aliemus.",
+        "descriptionTemplate": "Choose 1 other Awakener to Gain [Energy:Arg2] Aliemus, Realm Mastery +[Arg3]. {Ritual}: Gain [Arg4]/[Arg5]/[Arg6] Aliemus.",
         "descriptionArgs": {
           "Arg2": {
             "kind": "scaling",
@@ -86,7 +86,7 @@
       "ownerAwakenerId": "awakener-0032",
       "ownerAwakenerName": "Miryam",
       "patch": {
-        "descriptionTemplate": "Choose 1 other Awakeners to Gain [Energy:Arg2] Aliemus, Realm Mastery +[Arg3]. {Ritual}: Gain an additional [Arg4]/[Arg5]/[Arg6] Aliemus.",
+        "descriptionTemplate": "Choose 1 other Awakener to Gain [Energy:Arg2] Aliemus, Realm Mastery +[Arg3]. {Ritual}: Gain [Arg4]/[Arg5]/[Arg6] Aliemus.",
         "descriptionArgs": {
           "Arg2": {
             "kind": "scaling",

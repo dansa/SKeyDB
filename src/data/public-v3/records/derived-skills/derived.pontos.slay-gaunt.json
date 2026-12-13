@@ -12,7 +12,7 @@
   "rootSkillId": "skill.pontos.gauntwards-call",
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Deal {Fixed DMG} equal to [Arg5]% {Tentacle DMG} to the lowest-HP enemy, and gain Temporary Crit. DMG equal to [Arg3]% of Pontos's Base Crit. DMG.",
+  "descriptionTemplate": "Deal {Fixed DMG} equal to [Arg5]% {Tentacle DMG} to the lowest-HP enemy and gain Temporary Crit. DMG equal to [Arg3]% of Pontos's Base Crit. DMG.",
   "descriptionArgs": {
     "Arg3": {
       "kind": "fixed",
@@ -65,7 +65,7 @@
       "ownerAwakenerId": "awakener-0058",
       "ownerAwakenerName": "Pontos",
       "patch": {
-        "descriptionTemplate": "Deal {Fixed DMG} equal to [Arg5]% {Tentacle DMG} to the lowest-HP enemy, and gain Temporary Crit. DMG equal to [Arg3]% of Pontos's Base Crit. DMG. {Aftershock}: Arithmetica Cost -1.",
+        "descriptionTemplate": "Deal {Fixed DMG} equal to [Arg5]% {Tentacle DMG} to the lowest-HP enemy and gain Temporary Crit. DMG equal to [Arg3]% of Pontos's Base Crit. DMG. {Aftershock}: Arithmetica Cost -1.",
         "descriptionArgs": {
           "Arg3": {
             "kind": "fixed",

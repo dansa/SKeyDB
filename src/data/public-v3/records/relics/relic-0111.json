@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0136",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "Every time you lose HP, Awakener with the lowest Aliemus gains 10 Aliemus. Every {ordinal:5th} time you lose HP, recover 20% of the lost HP.",
+  "descriptionTemplate": "Whenever you lose HP, the Awakener with the lowest Aliemus gains 15 Aliemus. Every fifth time you lose HP, recover 20% of your missing HP. This healing can occur only once per turn.",
   "descriptionArgs": {},
   "variants": [
     {
@@ -27,7 +27,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "Every time you lose HP, Awakener with the lowest Aliemus gains 10 Aliemus. Every {ordinal:5th} time you lose HP, recover 20% of the lost HP.",
+      "descriptionTemplate": "Whenever you lose HP, the Awakener with the lowest Aliemus gains 15 Aliemus. Every fifth time you lose HP, recover 20% of your missing HP. This healing can occur only once per turn.",
       "descriptionArgs": {}
     }
   ]

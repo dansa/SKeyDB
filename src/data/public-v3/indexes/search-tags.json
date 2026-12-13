@@ -7,7 +7,7 @@
       "section": "affix",
       "aliases": ["weak"],
       "order": 100,
-      "count": 26
+      "count": 27
     },
     {
       "id": "vulnerable",
@@ -31,7 +31,7 @@
       "section": "affix",
       "aliases": [],
       "order": 130,
-      "count": 6
+      "count": 7
     },
     {
       "id": "barrier",
@@ -63,7 +63,7 @@
       "section": "affix",
       "aliases": ["alert buff"],
       "order": 205,
-      "count": 3
+      "count": 4
     },
     {
       "id": "str-up",
@@ -79,7 +79,7 @@
       "section": "affix",
       "aliases": ["strength down", "str down"],
       "order": 220,
-      "count": 18
+      "count": 21
     },
     {
       "id": "tentacle-dmg",
@@ -95,7 +95,7 @@
       "section": "affix",
       "aliases": ["petrify", "petrified", "fainted"],
       "order": 230,
-      "count": 3
+      "count": 2
     },
     {
       "id": "pursuit",
@@ -111,7 +111,7 @@
       "section": "mechanic",
       "aliases": ["steal", "str steal", "strength steal"],
       "order": 245,
-      "count": 5
+      "count": 6
     },
     {
       "id": "pierce-dmg",
@@ -135,7 +135,7 @@
       "section": "mechanic",
       "aliases": [],
       "order": 260,
-      "count": 8
+      "count": 10
     },
     {
       "id": "prepare",
@@ -151,7 +151,7 @@
       "section": "mechanic",
       "aliases": [],
       "order": 265,
-      "count": 1
+      "count": 4
     },
     {
       "id": "dispel",
@@ -159,7 +159,7 @@
       "section": "mechanic",
       "aliases": ["cleanse", "clear", "remove"],
       "order": 300,
-      "count": 24
+      "count": 25
     },
     {
       "id": "arithmetica",
@@ -167,7 +167,7 @@
       "section": "archetype",
       "aliases": [],
       "order": 900,
-      "count": 31
+      "count": 33
     },
     {
       "id": "death-resistance",
@@ -175,7 +175,7 @@
       "section": "archetype",
       "aliases": ["resistance"],
       "order": 910,
-      "count": 16
+      "count": 18
     },
     {
       "id": "discard",
@@ -183,7 +183,7 @@
       "section": "archetype",
       "aliases": [],
       "order": 920,
-      "count": 14
+      "count": 12
     },
     {
       "id": "corrosion",
@@ -191,7 +191,7 @@
       "section": "affix",
       "aliases": [],
       "order": 925,
-      "count": 5
+      "count": 9
     },
     {
       "id": "divine-realm",
@@ -207,7 +207,7 @@
       "section": "archetype",
       "aliases": [],
       "order": 940,
-      "count": 37
+      "count": 26
     },
     {
       "id": "shield",
@@ -231,7 +231,7 @@
       "section": "archetype",
       "aliases": ["healing", "hp recovery"],
       "order": 960,
-      "count": 35
+      "count": 38
     },
     {
       "id": "keyflare",
@@ -239,7 +239,7 @@
       "section": "archetype",
       "aliases": [],
       "order": 970,
-      "count": 34
+      "count": 36
     },
     {
       "id": "aliemus",
@@ -247,7 +247,7 @@
       "section": "archetype",
       "aliases": ["aliemus generation"],
       "order": 975,
-      "count": 47
+      "count": 48
     },
     {
       "id": "max-hp-dmg",
@@ -255,7 +255,7 @@
       "section": "archetype",
       "aliases": [],
       "order": 980,
-      "count": 4
+      "count": 5
     },
     {
       "id": "self-harm",
@@ -303,7 +303,7 @@
       "section": "archetype",
       "aliases": ["tentacles", "tentacle gen", "tentacle limit"],
       "order": 1020,
-      "count": 12
+      "count": 14
     },
     {
       "id": "sacrifice",
@@ -311,7 +311,7 @@
       "section": "mechanic",
       "aliases": [],
       "order": 1030,
-      "count": 2
+      "count": 3
     },
     {
       "id": "crit-rate",
@@ -319,7 +319,7 @@
       "section": "archetype",
       "aliases": ["crit. rate", "critical rate"],
       "order": 1040,
-      "count": 25
+      "count": 26
     },
     {
       "id": "crit-dmg",
@@ -327,7 +327,7 @@
       "section": "archetype",
       "aliases": ["crit. dmg", "crit damage", "critical damage"],
       "order": 1050,
-      "count": 30
+      "count": 31
     },
     {
       "id": "temporary-realm-mastery",

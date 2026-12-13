@@ -11,10 +11,10 @@
     "icon": "asset-relic-0226-icon"
   },
   "relicType": "Relic",
-  "categories": ["ASTRAL_REIGN", "FADED_LEGACY"],
-  "variantCount": 4,
+  "categories": ["ASTRAL_REIGN", "FADED_LEGACY", "EVENT"],
+  "variantCount": 5,
   "defaultVariantId": "relic-variant-0377",
-  "aliases": ["Blessed: Nightmare Manifest", "Sinful: Nightmare Manifest"],
+  "aliases": ["Blessed: Nightmare Manifest", "Blessed: Nightmare Manifest β", "Sinful: Nightmare Manifest"],
   "descriptionTemplate": "At turn start, if Keyflare is greater than [Arg1], consume [Arg1] Keyflare to put 1 {Adv. Insight} into hand.",
   "descriptionArgs": {
     "Arg1": {
@@ -78,6 +78,17 @@
       "descriptionTemplate": "All Awakeners gain 20 Aliemus at turn start. Max HP -50% upon pickup.",
       "descriptionArgs": {},
       "lore": "The indulgent deep sleep is desire, which devours everything before you realize it."
+    },
+    {
+      "id": "relic-variant-0634",
+      "name": "Blessed: Nightmare Manifest β",
+      "label": "Event - Blessed β",
+      "variantType": "BLESSED",
+      "tier": "Blessed",
+      "category": "EVENT",
+      "descriptionTemplate": "At turn start, all Awakeners gain 25 Aliemus. When picked up, Max HP becomes 1.5 times.",
+      "descriptionArgs": {},
+      "lore": "Fear not, hesitate not. This is but a fleeting dream; the light of the All-Father still shines upon you."
     }
   ]
 }

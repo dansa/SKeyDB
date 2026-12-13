@@ -8907,7 +8907,7 @@
     "homepage": "featured",
     "title": "End of the Astral Sea",
     "category": "raid",
-    "description": "Server-wide raid across two fronts.\nEach front has 50,000 shared wins per Avatar for the first three bosses and 100,000 for its Final Avatar. Each win awards Silver and one random drop while stock lasts. Depleting a boss's stock closes its Avatar stage and opens its Final Battle early. Each Final Battle can be cleared once per Keeper.\nBygone Front opens Dec 7 and Doomsday Front opens Dec 14. Their Final Avatars open Dec 11 and Dec 18 respectively, or earlier if all three other Avatar stocks are depleted on that front. All Final Battles open by Dec 21. Server clears also unlock the latter half of Advent of the Divine Realm.\nAffinity gains are doubled. Support is required; each mutual Keeper can support you once across both fronts. Keeper and Awakener levels are fixed at 70, with Skills, Madness Omen, and Soulforge Aptitude fixed at 6, 12, and 10.",
+    "description": "Once an Avatar opens, it stays playable until the event ends. Server goals unlock story stages and Final Battles early without cutting off your drops.\nEach Keeper can earn 50 Avatar Drops per boss with unlimited daily attempts. Both items now drop together. Missing items from earlier drops will arrive by mail within 48 hours of the Dec 11 update.\nEach non-support Awakener’s first daily Avatar win adds one kill and one drop, shared across both fronts. Count the base drop first, then bonuses from left to right. Unused bonuses remain available that day.\nBygone Avatars have reopened. Earlier drops count toward the cap. Any excess reduces Doomsday drops (1→5, 2→6, 3→7, 4→8). Taking 70 from boss 1 leaves 30 from boss 5.\nDoomsday opens Dec 14. Its fourth Avatar opens Dec 18 or sooner if the first three meet their goals. All Final Battles and story stages open by Dec 21. Kills count toward the leaderboard even after the goal or cap.\nAffinity is doubled. Support is required, once per mutual follower across both fronts. Fixed levels are 70 for Keepers and Awakeners, 6 for Skills, 12 for Madness Omen and 10 for Soulforge Aptitude.",
     "startDate": "2026/12/07 09:00",
     "endDate": "2027/01/04 09:00",
     "artVariants": {
@@ -8917,7 +8917,7 @@
     "rewards": [
       {
         "title": "Final Battle first-clear rewards",
-        "note": "Combined total for eight personal first clears across both fronts. Final Battles have their own rewards and do not draw from Avatar stock.",
+        "note": "Total for clearing all eight Final Battles once. These rewards are separate from Avatar Drops.",
         "summaryCount": 5,
         "items": [
           {
@@ -8955,6 +8955,10 @@
           {
             "name": "Rose Scrip",
             "amount": "×10,000,000"
+          },
+          {
+            "name": "EXP",
+            "amount": "×50,000"
           }
         ]
       }
@@ -8966,18 +8970,18 @@
           {
             "name": "Silver",
             "amount": "×100"
-          }
-        ],
-        "dropRoll": [
+          },
           {
             "name": "Gnosis Fragment",
-            "amount": "×2",
-            "chancePercent": 75
+            "amount": "×2"
           },
           {
             "name": "Refined Gnosis Fragment",
-            "amount": "×2",
-            "chancePercent": 25
+            "amount": "×2"
+          },
+          {
+            "name": "EXP",
+            "amount": "×250"
           }
         ]
       },
@@ -8987,18 +8991,18 @@
           {
             "name": "Silver",
             "amount": "×100"
-          }
-        ],
-        "dropRoll": [
+          },
           {
             "name": "Mimetic Crystal",
-            "amount": "×60",
-            "chancePercent": 75
+            "amount": "×60"
           },
           {
             "name": "Rose Scrip",
-            "amount": "×1,000,000",
-            "chancePercent": 25
+            "amount": "×1,000,000"
+          },
+          {
+            "name": "EXP",
+            "amount": "×250"
           }
         ]
       },
@@ -9008,18 +9012,18 @@
           {
             "name": "Silver",
             "amount": "×100"
-          }
-        ],
-        "dropRoll": [
+          },
           {
             "name": "Thousand Faces Seal",
-            "amount": "×100",
-            "chancePercent": 75
+            "amount": "×100"
           },
           {
             "name": "Remembrance Quill",
-            "amount": "×20",
-            "chancePercent": 25
+            "amount": "×20"
+          },
+          {
+            "name": "EXP",
+            "amount": "×250"
           }
         ]
       },
@@ -9029,18 +9033,18 @@
           {
             "name": "Silver",
             "amount": "×200"
-          }
-        ],
-        "dropRoll": [
+          },
           {
             "name": "Pure Core",
-            "amount": "×1",
-            "chancePercent": 75
+            "amount": "×1"
           },
           {
             "name": "Ethereal Core",
-            "amount": "×1",
-            "chancePercent": 25
+            "amount": "×1"
+          },
+          {
+            "name": "EXP",
+            "amount": "×500"
           }
         ]
       }

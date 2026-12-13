@@ -443,7 +443,7 @@ describe('description-args', () => {
       },
     )
 
-    expect(rendered).toContain('{Embryo Fusion}+ 20.')
+    expect(rendered).toContain('{Embryo Fusion} +20. {Resonance 3}: {Embryo Fusion} +50.')
   })
 
   it('preserves symbolic placeholder args instead of crashing the resolver', () => {

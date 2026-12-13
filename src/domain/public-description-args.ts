@@ -208,7 +208,8 @@ export function resolvePublicScaledFormulaValue(
     return null
   }
 
-  const value = Math.ceil((baseValue * arg.multiplier) / divisor) * arg.postMultiplier
+  const product = Math.ceil((baseValue * arg.multiplier) / divisor) * arg.postMultiplier
+  const value = arg.rounding === 'ceil' ? Math.ceil(product) : product
   return Number.isFinite(value) ? value : null
 }
 
