@@ -10,6 +10,6 @@
   "overlayType": "mechanic",
   "aliases": [],
   "textColor": "misc",
-  "descriptionTemplate": "DMG that reduces both Shield and HP. Cannot be Immuned, and ignores {Barrier}.",
+  "descriptionTemplate": "Deals DMG to both Shield and HP, bypassing immunity.",
   "descriptionArgs": {}
 }

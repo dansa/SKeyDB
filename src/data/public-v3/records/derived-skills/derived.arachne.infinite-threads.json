@@ -12,7 +12,7 @@
   "rootSkillId": "skill.arachne.moira-as-i-decree",
   "cardFamily": "pursuit",
   "cardTypes": ["pursuit"],
-  "descriptionTemplate": "Gain 5 Temporary stacks of {Singularity Prism}, and inflict [FateCut:Arg2] {Final Verdict} on the enemy with lowest HP.",
+  "descriptionTemplate": "Gain 5 Temporary stacks of {Singularity Prism} and inflict [FateCut:Arg2] {Final Verdict} on the enemy with lowest HP.",
   "descriptionArgs": {
     "Arg2": {
       "kind": "scaling",
@@ -33,7 +33,7 @@
       "ownerAwakenerId": "awakener-0056",
       "ownerAwakenerName": "Arachne",
       "patch": {
-        "descriptionTemplate": "Gain 10 Temporary stacks of {Singularity Prism}, and inflict [FateCut:Arg2] {Final Verdict} on the enemy with lowest HP."
+        "descriptionTemplate": "Gain 10 Temporary stacks of {Singularity Prism} and inflict [FateCut:Arg2] {Final Verdict} on the enemy with lowest HP."
       }
     }
   ],

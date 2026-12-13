@@ -11,7 +11,7 @@
   "slot": "Skill2",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG and gain an equal amount of {Counter}, enjoying a 50% {Tentacle DMG} bonus.",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG and gain an equal amount of {Counter} with a 50% {Tentacle DMG} bonus.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

@@ -44,7 +44,7 @@
       "ownerAwakenerId": "awakener-0038",
       "ownerAwakenerName": "Ogier",
       "patch": {
-        "descriptionTemplate": "If team currently has {Fragile} state, dispel it and Gain [Block:Arg3] Shield. Gain [Block:Arg1] Shield. Obtain [Power:Arg2] Temporary {STR}.",
+        "descriptionTemplate": "If team currently has {Fragile} state, dispel it and gain [Block:Arg3] Shield. Gain [Block:Arg1] Shield. Obtain [Power:Arg2] Temporary {STR}.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

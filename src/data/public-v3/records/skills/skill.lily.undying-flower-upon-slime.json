@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "Gain [Block:Arg1] Shield. Restore [Arg2]% of {Endure} stacks as HP and remove {Endure}. Each time you are attacked, inflict [{Poison}:Arg4] {plural:[{Poison}:Arg4]|stack|stacks} of {Poison} to the attacker for 1 turn.",
+  "descriptionTemplate": "Gain [Block:Arg1] Shield. Restore [Arg2]% of {Endure} stacks as HP and remove {Endure}. For 1 turn, whenever attacked, inflict [{Poison}:Arg4] {plural:[{Poison}:Arg4]|stack|stacks} of {Poison} on the attacker.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -44,7 +44,7 @@
       "ownerAwakenerId": "awakener-0029",
       "ownerAwakenerName": "Lily",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. Restore [Arg2]% of {Endure} stacks as HP and remove half of {Endure}. Each time you are attacked, inflict [{Poison}:Arg4] {plural:[{Poison}:Arg4]|stack|stacks} of {Poison} to the attacker, lasting 1 turn."
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. Restore [Arg2]% of {Endure} stacks as HP and remove half of {Endure}. For 1 turn, whenever attacked, inflict [{Poison}:Arg4] {plural:[{Poison}:Arg4]|stack|stacks} of {Poison} on the attacker."
       }
     }
   ],

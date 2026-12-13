@@ -11,7 +11,7 @@
   "slot": "Strike",
   "cardFamily": "command",
   "cardTypes": ["strike"],
-  "descriptionTemplate": "Deals [Damage:Arg1] DMG. Corposant obtains [Energy:Arg2] Aliemus.",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG. Corposant obtains [Energy:Arg2] Aliemus.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -42,7 +42,7 @@
       "ownerAwakenerId": "awakener-0011",
       "ownerAwakenerName": "Corposant",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG. Corposant obtains [Energy:Arg4] Aliemus. {Aftershock}: The Aliemus gained the next time this card is played +[Arg3], stacking up to 2 times.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG. Corposant obtains [Energy:Arg4] Aliemus. {Aftershock}: this card generates [Arg3] more Aliemus next time, up to 2 stacks.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

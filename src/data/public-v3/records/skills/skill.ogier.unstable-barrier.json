@@ -11,7 +11,7 @@
   "slot": "Skill1",
   "cardFamily": "command",
   "cardTypes": ["skill"],
-  "descriptionTemplate": "Gain [Block:Arg1] Shield X+1 times. For each 1 Arithmetica consumed, Gain [Energy:Arg2] Aliemus.",
+  "descriptionTemplate": "Gain [Block:Arg1] Shield X+1 times. For each 1 Arithmetica consumed, gain [Energy:Arg2] Aliemus.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -37,7 +37,7 @@
       "ownerAwakenerId": "awakener-0038",
       "ownerAwakenerName": "Ogier",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield X+1 times. For every 1 Arithmetica consumed, Gain [Energy:Arg3] Aliemus. Obtain [Power:Arg2] {STR}.",
+        "descriptionTemplate": "Gain [Block:Arg1] Shield X+1 times. For every 1 Arithmetica consumed, gain [Energy:Arg3] Aliemus. Obtain [Power:Arg2] {STR}.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

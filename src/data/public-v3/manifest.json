@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
-  "gameDataVersion": "2.7.0.8",
-  "generatedAt": "2026-12-12T00:52:21Z",
-  "buildId": "public-v3-sha256-dea1f6b54598d585",
+  "gameDataVersion": "2.7.0.9",
+  "generatedAt": "2026-12-13T14:32:41Z",
+  "buildId": "public-v3-sha256-3a0d6cd54fa80bb5",
   "build": {
-    "gameDataVersion": "2.7.0.8",
+    "gameDataVersion": "2.7.0.9",
     "recordCount": 2160,
     "scopes": [
       "awakeners",
@@ -815,8 +815,8 @@
       "sha256": "f9efd3e877dd03ed3ea27063f79b3fd55c63af06d05f114a81711f2b72536275"
     },
     "records/derived-skills/derived.arachne.infinite-threads.json": {
-      "bytes": 1410,
-      "sha256": "595da5aa906ee4f1e89165ec6d8bee298ab1b4bf9fddef9f1ae956c9a2de7718"
+      "bytes": 1408,
+      "sha256": "e3b1fac308ab9f2975e0ca8cfa1c7372295a490352dabbb7b753bbe35ea65aa6"
     },
     "records/derived-skills/derived.caraboo.blessing-gifts.json": {
       "bytes": 1012,
@@ -1048,7 +1048,7 @@
     },
     "records/derived-skills/derived.erica.retract-mecha.json": {
       "bytes": 1544,
-      "sha256": "74537ce0ee6b6df22f9640058fc8a6141d8e73a7822e79de2ce381ba479fb93f"
+      "sha256": "5e40698809b57dba22c5759dd2686a43af3107818618588b385c6fc796565932"
     },
     "records/derived-skills/derived.global.adsorption.json": {
       "bytes": 630,
@@ -1068,7 +1068,7 @@
     },
     "records/derived-skills/derived.global.assemble.json": {
       "bytes": 482,
-      "sha256": "62831f5668d6aaaacdefc8ae828bd76ae3d580dc6719bff1f90deaabc48f65a3"
+      "sha256": "0674a0c91c4eb25f710801258503909b086ba18f2a3e3e2b986ed049039c1f34"
     },
     "records/derived-skills/derived.global.barbed-trident.json": {
       "bytes": 691,
@@ -1143,8 +1143,8 @@
       "sha256": "b677469623f518667fc39634b6b01c65e5594aeb267e347f6ba6a0312828b611"
     },
     "records/derived-skills/derived.global.devour-card.json": {
-      "bytes": 441,
-      "sha256": "50bd68ef2c38dd8f2048f1d027b3879fd07fa095f2b040fcfa99996d7052a325"
+      "bytes": 435,
+      "sha256": "e549b8bfb816c80fc95320a62d591b632e3487c832e849c3eb33b7dba9a4de2a"
     },
     "records/derived-skills/derived.global.divine-dedication.json": {
       "bytes": 557,
@@ -1199,8 +1199,8 @@
       "sha256": "6bdbe7e0c57910abc348505a0ced714d38c6d00846224a1a1e7d3735b0dd8d6d"
     },
     "records/derived-skills/derived.global.fleeting-beauty.json": {
-      "bytes": 658,
-      "sha256": "2c83fddbfeca18ff889c45770f4f8aaf5941732eb5d94253157b896d2e0a6698"
+      "bytes": 649,
+      "sha256": "1de401629dbea9771b8418857509b5a2357a5c932515790c5048b4eb66235efc"
     },
     "records/derived-skills/derived.global.flicker-of-humanity.json": {
       "bytes": 675,
@@ -1243,8 +1243,8 @@
       "sha256": "ed1ec9d3d42d2ac5773eece104e17fb6ac98d9c907641ff24c280bdd5c973efe"
     },
     "records/derived-skills/derived.global.ichigo-ichie.json": {
-      "bytes": 503,
-      "sha256": "ca71a29bb80bd1390a9972c682fe522adf207a01c68ddeeb5f92cc9079cd0e84"
+      "bytes": 519,
+      "sha256": "3bafbfe15a564c5e2bdeedce6956377fe76a4cd0c7e39d054528e0c8cec0a333"
     },
     "records/derived-skills/derived.global.imagos-clinic.json": {
       "bytes": 1374,
@@ -1391,8 +1391,8 @@
       "sha256": "1800bd8a0bbdf8950ab6adb49e31ba5b8e9366c47d7a87905d4fc64aca2b2508"
     },
     "records/derived-skills/derived.global.soul-synchronization.json": {
-      "bytes": 1023,
-      "sha256": "08c422bc1732790181ce035d0419eb411bb2cb1f6bcca59510df42cf3f3fd4d1"
+      "bytes": 1022,
+      "sha256": "5a6ed052923c20347943be829420b524341978f098b71fd881833728096f3fe9"
     },
     "records/derived-skills/derived.global.sovereigns-power-arouse.json": {
       "bytes": 819,
@@ -1404,7 +1404,7 @@
     },
     "records/derived-skills/derived.global.sovereigns-power-awakening-ii.json": {
       "bytes": 661,
-      "sha256": "01edcdbf41938e4f394cd169629b8b0d9a40998a5df325c8f5ec924d6cd3cedb"
+      "sha256": "6899563ded5d955967334e2bc3da7906b1fd8fd06492fca77e915b576f436c05"
     },
     "records/derived-skills/derived.global.sovereigns-power-awakening-iii.json": {
       "bytes": 557,
@@ -1655,8 +1655,8 @@
       "sha256": "701e35951b5c56705f3771ab214352352b8262fc76bf15e12a35511b80345e3a"
     },
     "records/derived-skills/derived.pollux.sacred-heart.json": {
-      "bytes": 1680,
-      "sha256": "5c1d3d67ec41849ba2b203b4d7ff72ce803a11997424dfceafbdafa427cde7b5"
+      "bytes": 1662,
+      "sha256": "1c4c32a265ae4852f330051ba6107fc507706d62661d1beb7b432b6bc11f7504"
     },
     "records/derived-skills/derived.pontos.gaunts.json": {
       "bytes": 1123,
@@ -1667,8 +1667,8 @@
       "sha256": "884f6dc358fc5b832a3b51d92b27a0a059b4cb6595ccd39bb29cb6e44d43be6b"
     },
     "records/derived-skills/derived.pontos.slay-gaunt.json": {
-      "bytes": 2777,
-      "sha256": "cb2497f7757061d5f50100b71abc42fea7102c8b5f2a4f448a5a542483bd98d8"
+      "bytes": 2775,
+      "sha256": "1ed4abe01e2510851462b54c19b58a196fc446a35686843227b50bd70c450084"
     },
     "records/derived-skills/derived.pontos.vex-gaunt.json": {
       "bytes": 1460,
@@ -1688,7 +1688,7 @@
     },
     "records/derived-skills/derived.ryker.shining-octahedron-dice.json": {
       "bytes": 1103,
-      "sha256": "965f3e63b32a917b850617ec2d672e3f53628af96aa725aea342b10fd67d3dd4"
+      "sha256": "e07f933ddf563f6f08710bb3838e1598723b45ba12beb788ad464f4ddb2bced2"
     },
     "records/derived-skills/derived.salvador.dedication.json": {
       "bytes": 656,
@@ -3207,8 +3207,8 @@
       "sha256": "18ca9b77f15b4f0713c713a251e96a1d7c0b77dd5f1331eee87870080702727f"
     },
     "records/overlays/overlay.clementine.symbiosis.json": {
-      "bytes": 1381,
-      "sha256": "1c67f7be97475f5b010acc51de16f164905826fd89625b3a5db8e8b003955b7f"
+      "bytes": 1399,
+      "sha256": "bd29d19ed6d9c44a0ea49b7be561fc351638345df73a0705526a1234f46845e3"
     },
     "records/overlays/overlay.doll-inferno.finale-form.json": {
       "bytes": 490,
@@ -3339,8 +3339,8 @@
       "sha256": "161510f51066ababa75eca0763359e68eebfa92ddd97711e643552da93a787c5"
     },
     "records/overlays/overlay.global.delayed-sacrifice.json": {
-      "bytes": 667,
-      "sha256": "66ae304cdbeaf48369b7353748ed375b0475eea7041807c40ba94c41c854b2c6"
+      "bytes": 671,
+      "sha256": "e6afb643f3104e30812e9f6fb85829a169404b1363b597b43694366edb9dabff"
     },
     "records/overlays/overlay.global.destroy.json": {
       "bytes": 406,
@@ -3351,8 +3351,8 @@
       "sha256": "e582969d286d9abdadbc0155b05602f87bfe602ba0abc6b6070a882a38d7c242"
     },
     "records/overlays/overlay.global.diagnosis.json": {
-      "bytes": 726,
-      "sha256": "caf1fd9df6ed3acb5cf196ff791fa05bfa9cca1b4e977dba832cb345850c8aec"
+      "bytes": 730,
+      "sha256": "96295225366f6460af3c082b9256ce0093bb404a45c90def8bb9be60a09284b9"
     },
     "records/overlays/overlay.global.diagnostic-records.json": {
       "bytes": 892,
@@ -3519,8 +3519,8 @@
       "sha256": "5ce0ff041de619830c141a4121791862eac5aefbee7cf719ae2a558b2afbbf07"
     },
     "records/overlays/overlay.global.pierce-dmg.json": {
-      "bytes": 405,
-      "sha256": "485a17f4f3fb68ec67c4afec0de72cb9f1f419e2fdc82d93dec9fa717243286a"
+      "bytes": 379,
+      "sha256": "5e8713f95f98dc2809158db3d705441a40f245298e7a11582b646a56b1f77647"
     },
     "records/overlays/overlay.global.pistoles-de-marie.json": {
       "bytes": 440,
@@ -3688,7 +3688,7 @@
     },
     "records/overlays/overlay.global.tranquil-sea.json": {
       "bytes": 667,
-      "sha256": "7628ac39c0827a6ab289f1080e569da4180bba3bc0342fa5c78a0613f3d9b4a2"
+      "sha256": "b2a4c1410d978c0047601bbb4c64baccdf7966751668eeeb56c025373f4ddb94"
     },
     "records/overlays/overlay.global.transcendence.json": {
       "bytes": 854,
@@ -4007,8 +4007,8 @@
       "sha256": "3c48b8019f9d7938342d5bee0c8ef6a68d868e9488aa826fd040310125068dd7"
     },
     "records/posses/posse-0016.json": {
-      "bytes": 1178,
-      "sha256": "378184c65baf676d84614aec770de5ba5fb34cc5aeefe22ac1b63287958a1f82"
+      "bytes": 1174,
+      "sha256": "7b86a76821474b2fd8cbf5f5895215405a0d1c6862bf921a3172e80d6bf07c49"
     },
     "records/posses/posse-0017.json": {
       "bytes": 1666,
@@ -5607,8 +5607,8 @@
       "sha256": "ad053616c2282ece8d1ab5b9eedec0b2e62989b51cd74ffe7c38fb506b94101a"
     },
     "records/skills/skill.aigis.decomposition.json": {
-      "bytes": 2143,
-      "sha256": "28330fd64cde3971e59e67719d7fcff1c82cddf74625cfb52fbe57e81cd07f53"
+      "bytes": 2135,
+      "sha256": "c0b3b08fa0fac55add3a8a2ff74acd8b0f52a332ee2a9a9a0241e474f3272802"
     },
     "records/skills/skill.aigis.defense.json": {
       "bytes": 846,
@@ -5639,8 +5639,8 @@
       "sha256": "0896553d3e02181724aadd640658f15174eae4de18281ff692c277c19ed83dd4"
     },
     "records/skills/skill.alva.endless-justice.json": {
-      "bytes": 2636,
-      "sha256": "44f4ebe2172d539f3e6bdf648b420d94684e16e6c88677b68a851ba381edf337"
+      "bytes": 2634,
+      "sha256": "e651a8bf79c005828317419d811090313848bc0dc20f4cf3830f110ebb265b29"
     },
     "records/skills/skill.alva.justice-and-truth.json": {
       "bytes": 573,
@@ -5688,7 +5688,7 @@
     },
     "records/skills/skill.aurita.clamorous-ocean.json": {
       "bytes": 2391,
-      "sha256": "1bd6e7fbf7103ac9255c1ad706945209310ae31cae8121affafabbb289093cbf"
+      "sha256": "3d6177680c9cd4b83b57376d94434c49115f71bb7fcb3318ef7461e15cfaa079"
     },
     "records/skills/skill.aurita.defense.json": {
       "bytes": 1310,
@@ -5703,8 +5703,8 @@
       "sha256": "01f8c411006fe3ca689410ebe99f9a150a3029ccdf69652bef882d20c4c5ceb3"
     },
     "records/skills/skill.aurita.power-of-friendship.json": {
-      "bytes": 1786,
-      "sha256": "fe6da298dfee5de2f59cf5e52abc79eaedbb3c4c25585e1618955604461a9fd7"
+      "bytes": 1789,
+      "sha256": "8707a69f765e2489b6421e584ada446706d06e475e0b224d9d6f98825679971f"
     },
     "records/skills/skill.aurita.self-proliferation.json": {
       "bytes": 1969,
@@ -5731,8 +5731,8 @@
       "sha256": "384695a0a42dbe265e492853aa84598309ddff48020a30bef8dac6f4f6de9497"
     },
     "records/skills/skill.caecus.shattered-halberd.json": {
-      "bytes": 1937,
-      "sha256": "497f017496039830897320db14f3101ef9ca49aed5d609d4e315f0a4bd70df76"
+      "bytes": 1932,
+      "sha256": "03f24635ebcf76bbcb5bf73e82d98b6f8b7ceb11421d89b951c139086cae1c2a"
     },
     "records/skills/skill.caecus.strike.json": {
       "bytes": 1256,
@@ -5743,8 +5743,8 @@
       "sha256": "0cfa846aa7a0ccd9b8138300519faa26eea9034d50c575b42c1e1b6909461f5a"
     },
     "records/skills/skill.caraboo.defense.json": {
-      "bytes": 2980,
-      "sha256": "76d9c190bfae5bbd66e9562f69c0dabb6de1681e3708303e4b716774d0153066"
+      "bytes": 2978,
+      "sha256": "c11f6ef80ced8654066fbd3648ac6e3a130328e5a00cfe68b6f12175cc6e1d29"
     },
     "records/skills/skill.caraboo.flawless-fairy-tale.json": {
       "bytes": 705,
@@ -5759,8 +5759,8 @@
       "sha256": "5c5dced172f9b459a8ca82f7e9d1f08108f7d5fe2b4bed130a663f4a08f9039b"
     },
     "records/skills/skill.caraboo.strike.json": {
-      "bytes": 2966,
-      "sha256": "d174f8daf62222403941624d47098e85bd3c749c7eb7088b426c60199a22df2d"
+      "bytes": 2964,
+      "sha256": "84e0e1a77ebbb1828f1f625017a9fc475695409b46a4e42bd72e18734e8e646d"
     },
     "records/skills/skill.caraboo.ta-da-its-the-fairy.json": {
       "bytes": 3958,
@@ -5820,7 +5820,7 @@
     },
     "records/skills/skill.castor.stygian-wings.json": {
       "bytes": 2332,
-      "sha256": "41c4c072501a0d374a2415c5e7e621a7c34c6d1cb5ecb22a64870b6da12da8b1"
+      "sha256": "92c8febe06ea2027dbb37f53a9de78a2c35e64954f0f657e3bff69b657cdc15d"
     },
     "records/skills/skill.castor.umbral-flight.json": {
       "bytes": 2157,
@@ -5899,8 +5899,8 @@
       "sha256": "eeb3edbfdc2f99d652293c0fda8b6191645e449f77bad956ee06abc229735be1"
     },
     "records/skills/skill.corposant.strike.json": {
-      "bytes": 2371,
-      "sha256": "ee3c8eb367cf75c008728b77b068a0d753ca2ccff95079dbf8a70679fff26161"
+      "bytes": 2351,
+      "sha256": "962acd3a6cda6567d91eb79eebe97f3d318bc8f22a55d2bf306469a8cef042b6"
     },
     "records/skills/skill.corposant.sunken-in-the-profound.json": {
       "bytes": 2575,
@@ -5955,8 +5955,8 @@
       "sha256": "ac81e02353c312303f002c089f871cff56f8c7a8c246838577aad48937cfc298"
     },
     "records/skills/skill.doll-inferno.soulblight.json": {
-      "bytes": 2086,
-      "sha256": "846a4f9b3498d62c3265c952730ecb9a3aaaec27103fbd4c10dcfa9cd72fc457"
+      "bytes": 2085,
+      "sha256": "5966806e2e6aab432a1e55620d7865d97e055fca9596ddf90b9f5d91c559e46a"
     },
     "records/skills/skill.doll-inferno.strike.json": {
       "bytes": 1738,
@@ -5987,8 +5987,8 @@
       "sha256": "128d881018e970638d14e0e847ca05ae2d100ec662819214df03b5158f5cb51e"
     },
     "records/skills/skill.doll.rationality-truth-and-reality.json": {
-      "bytes": 1918,
-      "sha256": "64f48e9c9ccb0c59f8beb181780301da91c5f6c7bff96dba48154daaeadf3257"
+      "bytes": 1915,
+      "sha256": "9834a1afbcf237b3fe0efcfe55f322d8710d2fcbe03f5aa453e9f5d034578a2b"
     },
     "records/skills/skill.doll.strike.json": {
       "bytes": 979,
@@ -6007,8 +6007,8 @@
       "sha256": "b3c3b1478a3915f127ed33fee3afd7892eb66667c6b79751b313e184ea28ab7f"
     },
     "records/skills/skill.doresain.necrotic-gala.json": {
-      "bytes": 2724,
-      "sha256": "3f9a6b264ca6cc21567382f46a276036daf7473e3cadcc140de125a9964721f7"
+      "bytes": 2676,
+      "sha256": "b1b16d3c74f50da41835df63fa32b0399b6983700f8d3c373afe36383d9af27a"
     },
     "records/skills/skill.doresain.netherward-path.json": {
       "bytes": 921,
@@ -6027,12 +6027,12 @@
       "sha256": "6ca11e8e663b7f1ef487eb0504384fc752e30279fb7bafd7db5d7031fca8d6de"
     },
     "records/skills/skill.erica.electromagnetic-blast.json": {
-      "bytes": 3487,
-      "sha256": "d8adf5c688872f86ae34f837c142074f6cbbad2d89b811e5901081e0e1cf1202"
+      "bytes": 3490,
+      "sha256": "85fb3da91d21092517e218b29f3c0e641fa6f3838d2b7609f5afb93eac245ad8"
     },
     "records/skills/skill.erica.function-overload.json": {
       "bytes": 1848,
-      "sha256": "1be8885be972e4d33677c3723ef639629b64ffd96c937060d7e124d5a67665c2"
+      "sha256": "04b7a0488ecfb1ed5fd0adae1c2fcb5179fb062fd8329adb8a064c650053affb"
     },
     "records/skills/skill.erica.multiple-calculations.json": {
       "bytes": 653,
@@ -6047,20 +6047,20 @@
       "sha256": "5c7b4bda47e17b8b47e634a105f0052e9d31dd51b5736a09da9adacc832b7b7b"
     },
     "records/skills/skill.erica.unleash-mecha.json": {
-      "bytes": 1879,
-      "sha256": "7c3bc9fc0cdcbcc5e4a471ba84fce985f0c19231065fdf230b0742b575fdc676"
+      "bytes": 1874,
+      "sha256": "f5dffc3a607788b6f2fa4531a97acbcd496ca95e8e007de11417f55493791edb"
     },
     "records/skills/skill.faint.blossom-from-cocoon.json": {
       "bytes": 726,
       "sha256": "91a3980ed7683a946cbf892f0378427c0b2a2ef706a62ccedae2dbdec1ee7086"
     },
     "records/skills/skill.faint.boundless-starlight.json": {
-      "bytes": 3437,
-      "sha256": "853cec13868540e7d78855f43ae05e2b682c9e6871dd4b8d0cc16c4871afc895"
+      "bytes": 3434,
+      "sha256": "cb76c3425ad1154aeb8c59489e88a5c0c41f74d4c5ec8826fd1b0186891ea422"
     },
     "records/skills/skill.faint.cradle-of-stars.json": {
-      "bytes": 2030,
-      "sha256": "a1fcad730f0b9ce77d18269fc91665e5c2148a7a7b6dade2f1d67007a00211d7"
+      "bytes": 2026,
+      "sha256": "0fcae01224414c0a0e4dd1a7a7a6ba90409c26e32458b083ede1c0af92afab11"
     },
     "records/skills/skill.faint.defense.json": {
       "bytes": 1645,
@@ -6087,16 +6087,16 @@
       "sha256": "35c78ab558e3a8567efed00d8d126071e56b4ff684ace5284fa699953785ba06"
     },
     "records/skills/skill.faros.defense.json": {
-      "bytes": 1330,
-      "sha256": "f54656d79d15c6fc89722f8f95b641b8fc7c4adf5e5ee37eab00e1768f64a4f8"
+      "bytes": 1328,
+      "sha256": "e158e83cf02ec2114e5d4403b3e04215d4fa3b279b5832cb61cc96007778e484"
     },
     "records/skills/skill.faros.light-of-the-lost.json": {
       "bytes": 577,
       "sha256": "86fdf2bc122a4b78b86bf04d20e0d56926e860e324302d3d18e8fc0b141fd1d8"
     },
     "records/skills/skill.faros.lost-city-of-lemuria.json": {
-      "bytes": 1858,
-      "sha256": "46b6579323ce74e0ce685e93f48379de62f1fb65b2bbc89f164ae547936df0aa"
+      "bytes": 1852,
+      "sha256": "77eb2755cc8ef940479eafe0431df0094553323a1afacd6b67671b4a13c38bc5"
     },
     "records/skills/skill.faros.ocean-of-elation.json": {
       "bytes": 2376,
@@ -6167,16 +6167,16 @@
       "sha256": "d797d6876e91968ed54232c18a4b1ef1773ed339bd6c6836aa437205384c00df"
     },
     "records/skills/skill.helot-catena.defense.json": {
-      "bytes": 1843,
-      "sha256": "538b893ac4e7d2d3c739a9a8fcbdf9f763ca63f610c185d274d71961394dd675"
+      "bytes": 1839,
+      "sha256": "1d97da2844fa83d9bd73a21e82a328ace293c8084763f8aad924964540d9f657"
     },
     "records/skills/skill.helot-catena.fettered-malice.json": {
       "bytes": 633,
       "sha256": "08aff7b7e316b22799d7135cf3c683b636a3fb2a2e85adbd7456478fcfbdd7c5"
     },
     "records/skills/skill.helot-catena.hatred-unleashed.json": {
-      "bytes": 1727,
-      "sha256": "def47d4da09cd2a1045a1086df3b22911cd1f0221377ffe44126a0343974b7ac"
+      "bytes": 1726,
+      "sha256": "01826f992e18e246181b76179e024133d5d0efa839aa8f35f6a5fe5914631ae2"
     },
     "records/skills/skill.helot-catena.reapers-declaration.json": {
       "bytes": 2037,
@@ -6199,8 +6199,8 @@
       "sha256": "46dc5584d191d6cba6e47f525b06cf1e17fd7c421d2f470f6f7ef0fb98997175"
     },
     "records/skills/skill.helot.lasting-loathe.json": {
-      "bytes": 1661,
-      "sha256": "0feb3845931be30dc8bbfa695f58c4c353a9144f5fd3bdf72b40c883e2f77727"
+      "bytes": 1635,
+      "sha256": "165a48ab69940cc3ac3d048afa5345910f984a21295abba20e8530726d5a20e7"
     },
     "records/skills/skill.helot.shattering-strike.json": {
       "bytes": 1158,
@@ -6219,8 +6219,8 @@
       "sha256": "2335649f706084ef98e15f3fe27d7f08374df095723a0ff424b31da91b5ab99b"
     },
     "records/skills/skill.horla.carol-psalm.json": {
-      "bytes": 1990,
-      "sha256": "20d217861c241f4cf8c5779444651698ab8a5a120eee192d676cb4a9b66652b3"
+      "bytes": 1989,
+      "sha256": "4561b235d67a85372a0aeeef1f9b054fff8e09e006e7a0f44fc064ccd08e3dcc"
     },
     "records/skills/skill.horla.dirge-psalm.json": {
       "bytes": 2327,
@@ -6280,7 +6280,7 @@
     },
     "records/skills/skill.karen.dance-of-the-gibbous-moon.json": {
       "bytes": 2400,
-      "sha256": "9716967a435456d0da6a529ae8a75949412bfd09f1c19d349ac1c97ebc40df42"
+      "sha256": "60eb2df8d9f90c06c4821914dd0229b2d3faf585751269a02398ddfd7f0fd20c"
     },
     "records/skills/skill.karen.defense.json": {
       "bytes": 835,
@@ -6383,8 +6383,8 @@
       "sha256": "98da52fc3e5ff4b90f93a9b9e0b3b8973de486955fef50c2cca6939aef1644d9"
     },
     "records/skills/skill.lily.undying-flower-upon-slime.json": {
-      "bytes": 2232,
-      "sha256": "f793ce982aa2828e388c6571c0ce189c44f8a4fcf756ba282acf0456cbecc9f2"
+      "bytes": 2211,
+      "sha256": "c9e8c811734833728e0c4aeace4a868208be9d7bc48b8c84d35d33e0aeea38c0"
     },
     "records/skills/skill.liz.dance-to-destruction.json": {
       "bytes": 1622,
@@ -6431,8 +6431,8 @@
       "sha256": "b64bdc5ec001a93f5b3f5a7f5a0a9a1984fc358a8775a89d4ec09ec04e48736d"
     },
     "records/skills/skill.lotan-cetarchon.primeval-return.json": {
-      "bytes": 2406,
-      "sha256": "c76d5382ca502fffb29e5ba6322ae9f3d84c4bf2d2ed2d97baa3d193a7117e6e"
+      "bytes": 2526,
+      "sha256": "f15dfb52fefdea1cb973abed1f6e770db3f5ac6644cd205e477d439ba45c064e"
     },
     "records/skills/skill.lotan-cetarchon.short-blade-devour.json": {
       "bytes": 1919,
@@ -6443,12 +6443,12 @@
       "sha256": "4a3013529ec1d1b30c34d5108c779b53ac2f6fb63f4c7abf7b354bdf5ecfe174"
     },
     "records/skills/skill.lotan.battle-thirst.json": {
-      "bytes": 1755,
-      "sha256": "5b0a748930aa009dcb5c551a67f8a3918a89792ff53e32455c4d9d7f4206045a"
+      "bytes": 1744,
+      "sha256": "64df4161fa1ab2e02d1ee4cb28d013778d2322fa13ee9fc6f50938d8e9694f89"
     },
     "records/skills/skill.lotan.beast-of-chaos.json": {
-      "bytes": 2255,
-      "sha256": "b52f5e736352f889574ec7a01f00d66906e5066b2ad9baf393cf344160c80efe"
+      "bytes": 2244,
+      "sha256": "212cb83752e68b9b3471cb6052104a55f3a5f301f42caa010d9230b37806565f"
     },
     "records/skills/skill.lotan.blade-of-defiance.json": {
       "bytes": 1664,
@@ -6491,8 +6491,8 @@
       "sha256": "6cb2b7c2282d385ace5ce26af07447eeef02376a6c7a0504fd342e4b2501463f"
     },
     "records/skills/skill.miryam.the-chosen-one.json": {
-      "bytes": 3538,
-      "sha256": "7cb9d1849f1650478009ea4a24953d80cea44cb942f037d942a3dce88de904bc"
+      "bytes": 3507,
+      "sha256": "8eda01df15db55a497f9bd8368e0e2d3f9f4cdf6c0b380d8480cb3297a3c9f2a"
     },
     "records/skills/skill.miryam.unacquainted-pain.json": {
       "bytes": 567,
@@ -6547,8 +6547,8 @@
       "sha256": "9ad5cdd86ccf629f9feffe079ed8911212f771b4c8a37b33804c931a88aa3050"
     },
     "records/skills/skill.murphy-fauxborn.tidal-sacrament.json": {
-      "bytes": 1977,
-      "sha256": "459105b181eb5d0c285944c3ba8099433fc0aba42059d589b21ec191b974d561"
+      "bytes": 1945,
+      "sha256": "f39f7347fab889609d92f220f24f20e2f29521e91ff3fa62cf87dd26b4b3dcb6"
     },
     "records/skills/skill.murphy-fauxborn.waltz-of-lemuria.json": {
       "bytes": 3737,
@@ -6567,16 +6567,16 @@
       "sha256": "dcc181cab8405ad0515c892fb01426c156ca926831ef88814b8d4321f3510aa2"
     },
     "records/skills/skill.murphy.made-into-being.json": {
-      "bytes": 1907,
-      "sha256": "e0050432bd87a2e1f5d9e891f11e61871588732bb71cd0d5624a67a8c3c1dba5"
+      "bytes": 1908,
+      "sha256": "bde7f7119527eccfdf1f36797f928c657bff395318fd10ec700f381b7eb17457"
     },
     "records/skills/skill.murphy.oath-of-freedom.json": {
       "bytes": 601,
       "sha256": "a8e3d38df644bbd1341475ba6633856dd787cf750814a61ea526f50316f4b74f"
     },
     "records/skills/skill.murphy.strike.json": {
-      "bytes": 1816,
-      "sha256": "7d9bcd66a6d1e56cf2e19f842be3d737285e1f51104ce9679038b668aec082a0"
+      "bytes": 1815,
+      "sha256": "cd116bc1ff1c4d68af95d11f3312c413e75b85aedc06ec2d51ce573e6a09af60"
     },
     "records/skills/skill.murphy.vortex-reversed.json": {
       "bytes": 2007,
@@ -6599,8 +6599,8 @@
       "sha256": "d74726244c71bff9b1fe3bfb51e286cd5120b623450eb9db69895b9d5f8f5038"
     },
     "records/skills/skill.nautila.short-term-memory.json": {
-      "bytes": 1117,
-      "sha256": "5633d40cf5958c52c51b97dcc2e0b4a5d41b5ef4b82d14375495caf09eb15953"
+      "bytes": 1116,
+      "sha256": "be3ce759a6f61750af33490868a92621eeed50483e1d9ddc4d4e2df6c4cd7fd1"
     },
     "records/skills/skill.nautila.strike.json": {
       "bytes": 1969,
@@ -6684,7 +6684,7 @@
     },
     "records/skills/skill.ogier.seven-arts-and-virtues.json": {
       "bytes": 3055,
-      "sha256": "8415799c57b69227df33db3bcbdd3d19912ae6f089b66c8dfe760891739662d3"
+      "sha256": "a4cc59175d95b8ebac1f059c0ff2bc1226adcd6684a53d07d6d1d4f5ec87122d"
     },
     "records/skills/skill.ogier.strike.json": {
       "bytes": 883,
@@ -6692,7 +6692,7 @@
     },
     "records/skills/skill.ogier.unstable-barrier.json": {
       "bytes": 2072,
-      "sha256": "7e5b3312dadaa9e74a0b2e0585591830960ff67d0dd1ddaeca9fb5d45a58a205"
+      "sha256": "3de8004f1e1acefdc75959cb34da34a74dd8f6e44dedeed85b5f757b7c89c9d3"
     },
     "records/skills/skill.pandia.defense.json": {
       "bytes": 1986,
@@ -6727,8 +6727,8 @@
       "sha256": "1f804e3b5c807b56b99b3a1869a7d01eafd041fb7cd9829d92875ddcf10945ca"
     },
     "records/skills/skill.pickman.chromaphage.json": {
-      "bytes": 1390,
-      "sha256": "3aa9fb86109daf32f8949dad729612133fe2d29ea8d33bd1581f96c4d9e77601"
+      "bytes": 1371,
+      "sha256": "7c02622646830c25262c73b9b288b7fe4a5fbb74f03e0aad616d7559b2f447db"
     },
     "records/skills/skill.pickman.defense.json": {
       "bytes": 1410,
@@ -6763,8 +6763,8 @@
       "sha256": "5dcf3f74ec0ec17e9af57c8af681c40a02808f5db59216d1e02df715191ea1d8"
     },
     "records/skills/skill.pollux.sinless-verdict.json": {
-      "bytes": 1374,
-      "sha256": "68670f9998b3e70fc9bf86fd9fdf6d6e54fbe3e3c96472fabbe2921ccc9f5fda"
+      "bytes": 1378,
+      "sha256": "2cbcbbb0622fcdeb9bcac41b8cf6b24b3255cf9afd03b7c2254c0bb1485fe61d"
     },
     "records/skills/skill.pollux.soulsearing-light.json": {
       "bytes": 1195,
@@ -6795,16 +6795,16 @@
       "sha256": "084e22e2aacbf9e3126dc1cfb26cfffe7fcd57bb02a55668ac96e36a36eaf88a"
     },
     "records/skills/skill.pontos.relentless-hunt.json": {
-      "bytes": 2227,
-      "sha256": "5a2df41bef0c9c1d24f10e7ac2e1859cdb063a7cf4d6027af29ab00742635f27"
+      "bytes": 2223,
+      "sha256": "5ebda8798c359ed9b4b51babb3bc96d11464445bd9753a14e2da3d2cc07caf02"
     },
     "records/skills/skill.pontos.strike.json": {
       "bytes": 1337,
       "sha256": "8e281353223bb16942dd4c17a9075f864b55fbdda3232736aa98f537051b5be8"
     },
     "records/skills/skill.pontos.wrath-of-the-abyss.json": {
-      "bytes": 2586,
-      "sha256": "083dfbaba0521d526c811c4210666fb1f8e7c4f27c587a11fcac3a8f475f35f6"
+      "bytes": 2585,
+      "sha256": "daf8c9c2c4405651033c542e951a039c6592e43cdb8a16eaa14064222dbf54ef"
     },
     "records/skills/skill.ramona-timeworn.defense.json": {
       "bytes": 1562,
@@ -6815,8 +6815,8 @@
       "sha256": "5663f15b02f4b1b23bc34dfa12f4fa0f2cc829f4704fb5699c176c4771e6cd53"
     },
     "records/skills/skill.ramona-timeworn.paradox-converged.json": {
-      "bytes": 1904,
-      "sha256": "3e1bef3dc9dcd90756d28589dbb24b4ca5ff7fb159469af640b9e7b657cf42a7"
+      "bytes": 1875,
+      "sha256": "7cda187b334c6eff60f21fc42680f324ce74743a0498d6650f949c9eab6295f8"
     },
     "records/skills/skill.ramona-timeworn.predetermined-strike.json": {
       "bytes": 1051,
@@ -6851,8 +6851,8 @@
       "sha256": "92a4e59ce7ded6f4bdc14ecb476b960f671c3b33e3cc562361e54d92dd7824c7"
     },
     "records/skills/skill.ramona.mundus-decree.json": {
-      "bytes": 1607,
-      "sha256": "f7bb73109d9a6974c5f9d2dc14f416215573de93182cdd72b08df40a4a981b44"
+      "bytes": 1601,
+      "sha256": "c2ef7e6eb57837424aa620138a22c3fc949b74616fb7c31785fc43d8e59ff439"
     },
     "records/skills/skill.ramona.queens-sword.json": {
       "bytes": 5100,
@@ -6872,7 +6872,7 @@
     },
     "records/skills/skill.ryker.exceptional-luck.json": {
       "bytes": 1863,
-      "sha256": "b6dafa3f63a759aa8bd029a9bb26e4e4f5ffb0392fd8f87bd84e77b3a2f2b847"
+      "sha256": "fb9f6556fc27d26e0c8835b14cb64611cde1f0d1406cc9701328a45309037570"
     },
     "records/skills/skill.ryker.jackpot.json": {
       "bytes": 512,
@@ -6979,8 +6979,8 @@
       "sha256": "7a043df8c0da5bd86de381ea86250f8933252b2b649593c4d1ec1723c466d205"
     },
     "records/skills/skill.sorel.defense.json": {
-      "bytes": 2035,
-      "sha256": "ac3411e5d4906cbeef7b89d29aaa42634b40d520caabcba2526f530e881b0c79"
+      "bytes": 2031,
+      "sha256": "89c4e09021fae3d9ccfc680a4cfd94a2edc220a666cee32c28ad8df53caede09"
     },
     "records/skills/skill.sorel.diamond-in-the-rough.json": {
       "bytes": 1314,
@@ -7011,8 +7011,8 @@
       "sha256": "8e2bf6f0fce6ca8627de6ac6c9b88d4040158dae60d51b9e48bf37b3b25fe43b"
     },
     "records/skills/skill.tawil.omnifex-convergence.json": {
-      "bytes": 2036,
-      "sha256": "b965f0362d2c5c93b6d8f19560c340d621927847d89cf936d1575b5d46aa430f"
+      "bytes": 2028,
+      "sha256": "4080cc1d14b182b258f69fee07291dda7e7e334587a8cda86a8c3b3a624f39a6"
     },
     "records/skills/skill.tawil.omniscient-verity.json": {
       "bytes": 1462,
@@ -7027,16 +7027,16 @@
       "sha256": "1ca03952a8a02f287fa32440d076994fa845ba1371b5b0140cdc3f9bfeefe095"
     },
     "records/skills/skill.tawil.the-silver-key-gate.json": {
-      "bytes": 2063,
-      "sha256": "8ab76b112db15f7ac93990b5a635ec3ee40df61e2a817a0e5ba43eaa92adf080"
+      "bytes": 2061,
+      "sha256": "9580cde9f16c1a97729524cd35501b213016109247dd4b77b761230d1b3ae851"
     },
     "records/skills/skill.thais.ad-matrem-vocatus.json": {
       "bytes": 1856,
       "sha256": "4596c0f1edcaa3035ee535642eefc1826e66ee140690def56073db57ded8b228"
     },
     "records/skills/skill.thais.ancient-caress.json": {
-      "bytes": 1700,
-      "sha256": "4d4ecc64243d00799e2b11b752266ccf804477f5988f9486ae79c8c118a91dae"
+      "bytes": 1699,
+      "sha256": "fa22ff4ebddf25cab13b780d9ff18180ca89addb5211e2ab487966526b0e85cd"
     },
     "records/skills/skill.thais.defense.json": {
       "bytes": 1835,
@@ -7063,24 +7063,24 @@
       "sha256": "cfbe96cc295cf20703d73448d01a419af93cb7feaadbaa13fc9ba33795785951"
     },
     "records/skills/skill.tinct.defense.json": {
-      "bytes": 1372,
-      "sha256": "12a273eba7230dc1bad9f029d98fce171c3a7bf9bb53d53eb979ce572ccdd669"
+      "bytes": 1370,
+      "sha256": "a26e9820e50ffc1a73dad6d4d2f914b28f4ab8a752fe13eb29f9df8854113c2d"
     },
     "records/skills/skill.tinct.distant-melody.json": {
       "bytes": 1921,
-      "sha256": "c072a063223359a2c2ec846363af61800e2a625428bff7f08e638a92895f81ab"
+      "sha256": "1b8939838178b59f319f1f9e22a777df28d0d89d36a86ecf0b515584a7967c95"
     },
     "records/skills/skill.tinct.requiem.json": {
       "bytes": 1142,
       "sha256": "9e78c8a29a86fdf83ce5f7e19f7d06fa41f9ffae7c690d1eb560669bdf8e1ab2"
     },
     "records/skills/skill.tinct.starlight-aurora.json": {
-      "bytes": 2123,
-      "sha256": "1350f447f41051206ef35514add62438e0576d3910955c2686490646eb90bb5f"
+      "bytes": 2086,
+      "sha256": "a7770cce5a519e5ab9aa96e22817c32487d701b27b9dd69494419f254e208d94"
     },
     "records/skills/skill.tinct.strike.json": {
-      "bytes": 1362,
-      "sha256": "63631848b8833450c33544d3582d7af1cbcffc69b32844e2f9b9fe05aed2da16"
+      "bytes": 1358,
+      "sha256": "5f188e35509f112885c96e683df26b07aa3e27155680df53457e756b0569f107"
     },
     "records/skills/skill.tinct.voices-from-beyond.json": {
       "bytes": 4688,
@@ -7124,7 +7124,7 @@
     },
     "records/skills/skill.tulu.immortal-majesty.json": {
       "bytes": 2606,
-      "sha256": "f8894556a1d1009ed2ab2be5dbbb8b658b52d011cbc1844031b22ed960b0972e"
+      "sha256": "3c017a1c42c85e47b5d5619106061566dc67da01ab5b42628c7dc0723cd9ff33"
     },
     "records/skills/skill.tulu.strike.json": {
       "bytes": 2704,
@@ -7199,8 +7199,8 @@
       "sha256": "67e912961c232d09da873d788411db7aeb3b8158f86a30fd8707f2cc8b05cb1c"
     },
     "records/skills/skill.vortice.abyssal-vortex-cannon.json": {
-      "bytes": 3542,
-      "sha256": "8c2f1f821d6848a122fedd0e0d9311b3afa087eced62ff96546719df7c25a035"
+      "bytes": 3544,
+      "sha256": "883d4d67c933cb4445a07526d175f47321c5adbc2dd821890d38760f6811bef2"
     },
     "records/skills/skill.vortice.charge.json": {
       "bytes": 1132,
@@ -7263,8 +7263,8 @@
       "sha256": "3c0f5dcce0a6469468fb660cfe5c95bcfe602431ec2c4703f649f0ca4d2e839e"
     },
     "records/skills/skill.winkle.formless-shifting.json": {
-      "bytes": 2602,
-      "sha256": "cad1f99fde4b44534e57af9904136165980a93dfd60201ddcf52860272a488a8"
+      "bytes": 2596,
+      "sha256": "7cb7cb02d5a36c80e66eb4f4933559ad1ee06ac48530406471f7489b6cf5a00c"
     },
     "records/skills/skill.winkle.psyche-reforged.json": {
       "bytes": 2158,
@@ -8435,8 +8435,8 @@
       "sha256": "f9526cd02dd0b8009625adc88ceb91b30b0c57814623ce06643ee312559db3cb"
     },
     "records/wheels/wheel-0043.json": {
-      "bytes": 2621,
-      "sha256": "8c37b6523104b0f44d48703061a4e59539e9bc32164b1b2b632955c63ff5be7b"
+      "bytes": 2622,
+      "sha256": "d552ad1ad3e5c9ea5eae31920dd2b2a9917d9deb6ee32cda550504e0167c6fdd"
     },
     "records/wheels/wheel-0044.json": {
       "bytes": 3116,
@@ -8447,8 +8447,8 @@
       "sha256": "550da271404a008d537354df5b4cb39afac107fd5188991b7162a55d35f55bc5"
     },
     "records/wheels/wheel-0046.json": {
-      "bytes": 3440,
-      "sha256": "8881023ca5e4923b4a93871bb1836436bb1d3435ca618149e7b5c576cda35e9b"
+      "bytes": 3453,
+      "sha256": "0cde45c1c6d3075e02955adc1c28677e13f7bd6ee59d3ed5271a04aaa90fff3a"
     },
     "records/wheels/wheel-0047.json": {
       "bytes": 5096,
@@ -8487,16 +8487,16 @@
       "sha256": "fbef00ea57a4654d11a1862b5f7c536673bf4181d8911cfcbb5d9fc3dd475d63"
     },
     "records/wheels/wheel-0056.json": {
-      "bytes": 2503,
-      "sha256": "d0ee1b1fb583d40062265f6a0574d4ff791609beecb858139e28fff9bcf3f623"
+      "bytes": 2501,
+      "sha256": "352ffa60f1a908ba377975d37f76705d1801aa5f1a3f14ad5526c4d1348ba636"
     },
     "records/wheels/wheel-0057.json": {
       "bytes": 2379,
       "sha256": "207c341e956dce2dff273b6e2d2a6e40a1bff28961010ff816c187b1d2649b9a"
     },
     "records/wheels/wheel-0058.json": {
-      "bytes": 2408,
-      "sha256": "1199ce0df2067410763ed9e94935fafc2bc63f28f6583ad0b71d96c1a55282b8"
+      "bytes": 2412,
+      "sha256": "9f8d94204c60a9cb54d024f19ea5184e2015e4331f8ee7ceebfcf51af258e96e"
     },
     "records/wheels/wheel-0059.json": {
       "bytes": 3237,
@@ -8595,8 +8595,8 @@
       "sha256": "c54035fbad878fbd65515393bfeb4b6ebd5dcb50549485f7b8b9c83708ae1ce9"
     },
     "records/wheels/wheel-0084.json": {
-      "bytes": 1381,
-      "sha256": "483a2b3f019160dca4ec006873b75d892b416b090e4a906522339d3cd71d0fb6"
+      "bytes": 1380,
+      "sha256": "e20efc7867e03ecbcfb0fc9524b3fb86a53b406be29e089af35b1f7b08116f04"
     },
     "records/wheels/wheel-0085.json": {
       "bytes": 1959,
@@ -8607,8 +8607,8 @@
       "sha256": "92d48b01cba2e9a7514808380b7d9b225ca2a509b45d11b628b98b28b4f52a55"
     },
     "records/wheels/wheel-0087.json": {
-      "bytes": 1579,
-      "sha256": "d1d10a7d2065dacc392da8124ecc405160437b831d650937f24ab3046cc580be"
+      "bytes": 1578,
+      "sha256": "c93f4bc8d8ab0858d189f5ec9fc1193c43abf7d5a91f440a3d5921e6107bace1"
     },
     "records/wheels/wheel-0088.json": {
       "bytes": 1692,
@@ -8639,8 +8639,8 @@
       "sha256": "03933f411f7b8328260e43e6f91cc3514c54591ccea5a18139c44631723c79ce"
     },
     "records/wheels/wheel-0095.json": {
-      "bytes": 2416,
-      "sha256": "b4f7d68dd348197187d1722c53ddb3e34f2a2c44f19c0f663331902999f6bc4b"
+      "bytes": 2420,
+      "sha256": "b93f99707e42ddd3fe78cf0baadb4c4a388c239661121a6db92ef6b30626c2b3"
     },
     "records/wheels/wheel-0096.json": {
       "bytes": 2593,
@@ -8787,8 +8787,8 @@
       "sha256": "064d08d33923822d12f1099f91f6e3e1258a56e26eda541edd0b9b5f95134533"
     },
     "records/wheels/wheel-0165.json": {
-      "bytes": 2799,
-      "sha256": "b0ed49de2f399010157b4497ba1cafe7ddc05b6d144f5eb44836c3d86a4f757d"
+      "bytes": 2838,
+      "sha256": "4792e1162f6a59ac2be3468b29f387c659b737018981ffef38748d86be84f900"
     },
     "records/wheels/wheel-0166.json": {
       "bytes": 1849,

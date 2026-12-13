@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG. Expend up to 10 {Gland Division} from the Draw Pile and Discard Pile, each provides 1 more DMG instance. Place 2 {Gland Division} into hand. Increase Aurita's DMG output in this battle by [Arg2].",
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG. Expend up to 10 {Gland Division} from the Draw Pile and Discard Pile. Each provides 1 more DMG instance. Place 2 {Gland Division} into hand. Increase Aurita's DMG output in this battle by [Arg2].",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

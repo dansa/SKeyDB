@@ -11,7 +11,7 @@
   "slot": "Defense",
   "cardFamily": "command",
   "cardTypes": ["defense"],
-  "descriptionTemplate": "Gain [Block:Arg1] Shield. Sorel obtains [Energy:Arg3] Aliemus.",
+  "descriptionTemplate": "Gain [Block:Arg1] Shield. Sorel gains [Energy:Arg3] Aliemus.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -42,7 +42,7 @@
       "ownerAwakenerId": "awakener-0046",
       "ownerAwakenerName": "Sorel",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. If current HP is below 50%, additionally gain 1 Shield, {Embryo Fusion} +[Blood:Arg4]. Sorel gains [Energy:Arg3] Aliemus.",
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. If current HP is below 50%, gain 1 additional Shield, {Embryo Fusion} +[Blood:Arg4]. Sorel gains [Energy:Arg3] Aliemus.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

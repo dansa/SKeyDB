@@ -44,7 +44,7 @@
       "ownerAwakenerId": "awakener-0035",
       "ownerAwakenerName": "Murphy: Fauxborn",
       "patch": {
-        "descriptionTemplate": "Murphy: Fauxborn gains [Energy:Arg1] Aliemus. {Rouse}: Murphy: Fauxborn inflicts [Arg2]% of the DMG she deals as {Sacrifice} stacks on the target. Gain 2 stacks of {Life Seal}. At turn start, gain 1 stack of {Life Seal}. At turn end, if in {Surging Tides} stance, gain 1 extra stack of {Life Seal}."
+        "descriptionTemplate": "Murphy: Fauxborn gains [Energy:Arg1] Aliemus. {Rouse}: DMG dealt by Murphy: Fauxborn inflicts [Arg2]% {Sacrifice}. Gain 2 stacks of {Life Seal}. At turn start, gain 1 stack of {Life Seal}. At turn end, if in {Surging Tides} stance, gain 1 extra stack of {Life Seal}."
       }
     }
   ],

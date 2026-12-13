@@ -9,7 +9,7 @@
   },
   "overlayType": "mechanic",
   "aliases": [],
-  "descriptionTemplate": "This turn, {Tentacle DMG} -50%, gain [Block:Arg1] Shield. Further gain [Block:Arg2] Shield every time Tentacle attacks.",
+  "descriptionTemplate": "This turn, {Tentacle DMG} -50%. Gain [Block:Arg1] Shield. Further gain [Block:Arg2] Shield every time Tentacle attacks.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",

@@ -11,7 +11,7 @@
   "slot": "Rouse",
   "cardFamily": "rouse",
   "cardTypes": ["rouse"],
-  "descriptionTemplate": "Ryker gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Power:Arg2] {STR}. In this battle, Gain a selected {Chaotic Legacy} Relic, or upgrade an already owned {Chaotic Legacy}.",
+  "descriptionTemplate": "Ryker gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Power:Arg2] {STR}. In this battle, gain a selected {Chaotic Legacy} Relic, or upgrade an already owned {Chaotic Legacy}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

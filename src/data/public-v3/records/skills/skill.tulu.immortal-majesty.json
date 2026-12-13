@@ -11,7 +11,7 @@
   "slot": "Rouse",
   "cardFamily": "rouse",
   "cardTypes": ["rouse"],
-  "descriptionTemplate": "Tulu gains [Energy:Arg1] Aliemus. {Rouse}: Tentacle Limit +1. For each Arithmetica consumed or each Tulu Command Card discarded, Gain [TentaclePower:Arg2] {Tentacle DMG} and [Power:Arg2] {STR}.",
+  "descriptionTemplate": "Tulu gains [Energy:Arg1] Aliemus. {Rouse}: Tentacle Limit +1. For each Arithmetica consumed or each Tulu Command Card discarded, gain [TentaclePower:Arg2] {Tentacle DMG} and [Power:Arg2] {STR}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",

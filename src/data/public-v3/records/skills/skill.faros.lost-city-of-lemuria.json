@@ -11,7 +11,7 @@
   "slot": "Exalt",
   "cardFamily": "exalt",
   "cardTypes": ["exalt"],
-  "descriptionTemplate": "Gain [Block:Arg1] Shield. Dispel self {Vulnerable} state. Choose up to 3 cards from the Draw Pile and add them to your hand.",
+  "descriptionTemplate": "Gain [Block:Arg1] Shield. Dispel self {Vulnerable} state. Choose up to 3 cards from the Draw Pile and add them into hand.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -38,7 +38,7 @@
       "ownerAwakenerId": "awakener-0017",
       "ownerAwakenerName": "Faros",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. Dispel self {Vulnerable} state. Choose up to 3 cards from the Draw Pile and add them to your hand.\n{overlay:Dimmed candle}"
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. Dispel self {Vulnerable} state. Choose up to 3 cards from the Draw Pile and add them into hand.\n{overlay:Dimmed candle}"
       }
     },
     {
