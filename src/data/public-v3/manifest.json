@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "gameDataVersion": "2.7.0.9",
-  "generatedAt": "2026-12-13T19:40:01Z",
-  "buildId": "public-v3-sha256-06ef9af299fb1500",
+  "generatedAt": "2026-12-13T21:49:20Z",
+  "buildId": "public-v3-sha256-b7246eae2cc43efe",
   "build": {
     "gameDataVersion": "2.7.0.9",
     "recordCount": 2202,
@@ -3395,8 +3395,8 @@
       "sha256": "df89d506bc3ac8aa222220a9d7ae1a8f9948c930099a84b00beb3479fcdbea0d"
     },
     "records/overlays/overlay.global.ashen-ruins.json": {
-      "bytes": 478,
-      "sha256": "b9eb50b7ea9d899d30d31e377dc4cb2860d79317c3d1f380bddd46a6479a6644"
+      "bytes": 530,
+      "sha256": "2c967fbd5b77b38efb7655eef8c8e5a66872fcf964a313582a321d4255566282"
     },
     "records/overlays/overlay.global.astral-reign.json": {
       "bytes": 3529,
@@ -3459,8 +3459,8 @@
       "sha256": "1fda7816862b58d9bf71899f092168c08ff9a263c85b7959e5db57127e472125"
     },
     "records/overlays/overlay.global.d-mark.json": {
-      "bytes": 529,
-      "sha256": "1d65ac61c668f4422cccab5fa1049fb270445e0c7406245405f3f38d3ded1b6f"
+      "bytes": 513,
+      "sha256": "2e7678932b354cc891ff4876be3da7d5103430f4fc419d68cdc12fb9d2f78533"
     },
     "records/overlays/overlay.global.death-resistance.json": {
       "bytes": 678,
@@ -3531,8 +3531,8 @@
       "sha256": "9de6dab122b75d677387549c76059ea55057eabe160229573f1d03ee7e68ae70"
     },
     "records/overlays/overlay.global.emergency-gnosis.json": {
-      "bytes": 419,
-      "sha256": "694a77e18dbfce43f0e7331258d4ee9307dc99e15fa6dbf228078e472028a632"
+      "bytes": 516,
+      "sha256": "ce3952fdc9d75c4a9e0ac922a61140fd77658d196098da66906646aebf4ef2de"
     },
     "records/overlays/overlay.global.enhance.json": {
       "bytes": 633,
@@ -3647,8 +3647,8 @@
       "sha256": "1115b31ef4895959268991a5ec1247c7163b3d98a81c2d33a3a5baa7fd53fac0"
     },
     "records/overlays/overlay.global.orison.json": {
-      "bytes": 628,
-      "sha256": "a569075304e919c74b4fd3d89406228895ca1b4a50b397aac4adbaf634545f63"
+      "bytes": 597,
+      "sha256": "bed540e382c10ef93efebcded800e3bdcf0152191e6d73424e269daf190844be"
     },
     "records/overlays/overlay.global.over-exalt.json": {
       "bytes": 596,

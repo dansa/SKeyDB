@@ -9,6 +9,6 @@
   },
   "overlayType": "mechanic",
   "aliases": [],
-  "descriptionTemplate": "A facility for consuming Black Sigils to enhance team. It typically offers one slot for an {Orison}, one for a Silver Relic, and one for a Golden Relic. If no desired items are available, click Refresh, and D-Marks will generate new options.",
+  "descriptionTemplate": "In Faded Legacy, spend Black Sigils at this shop. It usually stocks one {Orison}, one Silver Relic and one Golden Relic. You can also buy {Rouse} Cards or refresh the stock.\nIn {Astral Reign}, look for {Ashen Ruins} instead.",
   "descriptionArgs": {}
 }

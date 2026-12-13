@@ -9,6 +9,6 @@
   },
   "overlayType": "mechanic",
   "aliases": [],
-  "descriptionTemplate": "When HP reaches 0, use this to fully restore your team. You recover 1 use per day, up to 5.",
+  "descriptionTemplate": "When HP reaches 0, use this to fully restore your team. You recover 1 use per day, up to 5.\nWhen prompted to revive, you can buy missing uses for 20 Radix Sediment each, up to 3 per week.",
   "descriptionArgs": {}
 }
