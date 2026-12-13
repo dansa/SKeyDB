@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.imagery-spring-water",
+  "name": "Imagery: Spring Water",
+  "route": {
+    "slug": "imagery-spring-water",
+    "canonicalPath": "/database/derived-skills/imagery-spring-water"
+  },
+  "derivedFromId": "derived.global.horlas-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Restore [Arg1]% of lost HP.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "10",
+      "suffix": "%"
+    }
+  },
+  "cardKeywords": [],
+  "cost": "0"
+}

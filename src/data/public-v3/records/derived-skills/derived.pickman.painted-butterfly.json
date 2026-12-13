@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.pickman.painted-butterfly",
+  "name": "Painted \"Butterfly\"",
+  "route": {
+    "slug": "painted-butterfly",
+    "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-butterfly"
+  },
+  "ownerAwakenerId": "awakener-0040",
+  "derivedFromId": "derived.pickman.pickmans-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Choose 1 Command Card from the Draw Pile to add to your hand, reducing its Arithmetica Cost by 1.",
+  "descriptionArgs": {},
+  "cardKeywords": [
+    {
+      "id": "mechanic.exhaust"
+    }
+  ],
+  "cost": "0",
+  "ownerAwakenerName": "Pickman"
+}

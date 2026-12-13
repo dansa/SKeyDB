@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.imagery-spring",
+  "name": "Imagery: Spring",
+  "route": {
+    "slug": "imagery-spring",
+    "canonicalPath": "/database/derived-skills/imagery-spring"
+  },
+  "derivedFromId": "derived.global.horlas-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "All Awakeners gain [Arg1] Aliemus.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "10"
+    }
+  },
+  "cardKeywords": [],
+  "cost": "0"
+}

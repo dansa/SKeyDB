@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "overlays",
   "kind": "overlay",
-  "recordCount": 198,
+  "recordCount": 205,
   "records": [
     {
       "kind": "overlay",
@@ -2166,7 +2166,7 @@
       "ownerAwakenerName": "Pickman",
       "overlayType": "mechanic",
       "textColor": "misc",
-      "aliases": ["Painted Orison", "Advanced Orisons", "Orisons"]
+      "aliases": ["Painted Orison"]
     },
     {
       "kind": "overlay",
@@ -2683,6 +2683,85 @@
       },
       "overlayType": "mechanic",
       "textColor": "affliction",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.d-mark",
+      "name": "D-Mark",
+      "route": {
+        "slug": "d-mark",
+        "canonicalPath": "/database/overlays/d-mark"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.faded-bones",
+      "name": "Faded Bones",
+      "route": {
+        "slug": "faded-bones",
+        "canonicalPath": "/database/overlays/faded-bones"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.gaze",
+      "name": "Gaze",
+      "route": {
+        "slug": "gaze",
+        "canonicalPath": "/database/overlays/gaze"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.horla-ink",
+      "name": "Horla's Ink",
+      "route": {
+        "slug": "horlas-ink",
+        "canonicalPath": "/database/overlays/horlas-ink"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.icefields",
+      "name": "Icefields",
+      "route": {
+        "slug": "icefields",
+        "canonicalPath": "/database/overlays/icefields"
+      },
+      "overlayType": "mechanic",
+      "aliases": []
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.global.orison",
+      "name": "Orison",
+      "route": {
+        "slug": "orison",
+        "canonicalPath": "/database/overlays/orison"
+      },
+      "overlayType": "mechanic",
+      "aliases": ["Orisons"]
+    },
+    {
+      "kind": "overlay",
+      "id": "overlay.horla.psalms",
+      "name": "Horla's Psalms",
+      "route": {
+        "slug": "horlas-psalms",
+        "canonicalPath": "/database/awakeners/horla/overlays/horlas-psalms"
+      },
+      "ownerAwakenerId": "awakener-0024",
+      "ownerAwakenerName": "Horla",
+      "overlayType": "mechanic",
       "aliases": []
     }
   ]

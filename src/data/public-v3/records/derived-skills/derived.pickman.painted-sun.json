@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.pickman.painted-sun",
+  "name": "Painted \"Sun\"",
+  "route": {
+    "slug": "painted-sun",
+    "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-sun"
+  },
+  "ownerAwakenerId": "awakener-0040",
+  "derivedFromId": "derived.pickman.pickmans-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Gain [Arg1] Arithmetica.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "2"
+    }
+  },
+  "cardKeywords": [
+    {
+      "id": "mechanic.exhaust"
+    }
+  ],
+  "cost": "0",
+  "ownerAwakenerName": "Pickman"
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.faded-bones",
+  "name": "Faded Bones",
+  "route": {
+    "slug": "faded-bones",
+    "canonicalPath": "/database/overlays/faded-bones"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "Burial is labeled Bury at this node. It lets you remove up to 1 Command Card and restores 50% of your missing HP. With Transit Fatigue, it restores 25% of your Max HP instead.",
+  "descriptionArgs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.imagery-stars",
+  "name": "Imagery: Stars",
+  "route": {
+    "slug": "imagery-stars",
+    "canonicalPath": "/database/derived-skills/imagery-stars"
+  },
+  "derivedFromId": "derived.global.horlas-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Draw [Arg1] {plural:[Arg1]|card|cards}.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "3"
+    }
+  },
+  "cardKeywords": [],
+  "cost": "0"
+}

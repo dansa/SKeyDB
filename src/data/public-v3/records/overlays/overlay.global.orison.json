@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.orison",
+  "name": "Orison",
+  "route": {
+    "slug": "orison",
+    "canonicalPath": "/database/overlays/orison"
+  },
+  "overlayType": "mechanic",
+  "aliases": ["Orisons"],
+  "descriptionTemplate": "After defeating an enemy, you can choose to Orison, or spend Black Sigil at {D-Mark} to make purchases. Orison grants different additional effects to specific Command Cards. Each specific Command Card can be inscribed with Orison only up to 1 time. Apply Orisons to your most frequently-played Command Cards to maximize the effect.",
+  "descriptionArgs": {}
+}

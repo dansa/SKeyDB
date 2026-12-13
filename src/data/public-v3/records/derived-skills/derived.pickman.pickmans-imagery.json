@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.pickman.pickmans-imagery",
+  "name": "Pickman's Imagery",
+  "route": {
+    "slug": "pickmans-imagery",
+    "canonicalPath": "/database/awakeners/pickman/derived-skills/pickmans-imagery"
+  },
+  "ownerAwakenerId": "awakener-0040",
+  "nodeKind": "group",
+  "childDerivedSkillIds": [
+    "derived.pickman.painted-sun",
+    "derived.pickman.painted-stars",
+    "derived.pickman.painted-spring",
+    "derived.pickman.painted-verse",
+    "derived.pickman.painted-butterfly",
+    "derived.pickman.painted-cloud",
+    "derived.pickman.painted-bouquet",
+    "derived.pickman.painted-cat"
+  ],
+  "descriptionTemplate": "{Void Hues} offers 3 random cards when Pickman is on the team. Shuffle 1 into your Draw Pile, or spend 1 stack of {Fantasia} to shuffle in all 3.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "ownerAwakenerName": "Pickman"
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.imagery-moon",
+  "name": "Imagery: Moon",
+  "route": {
+    "slug": "imagery-moon",
+    "canonicalPath": "/database/derived-skills/imagery-moon"
+  },
+  "derivedFromId": "derived.global.horlas-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Dispel 1 random debuff.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "0"
+}

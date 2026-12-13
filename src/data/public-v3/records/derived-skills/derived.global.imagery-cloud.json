@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.imagery-cloud",
+  "name": "Imagery: Cloud",
+  "route": {
+    "slug": "imagery-cloud",
+    "canonicalPath": "/database/derived-skills/imagery-cloud"
+  },
+  "derivedFromId": "derived.global.horlas-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Gain [Arg1] Keyflare.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "500"
+    }
+  },
+  "cardKeywords": [],
+  "cost": "0"
+}

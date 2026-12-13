@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.pickman.painted-cloud",
+  "name": "Painted \"Cloud\"",
+  "route": {
+    "slug": "painted-cloud",
+    "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-cloud"
+  },
+  "ownerAwakenerId": "awakener-0040",
+  "derivedFromId": "derived.pickman.pickmans-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Gain [Arg1] Keyflare.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "500"
+    }
+  },
+  "cardKeywords": [
+    {
+      "id": "mechanic.exhaust"
+    }
+  ],
+  "cost": "0",
+  "ownerAwakenerName": "Pickman"
+}

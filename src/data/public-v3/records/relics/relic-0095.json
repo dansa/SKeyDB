@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0120",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "At turn start, gain 1 \"Ryker's Lucky Dice,\" increasing the die roll result by +1. At turn start and after each die roll, all Awakeners gain 4% Crit. DMG, up to 100%.",
+  "descriptionTemplate": "At turn start, gain 1 {Ryker's Lucky Dice}, increasing the die roll result by +1. At turn start and after each die roll, all Awakeners gain 4% Crit. DMG, up to 100%.",
   "descriptionArgs": {},
   "lore": "The ancient sins are engraved here.",
   "variants": [
@@ -28,7 +28,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "At turn start, gain 1 \"Ryker's Lucky Dice,\" increasing the die roll result by +1. At turn start and after each die roll, all Awakeners gain 4% Crit. DMG, up to 100%.",
+      "descriptionTemplate": "At turn start, gain 1 {Ryker's Lucky Dice}, increasing the die roll result by +1. At turn start and after each die roll, all Awakeners gain 4% Crit. DMG, up to 100%.",
       "descriptionArgs": {},
       "lore": "The ancient sins are engraved here."
     }

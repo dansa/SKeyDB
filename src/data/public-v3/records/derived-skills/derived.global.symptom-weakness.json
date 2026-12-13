@@ -10,7 +10,7 @@
   "derivedFromId": "derived.global.symptoms",
   "cardFamily": "curse",
   "cardTypes": ["curse"],
-  "descriptionTemplate": "At turn end, if in hand, this card inflicts {Weakness} on team for 1 turn. Play this card to inflict {Weakness} on all enemies 1 turn. Cannot be sold.",
+  "descriptionTemplate": "At turn end, if in hand, this card inflicts {overlay:overlay.global.weakness|Weakness} on team for 1 turn. Play this card to inflict {overlay:overlay.global.weakness|Weakness} on all enemies 1 turn. Cannot be sold.",
   "descriptionArgs": {},
   "cardKeywords": [],
   "cost": "1"

@@ -7372,6 +7372,18 @@
         "canonicalSlug": "history-fragment",
         "canonicalPath": "/database/derived-skills/history-fragment"
       },
+      "history-fragment-memories": {
+        "kind": "derivedSkill",
+        "id": "derived.global.history-fragment-memories",
+        "canonicalSlug": "history-fragment-memories",
+        "canonicalPath": "/database/derived-skills/history-fragment-memories"
+      },
+      "horlas-imagery": {
+        "kind": "derivedSkill",
+        "id": "derived.global.horlas-imagery",
+        "canonicalSlug": "horlas-imagery",
+        "canonicalPath": "/database/derived-skills/horlas-imagery"
+      },
       "ichigo-ichie": {
         "kind": "derivedSkill",
         "id": "derived.global.ichigo-ichie",
@@ -7383,6 +7395,90 @@
         "id": "derived.global.finale-research-illusions-end",
         "canonicalSlug": "illusions-end-finale-research",
         "canonicalPath": "/database/derived-skills/illusions-end-finale-research"
+      },
+      "imagery-bouquet": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-bouquet",
+        "canonicalSlug": "imagery-bouquet",
+        "canonicalPath": "/database/derived-skills/imagery-bouquet"
+      },
+      "imagery-butterfly": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-butterfly",
+        "canonicalSlug": "imagery-butterfly",
+        "canonicalPath": "/database/derived-skills/imagery-butterfly"
+      },
+      "imagery-cat": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-cat",
+        "canonicalSlug": "imagery-cat",
+        "canonicalPath": "/database/derived-skills/imagery-cat"
+      },
+      "imagery-cloud": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-cloud",
+        "canonicalSlug": "imagery-cloud",
+        "canonicalPath": "/database/derived-skills/imagery-cloud"
+      },
+      "imagery-earth": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-earth",
+        "canonicalSlug": "imagery-earth",
+        "canonicalPath": "/database/derived-skills/imagery-earth"
+      },
+      "imagery-forest": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-forest",
+        "canonicalSlug": "imagery-forest",
+        "canonicalPath": "/database/derived-skills/imagery-forest"
+      },
+      "imagery-moon": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-moon",
+        "canonicalSlug": "imagery-moon",
+        "canonicalPath": "/database/derived-skills/imagery-moon"
+      },
+      "imagery-snow": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-snow",
+        "canonicalSlug": "imagery-snow",
+        "canonicalPath": "/database/derived-skills/imagery-snow"
+      },
+      "imagery-spring": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-spring",
+        "canonicalSlug": "imagery-spring",
+        "canonicalPath": "/database/derived-skills/imagery-spring"
+      },
+      "imagery-spring-water": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-spring-water",
+        "canonicalSlug": "imagery-spring-water",
+        "canonicalPath": "/database/derived-skills/imagery-spring-water"
+      },
+      "imagery-stars": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-stars",
+        "canonicalSlug": "imagery-stars",
+        "canonicalPath": "/database/derived-skills/imagery-stars"
+      },
+      "imagery-sun": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-sun",
+        "canonicalSlug": "imagery-sun",
+        "canonicalPath": "/database/derived-skills/imagery-sun"
+      },
+      "imagery-verse": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-verse",
+        "canonicalSlug": "imagery-verse",
+        "canonicalPath": "/database/derived-skills/imagery-verse"
+      },
+      "imagery-wind": {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-wind",
+        "canonicalSlug": "imagery-wind",
+        "canonicalPath": "/database/derived-skills/imagery-wind"
       },
       "imagos-clinic": {
         "kind": "derivedSkill",
@@ -7636,6 +7732,60 @@
         "canonicalSlug": "inspiration",
         "canonicalPath": "/database/awakeners/pickman/derived-skills/inspiration"
       },
+      "pickman/painted-bouquet": {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-bouquet",
+        "canonicalSlug": "painted-bouquet",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-bouquet"
+      },
+      "pickman/painted-butterfly": {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-butterfly",
+        "canonicalSlug": "painted-butterfly",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-butterfly"
+      },
+      "pickman/painted-cat": {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-cat",
+        "canonicalSlug": "painted-cat",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-cat"
+      },
+      "pickman/painted-cloud": {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-cloud",
+        "canonicalSlug": "painted-cloud",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-cloud"
+      },
+      "pickman/painted-spring": {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-spring",
+        "canonicalSlug": "painted-spring",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-spring"
+      },
+      "pickman/painted-stars": {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-stars",
+        "canonicalSlug": "painted-stars",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-stars"
+      },
+      "pickman/painted-sun": {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-sun",
+        "canonicalSlug": "painted-sun",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-sun"
+      },
+      "pickman/painted-verse": {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-verse",
+        "canonicalSlug": "painted-verse",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-verse"
+      },
+      "pickman/pickmans-imagery": {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.pickmans-imagery",
+        "canonicalSlug": "pickmans-imagery",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/pickmans-imagery"
+      },
       "pollux/sacred-heart": {
         "kind": "derivedSkill",
         "id": "derived.pollux.sacred-heart",
@@ -7749,6 +7899,12 @@
         "id": "derived.ryker.shining-octahedron-dice",
         "canonicalSlug": "shining-octahedron-dice",
         "canonicalPath": "/database/awakeners/ryker/derived-skills/shining-octahedron-dice"
+      },
+      "rykers-lucky-dice": {
+        "kind": "derivedSkill",
+        "id": "derived.global.rykers-lucky-dice",
+        "canonicalSlug": "rykers-lucky-dice",
+        "canonicalPath": "/database/derived-skills/rykers-lucky-dice"
       },
       "sakura-blossoms": {
         "kind": "derivedSkill",
@@ -11698,6 +11854,12 @@
         "canonicalSlug": "crumble",
         "canonicalPath": "/database/overlays/crumble"
       },
+      "d-mark": {
+        "kind": "overlay",
+        "id": "overlay.global.d-mark",
+        "canonicalSlug": "d-mark",
+        "canonicalPath": "/database/overlays/d-mark"
+      },
       "death-resistance": {
         "kind": "overlay",
         "id": "overlay.global.death-resistance",
@@ -11854,6 +12016,12 @@
         "canonicalSlug": "exhaust",
         "canonicalPath": "/database/overlays/exhaust"
       },
+      "faded-bones": {
+        "kind": "overlay",
+        "id": "overlay.global.faded-bones",
+        "canonicalSlug": "faded-bones",
+        "canonicalPath": "/database/overlays/faded-bones"
+      },
       "fainted": {
         "kind": "overlay",
         "id": "overlay.global.fainted",
@@ -11920,6 +12088,12 @@
         "canonicalSlug": "fullness",
         "canonicalPath": "/database/overlays/fullness"
       },
+      "gaze": {
+        "kind": "overlay",
+        "id": "overlay.global.gaze",
+        "canonicalSlug": "gaze",
+        "canonicalPath": "/database/overlays/gaze"
+      },
       "gnosis-rouse": {
         "kind": "overlay",
         "id": "overlay.global.gnosis-rouse",
@@ -11980,6 +12154,12 @@
         "canonicalSlug": "happiness",
         "canonicalPath": "/database/awakeners/horla/overlays/happiness"
       },
+      "horla/horlas-psalms": {
+        "kind": "overlay",
+        "id": "overlay.horla.psalms",
+        "canonicalSlug": "horlas-psalms",
+        "canonicalPath": "/database/awakeners/horla/overlays/horlas-psalms"
+      },
       "horla/metaphor": {
         "kind": "overlay",
         "id": "overlay.horla.metaphor",
@@ -11992,11 +12172,23 @@
         "canonicalSlug": "poetry-page",
         "canonicalPath": "/database/awakeners/horla/overlays/poetry-page"
       },
+      "horlas-ink": {
+        "kind": "overlay",
+        "id": "overlay.global.horla-ink",
+        "canonicalSlug": "horlas-ink",
+        "canonicalPath": "/database/overlays/horlas-ink"
+      },
       "hunt": {
         "kind": "overlay",
         "id": "overlay.global.gauntward-hunt",
         "canonicalSlug": "hunt",
         "canonicalPath": "/database/overlays/hunt"
+      },
+      "icefields": {
+        "kind": "overlay",
+        "id": "overlay.global.icefields",
+        "canonicalSlug": "icefields",
+        "canonicalPath": "/database/overlays/icefields"
       },
       "infinite-devour": {
         "kind": "overlay",
@@ -12117,6 +12309,12 @@
         "id": "overlay.ogier-oathbound.undertow",
         "canonicalSlug": "undertow",
         "canonicalPath": "/database/awakeners/ogier-oathbound/overlays/undertow"
+      },
+      "orison": {
+        "kind": "overlay",
+        "id": "overlay.global.orison",
+        "canonicalSlug": "orison",
+        "canonicalPath": "/database/overlays/orison"
       },
       "over-exalt": {
         "kind": "overlay",

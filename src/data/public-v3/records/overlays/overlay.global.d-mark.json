@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.d-mark",
+  "name": "D-Mark",
+  "route": {
+    "slug": "d-mark",
+    "canonicalPath": "/database/overlays/d-mark"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "A facility for consuming Black Sigils to enhance team. It typically offers one slot for an {Orison}, one for a Silver Relic, and one for a Golden Relic. If no desired items are available, click Refresh, and D-Marks will generate new options.",
+  "descriptionArgs": {}
+}

@@ -72,7 +72,7 @@
       "variantType": "BLESSED",
       "tier": "Blessed",
       "category": "FADED_LEGACY",
-      "descriptionTemplate": "Relic Capacity +[Arg1], \"D-Mark\" refreshes +1. After the battle, gain 125 Black Sigil. When picking up, you can choose to delete up to 6 Symptom Cards.",
+      "descriptionTemplate": "Relic Capacity +[Arg1], {D-Mark} refreshes +1. After the battle, gain 125 Black Sigil. When picking up, you can choose to delete up to 6 Symptom Cards.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

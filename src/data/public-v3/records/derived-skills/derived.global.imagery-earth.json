@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.imagery-earth",
+  "name": "Imagery: Earth",
+  "route": {
+    "slug": "imagery-earth",
+    "canonicalPath": "/database/derived-skills/imagery-earth"
+  },
+  "derivedFromId": "derived.global.horlas-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Gain [Arg1] Shield.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "computed",
+      "formulaKey": "scaled",
+      "baseFormula": "accountStageGrowth",
+      "multiplier": 0.1,
+      "inputs": ["accountLevel"]
+    }
+  },
+  "cardKeywords": [],
+  "cost": "0"
+}

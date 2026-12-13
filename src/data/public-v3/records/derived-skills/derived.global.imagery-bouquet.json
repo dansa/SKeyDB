@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.imagery-bouquet",
+  "name": "Imagery: Bouquet",
+  "route": {
+    "slug": "imagery-bouquet",
+    "canonicalPath": "/database/derived-skills/imagery-bouquet"
+  },
+  "derivedFromId": "derived.global.horlas-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Inflict {overlay:overlay.global.weakness|Weakness} on all enemies for [Arg1] {plural:[Arg1]|turn|turns}.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "2"
+    }
+  },
+  "cardKeywords": [],
+  "cost": "0"
+}

@@ -43,7 +43,7 @@
       "ownerAwakenerId": "awakener-0024",
       "ownerAwakenerName": "Horla",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. Horla obtains [Energy:Arg2] Aliemus. Inflict 1 stack of {Weakness} on all enemies. Considered as a \"Defense\". {Leap}: Switch to the {Grief} {Emotion} state. For each stack of {Grief} {Metaphor} consumed, restore [Heal:Arg3] HP."
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. Horla obtains [Energy:Arg2] Aliemus. Inflict 1 stack of {overlay:overlay.global.weakness|Weakness} on all enemies. Considered as a \"Defense\". {Leap}: Switch to the {Grief} {Emotion} state. For each stack of {Grief} {Metaphor} consumed, restore [Heal:Arg3] HP."
       }
     },
     {
@@ -55,7 +55,7 @@
       "ownerAwakenerId": "awakener-0024",
       "ownerAwakenerName": "Horla",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. Horla obtains [Energy:Arg2] Aliemus. Inflict 1 stack of {Weakness} on all enemies. Considered as a \"Defense\". {Leap}: Switch to the {Grief} {Emotion} state. For each stack of {Grief} {Metaphor} consumed, restore [Heal:Arg3] HP.",
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. Horla obtains [Energy:Arg2] Aliemus. Inflict 1 stack of {overlay:overlay.global.weakness|Weakness} on all enemies. Considered as a \"Defense\". {Leap}: Switch to the {Grief} {Emotion} state. For each stack of {Grief} {Metaphor} consumed, restore [Heal:Arg3] HP.",
         "cardKeywords": [
           {
             "id": "mechanic.retain"
@@ -72,7 +72,7 @@
       "ownerAwakenerId": "awakener-0024",
       "ownerAwakenerName": "Horla",
       "patch": {
-        "descriptionTemplate": "Gain [Block:Arg1] Shield. Horla obtains [Energy:Arg2] Aliemus. Inflict 1 stack of {Weakness} on all enemies. Considered as a \"Defense\". {Leap}: Switch to the {Grief} {Emotion} state. For each stack of {Grief} {Metaphor} consumed, restore [Heal:Arg3] HP.",
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. Horla obtains [Energy:Arg2] Aliemus. Inflict 1 stack of {overlay:overlay.global.weakness|Weakness} on all enemies. Considered as a \"Defense\". {Leap}: Switch to the {Grief} {Emotion} state. For each stack of {Grief} {Metaphor} consumed, restore [Heal:Arg3] HP.",
         "cardKeywords": [
           {
             "id": "mechanic.retain"

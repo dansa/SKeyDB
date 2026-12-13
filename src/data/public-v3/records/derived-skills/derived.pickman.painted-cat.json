@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.pickman.painted-cat",
+  "name": "Painted \"Cat\"",
+  "route": {
+    "slug": "painted-cat",
+    "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-cat"
+  },
+  "ownerAwakenerId": "awakener-0040",
+  "derivedFromId": "derived.pickman.pickmans-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Inflict [Arg1] {plural:[Arg1]|turn|turns} of {overlay:overlay.global.vulnerable|Vulnerable} on all enemies.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "2"
+    }
+  },
+  "cardKeywords": [
+    {
+      "id": "mechanic.exhaust"
+    }
+  ],
+  "cost": "0",
+  "ownerAwakenerName": "Pickman"
+}

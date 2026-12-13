@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.horla.psalms",
+  "name": "Horla's Psalms",
+  "route": {
+    "slug": "horlas-psalms",
+    "canonicalPath": "/database/awakeners/horla/overlays/horlas-psalms"
+  },
+  "overlayType": "mechanic",
+  "ownerAwakenerId": "awakener-0024",
+  "aliases": [],
+  "descriptionTemplate": "Horla’s Strike ({skill:skill.horla.snarl-psalm|Snarl Psalm}), Defense ({skill:skill.horla.elegy-psalm|Elegy Psalm}) and two Skills ({skill:skill.horla.carol-psalm|Carol Psalm} and {skill:skill.horla.dirge-psalm|Dirge Psalm}) count as Psalms.",
+  "descriptionArgs": {},
+  "ownerAwakenerName": "Horla"
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.icefields",
+  "name": "Icefields",
+  "route": {
+    "slug": "icefields",
+    "canonicalPath": "/database/overlays/icefields"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "Both variants of {Crystal Globe} enable the terrain bonus for Caraboo’s {skill:skill.caraboo.snowy-hex|Snowy Hex} when she has Soulforge Aptitude. Only the Hyperborea variant applies {Stagnation} and {overlay:overlay.global.freeze|Freeze}.",
+  "descriptionArgs": {}
+}

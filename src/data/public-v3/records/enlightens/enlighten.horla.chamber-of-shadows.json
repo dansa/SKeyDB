@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0024",
   "slot": "E2",
-  "descriptionTemplate": "Horla's Psalms gain {Retain}.",
+  "descriptionTemplate": "{Horla's Psalms} gain {Retain}.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Horla"
 }

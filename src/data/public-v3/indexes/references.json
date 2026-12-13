@@ -223,12 +223,6 @@
         "id": "derived.global.adv-insight"
       }
     ],
-    "advanced orisons": [
-      {
-        "kind": "overlay",
-        "id": "overlay.pickman.painted-orisons"
-      }
-    ],
     "adventurers pack": [
       {
         "kind": "wheel",
@@ -2233,6 +2227,12 @@
         "id": "relic-0138"
       }
     ],
+    "d mark": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.d-mark"
+      }
+    ],
     "daffodil": [
       {
         "kind": "awakener",
@@ -3691,6 +3691,12 @@
         "id": "skill.aigis.eye-of-eternity"
       }
     ],
+    "faded bones": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.faded-bones"
+      }
+    ],
     "faded photo": [
       {
         "kind": "relic",
@@ -4303,6 +4309,12 @@
         "id": "skill.pontos.gauntwards-call"
       }
     ],
+    "gaze": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.gaze"
+      }
+    ],
     "general dps": [
       {
         "kind": "awakenerBuild",
@@ -4771,6 +4783,12 @@
         "id": "derived.global.history-fragment"
       }
     ],
+    "history fragment memories": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.history-fragment-memories"
+      }
+    ],
     "history of changes": [
       {
         "kind": "relic",
@@ -4861,10 +4879,28 @@
         "id": "awakener-build-0024"
       }
     ],
+    "horlas imagery": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.horlas-imagery"
+      }
+    ],
+    "horlas ink": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.horla-ink"
+      }
+    ],
     "horlas pen and ink": [
       {
         "kind": "relic",
         "id": "relic-0354"
+      }
+    ],
+    "horlas psalms": [
+      {
+        "kind": "overlay",
+        "id": "overlay.horla.psalms"
       }
     ],
     "host ladys privilege": [
@@ -5011,6 +5047,12 @@
         "id": "enlighten.24.hysteria"
       }
     ],
+    "icefields": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.icefields"
+      }
+    ],
     "ichigo ichie": [
       {
         "kind": "derivedSkill",
@@ -5033,6 +5075,90 @@
       {
         "kind": "derivedSkill",
         "id": "derived.global.finale-research-illusions-end"
+      }
+    ],
+    "imagery bouquet": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-bouquet"
+      }
+    ],
+    "imagery butterfly": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-butterfly"
+      }
+    ],
+    "imagery cat": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-cat"
+      }
+    ],
+    "imagery cloud": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-cloud"
+      }
+    ],
+    "imagery earth": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-earth"
+      }
+    ],
+    "imagery forest": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-forest"
+      }
+    ],
+    "imagery moon": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-moon"
+      }
+    ],
+    "imagery snow": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-snow"
+      }
+    ],
+    "imagery spring": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-spring"
+      }
+    ],
+    "imagery spring water": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-spring-water"
+      }
+    ],
+    "imagery stars": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-stars"
+      }
+    ],
+    "imagery sun": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-sun"
+      }
+    ],
+    "imagery verse": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-verse"
+      }
+    ],
+    "imagery wind": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.imagery-wind"
       }
     ],
     "imaginary cathuria": [
@@ -6745,10 +6871,16 @@
         "id": "talent.salvador.origin-of-all-life"
       }
     ],
+    "orison": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.orison"
+      }
+    ],
     "orisons": [
       {
         "kind": "overlay",
-        "id": "overlay.pickman.painted-orisons"
+        "id": "overlay.global.orison"
       }
     ],
     "other tongue": [
@@ -6853,6 +6985,30 @@
         "id": "relic-0079"
       }
     ],
+    "painted bouquet": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-bouquet"
+      }
+    ],
+    "painted butterfly": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-butterfly"
+      }
+    ],
+    "painted cat": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-cat"
+      }
+    ],
+    "painted cloud": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-cloud"
+      }
+    ],
     "painted filigree agate": [
       {
         "kind": "relic",
@@ -6917,6 +7073,30 @@
       {
         "kind": "overlay",
         "id": "overlay.pickman.painted-relics"
+      }
+    ],
+    "painted spring": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-spring"
+      }
+    ],
+    "painted stars": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-stars"
+      }
+    ],
+    "painted sun": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-sun"
+      }
+    ],
+    "painted verse": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.painted-verse"
       }
     ],
     "painters eye": [
@@ -7103,6 +7283,12 @@
       {
         "kind": "awakenerBuild",
         "id": "awakener-build-0040"
+      }
+    ],
+    "pickmans imagery": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.pickman.pickmans-imagery"
       }
     ],
     "pierce": [
@@ -8171,6 +8357,12 @@
       {
         "kind": "awakenerBuild",
         "id": "awakener-build-0043"
+      }
+    ],
+    "rykers lucky dice": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.rykers-lucky-dice"
       }
     ],
     "sacrament": [
