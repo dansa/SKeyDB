@@ -1411,6 +1411,12 @@
         "id": "awakener-build-0008"
       }
     ],
+    "cat persona": [
+      {
+        "kind": "overlay",
+        "id": "overlay.24.cat-persona"
+      }
+    ],
     "catalysis": [
       {
         "kind": "orison",
@@ -2069,6 +2075,12 @@
       {
         "kind": "enlighten",
         "id": "enlighten.agrippa.covenant-of-no-return"
+      }
+    ],
+    "cradle": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.cradle"
       }
     ],
     "cradle of love": [
@@ -3401,6 +3413,12 @@
       {
         "kind": "wheel",
         "id": "wheel-0064"
+      }
+    ],
+    "emergency gnosis": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.emergency-gnosis"
       }
     ],
     "emissarys verdict": [
@@ -5381,6 +5399,12 @@
       {
         "kind": "awakener",
         "id": "awakener-0025"
+      }
+    ],
+    "jester persona": [
+      {
+        "kind": "overlay",
+        "id": "overlay.24.jester-persona"
       }
     ],
     "joyous record": [
@@ -8533,6 +8557,12 @@
         "id": "covenant-0003"
       }
     ],
+    "scholar persona": [
+      {
+        "kind": "overlay",
+        "id": "overlay.24.scholar-persona"
+      }
+    ],
     "school day": [
       {
         "kind": "wheel",
@@ -8839,6 +8869,12 @@
         "id": "relic-0269"
       }
     ],
+    "silver cod persona": [
+      {
+        "kind": "overlay",
+        "id": "overlay.24.silver-cod-persona"
+      }
+    ],
     "silver cods determination": [
       {
         "kind": "wheel",
@@ -9077,6 +9113,12 @@
       {
         "kind": "skill",
         "id": "skill.horla.snarl-psalm"
+      }
+    ],
+    "snow stacks": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.snow-stacks"
       }
     ],
     "snowy hex": [
@@ -9587,6 +9629,12 @@
       {
         "kind": "derivedSkill",
         "id": "derived.hameln.symphony-of-harmony"
+      }
+    ],
+    "symptom card type": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.symptom-card-type"
       }
     ],
     "symptom claustrophobia": [
@@ -10439,6 +10487,12 @@
       {
         "kind": "wheel",
         "id": "wheel-0173"
+      }
+    ],
+    "undying reign": [
+      {
+        "kind": "overlay",
+        "id": "overlay.global.undying-reign"
       }
     ],
     "undying sun": [

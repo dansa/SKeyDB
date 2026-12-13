@@ -19,7 +19,7 @@
   "ownerAwakenerId": "awakener-0005",
   "ownerAwakenerName": "Aurita",
   "lineupToken": "9",
-  "descriptionTemplate": "{Team Unique}: After playing a card, the wielder gains 1 Aliemus. At turn start, gain {STR} equal to [StateArg1]% of the wielder's ATK. In the {Aequor Realm}, also gain the same amount of {Tentacle DMG}.",
+  "descriptionTemplate": "{Team Unique}: Each time the wielder plays a card, they gain 1 Aliemus. At turn start, gain {STR} equal to [StateArg1]% of the wielder's ATK. In the {Aequor Realm}, also gain the same amount of {Tentacle DMG}.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

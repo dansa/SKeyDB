@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.emergency-gnosis",
+  "name": "Emergency Gnosis",
+  "route": {
+    "slug": "emergency-gnosis",
+    "canonicalPath": "/database/overlays/emergency-gnosis"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "When HP reaches 0, use this to fully restore your team. You recover 1 use per day, up to 5.",
+  "descriptionArgs": {}
+}

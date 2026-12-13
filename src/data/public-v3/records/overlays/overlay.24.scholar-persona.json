@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.24.scholar-persona",
+  "name": "Scholar Persona",
+  "route": {
+    "slug": "scholar-persona",
+    "canonicalPath": "/database/awakeners/24/overlays/scholar-persona"
+  },
+  "overlayType": "mechanic",
+  "ownerAwakenerId": "awakener-0001",
+  "aliases": [],
+  "descriptionTemplate": "The wielder starts the exploration in this persona and gains [StateArg1] Aliemus at turn end. Their Exalt switches them to {Jester Persona}.",
+  "descriptionArgs": {
+    "StateArg1": {
+      "kind": "scaling",
+      "values": ["11", "14", "17", "20"],
+      "scalingContext": "wheelRefinement"
+    }
+  },
+  "ownerAwakenerName": "24"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.cradle",
+  "name": "Cradle",
+  "route": {
+    "slug": "cradle",
+    "canonicalPath": "/database/overlays/cradle"
+  },
+  "assets": {
+    "icon": "asset-overlay.global.cradle-icon"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "iconId": "IconS_Buff_020",
+  "descriptionTemplate": "Shield gained and HP Recovered by all Awakeners +[StateArg1]%. Remove 1 stack at the end of each turn.",
+  "descriptionArgs": {
+    "StateArg1": {
+      "kind": "scaling",
+      "values": ["15", "20", "25", "30"],
+      "scalingContext": "wheelRefinement",
+      "suffix": "%"
+    }
+  }
+}

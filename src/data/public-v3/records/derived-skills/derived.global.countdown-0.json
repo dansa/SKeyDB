@@ -13,14 +13,18 @@
   "descriptionTemplate": "Draw 3 cards, gain 3 Arithmetica, and have a [Arg1]% chance to put {5: Countdown} into the Discard Pile.",
   "descriptionArgs": {
     "Arg1": {
-      "kind": "fixed",
-      "value": "X",
-      "displayFormula": "runtime value"
+      "kind": "scaling",
+      "values": ["40", "60", "80", "100"],
+      "scalingContext": "wheelRefinement",
+      "suffix": "%"
     }
   },
   "cardKeywords": [
     {
       "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.destroy"
     }
   ],
   "cost": "0"

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.symptom-card-type",
+  "name": "Symptom Card Type",
+  "route": {
+    "slug": "symptom-card-type",
+    "canonicalPath": "/database/overlays/symptom-card-type"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "These cards can cost HP when played, weaken your team if held at turn end or add copies to the Discard Pile. {Gaze} permanently adds one of {derived:derived.global.symptoms|these eight Symptoms} to your deck.",
+  "descriptionArgs": {}
+}

@@ -88,10 +88,11 @@ function RichSegmentContent({
             overlayOverride={overlay}
             showTagIcons={showTagIcons}
             onMechanicClick={
-              onSkillClick &&
-              ((_overlay, event) => {
-                onSkillClick(segment.name, event, 'overlay', segment.referenceId)
-              })
+              onMechanicClick ??
+              (onSkillClick &&
+                ((_overlay, event) => {
+                  onSkillClick(segment.name, event, 'overlay', segment.referenceId)
+                }))
             }
           />
         )

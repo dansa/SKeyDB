@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.snow-stacks",
+  "name": "Snow Stacks",
+  "route": {
+    "slug": "snow-stacks",
+    "canonicalPath": "/database/overlays/snow-stacks"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "The wielder starts battle with 25 stacks. Each card they play removes 1 stack and grants 2 Aliemus. When the last stack is removed, the wielder gains [StateArg1]% Crit. Rate for the rest of the battle.",
+  "descriptionArgs": {
+    "StateArg1": {
+      "kind": "scaling",
+      "values": ["11", "14", "17", "20"],
+      "scalingContext": "wheelRefinement",
+      "suffix": "%"
+    }
+  }
+}

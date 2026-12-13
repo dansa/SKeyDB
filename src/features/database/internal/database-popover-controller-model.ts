@@ -151,7 +151,7 @@ export function buildOverlayEntry({
   rankContext?: DatabasePopoverDescriptionRankContext
   selectedEnlightenSlot: AwakenerEnlightenRecord['slot'] | null
 }): TrailEntry {
-  const info = resolveReferenceByName(referenceLayerOverride ?? referenceLayer, overlay.displayName)
+  const info = resolveOverlayReference(referenceLayerOverride ?? referenceLayer, overlay)
   if (!info) {
     return buildOverlayFallbackEntry(overlay, referenceLayerOverride, rankContext)
   }

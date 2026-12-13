@@ -22,7 +22,15 @@
         "enlighten.24.pavlovian-conditioning-study",
         "enlighten.24.restraint-bonds"
       ],
-      "ownedOverlays": ["overlay.24.depressed-persona", "overlay.24.manic-persona", "overlay.24.realm-and-persona"],
+      "ownedOverlays": [
+        "overlay.24.depressed-persona",
+        "overlay.24.manic-persona",
+        "overlay.24.realm-and-persona",
+        "overlay.24.cat-persona",
+        "overlay.24.jester-persona",
+        "overlay.24.scholar-persona",
+        "overlay.24.silver-cod-persona"
+      ],
       "awakenerBuilds": ["awakener-build-0001"]
     },
     "awakener-0002": {
@@ -2400,9 +2408,13 @@
     "orison-0022": {},
     "orison-0023": {},
     "orison-0024": {},
+    "overlay.24.cat-persona": {},
     "overlay.24.depressed-persona": {},
+    "overlay.24.jester-persona": {},
     "overlay.24.manic-persona": {},
     "overlay.24.realm-and-persona": {},
+    "overlay.24.scholar-persona": {},
+    "overlay.24.silver-cod-persona": {},
     "overlay.aigis.petrify": {},
     "overlay.arachne.final-verdict": {},
     "overlay.arachne.singularity-warp": {},
@@ -2443,6 +2455,7 @@
     "overlay.global.clear-memory": {},
     "overlay.global.corrosion": {},
     "overlay.global.counter": {},
+    "overlay.global.cradle": {},
     "overlay.global.crimson-frenzy": {},
     "overlay.global.crimson-furnace": {},
     "overlay.global.d-mark": {},
@@ -2463,6 +2476,7 @@
     "overlay.global.echo": {},
     "overlay.global.embryo-fusion": {},
     "overlay.global.embryo-fusion-double": {},
+    "overlay.global.emergency-gnosis": {},
     "overlay.global.enhance": {},
     "overlay.global.exhaust": {},
     "overlay.global.faded-bones": {},
@@ -2525,6 +2539,7 @@
     "overlay.global.singularity-beacon": {},
     "overlay.global.singularity-prism": {},
     "overlay.global.singularity-ultra": {},
+    "overlay.global.snow-stacks": {},
     "overlay.global.sprint": {},
     "overlay.global.stagnation": {},
     "overlay.global.steal": {},
@@ -2533,6 +2548,7 @@
     "overlay.global.strength": {},
     "overlay.global.stun": {},
     "overlay.global.surging-tides": {},
+    "overlay.global.symptom-card-type": {},
     "overlay.global.team-unique": {},
     "overlay.global.temporary-counter": {},
     "overlay.global.temporary-enhance": {},
@@ -2546,6 +2562,7 @@
     "overlay.global.ultra-mastery": {},
     "overlay.global.ultra-round": {},
     "overlay.global.ultra-space": {},
+    "overlay.global.undying-reign": {},
     "overlay.global.unyielding-heart": {},
     "overlay.global.usable-x-times": {},
     "overlay.global.vision": {},
@@ -5647,13 +5664,25 @@
     "orison-0022": {},
     "orison-0023": {},
     "orison-0024": {},
+    "overlay.24.cat-persona": {
+      "ownerAwakenerId": "awakener-0001"
+    },
     "overlay.24.depressed-persona": {
+      "ownerAwakenerId": "awakener-0001"
+    },
+    "overlay.24.jester-persona": {
       "ownerAwakenerId": "awakener-0001"
     },
     "overlay.24.manic-persona": {
       "ownerAwakenerId": "awakener-0001"
     },
     "overlay.24.realm-and-persona": {
+      "ownerAwakenerId": "awakener-0001"
+    },
+    "overlay.24.scholar-persona": {
+      "ownerAwakenerId": "awakener-0001"
+    },
+    "overlay.24.silver-cod-persona": {
       "ownerAwakenerId": "awakener-0001"
     },
     "overlay.aigis.petrify": {
@@ -5730,6 +5759,7 @@
     "overlay.global.clear-memory": {},
     "overlay.global.corrosion": {},
     "overlay.global.counter": {},
+    "overlay.global.cradle": {},
     "overlay.global.crimson-frenzy": {},
     "overlay.global.crimson-furnace": {},
     "overlay.global.d-mark": {},
@@ -5750,6 +5780,7 @@
     "overlay.global.echo": {},
     "overlay.global.embryo-fusion": {},
     "overlay.global.embryo-fusion-double": {},
+    "overlay.global.emergency-gnosis": {},
     "overlay.global.enhance": {},
     "overlay.global.exhaust": {},
     "overlay.global.faded-bones": {},
@@ -5812,6 +5843,7 @@
     "overlay.global.singularity-beacon": {},
     "overlay.global.singularity-prism": {},
     "overlay.global.singularity-ultra": {},
+    "overlay.global.snow-stacks": {},
     "overlay.global.sprint": {},
     "overlay.global.stagnation": {},
     "overlay.global.steal": {},
@@ -5820,6 +5852,7 @@
     "overlay.global.strength": {},
     "overlay.global.stun": {},
     "overlay.global.surging-tides": {},
+    "overlay.global.symptom-card-type": {},
     "overlay.global.team-unique": {},
     "overlay.global.temporary-counter": {},
     "overlay.global.temporary-enhance": {},
@@ -5833,6 +5866,7 @@
     "overlay.global.ultra-mastery": {},
     "overlay.global.ultra-round": {},
     "overlay.global.ultra-space": {},
+    "overlay.global.undying-reign": {},
     "overlay.global.unyielding-heart": {},
     "overlay.global.usable-x-times": {},
     "overlay.global.vision": {},

@@ -87,7 +87,7 @@
       "idPrefix": "overlay",
       "capabilities": ["catalog", "detailRecord", "snapshot"],
       "searchable": false,
-      "recordCount": 205
+      "recordCount": 214
     },
     {
       "scope": "awakener-builds",
@@ -185,7 +185,7 @@
       "idPrefix": "overlay",
       "capabilities": ["catalog", "detailRecord", "snapshot"],
       "searchable": false,
-      "recordCount": 205
+      "recordCount": 214
     },
     "awakener-builds": {
       "scope": "awakener-builds",

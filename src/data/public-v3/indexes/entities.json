@@ -8880,6 +8880,18 @@
       },
       "orisonType": "SPECIAL"
     },
+    "overlay.24.cat-persona": {
+      "kind": "overlay",
+      "id": "overlay.24.cat-persona",
+      "name": "Cat Persona",
+      "route": {
+        "slug": "cat-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/cat-persona"
+      },
+      "ownerAwakenerId": "awakener-0001",
+      "ownerAwakenerName": "24",
+      "overlayType": "mechanic"
+    },
     "overlay.24.depressed-persona": {
       "kind": "overlay",
       "id": "overlay.24.depressed-persona",
@@ -8887,6 +8899,18 @@
       "route": {
         "slug": "depressed-persona",
         "canonicalPath": "/database/awakeners/24/overlays/depressed-persona"
+      },
+      "ownerAwakenerId": "awakener-0001",
+      "ownerAwakenerName": "24",
+      "overlayType": "mechanic"
+    },
+    "overlay.24.jester-persona": {
+      "kind": "overlay",
+      "id": "overlay.24.jester-persona",
+      "name": "Jester Persona",
+      "route": {
+        "slug": "jester-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/jester-persona"
       },
       "ownerAwakenerId": "awakener-0001",
       "ownerAwakenerName": "24",
@@ -8915,6 +8939,30 @@
       "ownerAwakenerId": "awakener-0001",
       "ownerAwakenerName": "24",
       "overlayType": "tag"
+    },
+    "overlay.24.scholar-persona": {
+      "kind": "overlay",
+      "id": "overlay.24.scholar-persona",
+      "name": "Scholar Persona",
+      "route": {
+        "slug": "scholar-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/scholar-persona"
+      },
+      "ownerAwakenerId": "awakener-0001",
+      "ownerAwakenerName": "24",
+      "overlayType": "mechanic"
+    },
+    "overlay.24.silver-cod-persona": {
+      "kind": "overlay",
+      "id": "overlay.24.silver-cod-persona",
+      "name": "Silver Cod Persona",
+      "route": {
+        "slug": "silver-cod-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/silver-cod-persona"
+      },
+      "ownerAwakenerId": "awakener-0001",
+      "ownerAwakenerName": "24",
+      "overlayType": "mechanic"
     },
     "overlay.aigis.petrify": {
       "kind": "overlay",
@@ -9422,6 +9470,19 @@
       },
       "overlayType": "mechanic"
     },
+    "overlay.global.cradle": {
+      "kind": "overlay",
+      "id": "overlay.global.cradle",
+      "name": "Cradle",
+      "route": {
+        "slug": "cradle",
+        "canonicalPath": "/database/overlays/cradle"
+      },
+      "assets": {
+        "icon": "asset-overlay.global.cradle-icon"
+      },
+      "overlayType": "mechanic"
+    },
     "overlay.global.crimson-frenzy": {
       "kind": "overlay",
       "id": "overlay.global.crimson-frenzy",
@@ -9631,6 +9692,16 @@
       "route": {
         "slug": "embryo-fusion-double",
         "canonicalPath": "/database/overlays/embryo-fusion-double"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.emergency-gnosis": {
+      "kind": "overlay",
+      "id": "overlay.global.emergency-gnosis",
+      "name": "Emergency Gnosis",
+      "route": {
+        "slug": "emergency-gnosis",
+        "canonicalPath": "/database/overlays/emergency-gnosis"
       },
       "overlayType": "mechanic"
     },
@@ -10284,6 +10355,16 @@
       },
       "overlayType": "realm"
     },
+    "overlay.global.snow-stacks": {
+      "kind": "overlay",
+      "id": "overlay.global.snow-stacks",
+      "name": "Snow Stacks",
+      "route": {
+        "slug": "snow-stacks",
+        "canonicalPath": "/database/overlays/snow-stacks"
+      },
+      "overlayType": "mechanic"
+    },
     "overlay.global.sprint": {
       "kind": "overlay",
       "id": "overlay.global.sprint",
@@ -10376,6 +10457,16 @@
       "route": {
         "slug": "surging-tides",
         "canonicalPath": "/database/overlays/surging-tides"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.symptom-card-type": {
+      "kind": "overlay",
+      "id": "overlay.global.symptom-card-type",
+      "name": "Symptom Card Type",
+      "route": {
+        "slug": "symptom-card-type",
+        "canonicalPath": "/database/overlays/symptom-card-type"
       },
       "overlayType": "mechanic"
     },
@@ -10515,6 +10606,16 @@
       "route": {
         "slug": "ultra-space",
         "canonicalPath": "/database/overlays/ultra-space"
+      },
+      "overlayType": "mechanic"
+    },
+    "overlay.global.undying-reign": {
+      "kind": "overlay",
+      "id": "overlay.global.undying-reign",
+      "name": "Undying Reign",
+      "route": {
+        "slug": "undying-reign",
+        "canonicalPath": "/database/overlays/undying-reign"
       },
       "overlayType": "mechanic"
     },
@@ -28773,9 +28874,13 @@
       "orison-0024"
     ],
     "overlays": [
+      "overlay.24.cat-persona",
       "overlay.24.depressed-persona",
+      "overlay.24.jester-persona",
       "overlay.24.manic-persona",
       "overlay.24.realm-and-persona",
+      "overlay.24.scholar-persona",
+      "overlay.24.silver-cod-persona",
       "overlay.aigis.petrify",
       "overlay.arachne.final-verdict",
       "overlay.arachne.singularity-warp",
@@ -28816,6 +28921,7 @@
       "overlay.global.clear-memory",
       "overlay.global.corrosion",
       "overlay.global.counter",
+      "overlay.global.cradle",
       "overlay.global.crimson-frenzy",
       "overlay.global.crimson-furnace",
       "overlay.global.d-mark",
@@ -28836,6 +28942,7 @@
       "overlay.global.echo",
       "overlay.global.embryo-fusion",
       "overlay.global.embryo-fusion-double",
+      "overlay.global.emergency-gnosis",
       "overlay.global.enhance",
       "overlay.global.exhaust",
       "overlay.global.faded-bones",
@@ -28898,6 +29005,7 @@
       "overlay.global.singularity-beacon",
       "overlay.global.singularity-prism",
       "overlay.global.singularity-ultra",
+      "overlay.global.snow-stacks",
       "overlay.global.sprint",
       "overlay.global.stagnation",
       "overlay.global.steal",
@@ -28906,6 +29014,7 @@
       "overlay.global.strength",
       "overlay.global.stun",
       "overlay.global.surging-tides",
+      "overlay.global.symptom-card-type",
       "overlay.global.team-unique",
       "overlay.global.temporary-counter",
       "overlay.global.temporary-enhance",
@@ -28919,6 +29028,7 @@
       "overlay.global.ultra-mastery",
       "overlay.global.ultra-round",
       "overlay.global.ultra-space",
+      "overlay.global.undying-reign",
       "overlay.global.unyielding-heart",
       "overlay.global.usable-x-times",
       "overlay.global.vision",

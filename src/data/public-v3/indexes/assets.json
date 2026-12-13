@@ -13014,6 +13014,18 @@
           "src/assets/relics/portraits/Icon_Creation_129.png"
         ]
       }
+    },
+    "asset-overlay.global.cradle-icon": {
+      "id": "asset-overlay.global.cradle-icon",
+      "slot": "icon",
+      "kind": "overlay",
+      "ownerId": "overlay.global.cradle",
+      "assetId": "IconS_Buff_020",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/IconS_Buff_020.webp",
+        "candidates": ["src/assets/icons/IconS_Buff_020.webp", "src/assets/icons/IconS_Buff_020.png"]
+      }
     }
   },
   "entities": {
@@ -15363,6 +15375,9 @@
     },
     "relic-0354": {
       "icon": "asset-relic-0354-icon"
+    },
+    "overlay.global.cradle": {
+      "icon": "asset-overlay.global.cradle-icon"
     }
   }
 }

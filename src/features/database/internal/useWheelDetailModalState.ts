@@ -63,6 +63,7 @@ export function useWheelDetailModalState({
     [descriptionRank, formulaContext, fullData],
   )
   const popoverController = useDatabasePopoverController({
+    currentDescriptionRankContext: {descriptionRank, descriptionMaxRank: 4},
     formulaContext,
     referenceLayer,
     showTagIcons: preferences.shared.showTagIcons,

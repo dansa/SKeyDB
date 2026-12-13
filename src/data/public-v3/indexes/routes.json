@@ -12843,6 +12843,60 @@
         "id": "overlay.xu.spellbound",
         "canonicalSlug": "spellbound",
         "canonicalPath": "/database/awakeners/xu/overlays/spellbound"
+      },
+      "24/cat-persona": {
+        "kind": "overlay",
+        "id": "overlay.24.cat-persona",
+        "canonicalSlug": "cat-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/cat-persona"
+      },
+      "24/jester-persona": {
+        "kind": "overlay",
+        "id": "overlay.24.jester-persona",
+        "canonicalSlug": "jester-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/jester-persona"
+      },
+      "24/scholar-persona": {
+        "kind": "overlay",
+        "id": "overlay.24.scholar-persona",
+        "canonicalSlug": "scholar-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/scholar-persona"
+      },
+      "24/silver-cod-persona": {
+        "kind": "overlay",
+        "id": "overlay.24.silver-cod-persona",
+        "canonicalSlug": "silver-cod-persona",
+        "canonicalPath": "/database/awakeners/24/overlays/silver-cod-persona"
+      },
+      "cradle": {
+        "kind": "overlay",
+        "id": "overlay.global.cradle",
+        "canonicalSlug": "cradle",
+        "canonicalPath": "/database/overlays/cradle"
+      },
+      "emergency-gnosis": {
+        "kind": "overlay",
+        "id": "overlay.global.emergency-gnosis",
+        "canonicalSlug": "emergency-gnosis",
+        "canonicalPath": "/database/overlays/emergency-gnosis"
+      },
+      "snow-stacks": {
+        "kind": "overlay",
+        "id": "overlay.global.snow-stacks",
+        "canonicalSlug": "snow-stacks",
+        "canonicalPath": "/database/overlays/snow-stacks"
+      },
+      "symptom-card-type": {
+        "kind": "overlay",
+        "id": "overlay.global.symptom-card-type",
+        "canonicalSlug": "symptom-card-type",
+        "canonicalPath": "/database/overlays/symptom-card-type"
+      },
+      "undying-reign": {
+        "kind": "overlay",
+        "id": "overlay.global.undying-reign",
+        "canonicalSlug": "undying-reign",
+        "canonicalPath": "/database/overlays/undying-reign"
       }
     },
     "awakener-builds": {
