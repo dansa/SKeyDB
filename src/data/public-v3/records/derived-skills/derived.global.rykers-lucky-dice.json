@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.rykers-lucky-dice",
+  "name": "Ryker's Lucky Dice",
+  "route": {
+    "slug": "rykers-lucky-dice",
+    "canonicalPath": "/database/derived-skills/rykers-lucky-dice"
+  },
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "Roll a die.\n1: Inflict {overlay:overlay.global.weakness|Weakness} on all enemies for 1 turn.\n2: Inflict {overlay:overlay.global.vulnerable|Vulnerable} on all enemies for 1 turn.\n3: Inflict {Bleed} equal to your Max HP on all enemies.\n4: Gain 2 Arithmetica.\n5: Draw 2 cards.\n6+: Gain all of the above effects.",
+  "descriptionArgs": {},
+  "cardKeywords": [
+    {
+      "id": "mechanic.exhaust"
+    }
+  ],
+  "cost": "0"
+}

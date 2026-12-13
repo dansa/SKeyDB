@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.icefields",
+  "name": "Icefields",
+  "route": {
+    "slug": "icefields",
+    "canonicalPath": "/database/overlays/icefields"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "A terrain condition that enables additional effects on certain abilities. {Crystal Globe} establishes this terrain.",
+  "descriptionArgs": {}
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.pickman.painted-bouquet",
+  "name": "Painted \"Bouquet\"",
+  "route": {
+    "slug": "painted-bouquet",
+    "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-bouquet"
+  },
+  "ownerAwakenerId": "awakener-0040",
+  "derivedFromId": "derived.pickman.pickmans-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Inflict {overlay:overlay.global.weakness|Weakness} on all enemies for [Arg1] {plural:[Arg1]|turn|turns}.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "2"
+    }
+  },
+  "cardKeywords": [
+    {
+      "id": "mechanic.exhaust"
+    }
+  ],
+  "cost": "0",
+  "ownerAwakenerName": "Pickman"
+}

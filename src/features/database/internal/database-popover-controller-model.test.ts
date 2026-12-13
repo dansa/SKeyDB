@@ -124,6 +124,13 @@ describe('database popover controller model', () => {
     expect(resolveOverlayReference(layer, TEST_OVERLAY)).toBe(idOverlay)
     expect(
       buildOverlayEntry({
+        overlay: TEST_OVERLAY,
+        referenceLayer: layer,
+        selectedEnlightenSlot: null,
+      }),
+    ).toMatchObject({description: 'Id match text.'})
+    expect(
+      buildOverlayEntry({
         overlay: {...TEST_OVERLAY, displayName: 'Missing', id: 'overlay.missing'},
         referenceLayer: layer,
         selectedEnlightenSlot: null,

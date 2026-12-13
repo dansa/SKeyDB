@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.imagery-butterfly",
+  "name": "Imagery: Butterfly",
+  "route": {
+    "slug": "imagery-butterfly",
+    "canonicalPath": "/database/derived-skills/imagery-butterfly"
+  },
+  "derivedFromId": "derived.global.horlas-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Choose 1 Command Card from the Draw Pile to add to your hand, reducing its Arithmetica Cost by 1.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "0"
+}

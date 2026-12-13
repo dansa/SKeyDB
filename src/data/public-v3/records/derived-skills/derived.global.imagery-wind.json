@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.imagery-wind",
+  "name": "Imagery: Wind",
+  "route": {
+    "slug": "imagery-wind",
+    "canonicalPath": "/database/derived-skills/imagery-wind"
+  },
+  "derivedFromId": "derived.global.horlas-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Deal {Pure DMG} equal to 100% of your Max HP plus 5 times your {overlay:overlay.global.str|STR}.",
+  "descriptionArgs": {},
+  "cardKeywords": [],
+  "cost": "0"
+}

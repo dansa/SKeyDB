@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.gaze",
+  "name": "Gaze",
+  "route": {
+    "slug": "gaze",
+    "canonicalPath": "/database/overlays/gaze"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "A normal monster deals damage and permanently adds 1 random {derived:derived.global.symptoms|Symptom} card to your deck.",
+  "descriptionArgs": {}
+}

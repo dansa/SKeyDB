@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.history-fragment-memories",
+  "name": "History Fragment: Memories",
+  "route": {
+    "slug": "history-fragment-memories",
+    "canonicalPath": "/database/derived-skills/history-fragment-memories"
+  },
+  "nodeKind": "group",
+  "childDerivedSkillIds": [
+    "derived.global.memories-innocent-return-gift",
+    "derived.global.memories-unfinished-wax-sculpture",
+    "derived.global.memories-mutated-heart",
+    "derived.global.memories-honey-mead",
+    "derived.global.memories-envoys-verdict",
+    "derived.global.memories-utopian-veil",
+    "derived.global.memories-seed-of-abundance"
+  ],
+  "descriptionTemplate": "Gather 3 History Fragments to add 1 of these 7 cards to your hand at random.",
+  "descriptionArgs": {},
+  "cardKeywords": []
+}

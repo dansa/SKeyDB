@@ -22,7 +22,15 @@
         "enlighten.24.pavlovian-conditioning-study",
         "enlighten.24.restraint-bonds"
       ],
-      "ownedOverlays": ["overlay.24.depressed-persona", "overlay.24.manic-persona", "overlay.24.realm-and-persona"],
+      "ownedOverlays": [
+        "overlay.24.depressed-persona",
+        "overlay.24.manic-persona",
+        "overlay.24.realm-and-persona",
+        "overlay.24.cat-persona",
+        "overlay.24.jester-persona",
+        "overlay.24.scholar-persona",
+        "overlay.24.silver-cod-persona"
+      ],
       "awakenerBuilds": ["awakener-build-0001"]
     },
     "awakener-0002": {
@@ -648,7 +656,8 @@
         "overlay.horla.grief",
         "overlay.horla.happiness",
         "overlay.horla.metaphor",
-        "overlay.horla.poetry-page"
+        "overlay.horla.poetry-page",
+        "overlay.horla.psalms"
       ],
       "awakenerBuilds": ["awakener-build-0024"]
     },
@@ -1044,7 +1053,18 @@
         "skill.pickman.strike",
         "skill.pickman.truth-in-delusion"
       ],
-      "ownedDerivedSkills": ["derived.pickman.inspiration"],
+      "ownedDerivedSkills": [
+        "derived.pickman.inspiration",
+        "derived.pickman.painted-bouquet",
+        "derived.pickman.painted-butterfly",
+        "derived.pickman.painted-cat",
+        "derived.pickman.painted-cloud",
+        "derived.pickman.painted-spring",
+        "derived.pickman.painted-stars",
+        "derived.pickman.painted-sun",
+        "derived.pickman.painted-verse",
+        "derived.pickman.pickmans-imagery"
+      ],
       "ownedTalents": ["talent.pickman.painters-eye", "talent.pickman.madness-omen", "talent.pickman.soulforge-aptitude", "talent.pickman.gnostic-potential"],
       "ownedEnlightens": [
         "enlighten.pickman.art-is-madness",
@@ -1884,7 +1904,23 @@
     "derived.global.harbored-rest": {},
     "derived.global.hide-beta": {},
     "derived.global.history-fragment": {},
+    "derived.global.history-fragment-memories": {},
+    "derived.global.horlas-imagery": {},
     "derived.global.ichigo-ichie": {},
+    "derived.global.imagery-bouquet": {},
+    "derived.global.imagery-butterfly": {},
+    "derived.global.imagery-cat": {},
+    "derived.global.imagery-cloud": {},
+    "derived.global.imagery-earth": {},
+    "derived.global.imagery-forest": {},
+    "derived.global.imagery-moon": {},
+    "derived.global.imagery-snow": {},
+    "derived.global.imagery-spring": {},
+    "derived.global.imagery-spring-water": {},
+    "derived.global.imagery-stars": {},
+    "derived.global.imagery-sun": {},
+    "derived.global.imagery-verse": {},
+    "derived.global.imagery-wind": {},
     "derived.global.imagos-clinic": {},
     "derived.global.infinite-silver-vault": {},
     "derived.global.insect-taxidermy": {},
@@ -1914,6 +1950,7 @@
     "derived.global.protect-offsprings": {},
     "derived.global.pupation": {},
     "derived.global.radiance-of-humanity": {},
+    "derived.global.rykers-lucky-dice": {},
     "derived.global.sakura-blossoms": {},
     "derived.global.silver-key-dawn": {},
     "derived.global.silver-key-gleam": {},
@@ -1987,6 +2024,15 @@
     "derived.miryam.the-end-of-belief": {},
     "derived.mouchette.dramatic-encounter": {},
     "derived.pickman.inspiration": {},
+    "derived.pickman.painted-bouquet": {},
+    "derived.pickman.painted-butterfly": {},
+    "derived.pickman.painted-cat": {},
+    "derived.pickman.painted-cloud": {},
+    "derived.pickman.painted-spring": {},
+    "derived.pickman.painted-stars": {},
+    "derived.pickman.painted-sun": {},
+    "derived.pickman.painted-verse": {},
+    "derived.pickman.pickmans-imagery": {},
     "derived.pollux.sacred-heart": {},
     "derived.pontos.gaunts": {},
     "derived.pontos.raid-gaunt": {},
@@ -2362,9 +2408,13 @@
     "orison-0022": {},
     "orison-0023": {},
     "orison-0024": {},
+    "overlay.24.cat-persona": {},
     "overlay.24.depressed-persona": {},
+    "overlay.24.jester-persona": {},
     "overlay.24.manic-persona": {},
     "overlay.24.realm-and-persona": {},
+    "overlay.24.scholar-persona": {},
+    "overlay.24.silver-cod-persona": {},
     "overlay.aigis.petrify": {},
     "overlay.arachne.final-verdict": {},
     "overlay.arachne.singularity-warp": {},
@@ -2405,8 +2455,10 @@
     "overlay.global.clear-memory": {},
     "overlay.global.corrosion": {},
     "overlay.global.counter": {},
+    "overlay.global.cradle": {},
     "overlay.global.crimson-frenzy": {},
     "overlay.global.crimson-furnace": {},
+    "overlay.global.d-mark": {},
     "overlay.global.death-resistance": {},
     "overlay.global.delayed-sacrifice": {},
     "overlay.global.destroy": {},
@@ -2424,8 +2476,10 @@
     "overlay.global.echo": {},
     "overlay.global.embryo-fusion": {},
     "overlay.global.embryo-fusion-double": {},
+    "overlay.global.emergency-gnosis": {},
     "overlay.global.enhance": {},
     "overlay.global.exhaust": {},
+    "overlay.global.faded-bones": {},
     "overlay.global.fainted": {},
     "overlay.global.fateful-cage": {},
     "overlay.global.final-rule": {},
@@ -2438,7 +2492,10 @@
     "overlay.global.fullness": {},
     "overlay.global.gauntward-escort": {},
     "overlay.global.gauntward-hunt": {},
+    "overlay.global.gaze": {},
     "overlay.global.gnosis-rouse": {},
+    "overlay.global.horla-ink": {},
+    "overlay.global.icefields": {},
     "overlay.global.infinite-devour": {},
     "overlay.global.innate": {},
     "overlay.global.keyflare-rouse": {},
@@ -2448,6 +2505,7 @@
     "overlay.global.madness": {},
     "overlay.global.mental-interference": {},
     "overlay.global.moored-off": {},
+    "overlay.global.orison": {},
     "overlay.global.over-exalt": {},
     "overlay.global.paintover": {},
     "overlay.global.pallid-egg-elation": {},
@@ -2481,6 +2539,7 @@
     "overlay.global.singularity-beacon": {},
     "overlay.global.singularity-prism": {},
     "overlay.global.singularity-ultra": {},
+    "overlay.global.snow-stacks": {},
     "overlay.global.sprint": {},
     "overlay.global.stagnation": {},
     "overlay.global.steal": {},
@@ -2489,6 +2548,7 @@
     "overlay.global.strength": {},
     "overlay.global.stun": {},
     "overlay.global.surging-tides": {},
+    "overlay.global.symptom-card-type": {},
     "overlay.global.team-unique": {},
     "overlay.global.temporary-counter": {},
     "overlay.global.temporary-enhance": {},
@@ -2502,6 +2562,7 @@
     "overlay.global.ultra-mastery": {},
     "overlay.global.ultra-round": {},
     "overlay.global.ultra-space": {},
+    "overlay.global.undying-reign": {},
     "overlay.global.unyielding-heart": {},
     "overlay.global.usable-x-times": {},
     "overlay.global.vision": {},
@@ -2520,6 +2581,7 @@
     "overlay.horla.happiness": {},
     "overlay.horla.metaphor": {},
     "overlay.horla.poetry-page": {},
+    "overlay.horla.psalms": {},
     "overlay.kathigu-ra.combust": {},
     "overlay.kathigu-ra.fiamma": {},
     "overlay.lily.endure": {},
@@ -4282,7 +4344,23 @@
     "derived.global.harbored-rest": {},
     "derived.global.hide-beta": {},
     "derived.global.history-fragment": {},
+    "derived.global.history-fragment-memories": {},
+    "derived.global.horlas-imagery": {},
     "derived.global.ichigo-ichie": {},
+    "derived.global.imagery-bouquet": {},
+    "derived.global.imagery-butterfly": {},
+    "derived.global.imagery-cat": {},
+    "derived.global.imagery-cloud": {},
+    "derived.global.imagery-earth": {},
+    "derived.global.imagery-forest": {},
+    "derived.global.imagery-moon": {},
+    "derived.global.imagery-snow": {},
+    "derived.global.imagery-spring": {},
+    "derived.global.imagery-spring-water": {},
+    "derived.global.imagery-stars": {},
+    "derived.global.imagery-sun": {},
+    "derived.global.imagery-verse": {},
+    "derived.global.imagery-wind": {},
     "derived.global.imagos-clinic": {},
     "derived.global.infinite-silver-vault": {},
     "derived.global.insect-taxidermy": {},
@@ -4312,6 +4390,7 @@
     "derived.global.protect-offsprings": {},
     "derived.global.pupation": {},
     "derived.global.radiance-of-humanity": {},
+    "derived.global.rykers-lucky-dice": {},
     "derived.global.sakura-blossoms": {},
     "derived.global.silver-key-dawn": {},
     "derived.global.silver-key-gleam": {},
@@ -4449,6 +4528,33 @@
       "ownerAwakenerId": "awakener-0033"
     },
     "derived.pickman.inspiration": {
+      "ownerAwakenerId": "awakener-0040"
+    },
+    "derived.pickman.painted-bouquet": {
+      "ownerAwakenerId": "awakener-0040"
+    },
+    "derived.pickman.painted-butterfly": {
+      "ownerAwakenerId": "awakener-0040"
+    },
+    "derived.pickman.painted-cat": {
+      "ownerAwakenerId": "awakener-0040"
+    },
+    "derived.pickman.painted-cloud": {
+      "ownerAwakenerId": "awakener-0040"
+    },
+    "derived.pickman.painted-spring": {
+      "ownerAwakenerId": "awakener-0040"
+    },
+    "derived.pickman.painted-stars": {
+      "ownerAwakenerId": "awakener-0040"
+    },
+    "derived.pickman.painted-sun": {
+      "ownerAwakenerId": "awakener-0040"
+    },
+    "derived.pickman.painted-verse": {
+      "ownerAwakenerId": "awakener-0040"
+    },
+    "derived.pickman.pickmans-imagery": {
       "ownerAwakenerId": "awakener-0040"
     },
     "derived.pollux.sacred-heart": {
@@ -5558,13 +5664,25 @@
     "orison-0022": {},
     "orison-0023": {},
     "orison-0024": {},
+    "overlay.24.cat-persona": {
+      "ownerAwakenerId": "awakener-0001"
+    },
     "overlay.24.depressed-persona": {
+      "ownerAwakenerId": "awakener-0001"
+    },
+    "overlay.24.jester-persona": {
       "ownerAwakenerId": "awakener-0001"
     },
     "overlay.24.manic-persona": {
       "ownerAwakenerId": "awakener-0001"
     },
     "overlay.24.realm-and-persona": {
+      "ownerAwakenerId": "awakener-0001"
+    },
+    "overlay.24.scholar-persona": {
+      "ownerAwakenerId": "awakener-0001"
+    },
+    "overlay.24.silver-cod-persona": {
       "ownerAwakenerId": "awakener-0001"
     },
     "overlay.aigis.petrify": {
@@ -5641,8 +5759,10 @@
     "overlay.global.clear-memory": {},
     "overlay.global.corrosion": {},
     "overlay.global.counter": {},
+    "overlay.global.cradle": {},
     "overlay.global.crimson-frenzy": {},
     "overlay.global.crimson-furnace": {},
+    "overlay.global.d-mark": {},
     "overlay.global.death-resistance": {},
     "overlay.global.delayed-sacrifice": {},
     "overlay.global.destroy": {},
@@ -5660,8 +5780,10 @@
     "overlay.global.echo": {},
     "overlay.global.embryo-fusion": {},
     "overlay.global.embryo-fusion-double": {},
+    "overlay.global.emergency-gnosis": {},
     "overlay.global.enhance": {},
     "overlay.global.exhaust": {},
+    "overlay.global.faded-bones": {},
     "overlay.global.fainted": {},
     "overlay.global.fateful-cage": {},
     "overlay.global.final-rule": {},
@@ -5674,7 +5796,10 @@
     "overlay.global.fullness": {},
     "overlay.global.gauntward-escort": {},
     "overlay.global.gauntward-hunt": {},
+    "overlay.global.gaze": {},
     "overlay.global.gnosis-rouse": {},
+    "overlay.global.horla-ink": {},
+    "overlay.global.icefields": {},
     "overlay.global.infinite-devour": {},
     "overlay.global.innate": {},
     "overlay.global.keyflare-rouse": {},
@@ -5684,6 +5809,7 @@
     "overlay.global.madness": {},
     "overlay.global.mental-interference": {},
     "overlay.global.moored-off": {},
+    "overlay.global.orison": {},
     "overlay.global.over-exalt": {},
     "overlay.global.paintover": {},
     "overlay.global.pallid-egg-elation": {},
@@ -5717,6 +5843,7 @@
     "overlay.global.singularity-beacon": {},
     "overlay.global.singularity-prism": {},
     "overlay.global.singularity-ultra": {},
+    "overlay.global.snow-stacks": {},
     "overlay.global.sprint": {},
     "overlay.global.stagnation": {},
     "overlay.global.steal": {},
@@ -5725,6 +5852,7 @@
     "overlay.global.strength": {},
     "overlay.global.stun": {},
     "overlay.global.surging-tides": {},
+    "overlay.global.symptom-card-type": {},
     "overlay.global.team-unique": {},
     "overlay.global.temporary-counter": {},
     "overlay.global.temporary-enhance": {},
@@ -5738,6 +5866,7 @@
     "overlay.global.ultra-mastery": {},
     "overlay.global.ultra-round": {},
     "overlay.global.ultra-space": {},
+    "overlay.global.undying-reign": {},
     "overlay.global.unyielding-heart": {},
     "overlay.global.usable-x-times": {},
     "overlay.global.vision": {},
@@ -5776,6 +5905,9 @@
       "ownerAwakenerId": "awakener-0024"
     },
     "overlay.horla.poetry-page": {
+      "ownerAwakenerId": "awakener-0024"
+    },
+    "overlay.horla.psalms": {
       "ownerAwakenerId": "awakener-0024"
     },
     "overlay.kathigu-ra.combust": {

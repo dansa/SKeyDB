@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.horlas-imagery",
+  "name": "Horla's Imagery",
+  "route": {
+    "slug": "horlas-imagery",
+    "canonicalPath": "/database/derived-skills/horlas-imagery"
+  },
+  "nodeKind": "group",
+  "childDerivedSkillIds": [
+    "derived.global.imagery-sun",
+    "derived.global.imagery-stars",
+    "derived.global.imagery-spring",
+    "derived.global.imagery-verse",
+    "derived.global.imagery-butterfly",
+    "derived.global.imagery-cloud",
+    "derived.global.imagery-wind",
+    "derived.global.imagery-forest",
+    "derived.global.imagery-snow",
+    "derived.global.imagery-bouquet",
+    "derived.global.imagery-cat",
+    "derived.global.imagery-earth",
+    "derived.global.imagery-spring-water",
+    "derived.global.imagery-moon"
+  ],
+  "descriptionTemplate": "Poetry's Bud adds 1 random card from this pool to your deck. With Whimsy or Garden Folio, choose 1 of 3 instead.",
+  "descriptionArgs": {},
+  "cardKeywords": []
+}

@@ -9,6 +9,6 @@
   },
   "overlayType": "mechanic",
   "aliases": [],
-  "descriptionTemplate": "Shop node found during exploration.\n\"The sunken ruins of Limoria, where the presence behind them desires to exchange mysterious powers for Black Sigils in your hands.\"",
+  "descriptionTemplate": "This {Astral Reign} shop usually offers three Relics for Black Sigils, sometimes at a discount. You can refresh the selection or use {Perception} to trade HP for Black Sigils.\nIn Faded Legacy, look for a {D-Mark} instead.",
   "descriptionArgs": {}
 }

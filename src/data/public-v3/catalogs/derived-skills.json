@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "derived-skills",
   "kind": "derivedSkill",
-  "recordCount": 247,
+  "recordCount": 273,
   "records": [
     {
       "kind": "derivedSkill",
@@ -3349,6 +3349,364 @@
       },
       "cardFamily": "buff",
       "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.history-fragment-memories",
+      "name": "History Fragment: Memories",
+      "route": {
+        "slug": "history-fragment-memories",
+        "canonicalPath": "/database/derived-skills/history-fragment-memories"
+      },
+      "nodeKind": "group",
+      "childDerivedSkillIds": [
+        "derived.global.memories-innocent-return-gift",
+        "derived.global.memories-unfinished-wax-sculpture",
+        "derived.global.memories-mutated-heart",
+        "derived.global.memories-honey-mead",
+        "derived.global.memories-envoys-verdict",
+        "derived.global.memories-utopian-veil",
+        "derived.global.memories-seed-of-abundance"
+      ]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.horlas-imagery",
+      "name": "Horla's Imagery",
+      "route": {
+        "slug": "horlas-imagery",
+        "canonicalPath": "/database/derived-skills/horlas-imagery"
+      },
+      "nodeKind": "group",
+      "childDerivedSkillIds": [
+        "derived.global.imagery-sun",
+        "derived.global.imagery-stars",
+        "derived.global.imagery-spring",
+        "derived.global.imagery-verse",
+        "derived.global.imagery-butterfly",
+        "derived.global.imagery-cloud",
+        "derived.global.imagery-wind",
+        "derived.global.imagery-forest",
+        "derived.global.imagery-snow",
+        "derived.global.imagery-bouquet",
+        "derived.global.imagery-cat",
+        "derived.global.imagery-earth",
+        "derived.global.imagery-spring-water",
+        "derived.global.imagery-moon"
+      ]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-bouquet",
+      "name": "Imagery: Bouquet",
+      "route": {
+        "slug": "imagery-bouquet",
+        "canonicalPath": "/database/derived-skills/imagery-bouquet"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-butterfly",
+      "name": "Imagery: Butterfly",
+      "route": {
+        "slug": "imagery-butterfly",
+        "canonicalPath": "/database/derived-skills/imagery-butterfly"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-cat",
+      "name": "Imagery: Cat",
+      "route": {
+        "slug": "imagery-cat",
+        "canonicalPath": "/database/derived-skills/imagery-cat"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-cloud",
+      "name": "Imagery: Cloud",
+      "route": {
+        "slug": "imagery-cloud",
+        "canonicalPath": "/database/derived-skills/imagery-cloud"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-earth",
+      "name": "Imagery: Earth",
+      "route": {
+        "slug": "imagery-earth",
+        "canonicalPath": "/database/derived-skills/imagery-earth"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-forest",
+      "name": "Imagery: Forest",
+      "route": {
+        "slug": "imagery-forest",
+        "canonicalPath": "/database/derived-skills/imagery-forest"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-moon",
+      "name": "Imagery: Moon",
+      "route": {
+        "slug": "imagery-moon",
+        "canonicalPath": "/database/derived-skills/imagery-moon"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-snow",
+      "name": "Imagery: Snow",
+      "route": {
+        "slug": "imagery-snow",
+        "canonicalPath": "/database/derived-skills/imagery-snow"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-spring",
+      "name": "Imagery: Spring",
+      "route": {
+        "slug": "imagery-spring",
+        "canonicalPath": "/database/derived-skills/imagery-spring"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-spring-water",
+      "name": "Imagery: Spring Water",
+      "route": {
+        "slug": "imagery-spring-water",
+        "canonicalPath": "/database/derived-skills/imagery-spring-water"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-stars",
+      "name": "Imagery: Stars",
+      "route": {
+        "slug": "imagery-stars",
+        "canonicalPath": "/database/derived-skills/imagery-stars"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-sun",
+      "name": "Imagery: Sun",
+      "route": {
+        "slug": "imagery-sun",
+        "canonicalPath": "/database/derived-skills/imagery-sun"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-verse",
+      "name": "Imagery: Verse",
+      "route": {
+        "slug": "imagery-verse",
+        "canonicalPath": "/database/derived-skills/imagery-verse"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.imagery-wind",
+      "name": "Imagery: Wind",
+      "route": {
+        "slug": "imagery-wind",
+        "canonicalPath": "/database/derived-skills/imagery-wind"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "derivedFromId": "derived.global.horlas-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.rykers-lucky-dice",
+      "name": "Ryker's Lucky Dice",
+      "route": {
+        "slug": "rykers-lucky-dice",
+        "canonicalPath": "/database/derived-skills/rykers-lucky-dice"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.pickman.painted-bouquet",
+      "name": "Painted \"Bouquet\"",
+      "route": {
+        "slug": "painted-bouquet",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-bouquet"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "ownerAwakenerId": "awakener-0040",
+      "ownerAwakenerName": "Pickman",
+      "derivedFromId": "derived.pickman.pickmans-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.pickman.painted-butterfly",
+      "name": "Painted \"Butterfly\"",
+      "route": {
+        "slug": "painted-butterfly",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-butterfly"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "ownerAwakenerId": "awakener-0040",
+      "ownerAwakenerName": "Pickman",
+      "derivedFromId": "derived.pickman.pickmans-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.pickman.painted-cat",
+      "name": "Painted \"Cat\"",
+      "route": {
+        "slug": "painted-cat",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-cat"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "ownerAwakenerId": "awakener-0040",
+      "ownerAwakenerName": "Pickman",
+      "derivedFromId": "derived.pickman.pickmans-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.pickman.painted-cloud",
+      "name": "Painted \"Cloud\"",
+      "route": {
+        "slug": "painted-cloud",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-cloud"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "ownerAwakenerId": "awakener-0040",
+      "ownerAwakenerName": "Pickman",
+      "derivedFromId": "derived.pickman.pickmans-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.pickman.painted-spring",
+      "name": "Painted \"Spring\"",
+      "route": {
+        "slug": "painted-spring",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-spring"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "ownerAwakenerId": "awakener-0040",
+      "ownerAwakenerName": "Pickman",
+      "derivedFromId": "derived.pickman.pickmans-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.pickman.painted-stars",
+      "name": "Painted \"Stars\"",
+      "route": {
+        "slug": "painted-stars",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-stars"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "ownerAwakenerId": "awakener-0040",
+      "ownerAwakenerName": "Pickman",
+      "derivedFromId": "derived.pickman.pickmans-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.pickman.painted-sun",
+      "name": "Painted \"Sun\"",
+      "route": {
+        "slug": "painted-sun",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-sun"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "ownerAwakenerId": "awakener-0040",
+      "ownerAwakenerName": "Pickman",
+      "derivedFromId": "derived.pickman.pickmans-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.pickman.painted-verse",
+      "name": "Painted \"Verse\"",
+      "route": {
+        "slug": "painted-verse",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-verse"
+      },
+      "cardFamily": "imagery",
+      "cardTypes": ["imagery"],
+      "ownerAwakenerId": "awakener-0040",
+      "ownerAwakenerName": "Pickman",
+      "derivedFromId": "derived.pickman.pickmans-imagery"
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.pickman.pickmans-imagery",
+      "name": "Pickman's Imagery",
+      "route": {
+        "slug": "pickmans-imagery",
+        "canonicalPath": "/database/awakeners/pickman/derived-skills/pickmans-imagery"
+      },
+      "ownerAwakenerId": "awakener-0040",
+      "ownerAwakenerName": "Pickman",
+      "nodeKind": "group",
+      "childDerivedSkillIds": [
+        "derived.pickman.painted-sun",
+        "derived.pickman.painted-stars",
+        "derived.pickman.painted-spring",
+        "derived.pickman.painted-verse",
+        "derived.pickman.painted-butterfly",
+        "derived.pickman.painted-cloud",
+        "derived.pickman.painted-bouquet",
+        "derived.pickman.painted-cat"
+      ]
     }
   ]
 }

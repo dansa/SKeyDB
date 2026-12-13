@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0024",
   "slot": "E3",
-  "descriptionTemplate": "Each time the first \"Psalm\" is played in a turn, Horla gains 10 Aliemus.\nEnhance the bonus effect corresponding to the current {Emotion} state when using {Resplendent Chapters} from 150% to 250%.",
+  "descriptionTemplate": "Each time the first {overlay:overlay.horla.psalms|Psalm} is played in a turn, Horla gains 10 Aliemus.\nEnhance the bonus effect corresponding to the current {Emotion} state when using {Resplendent Chapters} from 150% to 250%.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Horla"
 }

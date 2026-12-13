@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.pickman.painted-spring",
+  "name": "Painted \"Spring\"",
+  "route": {
+    "slug": "painted-spring",
+    "canonicalPath": "/database/awakeners/pickman/derived-skills/painted-spring"
+  },
+  "ownerAwakenerId": "awakener-0040",
+  "derivedFromId": "derived.pickman.pickmans-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "All Awakeners gain [Arg1] Aliemus.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "10"
+    }
+  },
+  "cardKeywords": [
+    {
+      "id": "mechanic.exhaust"
+    }
+  ],
+  "cost": "0",
+  "ownerAwakenerName": "Pickman"
+}

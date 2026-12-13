@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.24.cat-persona",
+  "name": "Cat Persona",
+  "route": {
+    "slug": "cat-persona",
+    "canonicalPath": "/database/awakeners/24/overlays/cat-persona"
+  },
+  "overlayType": "mechanic",
+  "ownerAwakenerId": "awakener-0001",
+  "aliases": [],
+  "descriptionTemplate": "After dealing Active DMG, the wielder gains [StateArg1]% Crit. DMG this turn. Their Exalt switches them back to {Silver Cod Persona}. The two personas share 5 triggers per turn.",
+  "descriptionArgs": {
+    "StateArg1": {
+      "kind": "scaling",
+      "values": ["1", "2", "3", "4"],
+      "scalingContext": "wheelRefinement",
+      "suffix": "%"
+    }
+  },
+  "ownerAwakenerName": "24"
+}

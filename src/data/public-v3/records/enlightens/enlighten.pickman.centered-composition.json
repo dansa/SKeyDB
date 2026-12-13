@@ -9,7 +9,7 @@
   },
   "ownerAwakenerId": "awakener-0040",
   "slot": "E2",
-  "descriptionTemplate": "The Painted {Orisons} are upgraded to {Advanced Orisons}, and the Painted {Silver Relics} are upgraded to {Golden Relics}.",
+  "descriptionTemplate": "The Painted {overlay:overlay.pickman.painted-orisons|Orisons} are upgraded to {overlay:overlay.pickman.painted-orisons|Advanced Orisons}, and the Painted {Silver Relics} are upgraded to {Golden Relics}.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Pickman"
 }

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.horla-ink",
+  "name": "Horla's Ink",
+  "route": {
+    "slug": "horlas-ink",
+    "canonicalPath": "/database/overlays/horlas-ink"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "If you have at least 2 stacks after battle, consume 2 to add 1 {derived:derived.global.horlas-imagery|Imagery} card to your deck.",
+  "descriptionArgs": {}
+}

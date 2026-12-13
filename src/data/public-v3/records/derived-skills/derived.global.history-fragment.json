@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Give [Energy:Arg1] Aliemus to 1 Awakener who did not unleash Exalt last turn.\n<Bold:Gather 3>: When you hold 3 History Fragments, consume them to add 1 of these cards to your hand at random: {derived:derived.global.memories-innocent-return-gift|Innocent Return Gift}, {derived:derived.global.memories-unfinished-wax-sculpture|Unfinished Wax Sculpture}, {derived:derived.global.memories-mutated-heart|Heart of Mutation}, {derived:derived.global.memories-honey-mead|Honey Mead}, {derived:derived.global.memories-envoys-verdict|Emissary’s Verdict}, {derived:derived.global.memories-utopian-veil|Utopian Veil}, or {derived:derived.global.memories-seed-of-abundance|Seed of Abundance}.",
+  "descriptionTemplate": "Give [Energy:Arg1] Aliemus to 1 Awakener who did not unleash Exalt last turn.\n<Bold:Gather 3>: When you hold 3 History Fragments, consume them to add 1 random {derived:derived.global.history-fragment-memories|Memories} card to your hand.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.imagery-snow",
+  "name": "Imagery: Snow",
+  "route": {
+    "slug": "imagery-snow",
+    "canonicalPath": "/database/derived-skills/imagery-snow"
+  },
+  "derivedFromId": "derived.global.horlas-imagery",
+  "cardFamily": "imagery",
+  "cardTypes": ["imagery"],
+  "descriptionTemplate": "Gain [Arg1] Temporary {Alert}.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "computed",
+      "formulaKey": "scaled",
+      "baseFormula": "accountStageGrowth",
+      "multiplier": 0.0225,
+      "inputs": ["accountLevel"]
+    }
+  },
+  "cardKeywords": [],
+  "cost": "0"
+}

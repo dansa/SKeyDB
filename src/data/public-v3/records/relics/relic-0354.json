@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0627",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "Gain [Arg1] {plural:[Arg1]|stack|stacks} of \"Ink\" after battle. When \"Ink\" reaches 2 stacks, consume it to randomly place 1 \"Imagery\" card into the deck.",
+  "descriptionTemplate": "Gain [Arg1] {plural:[Arg1]|stack|stacks} of {overlay:overlay.global.horla-ink|Ink} after battle. When {overlay:overlay.global.horla-ink|Ink} reaches 2 stacks, consume it to randomly place 1 {derived:derived.global.horlas-imagery|Imagery} card into the deck.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "fixed",
@@ -33,7 +33,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SR",
-      "descriptionTemplate": "Gain [Arg1] {plural:[Arg1]|stack|stacks} of \"Ink\" after battle. When \"Ink\" reaches 2 stacks, consume it to randomly place 1 \"Imagery\" card into the deck.",
+      "descriptionTemplate": "Gain [Arg1] {plural:[Arg1]|stack|stacks} of {overlay:overlay.global.horla-ink|Ink} after battle. When {overlay:overlay.global.horla-ink|Ink} reaches 2 stacks, consume it to randomly place 1 {derived:derived.global.horlas-imagery|Imagery} card into the deck.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -50,7 +50,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SR",
-      "descriptionTemplate": "Gain [Arg1] {plural:[Arg1]|stack|stacks} of \"Ink\" after battle. When \"Ink\" reaches 2 stacks, consume it to choose 1 \"Imagery\" card to place into the deck.",
+      "descriptionTemplate": "Gain [Arg1] {plural:[Arg1]|stack|stacks} of {overlay:overlay.global.horla-ink|Ink} after battle. When {overlay:overlay.global.horla-ink|Ink} reaches 2 stacks, consume it to choose 1 {derived:derived.global.horlas-imagery|Imagery} card to place into the deck.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",
@@ -67,7 +67,7 @@
       "tier": "Special",
       "category": "EVENT",
       "rarity": "SR",
-      "descriptionTemplate": "Hand Limit +2, draw 1 card at the start of your turn. After the battle, gain [Arg1] {plural:[Arg1]|stack|stacks} of \"Ink.\" Once \"Ink\" reaches 2 stacks, it will be consumed to choose 1 \"Imagery\" to place into your deck.",
+      "descriptionTemplate": "Hand Limit +2, draw 1 card at the start of your turn. After the battle, gain [Arg1] {plural:[Arg1]|stack|stacks} of {overlay:overlay.global.horla-ink|Ink}. Once {overlay:overlay.global.horla-ink|Ink} reaches 2 stacks, it will be consumed to choose 1 {derived:derived.global.horlas-imagery|Imagery} to place into your deck.",
       "descriptionArgs": {
         "Arg1": {
           "kind": "fixed",

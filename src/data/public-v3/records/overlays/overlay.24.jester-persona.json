@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.24.jester-persona",
+  "name": "Jester Persona",
+  "route": {
+    "slug": "jester-persona",
+    "canonicalPath": "/database/awakeners/24/overlays/jester-persona"
+  },
+  "overlayType": "mechanic",
+  "ownerAwakenerId": "awakener-0001",
+  "aliases": [],
+  "descriptionTemplate": "At turn end, the wielder gains [StateArg1]% Crit. Rate and Crit. DMG for the rest of the battle. Their Exalt switches them back to {Scholar Persona}.",
+  "descriptionArgs": {
+    "StateArg1": {
+      "kind": "scaling",
+      "values": ["4", "5", "6", "7"],
+      "scalingContext": "wheelRefinement",
+      "suffix": "%"
+    }
+  },
+  "ownerAwakenerName": "24"
+}

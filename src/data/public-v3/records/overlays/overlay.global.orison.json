@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.orison",
+  "name": "Orison",
+  "route": {
+    "slug": "orison",
+    "canonicalPath": "/database/overlays/orison"
+  },
+  "overlayType": "mechanic",
+  "aliases": ["Orisons"],
+  "descriptionTemplate": "An Orison adds an effect to a Command Card. Each card can be inscribed once.\nIn Faded Legacy, you can usually choose one of three Orisons after a normal battle or buy one at a {D-Mark}.\nIn {Astral Reign}, normal battles don’t offer Orisons. Pickman’s Exalt can still give you an inscribed card.",
+  "descriptionArgs": {}
+}

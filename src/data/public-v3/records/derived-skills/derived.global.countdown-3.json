@@ -12,6 +12,10 @@
   "cardTypes": ["buff"],
   "descriptionTemplate": "Draw 1 card and put {2: Countdown} into the Discard Pile.",
   "descriptionArgs": {},
-  "cardKeywords": [],
+  "cardKeywords": [
+    {
+      "id": "mechanic.destroy"
+    }
+  ],
   "cost": "0"
 }

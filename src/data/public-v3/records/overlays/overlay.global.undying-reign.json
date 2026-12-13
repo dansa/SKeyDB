@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.undying-reign",
+  "name": "Undying Reign",
+  "route": {
+    "slug": "undying-reign",
+    "canonicalPath": "/database/overlays/undying-reign"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "This card has {Retain}. Playing it removes this effect and grants all Awakeners [StateArg1]% Crit. Rate until turn end. If the current Realm is {Aequor}, also gain 1 Arithmetica.",
+  "descriptionArgs": {
+    "StateArg1": {
+      "kind": "scaling",
+      "values": ["4", "6", "8", "10"],
+      "scalingContext": "wheelRefinement",
+      "suffix": "%"
+    }
+  }
+}

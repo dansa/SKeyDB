@@ -14,7 +14,7 @@
   "ownerAwakenerId": "awakener-0043",
   "aliases": [],
   "iconId": "IconS_Buff_045",
-  "descriptionTemplate": "For every 1 point of Black Sigil consumed during exploration, the Base DMG of \"All-In\" +0.5%.",
+  "descriptionTemplate": "For every 1 point of Black Sigil consumed during exploration, the Base DMG of {skill:skill.ryker.all-in|All-In} +0.5%.",
   "descriptionArgs": {},
   "ownerAwakenerName": "Ryker"
 }

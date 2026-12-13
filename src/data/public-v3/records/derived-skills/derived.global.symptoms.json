@@ -18,7 +18,7 @@
     "derived.global.symptom-somniloquy",
     "derived.global.symptom-hysteria"
   ],
-  "descriptionTemplate": "{Lone Wolf's Insignia} shuffles random cards from this pool into the Draw Pile at battle start.",
+  "descriptionTemplate": "{Gaze} permanently adds 1 random card from this pool to your deck. {Lone Wolf's Insignia} shuffles random cards from this pool into the Draw Pile at battle start.",
   "descriptionArgs": {},
   "cardKeywords": []
 }

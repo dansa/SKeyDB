@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "kind": "overlay",
+  "id": "overlay.global.d-mark",
+  "name": "D-Mark",
+  "route": {
+    "slug": "d-mark",
+    "canonicalPath": "/database/overlays/d-mark"
+  },
+  "overlayType": "mechanic",
+  "aliases": [],
+  "descriptionTemplate": "In Faded Legacy, spend Black Sigils at this shop. It usually stocks one {Orison}, one Silver Relic and one Golden Relic. You can also buy {Rouse} Cards or refresh the stock.\nIn {Astral Reign}, look for {Ashen Ruins} instead.",
+  "descriptionArgs": {}
+}
