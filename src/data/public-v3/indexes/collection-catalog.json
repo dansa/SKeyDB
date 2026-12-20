@@ -486,7 +486,10 @@
       "relic-0351",
       "relic-0352",
       "relic-0353",
-      "relic-0354"
+      "relic-0354",
+      "relic-0355",
+      "relic-0356",
+      "relic-0357"
     ],
     "wheels": [
       "wheel-0001",
@@ -1007,7 +1010,8 @@
         "relic-0345",
         "relic-0346",
         "relic-0348",
-        "relic-0350"
+        "relic-0350",
+        "relic-0357"
       ],
       "SR": [
         "relic-0067",
@@ -1096,7 +1100,8 @@
         "relic-0329",
         "relic-0351",
         "relic-0353",
-        "relic-0354"
+        "relic-0354",
+        "relic-0355"
       ],
       "SSR": [
         "relic-0001",
@@ -1193,7 +1198,8 @@
         "relic-0323",
         "relic-0326",
         "relic-0327",
-        "relic-0352"
+        "relic-0352",
+        "relic-0356"
       ]
     },
     "wheelsByRealm": {

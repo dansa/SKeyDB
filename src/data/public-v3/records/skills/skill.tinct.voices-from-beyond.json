@@ -95,7 +95,7 @@
         {
           "orisonId": "orison-0004",
           "temporaryEffect": {
-            "descriptionTemplate": "Cause [Arg1] {plural:[Arg1]|round|rounds} of {Vulnerability} to all enemies",
+            "descriptionTemplate": "Inflict [Arg1] {plural:[Arg1]|turn|turns} of {overlay:overlay.global.vulnerable|Vulnerable} on all enemies",
             "descriptionArgs": {
               "Arg1": {
                 "kind": "fixed",

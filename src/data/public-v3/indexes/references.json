@@ -1855,6 +1855,12 @@
         "id": "skill.aurita.clamorous-ocean"
       }
     ],
+    "classic typist": [
+      {
+        "kind": "relic",
+        "id": "relic-0356"
+      }
+    ],
     "cleansing feathers": [
       {
         "kind": "talent",
@@ -2261,6 +2267,12 @@
       {
         "kind": "talent",
         "id": "talent.nautila.daily-maintenance"
+      }
+    ],
+    "damaged stele future": [
+      {
+        "kind": "relic",
+        "id": "relic-0355"
       }
     ],
     "damaged stele past": [
@@ -7735,6 +7747,12 @@
         "id": "derived.global.propagule-embryo"
       }
     ],
+    "prophecy fragment": [
+      {
+        "kind": "derivedSkill",
+        "id": "derived.global.prophecy-fragment"
+      }
+    ],
     "prophets lamp": [
       {
         "kind": "relic",
@@ -8117,6 +8135,12 @@
       {
         "kind": "skill",
         "id": "skill.tinct.requiem"
+      }
+    ],
+    "resin compound": [
+      {
+        "kind": "relic",
+        "id": "relic-0357"
       }
     ],
     "resonance": [

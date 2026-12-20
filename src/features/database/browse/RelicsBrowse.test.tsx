@@ -106,15 +106,25 @@ describe('RelicsBrowse display-scope recovery', () => {
   })
 
   it('recovers category and tier intersection matches without changing URL filters', async () => {
-    renderRelicsBrowse('/database/relics?category=EVENT&tier=GOLD')
+    renderRelicsBrowse('/database/relics?category=EVENT&tier=SILVER')
 
-    const allMatches = buildRelicDatabaseViewResult(databaseRelics, {
+    const filters = {
       ...RELIC_DATABASE_BROWSE_DEFAULTS,
       categoryFilter: 'EVENT',
-      tierFilter: 'GOLD',
+      tierFilter: 'SILVER',
+    } as const
+    const allMatches = buildRelicDatabaseViewResult(databaseRelics, filters)
+    const defaultMatches = buildRelicDatabaseViewResult(databaseRelics, filters, {
+      displayScopes: ['STANDARD', 'DIMENSIONAL_IMAGE', 'OTHER'],
     })
-    expect(allMatches.relics.length).toBeGreaterThan(0)
-    expect(getHiddenMatchesPanel()).toHaveTextContent('1 matching relic is hidden by Display.')
+    expect(allMatches.relics.map((relic) => relic.id)).toContain('relic-0357')
+    expect(allMatches.relics.map((relic) => relic.id)).not.toContain('relic-0200')
+    expect(defaultMatches.hiddenByDisplayCount).toBeGreaterThan(0)
+    expect(getHiddenMatchesPanel()).toHaveTextContent(
+      defaultMatches.hiddenByDisplayCount === 1
+        ? '1 matching relic is hidden by Display.'
+        : `${String(defaultMatches.hiddenByDisplayCount)} matching relics are hidden by Display.`,
+    )
 
     fireEvent.click(screen.getByRole('button', {name: 'Show hidden matches'}))
 
@@ -126,7 +136,7 @@ describe('RelicsBrowse display-scope recovery', () => {
       ).toBeInTheDocument()
     })
     expect(screen.getByRole('button', {name: /^Events$/})).toHaveAttribute('aria-pressed', 'true')
-    expect(screen.getByRole('button', {name: 'Gold'})).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.getByRole('button', {name: 'Silver'})).toHaveAttribute('aria-pressed', 'true')
     expect(JSON.parse(window.localStorage.getItem('database-browse-preferences') ?? '{}')).toEqual(
       expect.objectContaining({
         relics: {

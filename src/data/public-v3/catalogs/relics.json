@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "relics",
   "kind": "relic",
-  "recordCount": 335,
+  "recordCount": 338,
   "records": [
     {
       "kind": "relic",
@@ -5404,11 +5404,11 @@
       "variantCount": 4,
       "defaultVariantId": "relic-variant-0326",
       "aliases": ["Little \"N\"'s @4 Camera", "Little N's Chaotic Camera", "Little N's Pristine Camera", "Little N's Worn Camera"],
-      "variantTiers": ["Gold"],
+      "variantTiers": ["Special"],
       "variantCategoryTiers": [
         {
           "category": "EVENT",
-          "tier": "Gold"
+          "tier": "Special"
         }
       ]
     },
@@ -9678,6 +9678,81 @@
         {
           "category": "EVENT",
           "tier": "Special"
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0355",
+      "name": "Damaged Stele: Future",
+      "route": {
+        "slug": "damaged-stele-future",
+        "canonicalPath": "/database/relics/damaged-stele-future"
+      },
+      "assets": {
+        "icon": "asset-relic-0355-icon"
+      },
+      "rarity": "SR",
+      "relicType": "Event",
+      "categories": ["EVENT"],
+      "variantCount": 1,
+      "defaultVariantId": "relic-variant-0636",
+      "aliases": [],
+      "variantTiers": ["Special"],
+      "variantCategoryTiers": [
+        {
+          "category": "EVENT",
+          "tier": "Special"
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0356",
+      "name": "☆Classic Typist☆",
+      "route": {
+        "slug": "classic-typist",
+        "canonicalPath": "/database/relics/classic-typist"
+      },
+      "assets": {
+        "icon": "asset-relic-0356-icon"
+      },
+      "rarity": "SSR",
+      "relicType": "Event",
+      "categories": ["EVENT"],
+      "variantCount": 1,
+      "defaultVariantId": "relic-variant-0637",
+      "aliases": [],
+      "variantTiers": ["Special"],
+      "variantCategoryTiers": [
+        {
+          "category": "EVENT",
+          "tier": "Special"
+        }
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0357",
+      "name": "☆Resin Compound☆",
+      "route": {
+        "slug": "resin-compound",
+        "canonicalPath": "/database/relics/resin-compound"
+      },
+      "assets": {
+        "icon": "asset-relic-0357-icon"
+      },
+      "rarity": "N",
+      "relicType": "Event",
+      "categories": ["EVENT"],
+      "variantCount": 1,
+      "defaultVariantId": "relic-variant-0638",
+      "aliases": [],
+      "variantTiers": ["Silver"],
+      "variantCategoryTiers": [
+        {
+          "category": "EVENT",
+          "tier": "Silver"
         }
       ]
     }

@@ -1,5 +1,58 @@
 [
   {
+    "id": "hectic-skybound-rail-261221",
+    "title": "Hectic Skybound Rail: ▼ Difficulty",
+    "category": "gameplay-event",
+    "description": "The new Rail season adds ▼ difficulty. Start with Little N's ▼ Camera and Blessed: Jade Imprint, then face Gateway of All Realms in a fourth stage exclusive to ▼.\nStage 3 can draw enemies and bosses from Astral Reign Chapters 5 and 6.",
+    "startDate": "2026/12/21 09:00",
+    "endDate": "2027/01/25 09:00",
+    "artVariants": {
+      "card": "/events/hectic-skybound-rail-card.webp",
+      "detail": "/events/hectic-skybound-rail-detail.webp"
+    },
+    "missions": [
+      {
+        "label": "Echoes: Defeat Web of Betrayal Nefraea in Stage 3 on any difficulty",
+        "standard": [
+          {
+            "name": "Silver",
+            "amount": "×100"
+          },
+          {
+            "name": "Rose Scrip",
+            "amount": "×100,000"
+          }
+        ]
+      },
+      {
+        "label": "Echoes: Defeat Worm of the Mountain in Stage 3 on any difficulty",
+        "standard": [
+          {
+            "name": "Silver",
+            "amount": "×100"
+          },
+          {
+            "name": "Rose Scrip",
+            "amount": "×100,000"
+          }
+        ]
+      },
+      {
+        "label": "The Final Stop: Complete all 10 ▼ Stage 4 missions with the required Realm lineups",
+        "standard": [
+          {
+            "name": "Silver",
+            "amount": "×2,000"
+          },
+          {
+            "name": "Rose Scrip",
+            "amount": "×2,000,000"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "mythag-gifts-261130",
     "title": "Gifts from Mythag",
     "category": "login",

@@ -3522,6 +3522,15 @@
         "canonicalPath": "/database/derived-skills/propagule-embryo"
       }
     },
+    "derived.global.prophecy-fragment": {
+      "kind": "derivedSkill",
+      "id": "derived.global.prophecy-fragment",
+      "name": "Prophecy Fragment",
+      "route": {
+        "slug": "prophecy-fragment",
+        "canonicalPath": "/database/derived-skills/prophecy-fragment"
+      }
+    },
     "derived.global.protect-offsprings": {
       "kind": "derivedSkill",
       "id": "derived.global.protect-offsprings",
@@ -16923,6 +16932,45 @@
       },
       "rarity": "SR"
     },
+    "relic-0355": {
+      "kind": "relic",
+      "id": "relic-0355",
+      "name": "Damaged Stele: Future",
+      "route": {
+        "slug": "damaged-stele-future",
+        "canonicalPath": "/database/relics/damaged-stele-future"
+      },
+      "assets": {
+        "icon": "asset-relic-0355-icon"
+      },
+      "rarity": "SR"
+    },
+    "relic-0356": {
+      "kind": "relic",
+      "id": "relic-0356",
+      "name": "☆Classic Typist☆",
+      "route": {
+        "slug": "classic-typist",
+        "canonicalPath": "/database/relics/classic-typist"
+      },
+      "assets": {
+        "icon": "asset-relic-0356-icon"
+      },
+      "rarity": "SSR"
+    },
+    "relic-0357": {
+      "kind": "relic",
+      "id": "relic-0357",
+      "name": "☆Resin Compound☆",
+      "route": {
+        "slug": "resin-compound",
+        "canonicalPath": "/database/relics/resin-compound"
+      },
+      "assets": {
+        "icon": "asset-relic-0357-icon"
+      },
+      "rarity": "N"
+    },
     "skill.24.aberrant-vivisection": {
       "kind": "skill",
       "id": "skill.24.aberrant-vivisection",
@@ -28407,6 +28455,7 @@
       "derived.global.prion-virus",
       "derived.global.private-afternoon",
       "derived.global.propagule-embryo",
+      "derived.global.prophecy-fragment",
       "derived.global.protect-offsprings",
       "derived.global.pupation",
       "derived.global.radiance-of-humanity",
@@ -29491,7 +29540,10 @@
       "relic-0351",
       "relic-0352",
       "relic-0353",
-      "relic-0354"
+      "relic-0354",
+      "relic-0355",
+      "relic-0356",
+      "relic-0357"
     ],
     "skills": [
       "skill.24.aberrant-vivisection",

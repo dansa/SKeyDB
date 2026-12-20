@@ -1782,6 +1782,12 @@
         "canonicalSlug": "chronometric-device",
         "canonicalPath": "/database/relics/chronometric-device"
       },
+      "classic-typist": {
+        "kind": "relic",
+        "id": "relic-0356",
+        "canonicalSlug": "classic-typist",
+        "canonicalPath": "/database/relics/classic-typist"
+      },
       "coalsie-ii": {
         "kind": "relic",
         "id": "relic-0134",
@@ -1829,6 +1835,12 @@
         "id": "relic-0138",
         "canonicalSlug": "cursed-stele",
         "canonicalPath": "/database/relics/cursed-stele"
+      },
+      "damaged-stele-future": {
+        "kind": "relic",
+        "id": "relic-0355",
+        "canonicalSlug": "damaged-stele-future",
+        "canonicalPath": "/database/relics/damaged-stele-future"
       },
       "damaged-stele-past": {
         "kind": "relic",
@@ -2933,6 +2945,12 @@
         "id": "relic-0253",
         "canonicalSlug": "relic-of-the-past",
         "canonicalPath": "/database/relics/relic-of-the-past"
+      },
+      "resin-compound": {
+        "kind": "relic",
+        "id": "relic-0357",
+        "canonicalSlug": "resin-compound",
+        "canonicalPath": "/database/relics/resin-compound"
       },
       "rhind-papyrus": {
         "kind": "relic",
@@ -7839,6 +7857,12 @@
         "id": "derived.global.propagule-embryo",
         "canonicalSlug": "propagule-embryo",
         "canonicalPath": "/database/derived-skills/propagule-embryo"
+      },
+      "prophecy-fragment": {
+        "kind": "derivedSkill",
+        "id": "derived.global.prophecy-fragment",
+        "canonicalSlug": "prophecy-fragment",
+        "canonicalPath": "/database/derived-skills/prophecy-fragment"
       },
       "protect-offsprings": {
         "kind": "derivedSkill",

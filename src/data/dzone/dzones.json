@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "scope": "dzones",
-  "recordCount": 75,
+  "recordCount": 76,
   "records": [
     {
       "id": "dzone-0001",
@@ -752,6 +752,16 @@
       "stageEffect": "Astral Reign",
       "realm": "CHAOS",
       "seasonPath": "seasons/dzone0075.json"
+    },
+    {
+      "id": "dzone-0076",
+      "period": 76,
+      "name": "Dissoluted Abyss",
+      "start": "2026-12-21T01:00:00Z",
+      "end": "2027-01-04T00:59:58Z",
+      "stageEffect": "Astral Reign",
+      "realm": "CARO",
+      "seasonPath": "seasons/dzone0076.json"
     }
   ]
 }

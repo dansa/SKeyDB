@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 3,
+  "kind": "derivedSkill",
+  "id": "derived.global.prophecy-fragment",
+  "name": "Prophecy Fragment",
+  "route": {
+    "slug": "prophecy-fragment",
+    "canonicalPath": "/database/derived-skills/prophecy-fragment"
+  },
+  "cardFamily": "buff",
+  "cardTypes": ["buff"],
+  "descriptionTemplate": "At the end of your turn, reduce the countdown by 1. At 0, this card becomes a temporary copy of the recorded card. The copy costs 0 Arithmetica, has {Exhaust}, and takes effect one extra time. If you play this card before the countdown ends, draw [Arg1] {plural:[Arg1]|card|cards} and gain [Arg2] Arithmetica.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "fixed",
+      "value": "1"
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "1"
+    }
+  },
+  "cardKeywords": [
+    {
+      "id": "mechanic.retain"
+    },
+    {
+      "id": "mechanic.exhaust"
+    }
+  ],
+  "cost": "0"
+}

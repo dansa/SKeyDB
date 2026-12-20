@@ -9,7 +9,7 @@
   },
   "cardFamily": "buff",
   "cardTypes": ["buff"],
-  "descriptionTemplate": "Dispel {Bleed} from self, gain Shield equal to 30% of self's missing HP, draw 2 cards.",
+  "descriptionTemplate": "Dispel {Bleed} from self, gain Shield equal to 30% of own missing HP, draw 2 cards.",
   "descriptionArgs": {},
   "cardKeywords": [
     {
