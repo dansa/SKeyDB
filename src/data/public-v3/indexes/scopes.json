@@ -23,7 +23,7 @@
       "idPrefix": "relic",
       "capabilities": ["catalog", "detailRecord", "search", "snapshot"],
       "searchable": true,
-      "recordCount": 335
+      "recordCount": 338
     },
     {
       "scope": "orisons",
@@ -63,7 +63,7 @@
       "idPrefix": "derived",
       "capabilities": ["catalog", "detailRecord", "snapshot"],
       "searchable": false,
-      "recordCount": 273
+      "recordCount": 274
     },
     {
       "scope": "talents",
@@ -121,7 +121,7 @@
       "idPrefix": "relic",
       "capabilities": ["catalog", "detailRecord", "search", "snapshot"],
       "searchable": true,
-      "recordCount": 335
+      "recordCount": 338
     },
     "orisons": {
       "scope": "orisons",
@@ -161,7 +161,7 @@
       "idPrefix": "derived",
       "capabilities": ["catalog", "detailRecord", "snapshot"],
       "searchable": false,
-      "recordCount": 273
+      "recordCount": 274
     },
     "talents": {
       "scope": "talents",

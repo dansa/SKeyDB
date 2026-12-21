@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0355",
+  "name": "Damaged Stele: Future",
+  "route": {
+    "slug": "damaged-stele-future",
+    "canonicalPath": "/database/relics/damaged-stele-future"
+  },
+  "assets": {
+    "icon": "asset-relic-0355-icon"
+  },
+  "relicType": "Event",
+  "categories": ["EVENT"],
+  "variantCount": 1,
+  "defaultVariantId": "relic-variant-0636",
+  "rarity": "SR",
+  "aliases": [],
+  "descriptionTemplate": "All Skills cost 1 less Arithmetica.\nRecord every third Command Card you play and create 1 {Prophecy Fragment} in your hand. If your hand is full, place it on top of the Draw Pile instead.",
+  "descriptionArgs": {},
+  "lore": "A fallen fragment of the Civilization Stele, inscribed with a tainted history.",
+  "variants": [
+    {
+      "id": "relic-variant-0636",
+      "name": "Damaged Stele: Future",
+      "label": "Doomsday Front",
+      "variantType": "EVENT",
+      "tier": "Special",
+      "category": "EVENT",
+      "rarity": "SR",
+      "descriptionTemplate": "All Skills cost 1 less Arithmetica.\nRecord every third Command Card you play and create 1 {Prophecy Fragment} in your hand. If your hand is full, place it on top of the Draw Pile instead.",
+      "descriptionArgs": {},
+      "lore": "A fallen fragment of the Civilization Stele, inscribed with a tainted history."
+    }
+  ]
+}

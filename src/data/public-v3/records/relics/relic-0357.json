@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "kind": "relic",
+  "id": "relic-0357",
+  "name": "☆Resin Compound☆",
+  "route": {
+    "slug": "resin-compound",
+    "canonicalPath": "/database/relics/resin-compound"
+  },
+  "assets": {
+    "icon": "asset-relic-0357-icon"
+  },
+  "relicType": "Event",
+  "categories": ["EVENT"],
+  "variantCount": 1,
+  "defaultVariantId": "relic-variant-0638",
+  "rarity": "N",
+  "aliases": [],
+  "descriptionTemplate": "Whenever a Symptom Card is played, increase Max HP by [Arg1]. Triggers up to [Arg2] {plural:[Arg2]|time|times} each battle.",
+  "descriptionArgs": {
+    "Arg1": {
+      "kind": "computed",
+      "formulaKey": "scaled",
+      "baseFormula": "esotericResearchDepth",
+      "multiplier": 0.08,
+      "inputs": ["accountLevel", "ownedPosseCount"]
+    },
+    "Arg2": {
+      "kind": "fixed",
+      "value": "20"
+    }
+  },
+  "lore": "\"A sweet and alluring aroma.\"",
+  "variants": [
+    {
+      "id": "relic-variant-0638",
+      "name": "☆Resin Compound☆",
+      "label": "His Kingdom",
+      "variantType": "EVENT",
+      "tier": "Silver",
+      "category": "EVENT",
+      "rarity": "N",
+      "descriptionTemplate": "Whenever a Symptom Card is played, increase Max HP by [Arg1]. Triggers up to [Arg2] {plural:[Arg2]|time|times} each battle.",
+      "descriptionArgs": {
+        "Arg1": {
+          "kind": "computed",
+          "formulaKey": "scaled",
+          "baseFormula": "esotericResearchDepth",
+          "multiplier": 0.08,
+          "inputs": ["accountLevel", "ownedPosseCount"]
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "20"
+        }
+      },
+      "lore": "\"A sweet and alluring aroma.\""
+    }
+  ]
+}

@@ -24,7 +24,8 @@
     },
     "DescArg2": {
       "kind": "fixed",
-      "value": "5"
+      "value": "5",
+      "omitsCombatScaling": true
     }
   },
   "ownerAwakenerName": "Xu",

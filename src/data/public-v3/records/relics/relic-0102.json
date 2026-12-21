@@ -16,7 +16,7 @@
   "defaultVariantId": "relic-variant-0127",
   "rarity": "SR",
   "aliases": [],
-  "descriptionTemplate": "When you play a Command Card from a different Awakener than the previous card, the new card’s Awakener gains 5 Aliemus and you gain 1 stack of {Vitality}. At 10 stacks, clear all {Vitality} and add 1 random Command Card from each Awakener to your hand. Each of these cards costs 1 less Arithmetica and has {Exhaust}. This 10-stack effect can trigger only once per turn.",
+  "descriptionTemplate": "When you play a Command Card from a different Awakener than the previous card, the new card's Awakener gains 5 Aliemus and you gain 1 stack of {Vitality}. At 10 stacks, clear all {Vitality} and add 1 random Command Card from each Awakener to your hand. Each of these cards costs 1 less Arithmetica and has {Exhaust}. This 10-stack effect can trigger only once per turn.",
   "descriptionArgs": {},
   "variants": [
     {
@@ -27,7 +27,7 @@
       "tier": "Pendulum",
       "category": "PENDULUM",
       "rarity": "SR",
-      "descriptionTemplate": "When you play a Command Card from a different Awakener than the previous card, the new card’s Awakener gains 5 Aliemus and you gain 1 stack of {Vitality}. At 10 stacks, clear all {Vitality} and add 1 random Command Card from each Awakener to your hand. Each of these cards costs 1 less Arithmetica and has {Exhaust}. This 10-stack effect can trigger only once per turn.",
+      "descriptionTemplate": "When you play a Command Card from a different Awakener than the previous card, the new card's Awakener gains 5 Aliemus and you gain 1 stack of {Vitality}. At 10 stacks, clear all {Vitality} and add 1 random Command Card from each Awakener to your hand. Each of these cards costs 1 less Arithmetica and has {Exhaust}. This 10-stack effect can trigger only once per turn.",
       "descriptionArgs": {}
     }
   ]

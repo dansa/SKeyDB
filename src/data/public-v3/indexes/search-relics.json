@@ -4152,7 +4152,6 @@
         "camera",
         "chaotic",
         "event",
-        "gold",
         "little",
         "little n s 4 camera",
         "little ns camera",
@@ -4163,17 +4162,18 @@
         "ns",
         "pristine",
         "s",
+        "special",
         "worn"
       ],
       "fields": {
         "name": ["Little N's Camera", "little-ns-camera"],
         "alias": ["Little \"N\"'s @4 Camera", "Little N's Chaotic Camera", "Little N's Pristine Camera", "Little N's Worn Camera"],
-        "facet": ["Event", "Gold"]
+        "facet": ["Event", "Special"]
       },
       "facets": {
         "relicType": "Event",
         "categories": ["EVENT"],
-        "variantTiers": ["Gold"]
+        "variantTiers": ["Special"]
       }
     },
     {
@@ -7679,6 +7679,57 @@
         "relicType": "Event",
         "categories": ["EVENT"],
         "variantTiers": ["Special"]
+      }
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0355",
+      "name": "Damaged Stele: Future",
+      "aliases": [],
+      "tokens": ["damaged", "damaged stele future", "event", "future", "special", "sr", "stele"],
+      "fields": {
+        "name": ["Damaged Stele: Future", "damaged-stele-future"],
+        "facet": ["SR", "Event", "Special"]
+      },
+      "facets": {
+        "rarity": "SR",
+        "relicType": "Event",
+        "categories": ["EVENT"],
+        "variantTiers": ["Special"]
+      }
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0356",
+      "name": "☆Classic Typist☆",
+      "aliases": [],
+      "tokens": ["classic", "classic typist", "event", "special", "ssr", "typist"],
+      "fields": {
+        "name": ["☆Classic Typist☆", "classic-typist"],
+        "facet": ["SSR", "Event", "Special"]
+      },
+      "facets": {
+        "rarity": "SSR",
+        "relicType": "Event",
+        "categories": ["EVENT"],
+        "variantTiers": ["Special"]
+      }
+    },
+    {
+      "kind": "relic",
+      "id": "relic-0357",
+      "name": "☆Resin Compound☆",
+      "aliases": [],
+      "tokens": ["compound", "event", "n", "resin", "resin compound", "silver"],
+      "fields": {
+        "name": ["☆Resin Compound☆", "resin-compound"],
+        "facet": ["N", "Event", "Silver"]
+      },
+      "facets": {
+        "rarity": "N",
+        "relicType": "Event",
+        "categories": ["EVENT"],
+        "variantTiers": ["Silver"]
       }
     }
   ]

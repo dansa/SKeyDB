@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "scope": "derived-skills",
   "kind": "derivedSkill",
-  "recordCount": 273,
+  "recordCount": 274,
   "records": [
     {
       "kind": "derivedSkill",
@@ -1681,6 +1681,17 @@
       "route": {
         "slug": "propagule-embryo",
         "canonicalPath": "/database/derived-skills/propagule-embryo"
+      },
+      "cardFamily": "buff",
+      "cardTypes": ["buff"]
+    },
+    {
+      "kind": "derivedSkill",
+      "id": "derived.global.prophecy-fragment",
+      "name": "Prophecy Fragment",
+      "route": {
+        "slug": "prophecy-fragment",
+        "canonicalPath": "/database/derived-skills/prophecy-fragment"
       },
       "cardFamily": "buff",
       "cardTypes": ["buff"]

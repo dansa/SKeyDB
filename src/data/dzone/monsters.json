@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "scope": "monsters",
-  "recordCount": 347,
+  "recordCount": 349,
   "records": [
     {
       "id": "dzone-monster-0264",
@@ -1418,6 +1418,13 @@
       "badges": ["Boss"]
     },
     {
+      "id": "dzone-monster-0352",
+      "name": "Elite Aram Guard",
+      "characteristicIds": ["enemy-characteristic-0010", "enemy-characteristic-0015"],
+      "descriptionTemplate": "He guards Aram's future but never questions what it will look like.",
+      "assetName": "Portrait_Small_Monster_C0704"
+    },
+    {
       "id": "dzone-monster-0198",
       "name": "Elite Operative",
       "characteristicIds": ["enemy-characteristic-0011", "enemy-characteristic-0015", "enemy-characteristic-0002"],
@@ -2525,6 +2532,14 @@
       "characteristicIds": ["enemy-characteristic-0011", "enemy-characteristic-0004"],
       "descriptionTemplate": "The fate of the twins intertwines as one, pulling at each other, entangling one another. There is nowhere to run.",
       "assetName": "Portrait_Small_Monster_C0302"
+    },
+    {
+      "id": "dzone-monster-0353",
+      "name": "Twisted Painting",
+      "characteristicIds": ["enemy-characteristic-0001", "enemy-characteristic-0007"],
+      "descriptionTemplate": "Art is the written term for madness.",
+      "assetName": "Portrait_Small_Monster_DCD06_03",
+      "badges": ["Boss"]
     },
     {
       "id": "dzone-monster-0307",

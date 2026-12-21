@@ -13026,6 +13026,57 @@
         "path": "src/assets/icons/IconS_Buff_020.webp",
         "candidates": ["src/assets/icons/IconS_Buff_020.webp", "src/assets/icons/IconS_Buff_020.png"]
       }
+    },
+    "asset-relic-0355-icon": {
+      "id": "asset-relic-0355-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0355",
+      "assetId": "Icon_Creation_208",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_208.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_208.webp",
+          "src/assets/relics/Icon_Creation_208.png",
+          "src/assets/relics/portraits/Icon_Creation_208.webp",
+          "src/assets/relics/portraits/Icon_Creation_208.png"
+        ]
+      }
+    },
+    "asset-relic-0356-icon": {
+      "id": "asset-relic-0356-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0356",
+      "assetId": "Icon_Creation_143",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_143.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_143.webp",
+          "src/assets/relics/Icon_Creation_143.png",
+          "src/assets/relics/portraits/Icon_Creation_143.webp",
+          "src/assets/relics/portraits/Icon_Creation_143.png"
+        ]
+      }
+    },
+    "asset-relic-0357-icon": {
+      "id": "asset-relic-0357-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0357",
+      "assetId": "Icon_Creation_139",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_139.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_139.webp",
+          "src/assets/relics/Icon_Creation_139.png",
+          "src/assets/relics/portraits/Icon_Creation_139.webp",
+          "src/assets/relics/portraits/Icon_Creation_139.png"
+        ]
+      }
     }
   },
   "entities": {
@@ -15378,6 +15429,15 @@
     },
     "overlay.global.cradle": {
       "icon": "asset-overlay.global.cradle-icon"
+    },
+    "relic-0355": {
+      "icon": "asset-relic-0355-icon"
+    },
+    "relic-0356": {
+      "icon": "asset-relic-0356-icon"
+    },
+    "relic-0357": {
+      "icon": "asset-relic-0357-icon"
     }
   }
 }

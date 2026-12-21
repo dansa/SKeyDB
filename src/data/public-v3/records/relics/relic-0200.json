@@ -22,9 +22,9 @@
     {
       "id": "relic-variant-0326",
       "name": "Little N's Pristine Camera",
-      "label": "Event - Gold",
+      "label": "Event - Special",
       "variantType": "EVENT",
-      "tier": "Gold",
+      "tier": "Special",
       "category": "EVENT",
       "descriptionTemplate": "<Bold:Golden Harmony:> {Arithmetica Harmony} now only increases Arithmetica Cost by 1. Each 1% DMG Amplification increases {Occult Research} Depth by 1%.\n<Bold:Transit Fatigue:> All HP recovery effects -50% in battle. When \"Burial\" is selected at {Faded Bones}, the effect changes to restore 25% Max HP.",
       "descriptionArgs": {},
@@ -33,9 +33,9 @@
     {
       "id": "relic-variant-0327",
       "name": "Little N's Worn Camera",
-      "label": "Event - Gold",
+      "label": "Event - Special",
       "variantType": "EVENT",
-      "tier": "Gold",
+      "tier": "Special",
       "category": "EVENT",
       "descriptionTemplate": "<Bold:Golden Harmony:> {Arithmetica Harmony} now only increases Arithmetica Cost by 1. Each 1% DMG Amplification increases {Occult Research} Depth by 1%.\n<Bold:Dimensional Gift:> Gain 1 random Dimensional Image Relic at the start of exploration. Hand Limit +1.\n<Bold:Transit Fatigue:> All HP recovery effects -50% in battle. When \"Burial\" is selected at {Faded Bones}, the effect changes to restore 25% Max HP.\n<Bold:Motion Vertigo:> All Awakeners start battle with 50% less current Aliemus and Keyflare.",
       "descriptionArgs": {},
@@ -44,9 +44,9 @@
     {
       "id": "relic-variant-0325",
       "name": "Little N's Chaotic Camera",
-      "label": "Event - Gold",
+      "label": "Event - Special",
       "variantType": "EVENT",
-      "tier": "Gold",
+      "tier": "Special",
       "category": "EVENT",
       "descriptionTemplate": "<Bold:Golden Harmony:> {Arithmetica Harmony} now only increases Arithmetica Cost by 1. Each 1% DMG Amplification increases {Occult Research} Depth by 1%.\n<Bold:Dimensional Gift:> Gain 1 random Dimensional Image Relic at the start of exploration. Hand Limit +2.\n<Bold:Blessed Ritual:> Rewards for defeating Phase 1 and Phase 2 Bosses are replaced with a choice of 3 Blessed Relics.\n<Bold:Transit Fatigue:> All HP recovery effects -50% in battle. When \"Burial\" is selected at {Faded Bones}, the effect changes to restore 25% Max HP.\n<Bold:Motion Vertigo:> All Awakeners start battle with 50% less current Aliemus and Keyflare.\n<Bold:Evernight Rail:> All Awakeners gain +50% to their Base Aliemus and Keyflare Limit at the start of exploration.",
       "descriptionArgs": {},
@@ -57,9 +57,9 @@
       "name": "Little \"N\"'s @4 Camera",
       "label": "Rail Difficulty IV",
       "variantType": "EVENT",
-      "tier": "Gold",
+      "tier": "Special",
       "category": "EVENT",
-      "descriptionTemplate": "<Bold:Golden Harmony:> {Arithmetica Harmony} grants at most 1 Arithmetica. Each 1% of DMG Amplification increases the effect of {Occult Research} by 1%.\n<Bold:Dimensional Gift:> At the start of exploration, gain 1 random Dimensional Image Relic and increase your Hand Limit by 2.\n<Bold:Blessed Ritual:> After defeating each of the first two phase bosses, choose 1 of 3 random Blessed Relics as your reward.\n<Bold:New Year Encounters:> Start exploration with {Blessed: Jade Imprint}. Gain twice as many Black Sigils in {Ashen Ruins} and events. Chrono Pendulum may also appear.\n<Bold:Prismatic Lens:> Double both the stack threshold at which decay begins and the maximum stack count for permanent {Counter} and for {Poison} on enemies.\n<Bold:Transit Fatigue:> All healing is reduced by 50% in battle. Choosing \"Burial\" in {Faded Bones} now restores 25% of Max HP.\n<Bold:Motion Vertigo:> At battle start, reduce each Awakener's current Aliemus and Keyflare by 50%.\n<Bold:Evernight Rail:> At the start of exploration, increase each Awakener's Base Aliemus and Keyflare limit by 50%.\n<Bold:Shadows of the Lost:> In {Ashen Ruins}, all Relics cost twice as much to buy or upgrade. Shop refreshes also cost twice as much.",
+      "descriptionTemplate": "<Bold:Golden Harmony:> {Arithmetica Harmony} grants at most 1 Arithmetica. Each 1% of DMG Amplification increases the effect of {Occult Research} by 1%.\n<Bold:Dimensional Gift:> At the start of exploration, gain 1 random Dimensional Image Relic and increase your Hand Limit by 2.\n<Bold:Blessed Ritual:> After defeating each of the first three phase bosses, choose 1 of 3 random Blessed Relics as your reward.\n<Bold:New Year Encounters:> Start exploration with {Blessed: Jade Imprint}. In {Ashen Ruins}, Black Sigils gained via {Perception} are doubled, and Chrono Pendulum Relics may appear for purchase. In events, both Black Sigils gained and {Orison} acquisitions are doubled, and special events may appear.\n<Bold:Prismatic Lens:> Double both the stack threshold at which decay begins and the maximum stack count for permanent {Counter} and for {Poison} on enemies.\n<Bold:Transit Fatigue:> All healing is reduced by 50% in battle. Choosing \"Burial\" in {Faded Bones} now restores 25% of Max HP.\n<Bold:Motion Vertigo:> At battle start, reduce each Awakener's current Aliemus and Keyflare by 50%.\n<Bold:Evernight Rail:> At the start of exploration, increase each Awakener's Base Aliemus and Keyflare Limit by 50%.\n<Bold:Shadows of the Lost:> In {Ashen Ruins}, all Relics cost twice as much to buy or upgrade. Shop refreshes also cost twice as much.",
       "descriptionArgs": {},
       "lore": "Oh no! It's completely trashed! Wait... it's still working? But look at all these restrictions!"
     }
