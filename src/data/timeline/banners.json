@@ -674,6 +674,58 @@
     ]
   },
   {
+    "id": "one-in-a-million-261224",
+    "title": "One in a Million",
+    "type": "selector",
+    "description": "One free five-pull per Realm, for 20 free pulls total.\nPick one Awakener per Realm. Their recommended Wheel is selected automatically, and the pair is locked for the event.\nAn SSR is guaranteed within 30 pulls. Each SSR has a 33.33% combined chance to be the selected Awakener or Wheel, split equally. Off-rate SSRs can come from the standard pool or the unselected options in that Realm. After an off-rate SSR, the next SSR is guaranteed to be featured. After two consecutive featured rewards of the same type, the next featured reward is the other type.\nSSR pity and both guarantees are shared across all four Chronos Mandate pools. The free five-pulls are tracked separately.",
+    "startDate": "2026/12/24 09:00",
+    "endDate": "2027/01/18 09:00",
+    "realmPools": [
+      {
+        "realmId": "CHAOS",
+        "awakeners": ["Lily", "24", "Ryker", "Hameln", "Tawil", "Doll: Inferno", "Kathigu-Ra", "Mouchette", "Lotan: Cetarchon", "Ogier: Oathbound", "Vivian"],
+        "wheels": [
+          "Grace Through Pain",
+          "Aberrant Devour",
+          "Hour of Fortune",
+          "Eternal Requiem",
+          "Wheel Unseen",
+          "Manikin of Oblivion",
+          "Amber-Tinted Death",
+          "Doomsday Rampage",
+          "Cetus Occasus",
+          "Ever Sunward",
+          "The Seer's Riddle"
+        ]
+      },
+      {
+        "realmId": "AEQUOR",
+        "awakeners": ["Tulu", "Murphy", "Miryam", "Corposant", "Murphy: Fauxborn", "Vortice", "Pontos"],
+        "wheels": ["Hymn of the Sovereign", "Shrouded Birth", "Power of the Pious", "Flamebound Navigator", "Uteri Somnia", "The Faraway Eden", "Living Cage"]
+      },
+      {
+        "realmId": "CARO",
+        "awakeners": ["Sorel", "Salvador", "Thais", "Helot: Catena", "Doresain", "Pickman", "Xu", "Saya", "Caraboo"],
+        "wheels": [
+          "By Rose Alone",
+          "Tablet of Scriptures",
+          "Merciful Nurturing",
+          "Drowning in Crimson",
+          "Kiss of Repose",
+          "Paradoxical Realism",
+          "Vain Regrets",
+          "Fragrant Morphogenesis",
+          "Honeyed Deceit"
+        ]
+      },
+      {
+        "realmId": "ULTRA",
+        "awakeners": ["Daffodil", "Wanda", "Horla", "Clementine", "Castor", "Pollux", "Arachne"],
+        "wheels": ["Treasured Rarity", "Queen's Edict", "The Last Verse", "Veiled Anguish", "Unbearable Freedom", "Twisted Knight Ballad", "Eternal Weave"]
+      }
+    ]
+  },
+  {
     "id": "stars-bloom-faded-261130",
     "title": "Stars in Full Bloom: Faded Legacy",
     "type": "premium",

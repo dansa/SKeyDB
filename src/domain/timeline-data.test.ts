@@ -168,6 +168,7 @@ describe('timeline data loading', () => {
     ['spikenard-myrrh-260406', 'With Spikenard and Myrrh', 'Free', 6],
     ['ouverture-260615', 'Ouvertüre Universell', 'Free', 6],
     ['no-candy-no-tricks-261019', 'Candy Snatcher', '480-1980 Silver Prime', 0],
+    ['day-of-obsequies-261224', 'Sworn in Silver', '480-1980 Silver Prime', 0],
   ])('loads verified skin rewards and art for %s', (id, skin, price, missions) => {
     const entry = timelineEvents.find(({id: eventId}) => eventId === id)
     expect(entry?.pricing).toBe(price)
@@ -184,6 +185,12 @@ describe('timeline data loading', () => {
         label: 'Log in for 15 days',
         premium: expect.arrayContaining([{name: skin, amount: '×1'}]),
       })
+    }
+    if (id === 'day-of-obsequies-261224') {
+      expect(entry?.startDate).toBe('2026-12-24T01:00:00.000Z')
+      expect(entry?.endDate).toBe('2027-02-01T01:00:00.000Z')
+      expect(entry?.preliminary).toBeUndefined()
+      expect(entry?.rewards?.[0]?.items).toContainEqual({name: 'Radix Sediment', amount: '×250'})
     }
   })
   it.each([
@@ -778,6 +785,71 @@ describe('timeline data loading', () => {
       'Fragrant Morphogenesis',
       'Honeyed Deceit',
     ])
+  })
+
+  it('loads One in a Million once with four free realm selections and shared guarantees', () => {
+    const banners = timelineBanners.filter(({title}) => title === 'One in a Million')
+    expect(banners).toHaveLength(1)
+    const [banner] = banners
+    expect(banner).toMatchObject({
+      type: 'selector',
+      startDate: '2026-12-24T01:00:00.000Z',
+      endDate: '2027-01-18T01:00:00.000Z',
+    })
+    expect(banner.pricing).toBeUndefined()
+    expect(banner.rulesProfile).toBeUndefined()
+    expect(banner.description).toContain('20 free pulls total')
+    expect(banner.description).toContain('33.33% combined')
+    expect(banner.description).toContain('both guarantees are shared')
+    expect(
+      banner.realmPools?.map(({realmId, awakeners, wheels}) => [
+        realmId,
+        awakeners.length,
+        wheels.length,
+        awakeners.at(-1)?.name,
+        wheels.at(-1)?.name,
+      ]),
+    ).toEqual([
+      ['CHAOS', 11, 11, 'Vivian', "The Seer's Riddle"],
+      ['AEQUOR', 7, 7, 'Pontos', 'Living Cage'],
+      ['CARO', 9, 9, 'Caraboo', 'Honeyed Deceit'],
+      ['ULTRA', 7, 7, 'Arachne', 'Eternal Weave'],
+    ])
+  })
+
+  it('keeps Solstice pack guarantees separate from material and cosmetic choices', () => {
+    const event = timelineEvents.find(({id}) => id === 'solstice-passage-261224')
+    expect(event).toMatchObject({
+      category: 'bundle',
+      startDate: '2026-12-24T01:00:00.000Z',
+      endDate: '2027-02-01T01:00:00.000Z',
+    })
+    expect(event?.rewards).toHaveLength(4)
+    const [wish, box, emotes, avatars] = event?.rewards ?? []
+    expect(wish).toMatchObject({
+      price: '688 Silver Prime',
+      summaryCount: 2,
+      choiceCount: 2,
+    })
+    expect(wish.items.slice(0, wish.summaryCount).map(({name}) => name)).toEqual([
+      'Black Offering',
+      'Solstice Gift Ticket',
+    ])
+    expect(box).toMatchObject({price: '2688 Silver Prime', summaryCount: 4, choiceCount: 3})
+    expect(box.items.slice(0, box.summaryCount).map(({name}) => name)).toEqual([
+      'Luminous Core',
+      'Investigation Badge',
+      'D-Jewel',
+      'Gingerbread Party Invite',
+    ])
+    expect(wish.items.slice(wish.summaryCount)).toHaveLength(9)
+    expect(box.items.slice(box.summaryCount)).toHaveLength(9)
+    expect(emotes).toMatchObject({choiceCount: 1, note: 'Choose 1 unowned emote.'})
+    expect(avatars).toMatchObject({choiceCount: 1, note: 'Choose 1 unowned avatar.'})
+    expect(emotes.summaryCount).toBeUndefined()
+    expect(avatars.summaryCount).toBeUndefined()
+    expect(emotes.items).toHaveLength(10)
+    expect(avatars.items).toHaveLength(6)
   })
 
   it.each([

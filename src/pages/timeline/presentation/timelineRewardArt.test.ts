@@ -6,6 +6,23 @@ import type {EventEntry} from '@/domain/timeline'
 import {getRewardArt, rewardArtNames} from './timelineRewardArt'
 
 describe('timeline reward art', () => {
+  it('highlights the Sworn in Silver outfit but not the Radix Sediment reward', () => {
+    const event = (events as EventEntry[]).find(({id}) => id === 'day-of-obsequies-261224')
+    const items = event?.rewards?.[0]?.items ?? []
+    const [outfit] = items
+    expect(outfit).toEqual({name: 'Sworn in Silver', amount: '×1'})
+    expect(getRewardArt({name: 'Sworn in Silver'})).toMatchObject({
+      icon: expect.stringContaining('sworn-in-silver-icon.webp'),
+      highlight: true,
+    })
+
+    const material = items.find(({name}) => name === 'Radix Sediment')
+    expect(material?.amount).toBe('×250')
+    const art = getRewardArt({name: 'Radix Sediment'})
+    expect(art?.icon).toContain('radix-sediment.webp')
+    expect(art?.highlight).toBeFalsy()
+  })
+
   it('uses the in-game Synaptic Enzyme icon without treating it as a cosmetic', () => {
     const art = getRewardArt({name: 'Synaptic Enzyme'})
     expect(art?.icon).toContain('synaptic-enzyme.webp')
@@ -29,6 +46,24 @@ describe('timeline reward art', () => {
       expect(getRewardArt({itemId, name: 'Renamed cosmetic'})).toMatchObject({
         highlight: true,
         icon: expect.stringContaining(`curriculum-${String(itemId)}.webp`),
+      })
+    }
+  })
+
+  it('resolves both Solstice tickets and every cosmetic by exact item ID', () => {
+    const event = (events as EventEntry[]).find(({id}) => id === 'solstice-passage-261224')
+    const items = (event?.rewards ?? []).flatMap(({items}) => items)
+    const nativeItems = items.filter(({itemId}) => itemId !== undefined)
+    expect(nativeItems.filter(({cosmetic}) => cosmetic === 'emote')).toHaveLength(10)
+    expect(nativeItems.filter(({cosmetic}) => cosmetic === 'avatar')).toHaveLength(6)
+    expect(nativeItems.filter(({cosmetic}) => !cosmetic).map(({itemId}) => itemId)).toEqual([
+      123560, 123559,
+    ])
+    expect(new Set(nativeItems.map(({itemId}) => itemId)).size).toBe(18)
+    for (const {itemId, cosmetic} of nativeItems) {
+      expect(getRewardArt({itemId, cosmetic, name: 'Renamed item'})).toMatchObject({
+        icon: expect.stringContaining(`item-${String(itemId)}.webp`),
+        highlight: Boolean(cosmetic),
       })
     }
   })
