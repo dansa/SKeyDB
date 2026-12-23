@@ -312,6 +312,24 @@
           "id": "voice-50904",
           "title": "Chat: About the Desert",
           "content": "Born of the yellow sands, and to the yellow sands you shall return. On this brief journey, surely you should leave something behind? Sow something?"
+        },
+        {
+          "id": "voice-160389",
+          "title": "Chat: About Doresain",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Doresain\"",
+          "content": "Appetite and lust are kindred desires, after all. From the look in his eyes, he hasn't had nearly, <Italic:nearly> enough to eat."
+        },
+        {
+          "id": "voice-160390",
+          "title": "Chat: About Xu",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Xu\"",
+          "content": "What a dreadful woman... Keeper, gaze into my eyes and lose yourself in the tides of the Sacred River. Our passion will free you from her lingering grasp."
+        },
+        {
+          "id": "voice-160391",
+          "title": "Chat: About Tulu: Godking",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Tulu: Godking\"",
+          "content": "A grown man and his younger self, glimpsed in Him all at once... Now there's a pleasure I've never sampled. I wonder what He feels like..."
         }
       ],
       "battle": [
@@ -415,13 +433,13 @@
         {
           "id": "traphase-99887",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Another invitation from you, hmm?"
         },
         {
           "id": "traphase-100120",
           "title": "Chat: About Ramona",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hehe, a child this obstinate has a certain kind of charm.",
           "exchange": [
             {
@@ -437,7 +455,7 @@
         {
           "id": "traphase-100025",
           "title": "Chat: About Tawil",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Seeing that emotionless face of yours is just as boring every single time.",
           "exchange": [
             {
@@ -453,7 +471,7 @@
         {
           "id": "traphase-100017",
           "title": "Chat: About Salvador",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A god asking believers to abandon all desires? What a dull belief.",
           "exchange": [
             {
@@ -469,7 +487,7 @@
         {
           "id": "traphase-99901",
           "title": "Chat: About Aurita",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I suppose what you do can also be considered a form of proliferation; it's really cute...",
           "exchange": [
             {
@@ -485,7 +503,7 @@
         {
           "id": "traphase-100133",
           "title": "Chat: About Kathigu-Ra",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hehe, it depends on how many of your \"family\" you're planning to let me extinguish.",
           "exchange": [
             {
@@ -501,7 +519,7 @@
         {
           "id": "traphase-140519",
           "title": "Chat: About Saya",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh my, a power of the same origin as mine—aren't you adorable, little one.",
           "exchange": [
             {
@@ -517,31 +535,31 @@
         {
           "id": "traphase-99979",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Such a tough choice. I really wish I could have it all..."
         },
         {
           "id": "traphase-99806",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Come closer to me, I can't wait any longer~"
         },
         {
           "id": "traphase-100069",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Taste the sweet nectar of the Mother Tree!"
         },
         {
           "id": "traphase-99967",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oops, looks like I went a bit too far..."
         },
         {
           "id": "traphase-99777",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Haven't... planted my seeds..."
         }
       ]

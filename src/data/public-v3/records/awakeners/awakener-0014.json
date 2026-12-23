@@ -304,13 +304,13 @@
         {
           "id": "traphase-99764",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "As God of Death and Friend to the Departed, I extend a formal salute."
         },
         {
           "id": "traphase-99773",
           "title": "Chat: About Karen",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "What a good servant. Just one final step to true perfection... I'll make you an undead. Miss, would you be interested in joining our feast?",
           "exchange": [
             {
@@ -326,7 +326,7 @@
         {
           "id": "traphase-100065",
           "title": "Chat: About Murphy",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This scent clinging to you... the peculiar yet fragrant aroma of the Deep Sea... I must say, it's quite captivating, Miss Murphy.",
           "exchange": [
             {
@@ -342,7 +342,7 @@
         {
           "id": "traphase-100009",
           "title": "Chat: About Salvador",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hmmm... A faith that praises life. It is, as always, rather boring.",
           "exchange": [
             {
@@ -358,7 +358,7 @@
         {
           "id": "traphase-100177",
           "title": "Chat: About Faint",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Having absorbed so much life force, your body remains so tiny and frail... I wonder what it would taste like? Please allow me to savor it after your demise.",
           "exchange": [
             {
@@ -374,7 +374,7 @@
         {
           "id": "traphase-120262",
           "title": "Chat: About Pickman",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I appreciate your talent, but desecrating corpses is contrary to my aesthetics. I offer you a chance to amend this mistake.",
           "exchange": [
             {
@@ -390,31 +390,31 @@
         {
           "id": "traphase-100146",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Patience is essential. Only complex preparation can unlock the true, layered flavors of the ingredient."
         },
         {
           "id": "traphase-99787",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Wait any longer, and the delicious food will get cold."
         },
         {
           "id": "traphase-99784",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I shall present you with a fragrant banquet—"
         },
         {
           "id": "traphase-99843",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oops, I fear this course will be undercooked."
         },
         {
           "id": "traphase-100034",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Commune with oblivion..."
         }
       ]

@@ -305,13 +305,13 @@
         {
           "id": "traphase-99879",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Prepare to face the might of the giant!"
         },
         {
           "id": "traphase-99991",
           "title": "Chat: About Lotan",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Tsk, it's that mad woman again...",
           "exchange": [
             {
@@ -327,7 +327,7 @@
         {
           "id": "traphase-100101",
           "title": "Chat: About Murphy",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Eating nothing but those sticky sweets isn't nutritious enough—how are you supposed to build strong muscles? Eat more meat!",
           "exchange": [
             {
@@ -343,7 +343,7 @@
         {
           "id": "traphase-100164",
           "title": "Chat: About Miryam",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Your Holiness! Give the word, and I'll immediately hold back eighty percent of my strength, just for you.",
           "exchange": [
             {
@@ -359,7 +359,7 @@
         {
           "id": "traphase-100072",
           "title": "Chat: About Caecus",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Of course not, kid. Unfortunately, strength is sometimes determined by birth.",
           "exchange": [
             {
@@ -375,7 +375,7 @@
         {
           "id": "traphase-120269",
           "title": "Chat: About Murphy: Fauxborn",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Foolish little girl, absolute strength should always be firmly in your own hands.",
           "exchange": [
             {
@@ -391,7 +391,7 @@
         {
           "id": "traphase-131820",
           "title": "Chat: About Vortice",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Huh, here again... Idiot...",
           "exchange": [
             {
@@ -407,31 +407,31 @@
         {
           "id": "traphase-100200",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "So? I'll just beat up all of them, hmm?"
         },
         {
           "id": "traphase-100163",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Don't test my patience."
         },
         {
           "id": "traphase-99827",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This is the power capable of conquering the world!"
         },
         {
           "id": "traphase-99759",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Tsk, missed with that one..."
         },
         {
           "id": "traphase-99758",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This failure... is temporary..."
         }
       ]

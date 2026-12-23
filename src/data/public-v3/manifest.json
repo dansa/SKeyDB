@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
-  "gameDataVersion": "2.7.0.12",
-  "generatedAt": "2026-12-20T21:18:39Z",
-  "buildId": "public-v3-sha256-7d4cffd5a5eeecbd",
+  "gameDataVersion": "2.7.0.13",
+  "generatedAt": "2026-12-23T13:47:37Z",
+  "buildId": "public-v3-sha256-df700c36b9d3242d",
   "build": {
-    "gameDataVersion": "2.7.0.12",
+    "gameDataVersion": "2.7.0.13",
     "recordCount": 2206,
     "scopes": [
       "awakeners",
@@ -463,256 +463,256 @@
       "sha256": "b17e588ef95ba82ba49877ce7599e7761bebb3f0a596f3fe9eefcdb277335387"
     },
     "records/awakeners/awakener-0001.json": {
-      "bytes": 19562,
-      "sha256": "03df4b5463b9aebc555423e7ae32ddda75ad284b1fe0163be3c245536b5e58c6"
+      "bytes": 19572,
+      "sha256": "fed12ba48c5702ba11b68d0978c8ec49b856e7f2850d0aec1b2473517620c1f6"
     },
     "records/awakeners/awakener-0002.json": {
-      "bytes": 19257,
-      "sha256": "c7f6bcacf112bf154c82dd4c03b6e5bbfb6279105d62ebfe2218b91c2f7c48a6"
+      "bytes": 19268,
+      "sha256": "67f31c611b6d6a52bd5e57c1eca30846cbb42f025ba7cfd697b3f6efb07678af"
     },
     "records/awakeners/awakener-0003.json": {
-      "bytes": 17401,
-      "sha256": "0ff7c4a5bc91e4961ccfc6860c7fd637617cbc4b72ddf90300c2328514c7cecc"
+      "bytes": 17412,
+      "sha256": "e7ec581a8b9ccfec9a0ac3e594507e4a6e97aa67f73f6f74e4061773c6fbf6d7"
     },
     "records/awakeners/awakener-0004.json": {
-      "bytes": 21647,
-      "sha256": "5c7f82167e7b3b05abafd3ca597649377a59653a0fe13e844f4c255a76be3d8f"
+      "bytes": 21668,
+      "sha256": "0c81049129087825cec9a9743cde983e882c794b4528e0990712f659ff8289a7"
     },
     "records/awakeners/awakener-0005.json": {
-      "bytes": 17877,
-      "sha256": "fd054f301f849fefebe112390b93448afd8c2a86340b9d7fcc35140ddbe5e82f"
+      "bytes": 17889,
+      "sha256": "8d8fd104cc7aaaee27e702760762b6a5ef5e7d7494559f9f69663f26818b8cad"
     },
     "records/awakeners/awakener-0006.json": {
-      "bytes": 18404,
-      "sha256": "6a42ae18ea5ff1bda6550615a919e13868bbc3e357f696298ce3c22a7c9cebcc"
+      "bytes": 18415,
+      "sha256": "f7f1fc07f76891906742af994c494be7d67198554430f3bcda270516ebd86dd5"
     },
     "records/awakeners/awakener-0007.json": {
-      "bytes": 20696,
-      "sha256": "6d0e938398b7bb02721f0bd583c90b7dcc6b51943e6ab62fe21031611346bac7"
+      "bytes": 20706,
+      "sha256": "b6550aa84c391276adc59ccd40ca6ab9d16d2c1a486c7525386b0b367d31b9be"
     },
     "records/awakeners/awakener-0008.json": {
-      "bytes": 23465,
-      "sha256": "0ef0da7b9c61be37fcfff9a0f54ec3ed78eeb112b7ee825a695915d53210d45c"
+      "bytes": 23474,
+      "sha256": "7e1ae031e02c20bdfc852bb4ddeab80c10ad4f87a7d313094690b36d2cf544e5"
     },
     "records/awakeners/awakener-0009.json": {
-      "bytes": 19118,
-      "sha256": "4b7563368f4065b65e642ee7250dc1bee6ad2451b586feeecb00dbce4e0c0010"
+      "bytes": 19129,
+      "sha256": "c05620fc3b382a9398ef42559f2b354850f1159aa92b931d4a782dacf0b01f65"
     },
     "records/awakeners/awakener-0010.json": {
-      "bytes": 20594,
-      "sha256": "6cce0d47efba0f123be2bd90b4a813a01f7bcac112a8279a743cd9da300c9cb9"
+      "bytes": 20604,
+      "sha256": "984707d4d9cc95a6db03023256449f52c11c64eac579657460dc97824dfe4db5"
     },
     "records/awakeners/awakener-0011.json": {
-      "bytes": 21100,
-      "sha256": "6ddc39bab405a1cdc18a815ba8d3921dc01d76e17c611dc01b221b6fc2cfcb4e"
+      "bytes": 21110,
+      "sha256": "43d506ce9776477c5b136b2399835edc4e3413b27cda6d87e3ba253ea2372c71"
     },
     "records/awakeners/awakener-0012.json": {
-      "bytes": 19685,
-      "sha256": "da3261318a4c88ff559e369280c0508511d5fb43b7a2bbbee06e6587faf4ed36"
+      "bytes": 19696,
+      "sha256": "33a2ab397d62a27717aecae829a9807e707795100305285d069d76ae0f1be13f"
     },
     "records/awakeners/awakener-0013.json": {
-      "bytes": 19307,
-      "sha256": "42be5a93a19fdd472a20be1e5500f0bf2b1fa39a88cb1c535f31541e5eb7cbd2"
+      "bytes": 19317,
+      "sha256": "693334c974b61aa5df45c7e795594692f5ac7a299d20558148517ecee47eaf56"
     },
     "records/awakeners/awakener-0014.json": {
-      "bytes": 25362,
-      "sha256": "191bab64a510ff2318bbf82fce729d31f9b5a72e4a8270de29bcb6f224d8c884"
+      "bytes": 25373,
+      "sha256": "bed1c79a8ea520f6c841fef993e7bf8a8a70d7771b838cc6d7bbe0717dddfef4"
     },
     "records/awakeners/awakener-0015.json": {
-      "bytes": 21866,
-      "sha256": "1c7685957474b28f0045cc4ab62df932b9bc85999d196a8da30b4c099a2f0048"
+      "bytes": 21876,
+      "sha256": "e54db188037b994210635029a5f010ac01f6a6c0802d39bc191484a046b15edb"
     },
     "records/awakeners/awakener-0016.json": {
-      "bytes": 17502,
-      "sha256": "facca8aecd55cb835f58f8f12930c771b4b2e9f3c52bfeaf664634e39068c038"
+      "bytes": 17513,
+      "sha256": "cbec6b5b728aaaa0f3bd26f2e63f7be432b04429ca79f71883fd8e687cbd64d7"
     },
     "records/awakeners/awakener-0017.json": {
-      "bytes": 17536,
-      "sha256": "218497549365b60bd9cb2ecb0131d309b214823879fb4adcd840430883a48635"
+      "bytes": 17546,
+      "sha256": "b5dee8ac23a9321f0641149169aba38c1483fe5f7a964e044aa2a774776a35b0"
     },
     "records/awakeners/awakener-0018.json": {
-      "bytes": 18725,
-      "sha256": "4a7c222459bb0f35df437d8f0667f424bbd34d1825cd8f835f73f6902c853798"
+      "bytes": 18735,
+      "sha256": "99adeb1d0e4f687dd76eb5e76d7f1a62d1e0423c49de246c78ced0584d923bec"
     },
     "records/awakeners/awakener-0019.json": {
-      "bytes": 20175,
-      "sha256": "1fcdc5c8cecf31f9b8495c0d72c03fcd780d7f07d66d076913afd75e8bbc802d"
+      "bytes": 20185,
+      "sha256": "ca1ce2bd441928ee62fa9b47aaefe403442adc4813aa9877adf0dbfad4bb043b"
     },
     "records/awakeners/awakener-0020.json": {
-      "bytes": 15559,
-      "sha256": "51afba11830d9a7911a58475d35cfd8cc0b8d710ca19ac2fdb2975048c56476e"
+      "bytes": 16236,
+      "sha256": "f91efccf9dcda2ee419ae844eaba27a185d8461cee393dd732759a0daf1fe41d"
     },
     "records/awakeners/awakener-0021.json": {
-      "bytes": 18772,
-      "sha256": "0be1d2d91b75ae0cc9320fe926397db270f234f004b29970025e6c6cabe212ad"
+      "bytes": 18784,
+      "sha256": "0e6a0e76cce05c5d20e3d13f8e78d39f6122c42bae3040b15ecbe129ec4be9f8"
     },
     "records/awakeners/awakener-0022.json": {
-      "bytes": 21372,
-      "sha256": "8d2eb0548cc9cd20c8a4a760dc753e176fd5f1d4423ae54a2d95df70ffd98de0"
+      "bytes": 21382,
+      "sha256": "2a98060e8ea7c4a0ce7ea7486568d8e04350de4e698ac1997ea4f3e1f9f5ef64"
     },
     "records/awakeners/awakener-0023.json": {
-      "bytes": 18235,
-      "sha256": "e2c6d5a1725224cc22ab5f502f89f73d210c7c8e82770232f4df35697a227dab"
+      "bytes": 18246,
+      "sha256": "30d784dfedbd60a512a3dfe719ff3c87e6781d29f440875c0fbda3dd83ae6bb8"
     },
     "records/awakeners/awakener-0024.json": {
-      "bytes": 23276,
-      "sha256": "d88200c33b892ae47177cc278ec48086c097fedc25c4f2848ffeccfd3d823027"
+      "bytes": 23287,
+      "sha256": "891fd92105253c7c42afeb45ee9fd7390e4b92259050527d6d121a59c3ffe60d"
     },
     "records/awakeners/awakener-0025.json": {
-      "bytes": 19110,
-      "sha256": "53668b6ac0834bac7479781a0147b53975f22683218c07f070239349444ac944"
+      "bytes": 19121,
+      "sha256": "5d6f9c76d197064a2b1e64865cab917da1c9729be0eed3b7f6089a07a0876c32"
     },
     "records/awakeners/awakener-0026.json": {
-      "bytes": 19552,
-      "sha256": "3917fb85f59e59c8e4926497054de37d0bc6110b4f7e2e8db9f39c90ebdfea5b"
+      "bytes": 19562,
+      "sha256": "0af5ceffe53869c0f885384cc7880aa69237b94dfd2bc123ace4e39d8bf3bf9a"
     },
     "records/awakeners/awakener-0027.json": {
-      "bytes": 29827,
-      "sha256": "8dc73223aa26e0da31141691cae8dad869d17b5a224b79a790af1c356c8e95c7"
+      "bytes": 29838,
+      "sha256": "45cc06b4f4a72e62c41d6a5ea12cad1fb09512d509dc0e815cfe674abcb53801"
     },
     "records/awakeners/awakener-0028.json": {
-      "bytes": 19400,
-      "sha256": "f960b3dd5d76544f7e9dc0b724573980dd629ce80320204249a822c0883cccd7"
+      "bytes": 19411,
+      "sha256": "c3c9e2d31f5267761abb59f7fc25409cd01a0effb0bda7cc467c5dbb5d87469d"
     },
     "records/awakeners/awakener-0029.json": {
-      "bytes": 16416,
-      "sha256": "763ab97a768d492d51b07c65e4507ce485e22344661df05a0d236801beabbcc9"
+      "bytes": 16427,
+      "sha256": "838b93d4ae52933c371fa08d82e7b2c88b6f96594850e9c7094ae7fe61c045f5"
     },
     "records/awakeners/awakener-0030.json": {
-      "bytes": 18113,
-      "sha256": "c80e1f2d3a7578090b84873a6c3e8fba15d69bd210a3d50801ba08260e892b43"
+      "bytes": 18123,
+      "sha256": "11c253814365a1ace32493d85046981d011d4417468a417ea07a145b7b47a392"
     },
     "records/awakeners/awakener-0031.json": {
-      "bytes": 18115,
-      "sha256": "de6a7e2cb8d552cc784c894cf39e27a3c82df760bc201a017cd17babe3db2ed2"
+      "bytes": 18129,
+      "sha256": "0452f6d3ee7c9b9f13457382f7e64356fa3762bd6a1cc28cf1afbdd41a29f91f"
     },
     "records/awakeners/awakener-0032.json": {
-      "bytes": 20787,
-      "sha256": "acbf560615e835000c594c5a78e4f6440e57bae3a1c2c1212246141a3a9a2004"
+      "bytes": 20799,
+      "sha256": "63005c571f81b96f864b2ef2a2417d0aacc2656005712acbfcd051edebf0d45c"
     },
     "records/awakeners/awakener-0033.json": {
-      "bytes": 19951,
-      "sha256": "610dd2d88ddf3bac68f6a388cbe036e8cf5aa656f702c969e2cb08c0add0473d"
+      "bytes": 19962,
+      "sha256": "5b5b98fcaadfd5496bcacd622a22ab274605b84aff94c2fd8b3248983e43c97f"
     },
     "records/awakeners/awakener-0034.json": {
       "bytes": 34437,
       "sha256": "77a7cf60b9ce115d3bb2bd214343ed0609f4eb33f5aff734580ca1622150b04a"
     },
     "records/awakeners/awakener-0035.json": {
-      "bytes": 20949,
-      "sha256": "2934384ac197ebe121bc9fb63ff2b5baf0043a4e92824618bf697b3dae4445f0"
+      "bytes": 20960,
+      "sha256": "3f13ee035548fd8b995acdd12285ca6db5e412abded11cbddc08f8280ecad517"
     },
     "records/awakeners/awakener-0036.json": {
-      "bytes": 18927,
-      "sha256": "b2f02e68cd006a3a2b99064c5a069e518f0d846061ffe79f3963d8a61f231e06"
+      "bytes": 18938,
+      "sha256": "cd8ea5184adfc65f55f6f2a9244efc99fcee16d8daa61a82e673023b89f4d891"
     },
     "records/awakeners/awakener-0037.json": {
-      "bytes": 19387,
-      "sha256": "fe3c0cef0cd70d5803e2c7708696568bc97da8a9ecfcbeef0e44c173a53ac868"
+      "bytes": 19397,
+      "sha256": "6a35c522fc9e4e3f0f463ac884242bacd79ce6da576c2ff210ee081d48b43384"
     },
     "records/awakeners/awakener-0038.json": {
-      "bytes": 18581,
-      "sha256": "f74c8bc88ed7fd5b97c5d11eeecda9bb90a02c1a75e3b46f4289712657c69410"
+      "bytes": 18594,
+      "sha256": "c5f6809be8130fe86808373ca78a657024f940886a8f115cab01360a5f9951cd"
     },
     "records/awakeners/awakener-0039.json": {
-      "bytes": 17510,
-      "sha256": "d6145c13bfcc025a78ff8e9619c7a28a9d6b85aa2fd88a7dca8898439437b1f3"
+      "bytes": 17521,
+      "sha256": "8b005591c91bbfba200b2b1b46978357dd678c5e0bbd87cb8ecbdf243d3d6d0a"
     },
     "records/awakeners/awakener-0040.json": {
-      "bytes": 24921,
-      "sha256": "917e9cd37ec89839c039d78ae1ba3f2ec69f96dff7e96a298b9f46328de0aab4"
+      "bytes": 24932,
+      "sha256": "ac3516d6aa4ac60abd9ec7a3ba6db10cf2f41894ed75fea9a7e764cecd08fa34"
     },
     "records/awakeners/awakener-0041.json": {
-      "bytes": 25646,
-      "sha256": "0f5b71afbb32f588556a42e6ad745734edd87673a957fc09aee9cf1de004cd9e"
+      "bytes": 25657,
+      "sha256": "d33b6d938bd75f47f64111782c03a96ffe47ac5f1f865cccba1ac8846b3952c8"
     },
     "records/awakeners/awakener-0042.json": {
-      "bytes": 18799,
-      "sha256": "ca5b5032c579904ae8b11c99362aa2a5a6f82f40f258533422df12ff176047f0"
+      "bytes": 19823,
+      "sha256": "8303ef71922b3a531130e43f7bf8fd96970f7328f7889a7b3a931f6cf453eddf"
     },
     "records/awakeners/awakener-0043.json": {
-      "bytes": 18820,
-      "sha256": "763547f92671ad50de76947a1d4849bcccab3354a4d4df08ef77ab4e348d2caa"
+      "bytes": 18830,
+      "sha256": "c9503b1419a388884c21326ca2db3b2f88ab84a2619ac73ab649ca6f2861de56"
     },
     "records/awakeners/awakener-0044.json": {
-      "bytes": 24368,
-      "sha256": "609f6a7680d1c43468fa96d0bd4da9d808f9ec220b0e0c32526908c1311fd72a"
+      "bytes": 24380,
+      "sha256": "118c721b2af0034551b465cd987c6a30b2617910f693696606112539e1237d0e"
     },
     "records/awakeners/awakener-0045.json": {
-      "bytes": 19000,
-      "sha256": "83cf1762b5ca3726211ff80ec9ad868fed9b914166e4ad57d3d271fa0399915b"
+      "bytes": 19011,
+      "sha256": "25d5bc22bf77f6f6963a6c81fbe28374329dbe477ca0566660e7e000848e9b49"
     },
     "records/awakeners/awakener-0046.json": {
-      "bytes": 18789,
-      "sha256": "837250b44e4120d36f8da4157dfb7ff00e48d053c919f5be4bfa7447776a705f"
+      "bytes": 18800,
+      "sha256": "f60c205591616466ffd17cfc379ec74dd0e76069001a34c8c868742e961247c6"
     },
     "records/awakeners/awakener-0047.json": {
-      "bytes": 19492,
-      "sha256": "8f2db9c528b8297bbf3207b068ef85046f5684591483e93b295fe040f4477186"
+      "bytes": 20519,
+      "sha256": "390c46f8d2fc88b6f6bf6c9b25976d961c6cb37ecd64fa0cdcd952a9cbc3a47c"
     },
     "records/awakeners/awakener-0048.json": {
-      "bytes": 23575,
-      "sha256": "d7293aee601ec0feaaa889f489136f2db1ec105482283bd6955e7b70f25ab82c"
+      "bytes": 24600,
+      "sha256": "496e0334edb3e958afe19f355785776c644f3de74238d0021122a66b100ef35b"
     },
     "records/awakeners/awakener-0049.json": {
-      "bytes": 18555,
-      "sha256": "d8f3ddc815d010f402b6deea29c8c93a650c64eca9d8728113b7e50a1a004896"
+      "bytes": 18565,
+      "sha256": "688916c42e3fc9966cf26d71e415beb14d790ea4018aa7a60a5665af716859fa"
     },
     "records/awakeners/awakener-0050.json": {
-      "bytes": 20706,
-      "sha256": "7ac2bd39ebf8e428821683230c3b025b1df30404055348679ccf4d67e6446701"
+      "bytes": 20719,
+      "sha256": "750132f826639e15d0d0aaf06c2fc052b2b5c1429c16b3806ccc7b46a8e8e8b0"
     },
     "records/awakeners/awakener-0051.json": {
-      "bytes": 17675,
-      "sha256": "63c1cdda966a08e1be1ffee8a659bafdd5dabf66f9d31376b4857d986eb2cfbd"
+      "bytes": 17686,
+      "sha256": "19817bd181beb9ae8f1e509c0b8cb1f4c85ab2223de1ebcb783689a185e481c5"
     },
     "records/awakeners/awakener-0052.json": {
-      "bytes": 19233,
-      "sha256": "0e4d4578213e43fc6563964ccfe8287b341047e713083a5d3f96cf87319a67aa"
+      "bytes": 19243,
+      "sha256": "e057da95fac97dabc0989cb13f7f4733890c0a25374b7c6fc3a0e0d9b4b58551"
     },
     "records/awakeners/awakener-0053.json": {
-      "bytes": 20840,
-      "sha256": "bb3262a2a795ff2bb46a734d215d9bebe76f3947ca406502e1dd651feec1a39e"
+      "bytes": 20851,
+      "sha256": "0d093c26e79932a4242b9b6a95447174fbaf05923536bbdf9867b63aea82bd6d"
     },
     "records/awakeners/awakener-0054.json": {
-      "bytes": 20749,
-      "sha256": "9630d17db8aa7aaa2334810d9d668a3967c8d135331d8729154319f93cc13dae"
+      "bytes": 20760,
+      "sha256": "60d250ca7012782c5309fabd9714c967cc895b841d1e844fb31edf6311e7d6d7"
     },
     "records/awakeners/awakener-0055.json": {
-      "bytes": 16936,
-      "sha256": "8db731dfe737acdb17f07a914c7452d225aec5673b79095e1b329e45bf7133d7"
+      "bytes": 16947,
+      "sha256": "214da836de7c7093cb90bb8805c3bfb58b9e8765f05ce3d457a09cd262556d45"
     },
     "records/awakeners/awakener-0056.json": {
-      "bytes": 28505,
-      "sha256": "b3fadcd8c2bf7732d6837a218c9c50500ec90d5217e99a2bef61a1738881e9b5"
+      "bytes": 28516,
+      "sha256": "e1dc4cd1aff1e237e5d61793c9fba66ee2e61522c2c2853ca36186fe0a8475fd"
     },
     "records/awakeners/awakener-0057.json": {
-      "bytes": 17805,
-      "sha256": "08ac6616f22e41384a056f97709884a68fd8176d192b773ac1d267bdc5cfa014"
+      "bytes": 17815,
+      "sha256": "32f67a25cecb6ca87ca22ed905a18f49b3d3323feb05ac9855518266dee9b1d6"
     },
     "records/awakeners/awakener-0058.json": {
-      "bytes": 20377,
-      "sha256": "e3fac5cb9b354d3e18865a9f9a5f3def52b328ad6fbbeb1d3751cd60c9fa336f"
+      "bytes": 20388,
+      "sha256": "2e61e1040baf54213323ab7eb6444e8e6a4cab3f35d77c0f574baa3a14c88aa8"
     },
     "records/awakeners/awakener-0059.json": {
-      "bytes": 25037,
-      "sha256": "1b7a399629fa2c0ffa9f3c3e3a79b081765c1da919d2d5eb21fffba0da26a9f2"
+      "bytes": 25048,
+      "sha256": "d95b2cfbece074032fa08b60c83b684381cac7f84717d42cfd09debd6a7b947e"
     },
     "records/awakeners/awakener-0060.json": {
-      "bytes": 23817,
-      "sha256": "06b46ce6b8209289a430683907c98bfebbb64705b2c8329d249269efa827cbab"
+      "bytes": 23827,
+      "sha256": "8226dcff1817254d8b62709db38b48885a8898f78ef970b3602be033f8dc67f5"
     },
     "records/awakeners/awakener-0061.json": {
-      "bytes": 21206,
-      "sha256": "1e3ec5244af7aaa6958050b937e9d04f9050512f058e3f0ce3de3be566718f23"
+      "bytes": 21216,
+      "sha256": "c66cfc3a0f85b5b06b35db81ea0ee488d635f51bef4c9a7279eea8e8ba71a6f9"
     },
     "records/awakeners/awakener-0062.json": {
-      "bytes": 21602,
-      "sha256": "76de76c6a44303650e2a7a52905e460dab1ad2c549541a644e589079fe7a7580"
+      "bytes": 21603,
+      "sha256": "ab505d60d2363c3ee2ab13ee4a57dcad3f85e754ee948686738cd1e6a6ee9ef2"
     },
     "records/awakeners/awakener-0063.json": {
-      "bytes": 40048,
-      "sha256": "346f68317298767f5dccdcc6aa4406a640ef09e889d9ea691042e0436c7cdd0a"
+      "bytes": 40059,
+      "sha256": "81a7c89bf63789d3fe29bc21a00edafccb7eb7c39ac63d218c75a30ff0800004"
     },
     "records/covenants/covenant-0001.json": {
       "bytes": 926,
@@ -779,8 +779,8 @@
       "sha256": "748c9c70791b6ce82ca237ab0db9ae69c02694b7538e804a28831cc49abc6dba"
     },
     "records/covenants/covenant-0017.json": {
-      "bytes": 1016,
-      "sha256": "8a1deb6b74b7e0279530dc92d96ee04979bd9604706fd425e39fa37d84f14eac"
+      "bytes": 1013,
+      "sha256": "e68496e92018cb9368ef2d023204daaf62776b312c430b5fb21c46f08c678ca0"
     },
     "records/covenants/covenant-0018.json": {
       "bytes": 909,
@@ -2968,7 +2968,7 @@
     },
     "records/enlightens/enlighten.thais.everlasting-cycle.json": {
       "bytes": 547,
-      "sha256": "084fe6c43981e1784bfac8b5be809d689871740b2236157de77f7a94c558a010"
+      "sha256": "ed2c7c258d958fb1c7f9257a0309ed44c4b4cc99dffeee39d31cfe8ad3281f11"
     },
     "records/enlightens/enlighten.thais.forests-embrace.json": {
       "bytes": 494,
@@ -3807,8 +3807,8 @@
       "sha256": "2d889561cdd8eb9bac9d8c689af48ba64f69c2f0015bd8614e285c006f0d3e2b"
     },
     "records/overlays/overlay.global.str.json": {
-      "bytes": 501,
-      "sha256": "13671b7a60845057abc6ad001a6f6b7df7152ded083ab89c28a4bde1d6da7fcc"
+      "bytes": 429,
+      "sha256": "ce3f9fb1857115c397a1ba3c9ce99e637ea6e17f51539c3da119281bb56c9633"
     },
     "records/overlays/overlay.global.strength.json": {
       "bytes": 533,
@@ -6191,8 +6191,8 @@
       "sha256": "b3c3b1478a3915f127ed33fee3afd7892eb66667c6b79751b313e184ea28ab7f"
     },
     "records/skills/skill.doresain.necrotic-gala.json": {
-      "bytes": 2672,
-      "sha256": "b253980558f58b90effe7a3abaef1e6ba846160aa9addc50fba35e7436e75830"
+      "bytes": 2738,
+      "sha256": "bd8e26527af6536472ad4490af777a8577a9785577f3bdd0d9dc1c83ffec6538"
     },
     "records/skills/skill.doresain.netherward-path.json": {
       "bytes": 921,
@@ -7572,7 +7572,7 @@
     },
     "records/talents/talent.aurita.happy-little-fairy.json": {
       "bytes": 609,
-      "sha256": "6395cba429765e4e66712823065d2eb15e355f7738021058a614aac32ca8733b"
+      "sha256": "c7fdfb4f8114cbe843ebb06157ddd546180d34414167698c67964e2ed26137e8"
     },
     "records/talents/talent.aurita.madness-omen.json": {
       "bytes": 537,
@@ -7999,8 +7999,8 @@
       "sha256": "9035f8d0521977f667543d00dd7f96255564b3bc429f55c3ad3e619011eef1c1"
     },
     "records/talents/talent.miryam.undying-piety.json": {
-      "bytes": 695,
-      "sha256": "6a248fb9ec33371a2a9f68aee320c9c48c13f09d77785a974fdff180c3874c8b"
+      "bytes": 696,
+      "sha256": "a69231029fb915554cf52fb273c17efd273831e144fe55929bd276e1ebcd1cfa"
     },
     "records/talents/talent.mouchette.dramatic-encounter.json": {
       "bytes": 616,

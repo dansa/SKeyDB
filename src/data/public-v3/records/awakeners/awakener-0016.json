@@ -305,13 +305,13 @@
         {
           "id": "traphase-100161",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I can't get too close to you..."
         },
         {
           "id": "traphase-99970",
           "title": "Chat: About Tinct",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ahhh, Tinct! Lower your voice! It's embarrassing...",
           "exchange": [
             {
@@ -327,7 +327,7 @@
         {
           "id": "traphase-99797",
           "title": "Chat: About Winkle",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "But if you get too close, your energy will be drained away...",
           "exchange": [
             {
@@ -343,7 +343,7 @@
         {
           "id": "traphase-99851",
           "title": "Chat: About Doresain",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Although I don't understand what you're saying, it gives me an uncomfortable vibe...",
           "exchange": [
             {
@@ -359,7 +359,7 @@
         {
           "id": "traphase-99897",
           "title": "Chat: About Liz",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Such slender limbs and elegant posture you have...",
           "exchange": [
             {
@@ -375,7 +375,7 @@
         {
           "id": "traphase-120254",
           "title": "Chat: About Castor",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "P-Please don't come any closer. I might hurt you...",
           "exchange": [
             {
@@ -391,31 +391,31 @@
         {
           "id": "traphase-100186",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I will protect you, even from within my shell."
         },
         {
           "id": "traphase-99814",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I want to absorb more energy... I'm losing control..."
         },
         {
           "id": "traphase-99820",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Behold the unique colors of me!"
         },
         {
           "id": "traphase-100104",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I-I ccidentally absorbed your energy again... Sorry, I'll stay further away!"
         },
         {
           "id": "traphase-100024",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Next time, let me step out of the cradle..."
         }
       ]

@@ -309,13 +309,13 @@
         {
           "id": "traphase-99961",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Keep your head low. Kneel before me."
         },
         {
           "id": "traphase-99796",
           "title": "Chat: About Pandia",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "What's up with that inferior whipping? Are you just tickling them?",
           "exchange": [
             {
@@ -331,7 +331,7 @@
         {
           "id": "traphase-100222",
           "title": "Chat: About Sorel",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "So what? The rules among lambs mean nothing to me, and I have no obligation to abide by them.",
           "exchange": [
             {
@@ -347,7 +347,7 @@
         {
           "id": "traphase-100036",
           "title": "Chat: About Agrippa",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "It's simple. You just need to stomp on them, whip them every day, and when necessary, turn them into meat paste. Everyone will submit to you.",
           "exchange": [
             {
@@ -363,7 +363,7 @@
         {
           "id": "traphase-100016",
           "title": "Chat: About Casiah",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A slave who isn't afraid of the unknown? Perfect. Very entertaining to train.",
           "exchange": [
             {
@@ -379,31 +379,31 @@
         {
           "id": "traphase-99746",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Your hands are rather presentable. It would be a real shame to cut them off."
         },
         {
           "id": "traphase-100002",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "If you keep me waiting any longer, I'll sever all your limbs and grind them into meat paste."
         },
         {
           "id": "traphase-100149",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Cry and beg for mercy!"
         },
         {
           "id": "traphase-100141",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "One mistake deserves punishment, two mistakes is proof of foolishness. I hate foolish servants."
         },
         {
           "id": "traphase-100206",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Those who offend me shall face the punishment of a thousand cuts..."
         }
       ]

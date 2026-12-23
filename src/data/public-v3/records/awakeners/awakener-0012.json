@@ -315,13 +315,13 @@
         {
           "id": "traphase-99874",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "As for the reward for the new commission, I presume you've already prepared?"
         },
         {
           "id": "traphase-99869",
           "title": "Chat: About Casiah",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I hope you'll be a bit more obedient. I don't have the same patience for taming monsters as she does.",
           "exchange": [
             {
@@ -337,7 +337,7 @@
         {
           "id": "traphase-100015",
           "title": "Chat: About Sorel",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I'm flattered, but no need. My little shop practices fair trade. If too many customers come in just to look without buying, I'd have a headache too.",
           "exchange": [
             {
@@ -353,7 +353,7 @@
         {
           "id": "traphase-99808",
           "title": "Chat: About Ryker",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "If good luck could be a commodity, I'm sure it would be very popular... Don't worry, I'm not the kind of devil who trades in human souls.",
           "exchange": [
             {
@@ -369,7 +369,7 @@
         {
           "id": "traphase-99815",
           "title": "Chat: About Jenkin",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Naughty little mouse, you'll be tied up and tickled until you beg for mercy.",
           "exchange": [
             {
@@ -385,7 +385,7 @@
         {
           "id": "traphase-146418",
           "title": "Chat: About Lotan: Cetarchon",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A hunter who stalks the wrong prey pays dearly for their mistake.",
           "exchange": [
             {
@@ -401,31 +401,31 @@
         {
           "id": "traphase-99941",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hmm... This is a bit challenging, but of course I can resolve it for you."
         },
         {
           "id": "traphase-99778",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Excessive waiting time will also be factored into the commission fee."
         },
         {
           "id": "traphase-99892",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Behold the endless ocean of skulls!"
         },
         {
           "id": "traphase-100060",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Sorry, dear customer; I won't charge you for the part where I made a mistake."
         },
         {
           "id": "traphase-100219",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "There are moments when even I feel powerless..."
         }
       ]

@@ -367,13 +367,13 @@
         {
           "id": "traphase-100116",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Would you like to hear my new poem?"
         },
         {
           "id": "traphase-100004",
           "title": "Chat: About Hameln",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Every time I listen to Mr. Hameln's performance, I feel a surge of inspiration. Perhaps music is indeed the resonance within the dimension of souls.",
           "exchange": [
             {
@@ -389,7 +389,7 @@
         {
           "id": "traphase-99936",
           "title": "Chat: About Tinct",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Sure. Please sing to your heart's content. I... I am honored.",
           "exchange": [
             {
@@ -405,7 +405,7 @@
         {
           "id": "traphase-100008",
           "title": "Chat: About Corposant",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The brave navigator who dares to face lightning head-on. I was so moved when I first heard your story that I even shed tears.",
           "exchange": [
             {
@@ -421,7 +421,7 @@
         {
           "id": "traphase-100203",
           "title": "Chat: About Nymphaea",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Of course! I didn't know you enjoy poetry too, Miss Nymphaea. If you don't mind, I have many treasured old poetry collections we could share together.",
           "exchange": [
             {
@@ -437,37 +437,37 @@
         {
           "id": "traphase-159468",
           "title": "Chat: About Ogier: Oathbound",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "If you are willing, one day, please let me hear the verses that belong to you as well."
         },
         {
           "id": "traphase-100049",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Flowers and spring... they're topics I could never write enough about."
         },
         {
           "id": "traphase-100096",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A good verse indeed requires careful consideration."
         },
         {
           "id": "traphase-99927",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Please listen to this nightingale's love poem to the rose!"
         },
         {
           "id": "traphase-100125",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The wording here needs to be revised..."
         },
         {
           "id": "traphase-100061",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The rose... has withered..."
         }
       ]

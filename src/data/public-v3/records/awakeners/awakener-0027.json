@@ -313,13 +313,13 @@
         {
           "id": "traphase-100059",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The hunt is on. We'll burn to our heart's content."
         },
         {
           "id": "traphase-99893",
           "title": "Chat: About Thais",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "How many of your offspring will be reduced to ashes this time? Don't worry, I'll try to hold back and leave you a few lonely sprouts.",
           "exchange": [
             {
@@ -335,7 +335,7 @@
         {
           "id": "traphase-99856",
           "title": "Chat: About Ramona",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "So you're the little one's partner? Come on, let me see if you've got what it takes.",
           "exchange": [
             {
@@ -351,7 +351,7 @@
         {
           "id": "traphase-100106",
           "title": "Chat: About Tulu",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I originally thought we wouldn't get along, but our \"Water\" and \"Fire\" actually turned out to be surprisingly compatible.",
           "exchange": [
             {
@@ -367,7 +367,7 @@
         {
           "id": "traphase-124000",
           "title": "Chat: About Mouchette",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Are you a hunter, or merely prey from another world? Let's see.",
           "exchange": [
             {
@@ -383,7 +383,7 @@
         {
           "id": "traphase-143466",
           "title": "Chat: About Pontos",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Yo, heard we've got the same target.",
           "exchange": [
             {
@@ -399,31 +399,31 @@
         {
           "id": "traphase-99931",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A successful operation requires a meticulous plan."
         },
         {
           "id": "traphase-99912",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Discard that caution; it is dead weight. The moment for action is a spark, not a slow burn."
         },
         {
           "id": "traphase-99768",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Heed the world's wailing as it melts under my flames!"
         },
         {
           "id": "traphase-99985",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The plan has deviated. Let's come up with a remedy."
         },
         {
           "id": "traphase-100068",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My flames... extinguished...?"
         }
       ]

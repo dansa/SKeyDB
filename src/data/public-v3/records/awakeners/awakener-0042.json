@@ -226,6 +226,24 @@
           "id": "voice-5249",
           "title": "Chat: About the Keeper",
           "content": "I've been looking forward to your arrival even before you were officially admitted. It seems we're working together quite well, huh? Partner."
+        },
+        {
+          "id": "voice-160386",
+          "title": "Chat: About Ogier: Oathbound",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Ogier: Oathbound\"",
+          "content": "The Ogier from another world... He couldn't hold the princess's door to the very end, so his own obsession twisted him into this? I can't afford to let my guard down, either. Sometimes, giving up too easily only leaves you with a lifetime of regret."
+        },
+        {
+          "id": "voice-160387",
+          "title": "Chat: About Caraboo",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Caraboo\"",
+          "content": "Hey, you... Get off %player%'s lap. Now."
+        },
+        {
+          "id": "voice-160388",
+          "title": "Chat: About Castor",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Castor\"",
+          "content": "If it hadn't been for that accident, maybe I would've had a twin sister, too. I'm a little curious what that feels like."
         }
       ],
       "battle": [
@@ -304,13 +322,13 @@
         {
           "id": "traphase-100050",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I'll chart our course ahead with careful inference."
         },
         {
           "id": "traphase-99852",
           "title": "Chat: About Doll",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Professor Doll, fighting you reminds me of what we did on the training classes.",
           "exchange": [
             {
@@ -326,7 +344,7 @@
         {
           "id": "traphase-100080",
           "title": "Chat: About Ramona: Timeworn",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My resolve to protect %player% is every bit as strong as yours. I'll prove it now.",
           "exchange": [
             {
@@ -342,7 +360,7 @@
         {
           "id": "traphase-99906",
           "title": "Chat: About Thais",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Your tricks to lure and deceive others won't work on me.",
           "exchange": [
             {
@@ -358,7 +376,7 @@
         {
           "id": "traphase-100056",
           "title": "Chat: About Jenkin",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Jenkin, judging by the look of things, you haven't done your homework for the Awakener combat techniques class?",
           "exchange": [
             {
@@ -374,7 +392,7 @@
         {
           "id": "traphase-100088",
           "title": "Chat: About Kathigu-Ra",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "There's no need for you to worry. I will protect the Keeper until my last breath.",
           "exchange": [
             {
@@ -390,31 +408,31 @@
         {
           "id": "traphase-100210",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Every detail must be taken into account..."
         },
         {
           "id": "traphase-100090",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Do you need help coming up with a strategy?"
         },
         {
           "id": "traphase-99805",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This is the final step of the plan!"
         },
         {
           "id": "traphase-100192",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My plan requires further revision..."
         },
         {
           "id": "traphase-100028",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Strategy failed. My plan will need adjustment next time..."
         }
       ]

@@ -303,13 +303,13 @@
         {
           "id": "traphase-100078",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I will protect you, I swear it by my blood."
         },
         {
           "id": "traphase-100188",
           "title": "Chat: About Ryker",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Good luck, huh... That truly is an enviable gift.",
           "exchange": [
             {
@@ -325,7 +325,7 @@
         {
           "id": "traphase-100029",
           "title": "Chat: About Celeste",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Can you really fulfill any wish? ...Forget it, contemplating such shortcuts doesn't align with the path of becoming a strong warrior.",
           "exchange": [
             {
@@ -341,7 +341,7 @@
         {
           "id": "traphase-99990",
           "title": "Chat: About Goliath",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "If I train diligently, will I grow as strong as you one day, Lord Goliath?",
           "exchange": [
             {
@@ -357,7 +357,7 @@
         {
           "id": "traphase-99790",
           "title": "Chat: About Helot",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Wholly devoted... it seems I still have too many distracting thoughts.",
           "exchange": [
             {
@@ -373,7 +373,7 @@
         {
           "id": "traphase-120258",
           "title": "Chat: About Pollux",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Filthy... Is the fault truly in my bloodline's impurity...?",
           "exchange": [
             {
@@ -389,31 +389,31 @@
         {
           "id": "traphase-99831",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A tough situation. This is also a form of training..."
         },
         {
           "id": "traphase-100147",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Go ahead and make your move. I'll be the one to win anyway!"
         },
         {
           "id": "traphase-99819",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Those who underestimate me will pay!"
         },
         {
           "id": "traphase-100129",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Damn it... Why wouldn't I evolve yet..."
         },
         {
           "id": "traphase-99832",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I hear... the tides..."
         }
       ]

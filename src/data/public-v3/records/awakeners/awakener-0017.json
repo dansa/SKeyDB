@@ -315,13 +315,13 @@
         {
           "id": "traphase-99946",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My light will illuminate the path to my homeland."
         },
         {
           "id": "traphase-99818",
           "title": "Chat: About Aurita",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hehe, yes, I'm sure you can make many friends there. You're welcome to join us...",
           "exchange": [
             {
@@ -337,7 +337,7 @@
         {
           "id": "traphase-99868",
           "title": "Chat: About Tulu",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Great is our lord! By your side, I once again behold the splendor of our homeland...",
           "exchange": [
             {
@@ -353,7 +353,7 @@
         {
           "id": "traphase-100087",
           "title": "Chat: About Miryam",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I will heed your teachings, High Priestess.",
           "exchange": [
             {
@@ -369,7 +369,7 @@
         {
           "id": "traphase-99751",
           "title": "Chat: About Sanga",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh, of course. Perhaps you'd like to join me on a voyage for inspiration, Miss Artist?",
           "exchange": [
             {
@@ -385,31 +385,31 @@
         {
           "id": "traphase-100121",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Where is the gateway to my homeland..."
         },
         {
           "id": "traphase-99925",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hurry, hurry and respond to the call of our homeland!"
         },
         {
           "id": "traphase-99885",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Feel the grandeur of Lemuria!"
         },
         {
           "id": "traphase-100013",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "No response... Has Lemuria abandoned me..."
         },
         {
           "id": "traphase-100119",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Homecoming..."
         }
       ]

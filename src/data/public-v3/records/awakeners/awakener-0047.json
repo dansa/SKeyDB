@@ -240,6 +240,24 @@
           "title": "Chat: About Aeon of Desire",
           "unlockCondition": "Unlocks after acquiring Awakener \"Thais\"",
           "content": "The Aeon of Desire, Tifere Yesod, has found her path to survival. In the face of the unknown, no one can judge the nobility or baseness of her methods."
+        },
+        {
+          "id": "voice-160395",
+          "title": "Chat: About the Black Sun",
+          "unlockCondition": "Clear Astral Reign Ch. 1 to unlock",
+          "content": "To still see infinite possibilities within you... even I am surprised. You are indeed the singularity of this entire world."
+        },
+        {
+          "id": "voice-160396",
+          "title": "Chat: About Corposant",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Corposant\"",
+          "content": "Aside from navigation, her life is like a blank slate. At times, I too wish to know that feeling. A pity. Knowledge is a curse that, once acquired, can never be cast off."
+        },
+        {
+          "id": "voice-160397",
+          "title": "Chat: About Arachne",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Arachne\"",
+          "content": "A single glance at Kadath's fate, and its ripples are already exhausting. That endless, unyielding weaving... How does she endure it?"
         }
       ],
       "battle": [
@@ -333,13 +351,13 @@
         {
           "id": "traphase-100187",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I have responded to your call."
         },
         {
           "id": "traphase-99845",
           "title": "Chat: About Ramona: Timeworn",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Sorry... but even I cannot reverse your fate.",
           "exchange": [
             {
@@ -355,7 +373,7 @@
         {
           "id": "traphase-100154",
           "title": "Chat: About Doll",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The knowledge behind the Gate is always open to the wise.",
           "exchange": [
             {
@@ -371,7 +389,7 @@
         {
           "id": "traphase-100213",
           "title": "Chat: About Thais",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "No matter how many times I witness it, I can never resonate with your idea of Proliferation.",
           "exchange": [
             {
@@ -387,7 +405,7 @@
         {
           "id": "traphase-100033",
           "title": "Chat: About Salvador",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Dedication alone cannot change their destined demise. Your effort is futile.",
           "exchange": [
             {
@@ -403,7 +421,7 @@
         {
           "id": "traphase-140524",
           "title": "Chat: About Saya",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "About that... I think it is a question that can only be answered by yourself.",
           "exchange": [
             {
@@ -419,7 +437,7 @@
         {
           "id": "traphase-146426",
           "title": "Chat: About Lotan: Cetarchon",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Beast of Chaos, is your fury still burning?",
           "exchange": [
             {
@@ -435,7 +453,7 @@
         {
           "id": "traphase-159497",
           "title": "Chat: About Tulu: Godking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Another choice, Godking.",
           "exchange": [
             {
@@ -451,31 +469,31 @@
         {
           "id": "traphase-99981",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Your choice will determine the path of fate."
         },
         {
           "id": "traphase-99791",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hesitation cannot alter the final outcome."
         },
         {
           "id": "traphase-99926",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Bear witness to this ultimate truth—"
         },
         {
           "id": "traphase-99766",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This is the wrong ending..."
         },
         {
           "id": "traphase-100048",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "It's an ending I foresaw long ago..."
         }
       ]

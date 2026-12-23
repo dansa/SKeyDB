@@ -187,7 +187,7 @@
         },
         {
           "id": "voice-5789",
-          "title": "Chat: About @2",
+          "title": "Chat: About Helot or Lily",
           "unlockCondition": "Unlocks after acquiring Awakener \"Helot\" or \"Lily\"",
           "content": "I encountered some unsettling individuals in the corridor. You may need to cooperate with them due to the circumstances, but remain vigilant! The human heart is crueler than war, and the worst betrayals often come from within."
         },
@@ -310,13 +310,13 @@
         {
           "id": "traphase-100057",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I am prepared for battle at any time."
         },
         {
           "id": "traphase-99763",
           "title": "Chat: About Ogier",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ogier, seize the moment! Don't hold back. Remember what you learned in the special training class!",
           "exchange": [
             {
@@ -332,7 +332,7 @@
         {
           "id": "traphase-100073",
           "title": "Chat: About Uvhash",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Turning a warrior into such an existence is a desecration of the military.",
           "exchange": [
             {
@@ -348,7 +348,7 @@
         {
           "id": "traphase-100012",
           "title": "Chat: About Nautila",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Thank you for your concern, but didn't we just perform daily maintenance two days ago?",
           "exchange": [
             {
@@ -364,7 +364,7 @@
         {
           "id": "traphase-99959",
           "title": "Chat: About Winkle",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I don't understand the purpose of your request, but I'm more than willing to lend a hand.",
           "exchange": [
             {
@@ -380,31 +380,31 @@
         {
           "id": "traphase-99828",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Adjust the layout now, based on the battle situation."
         },
         {
           "id": "traphase-100035",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Seize the moment, the battlefield waits for no one."
         },
         {
           "id": "traphase-100113",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "With this one strike!"
         },
         {
           "id": "traphase-100019",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "It seems this tactic failed us."
         },
         {
           "id": "traphase-100197",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Failure is a common occurrence in war..."
         }
       ]

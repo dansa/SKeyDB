@@ -58,7 +58,7 @@
     "voiceActor": "Miyazono Miumi",
     "gender": "Female",
     "height": "5'6''",
-    "weight": "25ton",
+    "weight": "25 tons",
     "gnosticIndex": "21",
     "storySections": [
       {
@@ -299,13 +299,13 @@
         {
           "id": "traphase-99781",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Here we go again, my favorite moment. Want to play a couple more rounds?"
         },
         {
           "id": "traphase-100132",
           "title": "Chat: About Ramona: Timeworn",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hmm? Ramona, your swordsmanship has changed quite a bit. Interesting. Let's trade a few blows!",
           "exchange": [
             {
@@ -321,7 +321,7 @@
         {
           "id": "traphase-100158",
           "title": "Chat: About Helot",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "We meet again, warrior. Let me test your progress!",
           "exchange": [
             {
@@ -337,7 +337,7 @@
         {
           "id": "traphase-100031",
           "title": "Chat: About Goliath",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Not enough! More! Where's that \"might of the giant\" you've got? Give me your all!",
           "exchange": [
             {
@@ -353,7 +353,7 @@
         {
           "id": "traphase-99924",
           "title": "Chat: About Uvhash",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "What a rare, thrilling rival! Another round!",
           "exchange": [
             {
@@ -369,7 +369,7 @@
         {
           "id": "traphase-131816",
           "title": "Chat: About Vortice",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Wanna fight? Then let's go all out!",
           "exchange": [
             {
@@ -385,7 +385,7 @@
         {
           "id": "traphase-147590",
           "title": "Chat: About Lotan: Cetarchon",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A fight is just a fight. I've been waiting far too long for a duel between pure warriors.",
           "exchange": [
             {
@@ -401,31 +401,31 @@
         {
           "id": "traphase-100150",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I'm just thinking about what stance I should take to send you flying!"
         },
         {
           "id": "traphase-100023",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Already scared?"
         },
         {
           "id": "traphase-100155",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Get ready to throw in the towel!"
         },
         {
           "id": "traphase-99891",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Tsk, did I miss?"
         },
         {
           "id": "traphase-100067",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Not bad..."
         }
       ]

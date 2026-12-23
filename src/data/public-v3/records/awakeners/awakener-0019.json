@@ -304,13 +304,13 @@
         {
           "id": "traphase-100142",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Here I am. Be prepared for the destruction that follows."
         },
         {
           "id": "traphase-99945",
           "title": "Chat: About Doll: Inferno",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Those who dare to control me meet but one fate. Are you prepared for that?",
           "exchange": [
             {
@@ -326,7 +326,7 @@
         {
           "id": "traphase-99935",
           "title": "Chat: About Helot",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Naive, weak, incompetent—you can't defeat me!",
           "exchange": [
             {
@@ -342,7 +342,7 @@
         {
           "id": "traphase-100047",
           "title": "Chat: About Leigh",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "How can there be something so persistently annoying? And I can't ever truly break her! It's disgusting...",
           "exchange": [
             {
@@ -358,7 +358,7 @@
         {
           "id": "traphase-100151",
           "title": "Chat: About Clementine",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I hate your gentle pretense. Your gentle demeanor is as hypocritical as my foster mother.",
           "exchange": [
             {
@@ -374,31 +374,31 @@
         {
           "id": "traphase-100207",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Shall I break their neck, or pierce the heart first..."
         },
         {
           "id": "traphase-99822",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I can't wait to coat my chains with your blood..."
         },
         {
           "id": "traphase-99792",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Begging for mercy is useless. From the moment you laid eyes on me, you should have known death would be your end!"
         },
         {
           "id": "traphase-100109",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This time I didn't crush your skull, but next time won't be so lenient..."
         },
         {
           "id": "traphase-99841",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I'll never forgive..."
         }
       ]

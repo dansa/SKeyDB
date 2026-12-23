@@ -309,13 +309,13 @@
         {
           "id": "traphase-100086",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Rest assured, I will deliver the most efficient death."
         },
         {
           "id": "traphase-99934",
           "title": "Chat: About Ramona: Timeworn",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "And you remain as dull as always, my top student.",
           "exchange": [
             {
@@ -331,7 +331,7 @@
         {
           "id": "traphase-99825",
           "title": "Chat: About Doll",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I suppose I'm beginning to understand how the other Helot feels. Seeing such a naive version of myself is almost laughable.",
           "exchange": [
             {
@@ -347,7 +347,7 @@
         {
           "id": "traphase-100172",
           "title": "Chat: About Helot: Catena",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I appreciate your drive to destroy, but your methods lack efficiency. How about joining my plan?",
           "exchange": [
             {
@@ -363,7 +363,7 @@
         {
           "id": "traphase-99948",
           "title": "Chat: About Winkle",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "So you actually have it in you to fight to the death, timid as you are.",
           "exchange": [
             {
@@ -379,31 +379,31 @@
         {
           "id": "traphase-100010",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "How should we catalyze destruction this time?"
         },
         {
           "id": "traphase-99896",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The resistance of the ignorant is annoying."
         },
         {
           "id": "traphase-100053",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Time for you to stop the futile struggle!"
         },
         {
           "id": "traphase-100071",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Contrary to experimental expectations?"
         },
         {
           "id": "traphase-100075",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hmph, just a stroke of luck..."
         }
       ]

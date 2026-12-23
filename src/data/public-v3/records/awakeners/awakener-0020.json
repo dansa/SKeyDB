@@ -192,8 +192,8 @@
         },
         {
           "id": "voice-5184",
-          "title": "Chat: About @2",
-          "unlockCondition": "Unlocks after acquiring Awakener@2",
+          "title": "Chat: About Doll: Inferno",
+          "unlockCondition": "Unlocks after acquiring Awakener Doll: Inferno",
           "content": "Have you encountered the other Doll? The so-called \"truth of the world\" can shatter a calm mind completely. Will we... will you and I become the same?"
         },
         {
@@ -226,6 +226,17 @@
           "id": "voice-6343",
           "title": "Chat: About the Keeper",
           "content": "As long as I am still \"Ramona\"... we are still partners, aren't we?"
+        },
+        {
+          "id": "voice-160392",
+          "title": "Chat: About Murphy: Fauxborn",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Murphy: Fauxborn\"",
+          "content": "Yes, I understand her envy. We weren't fortunate enough to be born into a \"correct\" timeline."
+        },
+        {
+          "id": "voice-160394",
+          "title": "Chat: About William",
+          "content": "I've read the files on Fingal, but it's only in Senior William's accounts that he seems to have truly lived. \nWhat about me, Keeper? Through all those days and nights while \"Ramona\" slept... did I truly live, too?"
         }
       ],
       "battle": [
@@ -304,13 +315,13 @@
         {
           "id": "traphase-99799",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I am always here for you, whenever you need me."
         },
         {
           "id": "traphase-100039",
           "title": "Chat: About Ramona",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I have no desire to compete, but if you insist, then proceed, the other me.",
           "exchange": [
             {
@@ -326,7 +337,7 @@
         {
           "id": "traphase-99994",
           "title": "Chat: About Lotan",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Sparring with Lotan... it brings back such nostalgic feelings.",
           "exchange": [
             {
@@ -342,7 +353,7 @@
         {
           "id": "traphase-99789",
           "title": "Chat: About Tawil",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Before my consciousness entirely fades, I will protect the Keeper until the very last moment.",
           "exchange": [
             {
@@ -358,7 +369,7 @@
         {
           "id": "traphase-100196",
           "title": "Chat: About Doll: Inferno",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "For Professor Doll to end up like this... Fate is truly unpredictable...",
           "exchange": [
             {
@@ -374,31 +385,31 @@
         {
           "id": "traphase-99865",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I see... I will formulate a foolproof plan..."
         },
         {
           "id": "traphase-99988",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Let's end this quickly!"
         },
         {
           "id": "traphase-99888",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This blade shall carve the path to victory!"
         },
         {
           "id": "traphase-99812",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "How could this be..."
         },
         {
           "id": "traphase-100051",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I... failed to protect you..."
         }
       ]

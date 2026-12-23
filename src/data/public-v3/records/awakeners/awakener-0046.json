@@ -304,13 +304,13 @@
         {
           "id": "traphase-100108",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I've made a special effort to dress up, just for you."
         },
         {
           "id": "traphase-99742",
           "title": "Chat: About Karen",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "For Karen to be working this diligently, she must have been receiving quite a few tips from you.",
           "exchange": [
             {
@@ -326,7 +326,7 @@
         {
           "id": "traphase-100103",
           "title": "Chat: About Ryker",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Well, I'm not very fond of smooth-talkers like you.",
           "exchange": [
             {
@@ -342,7 +342,7 @@
         {
           "id": "traphase-99829",
           "title": "Chat: About Daffodil",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "They should really bring the nobles from Londinium to your shop to see this. A treasure that no amount of wealth can buy—now that's what true luxury means.",
           "exchange": [
             {
@@ -358,7 +358,7 @@
         {
           "id": "traphase-99813",
           "title": "Chat: About Wanda",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "If I may be frank, your approach to power is somewhat too brutal. If one relies solely on violence and fear to build a throne, that throne will inevitably collapse one day, undone by the anger born from the very fear you wield.",
           "exchange": [
             {
@@ -374,7 +374,7 @@
         {
           "id": "traphase-120271",
           "title": "Chat: About Pickman",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "You aspire to host an exhibition? Sorry, but I'm afraid the nobility of Londinium and I find you lacking in talent.",
           "exchange": [
             {
@@ -390,31 +390,31 @@
         {
           "id": "traphase-100044",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ensuring all guests are fully satisfied is the true ability of a salon host."
         },
         {
           "id": "traphase-100202",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Please continue with the banquet. Or is there something I failed to provide as a host?"
         },
         {
           "id": "traphase-100054",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Bow and kiss the hem of my red dress!"
         },
         {
           "id": "traphase-99836",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My clothes got dirty. That's not elegant at all."
         },
         {
           "id": "traphase-99898",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "So ruthless... I'll be sure to remember this..."
         }
       ]

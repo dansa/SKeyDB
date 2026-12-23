@@ -314,13 +314,13 @@
         {
           "id": "traphase-99904",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I will light the way ahead with my light!"
         },
         {
           "id": "traphase-100058",
           "title": "Chat: About Celeste",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "To watch over the ships returning home... What a grand and noble wish.",
           "exchange": [
             {
@@ -336,7 +336,7 @@
         {
           "id": "traphase-100183",
           "title": "Chat: About Horla",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Thank you for your praise, but there's no need to pity my fate—I take pride in it, sentimental lady.",
           "exchange": [
             {
@@ -352,7 +352,7 @@
         {
           "id": "traphase-100118",
           "title": "Chat: About Nautila",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "You are an excellent mechanic. People like you even more important than the captain on the sea.",
           "exchange": [
             {
@@ -368,7 +368,7 @@
         {
           "id": "traphase-99876",
           "title": "Chat: About Sanga",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Thank you. Is this intended for constructing a city statue in which park?",
           "exchange": [
             {
@@ -384,31 +384,31 @@
         {
           "id": "traphase-99858",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Next, should the rudder be turned 10 or 15 degrees to the left..."
         },
         {
           "id": "traphase-100216",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "It's time to set sail."
         },
         {
           "id": "traphase-99752",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My fleet will never sink!"
         },
         {
           "id": "traphase-99871",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The bow's direction is off..."
         },
         {
           "id": "traphase-100175",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The blue light has dimmed..."
         }
       ]

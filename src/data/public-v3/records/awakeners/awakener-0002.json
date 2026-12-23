@@ -314,13 +314,13 @@
         {
           "id": "traphase-99969",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The great Lady of the Maze has arrived. Tremble before me, you slaves!"
         },
         {
           "id": "traphase-100001",
           "title": "Chat: About Karen",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "You're a professional slave, right? Go clean the entire maze for me!",
           "exchange": [
             {
@@ -336,7 +336,7 @@
         {
           "id": "traphase-100022",
           "title": "Chat: About Aurita",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hmph, these offsprings are not my friends. They are all slaves prostrating before the great Lady of Labyrinths!",
           "exchange": [
             {
@@ -352,7 +352,7 @@
         {
           "id": "traphase-100160",
           "title": "Chat: About Leigh",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Of course... What? Three hours? That's way too exhausting!",
           "exchange": [
             {
@@ -368,7 +368,7 @@
         {
           "id": "traphase-99933",
           "title": "Chat: About Wanda",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hey, teach me. How can I acquire so many slaves?",
           "exchange": [
             {
@@ -384,7 +384,7 @@
         {
           "id": "traphase-150097",
           "title": "Chat: About Caraboo",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hey!! What's that smug little look supposed to mean?! Why, you—%...#¥!!",
           "exchange": [
             {
@@ -400,31 +400,31 @@
         {
           "id": "traphase-100165",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Quiet, this simple task... why don't we just have all the Gladiators join in at once!"
         },
         {
           "id": "traphase-99950",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hey, hurry up and fight! How can the gladiatorial match come to a halt!"
         },
         {
           "id": "traphase-100005",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Prepare to face the judgment of the Ashen Mistress!"
         },
         {
           "id": "traphase-99862",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Huh? Did I mess up again? Who came up with such a troublesome rule anyway! I'm not playing anymore!"
         },
         {
           "id": "traphase-100070",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Damn it, I'm feeding all of you to my offsprings..."
         }
       ]

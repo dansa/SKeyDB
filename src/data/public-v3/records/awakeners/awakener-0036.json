@@ -303,13 +303,13 @@
         {
           "id": "traphase-100162",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Huh? Where am I? Is this a new adventure?"
         },
         {
           "id": "traphase-99951",
           "title": "Chat: About Erica",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "What a fascinating mechanical structure. I really want to take it apart and study it.",
           "exchange": [
             {
@@ -325,7 +325,7 @@
         {
           "id": "traphase-99747",
           "title": "Chat: About Alva",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I remember you. It's been a long time! Time to do maintenance for your prosthetic again, yes?",
           "exchange": [
             {
@@ -341,7 +341,7 @@
         {
           "id": "traphase-99816",
           "title": "Chat: About Celeste",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The ever-guiding Blessed Maiden who never falters... If only we had you back then... What was I doing at that time again?",
           "exchange": [
             {
@@ -357,7 +357,7 @@
         {
           "id": "traphase-99798",
           "title": "Chat: About Corposant",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Are you complimenting me? Thanks, but I don't remember ever repairing a ship... Or did I?",
           "exchange": [
             {
@@ -373,7 +373,7 @@
         {
           "id": "traphase-131814",
           "title": "Chat: About Vortice",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Even though I still can't remember... I like you too, Vortice!",
           "exchange": [
             {
@@ -389,31 +389,31 @@
         {
           "id": "traphase-100127",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This one seems unfamiliar to me... Don't worry, I'll figure it out."
         },
         {
           "id": "traphase-99980",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hurry up! I can't hold back any longer— I'm about to activate the engine!"
         },
         {
           "id": "traphase-100140",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Phantom, full speed ahead!"
         },
         {
           "id": "traphase-99821",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hey, hey! Why did the engine shut down!"
         },
         {
           "id": "traphase-99913",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Adventure terminated. Let me take a breather first..."
         }
       ]

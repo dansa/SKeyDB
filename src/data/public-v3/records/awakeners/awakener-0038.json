@@ -294,13 +294,13 @@
         {
           "id": "traphase-100221",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "As a knight, I humbly ask for your guidance!"
         },
         {
           "id": "traphase-99928",
           "title": "Chat: About Alva",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Understood, Instructor Alva!",
           "exchange": [
             {
@@ -316,7 +316,7 @@
         {
           "id": "traphase-99916",
           "title": "Chat: About Pandia",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I... My lord instructed me to disregard your words. My apologies, but I'll stay quiet!",
           "exchange": [
             {
@@ -332,7 +332,7 @@
         {
           "id": "traphase-99910",
           "title": "Chat: About Aigis",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "It's alright, Aigis. This is just routine training. Come at me!",
           "exchange": [
             {
@@ -348,7 +348,7 @@
         {
           "id": "traphase-99955",
           "title": "Chat: About \"24\"",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Th-thank you, Miss 24!",
           "exchange": [
             {
@@ -364,7 +364,7 @@
         {
           "id": "traphase-120244",
           "title": "Chat: About Pickman",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "You want to dig bodies from the Keygrave as your model? I must stop you!",
           "exchange": [
             {
@@ -380,13 +380,13 @@
         {
           "id": "traphase-150091",
           "title": "Chat: About Caraboo",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My apologies... but betraying my friends is the one thing I shall never do."
         },
         {
           "id": "traphase-159488",
           "title": "Chat: About Ogier: Oathbound",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "E-Even against you, I—I won't lose!",
           "exchange": [
             {
@@ -402,31 +402,31 @@
         {
           "id": "traphase-100105",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Uhhh... Think! Think quickly, Ogier, what would a mature knight do..."
         },
         {
           "id": "traphase-99989",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "It's okay, please take your time. I'll wait for your move!"
         },
         {
           "id": "traphase-99801",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Attention! I'll be going all out with this!"
         },
         {
           "id": "traphase-99908",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "So that move didn't work..."
         },
         {
           "id": "traphase-99810",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "What an admirable rival..."
         }
       ]

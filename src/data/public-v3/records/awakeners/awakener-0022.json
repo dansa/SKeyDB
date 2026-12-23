@@ -318,13 +318,13 @@
         {
           "id": "traphase-99929",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hameln, at your disposal. I dedicate my performance to you."
         },
         {
           "id": "traphase-99848",
           "title": "Chat: About Tinct",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Your voice has a timbre that no instrument can rival— it's absolutely perfect.",
           "exchange": [
             {
@@ -340,7 +340,7 @@
         {
           "id": "traphase-100107",
           "title": "Chat: About Liz",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I am delighted to serve. Your dancing is more than worthy of my performance.",
           "exchange": [
             {
@@ -356,7 +356,7 @@
         {
           "id": "traphase-99886",
           "title": "Chat: About Clementine",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Miss Clementine may seem harmless on the surface, but she is, in fact, the same kind of person as that Juliette.",
           "exchange": [
             {
@@ -372,7 +372,7 @@
         {
           "id": "traphase-99765",
           "title": "Chat: About Horla",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Art is interconnected; Miss Horla, your poetry also reminds me of beautiful musical movements.",
           "exchange": [
             {
@@ -388,31 +388,31 @@
         {
           "id": "traphase-99847",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Precision is the only path to perfection."
         },
         {
           "id": "traphase-99962",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Quick, settle into the score now. Let's ease back into the correct tempo."
         },
         {
           "id": "traphase-100169",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Listen to the climax!"
         },
         {
           "id": "traphase-99811",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Too slow! That trumpet was an eternity late!"
         },
         {
           "id": "traphase-99786",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The notes... are jumbled..."
         }
       ]

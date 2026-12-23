@@ -304,13 +304,13 @@
         {
           "id": "traphase-99844",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Dear master, your all-purpose maid Karen is ready to serve!"
         },
         {
           "id": "traphase-100189",
           "title": "Chat: About Sorel",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh, my esteemed Lady, your most loyal and hardworking all-purpose maid offers her highest respects!",
           "exchange": [
             {
@@ -326,7 +326,7 @@
         {
           "id": "traphase-99877",
           "title": "Chat: About Murphy",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Aww... but I think it tastes great...",
           "exchange": [
             {
@@ -342,7 +342,7 @@
         {
           "id": "traphase-99824",
           "title": "Chat: About Agrippa",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Karen is not someone you can just order around! You gotta pay, Miss.",
           "exchange": [
             {
@@ -358,7 +358,7 @@
         {
           "id": "traphase-99842",
           "title": "Chat: About Doresain",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Haha... I... I don't need to be too perfect!",
           "exchange": [
             {
@@ -374,31 +374,31 @@
         {
           "id": "traphase-100214",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Such a profound question, let me think about it carefully..."
         },
         {
           "id": "traphase-100191",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hurry up! I gotta go collect the laundry!"
         },
         {
           "id": "traphase-99973",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Have a taste, please! This is Karen's signature dish!"
         },
         {
           "id": "traphase-100074",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ah, did I forget to add salt?"
         },
         {
           "id": "traphase-99995",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oops... I messed up..."
         }
       ]

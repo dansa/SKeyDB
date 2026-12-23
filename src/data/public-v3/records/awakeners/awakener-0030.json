@@ -313,13 +313,13 @@
         {
           "id": "traphase-100112",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Is my eternal green flame what you desire?"
         },
         {
           "id": "traphase-100037",
           "title": "Chat: About Hameln",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Such elegant music. If only there were such accompaniment while I danced...",
           "exchange": [
             {
@@ -335,7 +335,7 @@
         {
           "id": "traphase-99802",
           "title": "Chat: About Sanga",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I'm flattered. Are you inviting me... to be your sculpture model?",
           "exchange": [
             {
@@ -351,7 +351,7 @@
         {
           "id": "traphase-99987",
           "title": "Chat: About Tinct",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "You shouldn't think that way. On stage, music and dance are equal. You could even say that you are singing along with my dance.",
           "exchange": [
             {
@@ -367,7 +367,7 @@
         {
           "id": "traphase-99850",
           "title": "Chat: About Faint",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Your posture is beautiful, too. If you'd like to learn to dance, I can teach you. You can do it as well.",
           "exchange": [
             {
@@ -383,31 +383,31 @@
         {
           "id": "traphase-100194",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "What kind of choreography should I do for the next eight-count..."
         },
         {
           "id": "traphase-99883",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Keep up with the rhythm, raise your arms!"
         },
         {
           "id": "traphase-99953",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Burn together in the embrace of Green Flames!"
         },
         {
           "id": "traphase-100205",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "No, not right. Should've made one more spin..."
         },
         {
           "id": "traphase-100139",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Burned... to ashes..."
         }
       ]

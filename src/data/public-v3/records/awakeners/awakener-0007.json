@@ -305,13 +305,13 @@
         {
           "id": "traphase-100134",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Boom—Master of Magic makes his grand entrance!"
         },
         {
           "id": "traphase-99937",
           "title": "Chat: About Daffodil",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Got it, Manager! Casiah will do as you say!",
           "exchange": [
             {
@@ -327,7 +327,7 @@
         {
           "id": "traphase-100185",
           "title": "Chat: About Winkle",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Huh? Magic is just something to make everyone laugh. Casiah can't do anything that impressive.",
           "exchange": [
             {
@@ -343,7 +343,7 @@
         {
           "id": "traphase-100176",
           "title": "Chat: About Clementine",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh? Am I supposed to be angry here? Even if you say that, I don't feel anything at all.",
           "exchange": [
             {
@@ -359,7 +359,7 @@
         {
           "id": "traphase-99881",
           "title": "Chat: About Wanda",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Wow, you're going to teach Casiah fear? I want to try, I want to try!",
           "exchange": [
             {
@@ -375,31 +375,31 @@
         {
           "id": "traphase-99992",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Can you guess which hat has the ball hidden underneath?"
         },
         {
           "id": "traphase-99803",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Come on, take a guess! Magic loses its meaning without audience interaction!"
         },
         {
           "id": "traphase-99983",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Let me draw back the curtain on this performance!"
         },
         {
           "id": "traphase-99767",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oops, that was close! Almost got caught!"
         },
         {
           "id": "traphase-100199",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh no, my performance..."
         }
       ]

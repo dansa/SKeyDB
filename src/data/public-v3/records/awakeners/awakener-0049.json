@@ -299,13 +299,13 @@
         {
           "id": "traphase-100014",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I hope my song can bring you a pleasant time."
         },
         {
           "id": "traphase-99859",
           "title": "Chat: About Hameln",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I'm honored to receive your praise. I look forward to the opportunity to work together in the future.",
           "exchange": [
             {
@@ -321,7 +321,7 @@
         {
           "id": "traphase-99957",
           "title": "Chat: About Horla",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "After reading your verses, I've always wanted to set them to song. Would you let me, Miss Horla?",
           "exchange": [
             {
@@ -337,7 +337,7 @@
         {
           "id": "traphase-99939",
           "title": "Chat: About Liz",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Although I really want to invite you to dance for my performance, wouldn't that be undervaluing your dancing skills?",
           "exchange": [
             {
@@ -353,7 +353,7 @@
         {
           "id": "traphase-100082",
           "title": "Chat: About Faint",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Unleash your power, sister! Let them see your beautiful colors!",
           "exchange": [
             {
@@ -369,31 +369,31 @@
         {
           "id": "traphase-100098",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Would you prefer an uplifting melody, or something more tranquil?"
         },
         {
           "id": "traphase-99900",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Please devote your whole heart and soul to my song."
         },
         {
           "id": "traphase-99809",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I shall sing for you!"
         },
         {
           "id": "traphase-99776",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I accidentally sang the wrong lyrics. That was completely unacceptable..."
         },
         {
           "id": "traphase-99903",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The stars... fall..."
         }
       ]
