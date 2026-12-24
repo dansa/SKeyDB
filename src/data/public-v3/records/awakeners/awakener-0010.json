@@ -304,13 +304,13 @@
         {
           "id": "traphase-99911",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Shhh, don't speak. Keep your eyes on my pendulum..."
         },
         {
           "id": "traphase-99963",
           "title": "Chat: About Hameln",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I didn't know you were also interested in analyzing people, Mr. Hameln?",
           "exchange": [
             {
@@ -326,7 +326,7 @@
         {
           "id": "traphase-99890",
           "title": "Chat: About Tulu",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh, such a weary child we have here. You seem to be in desperate need of psychological healing.",
           "exchange": [
             {
@@ -342,7 +342,7 @@
         {
           "id": "traphase-100045",
           "title": "Chat: About Helot: Catena",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "It seems you've experienced severe trauma. Perhaps opening up about it all would make you feel better?",
           "exchange": [
             {
@@ -358,7 +358,7 @@
         {
           "id": "traphase-99866",
           "title": "Chat: About Casiah",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A person completely devoid of emotion... Hmm, you're truly like a monster.",
           "exchange": [
             {
@@ -374,31 +374,31 @@
         {
           "id": "traphase-100167",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hmm... this symptom is quite rare. Please, do tell me more about it."
         },
         {
           "id": "traphase-99899",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "You can't heal emotional trauma without opening up a little."
         },
         {
           "id": "traphase-100170",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Follow me, listen to me, and obediently step into your fated finale!"
         },
         {
           "id": "traphase-99857",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Did you just break out of my hypnosis? No problem, we have many other options..."
         },
         {
           "id": "traphase-100208",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I got rejected, huh? It's no big deal. I have next time..."
         }
       ]

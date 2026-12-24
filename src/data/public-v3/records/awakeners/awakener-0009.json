@@ -309,13 +309,13 @@
         {
           "id": "traphase-99741",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Set sail, I have prayed for you."
         },
         {
           "id": "traphase-99873",
           "title": "Chat: About Nautila",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "When you need to set sail, make a wish to me.",
           "exchange": [
             {
@@ -331,7 +331,7 @@
         {
           "id": "traphase-99753",
           "title": "Chat: About Ryker",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "What a vague wish, but I will do my best to pray for you.",
           "exchange": [
             {
@@ -347,7 +347,7 @@
         {
           "id": "traphase-100190",
           "title": "Chat: About Corposant",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Are you a voyager as well? Then I shall include you in my prayers.",
           "exchange": [
             {
@@ -363,7 +363,7 @@
         {
           "id": "traphase-100117",
           "title": "Chat: About Caecus",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "So... you still haven't told me what your wish is?",
           "exchange": [
             {
@@ -379,7 +379,7 @@
         {
           "id": "traphase-146427",
           "title": "Chat: About Lotan: Cetarchon",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "What's the point of this endless slaughter...?",
           "exchange": [
             {
@@ -395,31 +395,31 @@
         {
           "id": "traphase-100174",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "If this is your wish, I will do my best."
         },
         {
           "id": "traphase-99986",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Please come true sooner, my prayers..."
         },
         {
           "id": "traphase-100201",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Raise the sails!"
         },
         {
           "id": "traphase-99922",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Was that not what you wished for? Did I misunderstand...?"
         },
         {
           "id": "traphase-100173",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The ship... still sank..."
         }
       ]

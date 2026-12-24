@@ -304,13 +304,13 @@
         {
           "id": "traphase-100099",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Friends, friends, so many friends! Let's all play together!"
         },
         {
           "id": "traphase-99875",
           "title": "Chat: About Thais",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Proliferate? What does that mean? Hmm, I like \"proliferating\" lots of friends!",
           "exchange": [
             {
@@ -326,7 +326,7 @@
         {
           "id": "traphase-99894",
           "title": "Chat: About Lily",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Wow, you have so many friends, just like I do! Let's all go play in the sea together!",
           "exchange": [
             {
@@ -342,7 +342,7 @@
         {
           "id": "traphase-100000",
           "title": "Chat: About Faros",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The homeland you mentioned, is it also called Atlan... something? Are there many friends there?",
           "exchange": [
             {
@@ -358,7 +358,7 @@
         {
           "id": "traphase-99930",
           "title": "Chat: About Agrippa",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Wow, you have even more friends than me! That's amazing!",
           "exchange": [
             {
@@ -374,7 +374,7 @@
         {
           "id": "traphase-140522",
           "title": "Chat: About Saya",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "You mean making more of us? Isn't that simple? Look! I've got lots of friends!",
           "exchange": [
             {
@@ -390,7 +390,7 @@
         {
           "id": "traphase-150094",
           "title": "Chat: About Caraboo",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I am, I am! Umm... but Aurita's only got one piece of candy left. Can't I keep just this one?",
           "exchange": [
             {
@@ -406,31 +406,31 @@
         {
           "id": "traphase-100159",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Uhhhhh... Friends? Let's all think this through together!"
         },
         {
           "id": "traphase-100124",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Come on, come on! Come play with me!"
         },
         {
           "id": "traphase-99872",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Friends! Let's go!"
         },
         {
           "id": "traphase-99779",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh no, my friends are dehydrated!"
         },
         {
           "id": "traphase-99966",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I'm... tired..."
         }
       ]

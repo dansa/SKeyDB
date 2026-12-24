@@ -81,6 +81,7 @@ const definitions = new Map<string, RewardArtDefinition>([
   ['With Spikenard and Myrrh', {file: 'spikenard-and-myrrh-icon.webp', highlight: true}],
   ['Ouvertüre Universell', {file: 'ouverture-universell-icon.webp', highlight: true}],
   ['Candy Snatcher', {file: 'candy-snatcher-icon.webp', highlight: true}],
+  ['Sworn in Silver', {file: 'sworn-in-silver-icon.webp', highlight: true}],
   ['"Moirae Weaver" avatar', {file: 'conjugated-fates-avatar.webp', highlight: true}],
   ['"Bon Appetite" avatar', {file: 'unfading-memories-avatar.webp', highlight: true}],
   ['"Trickery in Motion" avatar', {file: 'myriad-wishcraft-avatar.webp', highlight: true}],
@@ -188,6 +189,7 @@ const definitions = new Map<string, RewardArtDefinition>([
   ['Aetheric Shard', {file: 'aetheric-shard.webp'}],
   ['Aetheric Stone', {file: 'aetheric-stone.webp'}],
   ['Remembrance Quill', {file: 'remembrance-quill.webp'}],
+  ['Radix Sediment', {file: 'radix-sediment.webp'}],
   ['Mimetic Crystal', {file: 'mimetic-crystal.webp'}],
   ['Dreamshard', {file: 'dreamshard.webp'}],
   ['Dreamspark', {file: 'dreamspark.webp'}],
@@ -220,12 +222,27 @@ const rewardArt = new Map(
 )
 
 export const rewardArtNames = [...rewardArt.keys()]
-export function getRewardArt({itemId, name}: TimelineRewardItem) {
-  const icon =
-    itemId === undefined
-      ? undefined
-      : assets[`../../../assets/events/rewards/curriculum-${String(itemId)}.webp`]
-  return icon
-    ? {icon, previewImage: undefined, description: undefined, highlight: true}
-    : rewardArt.get(name)
+export function getRewardArt({itemId, name, cosmetic}: TimelineRewardItem) {
+  if (itemId !== undefined) {
+    const nativeIcon = assets[`../../../assets/events/rewards/item-${String(itemId)}.webp`]
+    if (nativeIcon) {
+      return {
+        icon: nativeIcon,
+        previewImage: undefined,
+        description: undefined,
+        highlight: Boolean(cosmetic),
+      }
+    }
+    const curriculumIcon =
+      assets[`../../../assets/events/rewards/curriculum-${String(itemId)}.webp`]
+    if (curriculumIcon) {
+      return {
+        icon: curriculumIcon,
+        previewImage: undefined,
+        description: undefined,
+        highlight: true,
+      }
+    }
+  }
+  return rewardArt.get(name)
 }

@@ -304,13 +304,13 @@
         {
           "id": "traphase-120261",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Come on! Witness my eternal, beautiful art!"
         },
         {
           "id": "traphase-120253",
           "title": "Chat: About Doresain",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ugh, nobody is worthy to insult my art! Not even you, Doresain!",
           "exchange": [
             {
@@ -326,7 +326,7 @@
         {
           "id": "traphase-120247",
           "title": "Chat: About Sanga",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Sanga, let's make this an exquisite competition between artists!",
           "exchange": [
             {
@@ -342,7 +342,7 @@
         {
           "id": "traphase-120270",
           "title": "Chat: About Ogier",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "AHHH! Why must everyone interfere with my creation?!",
           "exchange": [
             {
@@ -358,7 +358,7 @@
         {
           "id": "traphase-120260",
           "title": "Chat: About Sorel",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Lady Sorel, I will show you what true art is!",
           "exchange": [
             {
@@ -374,7 +374,7 @@
         {
           "id": "traphase-120299",
           "title": "Chat: About Murphy: Fauxborn",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "No, no... My god of inspiration has named this painting \"The Caged Deipara\"!",
           "exchange": [
             {
@@ -390,31 +390,31 @@
         {
           "id": "traphase-120246",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "How should the composition be done?"
         },
         {
           "id": "traphase-120255",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I've run out of inspiration... No, I need a new model!"
         },
         {
           "id": "traphase-120277",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Come, become my model!"
         },
         {
           "id": "traphase-120251",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "So close! Just a little more, and I could create the perfect work!"
         },
         {
           "id": "traphase-120257",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My painting... is not finished yet..."
         }
       ]

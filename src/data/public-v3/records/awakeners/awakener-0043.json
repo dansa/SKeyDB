@@ -299,13 +299,13 @@
         {
           "id": "traphase-99785",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The hourly fee for a master detective like me is quite expensive, you know."
         },
         {
           "id": "traphase-99771",
           "title": "Chat: About Sorel",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My esteemed lady, with your wealth, I presume you wouldn't mind a small wager with me?",
           "exchange": [
             {
@@ -321,7 +321,7 @@
         {
           "id": "traphase-100215",
           "title": "Chat: About Celeste",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Although I'm very confident in my own luck, if I could make a wish, I'd still wish for as much good luck as possible.",
           "exchange": [
             {
@@ -337,7 +337,7 @@
         {
           "id": "traphase-99761",
           "title": "Chat: About Caecus",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ah, truthfully, a life like this can sometimes feel a bit boring...",
           "exchange": [
             {
@@ -353,7 +353,7 @@
         {
           "id": "traphase-99835",
           "title": "Chat: About Daffodil",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Aww. Even if you wanted to buy it, I wouldn't sell it!",
           "exchange": [
             {
@@ -369,31 +369,31 @@
         {
           "id": "traphase-100027",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The clues are hidden within the details."
         },
         {
           "id": "traphase-100130",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Come on, come on! A good feel won't last forever!"
         },
         {
           "id": "traphase-99905",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This is the moment! All in!"
         },
         {
           "id": "traphase-100198",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh no! I've got a bad feeling about this!"
         },
         {
           "id": "traphase-100100",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My luck... Have I used it up?"
         }
       ]

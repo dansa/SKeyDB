@@ -8614,6 +8614,122 @@
     ]
   },
   {
+    "id": "solstice-passage-261224",
+    "title": "Solstice Passage",
+    "category": "bundle",
+    "description": "Two customizable shop packs with guaranteed items, a choice of materials, and a ticket for an unowned emote or avatar.",
+    "startDate": "2026/12/24 09:00",
+    "endDate": "2027/02/01 09:00",
+    "pricing": "688-2688 Silver Prime",
+    "artVariants": {
+      "card": "/events/solstice-passage-card.webp",
+      "detail": "/events/solstice-passage-detail.webp"
+    },
+    "rewards": [
+      {
+        "title": "Silverfrost Wish",
+        "price": "688 Silver Prime",
+        "note": "Up to 5 purchases. The same material can be chosen twice.",
+        "summaryCount": 2,
+        "choiceCount": 2,
+        "items": [
+          {"name": "Black Offering", "amount": "\u00d77,500"},
+          {"name": "Solstice Gift Ticket", "amount": "\u00d71", "itemId": 123560},
+          {"name": "Refined Gnosis Fragment", "amount": "\u00d75"},
+          {"name": "Gnosis Fragment", "amount": "\u00d715"},
+          {"name": "Remembrance Quill", "amount": "\u00d7200"},
+          {"name": "Aetheric Stone", "amount": "\u00d72"},
+          {"name": "Dreamspark", "amount": "\u00d750"},
+          {"name": "Dreamshard", "amount": "\u00d7200"},
+          {"name": "Mimetic Crystal", "amount": "\u00d7450"},
+          {"name": "Gnosis Elixir III", "amount": "\u00d7450"},
+          {"name": "Rose Scrip", "amount": "\u00d74,500,000"}
+        ]
+      },
+      {
+        "title": "Solstice Gift Box",
+        "price": "2688 Silver Prime",
+        "note": "Up to 3 purchases. The same material can be chosen more than once.",
+        "summaryCount": 4,
+        "choiceCount": 3,
+        "items": [
+          {"name": "Luminous Core", "amount": "\u00d730"},
+          {"name": "Investigation Badge", "amount": "\u00d710,000"},
+          {"name": "D-Jewel", "amount": "\u00d710,000"},
+          {"name": "Gingerbread Party Invite", "amount": "\u00d71", "itemId": 123559},
+          {"name": "Refined Gnosis Fragment", "amount": "\u00d715"},
+          {"name": "Gnosis Fragment", "amount": "\u00d745"},
+          {"name": "Remembrance Quill", "amount": "\u00d7600"},
+          {"name": "Aetheric Stone", "amount": "\u00d76"},
+          {"name": "Dreamspark", "amount": "\u00d7150"},
+          {"name": "Dreamshard", "amount": "\u00d7600"},
+          {"name": "Mimetic Crystal", "amount": "\u00d71,350"},
+          {"name": "Gnosis Elixir III", "amount": "\u00d71,350"},
+          {"name": "Rose Scrip", "amount": "\u00d713,500,000"}
+        ]
+      },
+      {
+        "title": "Solstice Gift Ticket",
+        "note": "Choose 1 unowned emote.",
+        "choiceCount": 1,
+        "items": [
+          {"name": "Tawil-Manifest", "itemId": 160160, "cosmetic": "emote"},
+          {"name": "Doresain-Turkey", "itemId": 160153, "cosmetic": "emote"},
+          {"name": "Hameln-Carols", "itemId": 160163, "cosmetic": "emote"},
+          {"name": "Pickman-Jingle Bells", "itemId": 160151, "cosmetic": "emote"},
+          {"name": "Arachne-Knitting", "itemId": 160159, "cosmetic": "emote"},
+          {"name": "Castor-Merry Yule", "itemId": 123558, "cosmetic": "emote"},
+          {"name": "Pollux-Prezzie!", "itemId": 123553, "cosmetic": "emote"},
+          {"name": "Murphy: Fauxborn-Socks", "itemId": 123561, "cosmetic": "emote"},
+          {"name": "Faros-Glow", "itemId": 123556, "cosmetic": "emote"},
+          {"name": "Casiah-Toss", "itemId": 123554, "cosmetic": "emote"}
+        ]
+      },
+      {
+        "title": "Gingerbread Party Invite",
+        "note": "Choose 1 unowned avatar.",
+        "choiceCount": 1,
+        "items": [
+          {"name": "Gingerbread Party: Caraboo", "itemId": 160164, "cosmetic": "avatar"},
+          {"name": "Gingerbread Party: Vivian", "itemId": 160157, "cosmetic": "avatar"},
+          {"name": "Gingerbread Party: Vortice", "itemId": 160162, "cosmetic": "avatar"},
+          {"name": "Gingerbread Party: Doresain", "itemId": 123557, "cosmetic": "avatar"},
+          {"name": "Gingerbread Party: Caecus", "itemId": 123552, "cosmetic": "avatar"},
+          {"name": "Gingerbread Party: Horla", "itemId": 123555, "cosmetic": "avatar"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "day-of-obsequies-261224",
+    "title": "Day of Obsequies",
+    "category": "skin",
+    "description": "Ramona's 4\u2606 outfit.\nThe first draw is free. Sworn in Silver can drop starting on draw 5 (480 Silver Prime total). Prizes don't repeat; ten draws (1,980 Silver Prime total) guarantee every prize. Each Bouquet costs 60 Silver Prime.\nUnused Bouquets are refunded by mail at their purchase price.",
+    "startDate": "2026/12/24 09:00",
+    "endDate": "2027/02/01 09:00",
+    "featured": "Ramona",
+    "pricing": "480-1980 Silver Prime",
+    "artVariants": {
+      "card": "/events/sworn-in-silver-card.webp",
+      "detail": "/events/sworn-in-silver-detail.webp"
+    },
+    "rewards": [
+      {
+        "title": "Full draw rewards",
+        "items": [
+          {"name": "Sworn in Silver", "amount": "\u00d71"},
+          {"name": "Luminous Core", "amount": "\u00d720"},
+          {"name": "Silver", "amount": "\u00d74,000"},
+          {"name": "Refined Gnosis Primer", "amount": "\u00d71"},
+          {"name": "Gnosis Primer", "amount": "\u00d71"},
+          {"name": "Token of Concord", "amount": "\u00d71"},
+          {"name": "Radix Sediment", "amount": "\u00d7250"},
+          {"name": "Rose Scrip", "amount": "\u00d71,000,000"}
+        ]
+      }
+    ]
+  },
+  {
     "id": "no-candy-no-tricks-261019",
     "title": "No Candy, No Tricks",
     "category": "skin",

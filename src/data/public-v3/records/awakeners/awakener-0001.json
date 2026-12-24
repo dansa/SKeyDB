@@ -344,13 +344,13 @@
         {
           "id": "traphase-99754",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I... We... We'll do our best together!"
         },
         {
           "id": "traphase-100145",
           "title": "Chat: About Ogier",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ogier, you're even younger than Jenkin, but you're always so composed and reliable.",
           "exchange": [
             {
@@ -366,7 +366,7 @@
         {
           "id": "traphase-100095",
           "title": "Chat: About Jenkin",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh no, Jenkin, when did your clothes get torn again? Bring them over, and I'll mend them for you.",
           "exchange": [
             {
@@ -382,7 +382,7 @@
         {
           "id": "traphase-100217",
           "title": "Chat: About Nymphaea",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Are there many people like me at Miss Nymphaea's Sanatorium?",
           "exchange": [
             {
@@ -398,7 +398,7 @@
         {
           "id": "traphase-100111",
           "title": "Chat: About Aigis",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "It's okay, Aigis. You can just call me \"Sister\" like Jenkin does.",
           "exchange": [
             {
@@ -414,31 +414,31 @@
         {
           "id": "traphase-99909",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hmm... This seems a bit complicated. No worries, I'll discuss it with the others."
         },
         {
           "id": "traphase-100195",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I don't have much time, so don't test my patience."
         },
         {
           "id": "traphase-99794",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "All of you—disappear! Now!"
         },
         {
           "id": "traphase-99917",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Uh... this isn't right... no..."
         },
         {
           "id": "traphase-99984",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Eek, what is this feeling? Am I going to die? Jenkin..."
         }
       ]

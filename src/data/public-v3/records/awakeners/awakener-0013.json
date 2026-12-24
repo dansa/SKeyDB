@@ -294,13 +294,13 @@
         {
           "id": "traphase-99782",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This engagement had better be worth my time."
         },
         {
           "id": "traphase-100223",
           "title": "Chat: About Ramona",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Then allow me to assess your progress, my top student.",
           "exchange": [
             {
@@ -316,7 +316,7 @@
         {
           "id": "traphase-100114",
           "title": "Chat: About Tawil",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A battle against the Aeon of Sagacity. I wonder if it will reveal unknown mysteries. I eagerly anticipate it.",
           "exchange": [
             {
@@ -332,7 +332,7 @@
         {
           "id": "traphase-100081",
           "title": "Chat: About Doll: Inferno",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Seeing you has made me realize my own arrogance and my excessive greed for knowledge— it's no different from playing with fire.",
           "exchange": [
             {
@@ -348,7 +348,7 @@
         {
           "id": "traphase-99840",
           "title": "Chat: About Erica",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Battle feedback of this intensity seems suitable for upgrading Erica's combat system.",
           "exchange": [
             {
@@ -364,31 +364,31 @@
         {
           "id": "traphase-100093",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "An interesting situation..."
         },
         {
           "id": "traphase-100077",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Wasting a genius's time is a crime."
         },
         {
           "id": "traphase-99834",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "It's time to put an end to this."
         },
         {
           "id": "traphase-100220",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A mistake in my judgement...?"
         },
         {
           "id": "traphase-100062",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "An unexpected development. It's worth studying..."
         }
       ]

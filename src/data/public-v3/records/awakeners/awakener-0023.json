@@ -300,13 +300,13 @@
         {
           "id": "traphase-99807",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This warrior's blade is now at your command."
         },
         {
           "id": "traphase-100180",
           "title": "Chat: About Lotan",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Come at me.",
           "exchange": [
             {
@@ -322,7 +322,7 @@
         {
           "id": "traphase-100032",
           "title": "Chat: About Helot: Catena",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Well? Try me, then!",
           "exchange": [
             {
@@ -338,7 +338,7 @@
         {
           "id": "traphase-100138",
           "title": "Chat: About Caecus",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "How to become stronger, you ask? You need only a heart wholly devoted to battle.",
           "exchange": [
             {
@@ -354,7 +354,7 @@
         {
           "id": "traphase-100143",
           "title": "Chat: About Uvhash",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "You—why would you willingly become a slave and let them order you around?",
           "exchange": [
             {
@@ -370,7 +370,7 @@
         {
           "id": "traphase-100043",
           "title": "Chat: About Lily",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "After all, we are twin siblings from the same origin... \"Sisters,\" or so they say. Ha.",
           "exchange": [
             {
@@ -386,31 +386,31 @@
         {
           "id": "traphase-100204",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Where should my blade strike to momentarily quench the burning flame within my chest..."
         },
         {
           "id": "traphase-99974",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The sword of vengeance must not hesitate."
         },
         {
           "id": "traphase-100178",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Taste my wrath!"
         },
         {
           "id": "traphase-99977",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Missed... Am I still not strong enough?"
         },
         {
           "id": "traphase-99907",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The fire of vengeance will not be extinguished..."
         }
       ]

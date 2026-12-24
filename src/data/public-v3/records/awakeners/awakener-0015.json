@@ -314,13 +314,13 @@
         {
           "id": "traphase-99743",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Twin Doll Erica, happy to serve you."
         },
         {
           "id": "traphase-99838",
           "title": "Chat: About Doll",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Command received, currently recording battle data.",
           "exchange": [
             {
@@ -336,7 +336,7 @@
         {
           "id": "traphase-99882",
           "title": "Chat: About Nautila",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Request denied. Daily Maintenance authorization not verified.",
           "exchange": [
             {
@@ -352,7 +352,7 @@
         {
           "id": "traphase-99853",
           "title": "Chat: About Pandia",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "To answer your question: No. Erica is equipped with an advanced defense system and can seamlessly switch to attack mode.",
           "exchange": [
             {
@@ -368,7 +368,7 @@
         {
           "id": "traphase-99867",
           "title": "Chat: About Leigh",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Of course, I'll definitely whip you to death-th-th-...—apologies, system error. The request you submitted falls outside Erica's service scope.",
           "exchange": [
             {
@@ -384,31 +384,31 @@
         {
           "id": "traphase-100110",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Retrieving the battle system plan."
         },
         {
           "id": "traphase-99870",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Please issue a battle command."
         },
         {
           "id": "traphase-99940",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Activating the anti-personnel explosive weapon—"
         },
         {
           "id": "traphase-99775",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "System failure. Please try restarting."
         },
         {
           "id": "traphase-99769",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Body function damaged. Please go to the Mythag Resource Management Room to submit a repair request."
         }
       ]

@@ -309,13 +309,13 @@
         {
           "id": "traphase-100179",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "With this frail body, I await your command."
         },
         {
           "id": "traphase-100064",
           "title": "Chat: About \"24\"",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Compared to those patients, you are in remarkably good health, Miss Mason.",
           "exchange": [
             {
@@ -331,7 +331,7 @@
         {
           "id": "traphase-99755",
           "title": "Chat: About Horla",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I've read your poems, Miss Horla, and I truly enjoy each one. Would you be open to an invitation to read poetry together sometime?",
           "exchange": [
             {
@@ -347,7 +347,7 @@
         {
           "id": "traphase-99938",
           "title": "Chat: About Lily",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I diligently manage the sanatorium every day. When she returns, everything will be in its finest state... You can rest assured, Lily.",
           "exchange": [
             {
@@ -363,7 +363,7 @@
         {
           "id": "traphase-99817",
           "title": "Chat: About Sanga",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The thought that there are others who long for the deep sea as well brings me genuine joy.",
           "exchange": [
             {
@@ -379,31 +379,31 @@
         {
           "id": "traphase-99998",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "If this is your wish, I will give it my all."
         },
         {
           "id": "traphase-100097",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The Eternal Vigil, always so agonizing."
         },
         {
           "id": "traphase-100089",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Come on, sink into the embrace of the sea!"
         },
         {
           "id": "traphase-99947",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "In the end, was this misfortune truly unavoidable?"
         },
         {
           "id": "traphase-99944",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "To slumber... again..."
         }
       ]

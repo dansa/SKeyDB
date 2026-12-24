@@ -310,13 +310,13 @@
         {
           "id": "traphase-100066",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Is this how it's done? Lily understands."
         },
         {
           "id": "traphase-100091",
           "title": "Chat: About Aigis",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My pustules... They like you, Aigis.",
           "exchange": [
             {
@@ -332,7 +332,7 @@
         {
           "id": "traphase-99964",
           "title": "Chat: About Helot",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A familiar scent... It's nice. I feel so safe around you.",
           "exchange": [
             {
@@ -348,7 +348,7 @@
         {
           "id": "traphase-99788",
           "title": "Chat: About Aurita",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My pustules... are not jellyfish...",
           "exchange": [
             {
@@ -364,7 +364,7 @@
         {
           "id": "traphase-100212",
           "title": "Chat: About Nymphaea",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Yes. I believe you...",
           "exchange": [
             {
@@ -380,37 +380,37 @@
         {
           "id": "traphase-127017",
           "title": "Chat: About Xu",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Lily. Likes mother."
         },
         {
           "id": "traphase-100182",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Lily will do as you say, Master."
         },
         {
           "id": "traphase-100218",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My pustules are getting agitated."
         },
         {
           "id": "traphase-99804",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Lily will protect you!"
         },
         {
           "id": "traphase-100209",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Did I do it wrong...?"
         },
         {
           "id": "traphase-99770",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Lily... can't stand up again..."
         }
       ]

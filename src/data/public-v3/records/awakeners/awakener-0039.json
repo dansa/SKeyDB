@@ -315,13 +315,13 @@
         {
           "id": "traphase-99745",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oops, another chance to have some fun, huh?"
         },
         {
           "id": "traphase-100193",
           "title": "Chat: About Wanda",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ugh, your way of whipping is way too cold and too brutal, not sweet at all!",
           "exchange": [
             {
@@ -337,7 +337,7 @@
         {
           "id": "traphase-100040",
           "title": "Chat: About Ogier",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh dear, that's quite fierce. Shouldn't a knight be a bit more gentle with a lady like me?",
           "exchange": [
             {
@@ -353,7 +353,7 @@
         {
           "id": "traphase-99830",
           "title": "Chat: About Leigh",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Go away! Get lost! I hate persistent snobs like you!",
           "exchange": [
             {
@@ -369,7 +369,7 @@
         {
           "id": "traphase-100094",
           "title": "Chat: About Erica",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Do robots feel pain? Will you too submit under my whip?",
           "exchange": [
             {
@@ -385,7 +385,7 @@
         {
           "id": "traphase-143463",
           "title": "Chat: About Pontos",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Got any new tricks? Do teach me~",
           "exchange": [
             {
@@ -401,31 +401,31 @@
         {
           "id": "traphase-100085",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Let me think... What should I try on you next?"
         },
         {
           "id": "traphase-100038",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Don't make me wait for so long! Being ignored like this is truly lonely."
         },
         {
           "id": "traphase-99861",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Welcome the most blissful pain!"
         },
         {
           "id": "traphase-99833",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My whip is all tangled up."
         },
         {
           "id": "traphase-100092",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Such... a crude person..."
         }
       ]

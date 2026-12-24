@@ -309,13 +309,13 @@
         {
           "id": "traphase-100046",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "As long as you keep giving me blood, I can keep fighting for you."
         },
         {
           "id": "traphase-100123",
           "title": "Chat: About Lotan",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hahaha! Kill—",
           "exchange": [
             {
@@ -331,7 +331,7 @@
         {
           "id": "traphase-99999",
           "title": "Chat: About Alva",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Whatever. Those who did this to me are long dead.",
           "exchange": [
             {
@@ -347,7 +347,7 @@
         {
           "id": "traphase-99982",
           "title": "Chat: About Helot",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I don't care whose blood I'm drinking... Besides... I can snap their necks whenever I please, you see?",
           "exchange": [
             {
@@ -363,7 +363,7 @@
         {
           "id": "traphase-100211",
           "title": "Chat: About Leigh",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ugh, I don't want any of that. Stay away from me!",
           "exchange": [
             {
@@ -379,7 +379,7 @@
         {
           "id": "traphase-146420",
           "title": "Chat: About Lotan: Cetarchon",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The scent of blood! It's so thick...",
           "exchange": [
             {
@@ -395,31 +395,31 @@
         {
           "id": "traphase-99968",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "How about just ripping his head off?"
         },
         {
           "id": "traphase-99884",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The taste of blood... I can't wait any longer!"
         },
         {
           "id": "traphase-100122",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hahaha! Kill! Kill more of them!"
         },
         {
           "id": "traphase-100063",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "No blood? How could someone have no blood at all..."
         },
         {
           "id": "traphase-100018",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A warrior should stand on the battlefield until the last moment..."
         }
       ]

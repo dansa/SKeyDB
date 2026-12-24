@@ -308,13 +308,13 @@
         {
           "id": "traphase-100156",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Don't hold back—hurt me as much as you want!"
         },
         {
           "id": "traphase-100115",
           "title": "Chat: About Uvhash",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ahhh, Lord Uvhash! Do you want my teeth again this time? Or perhaps my fingers, ears... anything is fine!",
           "exchange": [
             {
@@ -330,7 +330,7 @@
         {
           "id": "traphase-100184",
           "title": "Chat: About Helot: Catena",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ah, this level of torment is absolutely exquisite! Thank you for your generous help, kind soul!",
           "exchange": [
             {
@@ -346,7 +346,7 @@
         {
           "id": "traphase-100136",
           "title": "Chat: About Agrippa",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Lady of Labyrinths, I willingly offer myself as your slave! So, may I be granted the honor of receiving two hours... no, three hours of whipping from you each day?",
           "exchange": [
             {
@@ -362,7 +362,7 @@
         {
           "id": "traphase-100052",
           "title": "Chat: About Erica",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "If I issue a command to this robot, can I experience the pain of a whipping?",
           "exchange": [
             {
@@ -378,7 +378,7 @@
         {
           "id": "traphase-100166",
           "title": "Chat: About Pandia",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ah, it's you, Lady Pandia! Are you here to bestow sweet pain upon me?!",
           "exchange": [
             {
@@ -394,31 +394,31 @@
         {
           "id": "traphase-99756",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "How can I feel more pain..."
         },
         {
           "id": "traphase-99918",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Blood or pain, you have to give me one of them..."
         },
         {
           "id": "traphase-99889",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I shall share the sweet delight of pain with you, stranger!"
         },
         {
           "id": "traphase-99860",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Harder, please; you went way too gentle on me, I didn't feel a thing."
         },
         {
           "id": "traphase-99954",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hehe, I'm willing to accept the punishment for failure..."
         }
       ]

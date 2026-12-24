@@ -309,13 +309,13 @@
         {
           "id": "traphase-99855",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Are you sure it has to be me? Can't someone else do it...?"
         },
         {
           "id": "traphase-99749",
           "title": "Chat: About Doll: Inferno",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Y-y-you're not going to punish me by making me clean beakers, are you?",
           "exchange": [
             {
@@ -331,7 +331,7 @@
         {
           "id": "traphase-100055",
           "title": "Chat: About Alva",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "If I were to develop an automated prosthetic limb for you, would you please help me guard my light source device tonight...?",
           "exchange": [
             {
@@ -347,7 +347,7 @@
         {
           "id": "traphase-100126",
           "title": "Chat: About Faint",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "May I borrow your shell for a moment? I'd like to study a bionic structure, so my positioning device can be as comfortable as a cradle.",
           "exchange": [
             {
@@ -363,7 +363,7 @@
         {
           "id": "traphase-100011",
           "title": "Chat: About Casiah",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The power of dimensional translocation... can it transfer one's spirit? Can it let me escape from those black horrors...?",
           "exchange": [
             {
@@ -379,7 +379,7 @@
         {
           "id": "traphase-159491",
           "title": "Chat: About Ogier: Oathbound",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Aaaah—! Why, why is there so much black—",
           "exchange": [
             {
@@ -395,31 +395,31 @@
         {
           "id": "traphase-100079",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Don't think, don't look, don't think, don't look..."
         },
         {
           "id": "traphase-99750",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ugh, I really want to run away... I can't hold on much longer..."
         },
         {
           "id": "traphase-99740",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My shifting power... Don't use so much of it at once!"
         },
         {
           "id": "traphase-99914",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ahhhhh! The black thing, I see it— It's catching up to me!"
         },
         {
           "id": "traphase-99783",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "No escape... Why can't I escape...?"
         }
       ]
